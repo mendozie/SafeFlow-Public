@@ -1,0 +1,10 @@
+{
+  "archive": "rr02-public-source-v1.zip",
+  "archive_sha256": "7f648308af9890c5ce334f556a721ddaf74630599e7f5e756dea4f016f2fc7ee",
+  "format": "safeflow.rr02-public-source.v1",
+  "historical_archive_sha256": "aad3682192737104f6e70dbb9e0f7b0d41020aed424ea8ad82e747fd6061b868",
+  "replacement_sha256": {
+    "bank/settings.py": "90903e70620424938b47fa9117e0636bad95ee6de97df16be9462a1a87756734",
+    "docs/phase4/risk-receiver/REGISTRATION.json": "63578d0bcac5b962ea8d67aff405ab79e38a251ef07c6e87f7efc9ea1a339535"
+  }
+}

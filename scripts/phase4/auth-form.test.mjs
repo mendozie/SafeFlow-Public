@@ -4,6 +4,21 @@ import assert from 'node:assert/strict'
 import * as form from '../../design/phase1/components/src/api/auth-form.ts'
 import { api, ApiError } from '../../design/phase1/components/src/api/http.ts'
 
+test('a failed session read asks for another read and a failed payment preserves its uncertain result', async t => {
+  const methods = []
+  t.mock.method(globalThis, 'fetch', async (_path, options) => {
+    methods.push(options.method)
+    return new Response(null, {status: 503})
+  })
+  await assert.rejects(api('/api/session/'), error => {
+    assert.equal(error.status, 503)
+    assert.doesNotMatch(error.message, /статус операции/i)
+    return true
+  })
+  await assert.rejects(api('/api/payments/', {amount_minor: '100'}), /Уточните статус операции/)
+  assert.deepEqual(methods, ['GET', 'POST'])
+})
+
 test('registration requires matching passwords, while login preserves a password verbatim', () => {
   assert.deepEqual(form.authFieldErrors('login', { username: ' demo ', password: ' pass ', confirmation: '' }), {})
   assert.deepEqual(form.authFieldErrors('register', { username: 'new-client', password: 'ComplexPass42!', confirmation: 'different' }), { confirmation: 'Пароли не совпадают.' })

@@ -36,6 +36,7 @@ export async function apiResponse<T>(
   signal?: AbortSignal,
   method?: "PUT"
 ): Promise<{ data: T; headers: Headers }> {
+  const requestMethod = method ?? (body === undefined ? "GET" : "POST")
   const csrf =
     typeof document === "undefined"
       ? ""
@@ -46,7 +47,7 @@ export async function apiResponse<T>(
           .slice(1)
           .join("=") ?? "")
   const response = await fetch(path, {
-    method: method ?? (body === undefined ? "GET" : "POST"),
+    method: requestMethod,
     credentials: "same-origin",
     signal,
     headers: {
@@ -65,6 +66,9 @@ export async function apiResponse<T>(
   })
   const data = await response.json().catch(() => null)
   if (!response.ok) {
+    const serverFailure = requestMethod === "GET"
+      ? "Не удалось получить данные с сервера. Повторите запрос позже."
+      : "Сервер не подтвердил результат запроса. Уточните статус операции."
     const detail =
       typeof data?.detail === "string"
         ? data.detail
@@ -79,7 +83,7 @@ export async function apiResponse<T>(
         (response.status === 401 || response.status === 403
           ? "Сессия завершена или действие недоступно. Войдите заново."
           : response.status >= 500
-            ? "Сервер не подтвердил результат запроса. Уточните статус операции."
+            ? serverFailure
             : `Сервер отклонил запрос (${response.status}). ${detail}`),
       typeof data?.error === "string" ? data.error : undefined
     )

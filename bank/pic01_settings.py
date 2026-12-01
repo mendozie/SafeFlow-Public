@@ -8,7 +8,7 @@ if os.environ.get("SAFEFLOW_PIC01_RESEARCH") != "1":
     raise ValueError("explicit_pic01_research_opt_in_required")
 
 SECRET_KEY = os.environ.get("SAFEFLOW_PIC01_SECRET_KEY", "")
-if len(SECRET_KEY) < 40 or SECRET_KEY == "local-synthetic-development-only":
+if len(SECRET_KEY) < 40:
     raise ValueError("private_pic01_secret_key_required")
 
 PIC01_DATABASE = os.environ.get("SAFEFLOW_PIC01_DATABASE", "pic01_research")
