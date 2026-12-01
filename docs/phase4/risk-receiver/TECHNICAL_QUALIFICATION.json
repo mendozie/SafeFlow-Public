@@ -1,0 +1,91 @@
+{
+  "bank_witness_sha256": "fdad88af4fdd99f334df59bbd002b11155b0955795ca03e77d390a18043bfa4e",
+  "boundary": "conditional_memory; actual_postgresql_tiny_parity; no_population_or_concurrency_claim",
+  "canonical_parity": {
+    "allow": {
+      "recipient_delta_minor": 12345,
+      "reserved_minor": 0,
+      "source_delta_minor": -12345,
+      "state": "settled",
+      "target_ledger_count": 2,
+      "target_ledger_sum_minor": 0
+    },
+    "decline": {
+      "recipient_delta_minor": 0,
+      "reserved_minor": 0,
+      "source_delta_minor": 0,
+      "state": "declined",
+      "target_ledger_count": 0,
+      "target_ledger_sum_minor": 0
+    },
+    "key": {
+      "recipient_delta_minor": 12345,
+      "reserved_minor": 0,
+      "source_delta_minor": -12345,
+      "state": "settled",
+      "target_ledger_count": 2,
+      "target_ledger_sum_minor": 0
+    },
+    "legacy": {
+      "recipient_delta_minor": 12345,
+      "reserved_minor": 0,
+      "source_delta_minor": -12345,
+      "state": "settled",
+      "target_ledger_count": 2,
+      "target_ledger_sum_minor": 0
+    },
+    "no_key": {
+      "recipient_delta_minor": 0,
+      "reserved_minor": 0,
+      "source_delta_minor": 0,
+      "state": "expired",
+      "target_ledger_count": 0,
+      "target_ledger_sum_minor": 0
+    },
+    "wrong_key": {
+      "recipient_delta_minor": 0,
+      "reserved_minor": 0,
+      "source_delta_minor": 0,
+      "state": "expired",
+      "target_ledger_count": 0,
+      "target_ledger_sum_minor": 0
+    }
+  },
+  "contract": "RR01-C2",
+  "fit": 0,
+  "id": "RR01-R1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "review_evidence_sha256": "d303e60c41b3b55e8ed14c688c27344bbbbc2443d975a26e54ad6a8faa19a128",
+  "source_commit": "809ae6f1b6c10bcbe04386d44f941987d26a9973",
+  "source_hashes": {
+    ".gitattributes": "a831a261066159eebbea99fe42b7fd2e2e24022c26d5aa8fbd8464683743d239",
+    "bank/authorization.py": "80bbc2c62f63d7666a15f273acd4a09ac4fccc31af61cfe85c95148743ad9fb0",
+    "bank/rr_policy.py": "593a3bca3db154addfc65d1387dc00f30f77ae7ec683538de76a665574213058",
+    "bank/rr_settings.py": "35d68a3be415ce54a84f7ec09bb64e95b40b6a0610a26e1507947ba796f45284",
+    "bank/services.py": "ac4f06e2b454dfe0cc1f162d8403ffcaa24e79fe2e438c45c18efa6f65b80b38",
+    "docs/phase4/risk-receiver/CORE_CONTRACT.md": "ff48156d0945d6cd97ef7f19187ada0ade8601dfed79a7753accc1824b526299",
+    "docs/phase4/risk-receiver/PROTOCOL.md": "9d30d82bc85d1ad99a107daaed568fe5abf74c3f148b30cfbac57453eb0827df",
+    "docs/phase4/risk-receiver/REGISTRATION.json": "13c99e24eb36ba5af7155cc40a093c92ecc26343cff4b0ef95ac390fa83aff27",
+    "safeflow/contracts.py": "2fe6b1f543ff33354b42b979f9e4eecddc2143d8911f434d5171e8e925d463ed",
+    "safeflow/features.py": "9b79bba2a654790bfa343f82fa8819dc58f68f8c4118a35c7364a7e0af2cd39d",
+    "safeflow/rules.py": "1666744d45e1497c7a23cc74f2b12e1450e71d09933a33b9f5702ce778996f30",
+    "scripts/phase4/rr_bank_witness.py": "f1d36c9a683aeaed8f666619485a9fa58f97066cd98767681a5ffb6e2b29f5d6",
+    "scripts/phase4/rr_core.py": "5781803b1a52678d216522a9e0a0ae0b9be0c4e2b48e9e0564daa8a7ad2ed571",
+    "scripts/phase4/rr_metrics.py": "0d7abcfa04ab769a21e1d7fcb82f09993d29f8980a908cb7416232c1de91b248",
+    "scripts/phase4/rr_money.py": "f32a0e2dd9c197257518833e4ac0c7416e1ff86368494eb07db7f1524307cfdb",
+    "scripts/phase4/rr_run.py": "104fdbe21e4e1c54bcd3411a48037b87d4a007f3b39c5f4ee604cd83c4a343f8",
+    "scripts/phase4/rr_study.py": "07e08150fa41e861d9ecd721a37373a7f1f7ca043e77795290749207287b3056",
+    "scripts/phase4/rr_world.py": "313760c335e51779b274656481a504ab5cafe9a81ff4d4ce534070d58716c7c5"
+  },
+  "status": "QUALIFIED",
+  "test_evidence_sha256": "799caab39fc55ac33f186f6ba7c7c755a8e32b5624b3a3a9d79e02e7d3f72971",
+  "versions": {
+    "Django": "6.1.1",
+    "cryptography": "48.0.1",
+    "fido2": "2.1.1",
+    "psutil": "7.2.2",
+    "psycopg": "3.3.5",
+    "pytest": "9.1.1"
+  }
+}

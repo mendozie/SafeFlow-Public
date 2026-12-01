@@ -1,0 +1,2230 @@
+{
+  "dataset_id": "final-capability-p0.05-seed104004",
+  "errors_sha256": "a8b533d2bb2c4cb429173deec89d2b27c9699244e7d450bf11e4da1ec945f295",
+  "hybrid_status": {
+    "by_group": {
+      "0.01:83001": {
+        "average_precision": 0.08086665046646231,
+        "confusion_matrix": [
+          [
+            5242,
+            690
+          ],
+          [
+            43,
+            14
+          ]
+        ],
+        "false_positive_rate": 0.11631827376938637,
+        "flagged_rows": 704,
+        "fraud_rows": 57,
+        "no_positive_predictions": false,
+        "precision": 0.019886363636363636,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.24561403508771928,
+        "roc_auc": 0.8818687818670073,
+        "rows": 5989,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "0.01:83002": {
+        "average_precision": 0.1839980526664633,
+        "confusion_matrix": [
+          [
+            5232,
+            690
+          ],
+          [
+            49,
+            14
+          ]
+        ],
+        "false_positive_rate": 0.11651469098277609,
+        "flagged_rows": 704,
+        "fraud_rows": 63,
+        "no_positive_predictions": false,
+        "precision": 0.019886363636363636,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.2222222222222222,
+        "roc_auc": 0.8623253083739406,
+        "rows": 5985,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "0.01:83003": {
+        "average_precision": 0.09398451259752214,
+        "confusion_matrix": [
+          [
+            5246,
+            679
+          ],
+          [
+            52,
+            8
+          ]
+        ],
+        "false_positive_rate": 0.11459915611814346,
+        "flagged_rows": 687,
+        "fraud_rows": 60,
+        "no_positive_predictions": false,
+        "precision": 0.011644832605531296,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.13333333333333333,
+        "roc_auc": 0.8407960618846694,
+        "rows": 5985,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "0.05:83001": {
+        "average_precision": 0.3604338413964918,
+        "confusion_matrix": [
+          [
+            5075,
+            662
+          ],
+          [
+            199,
+            53
+          ]
+        ],
+        "false_positive_rate": 0.11539131950496775,
+        "flagged_rows": 715,
+        "fraud_rows": 252,
+        "no_positive_predictions": false,
+        "precision": 0.07412587412587412,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.21031746031746032,
+        "roc_auc": 0.8927437048841964,
+        "rows": 5989,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "0.05:83002": {
+        "average_precision": 0.3217009356265796,
+        "confusion_matrix": [
+          [
+            5038,
+            686
+          ],
+          [
+            211,
+            50
+          ]
+        ],
+        "false_positive_rate": 0.11984626135569532,
+        "flagged_rows": 736,
+        "fraud_rows": 261,
+        "no_positive_predictions": false,
+        "precision": 0.06793478260869565,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.19157088122605365,
+        "roc_auc": 0.8791008350937506,
+        "rows": 5985,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "0.05:83003": {
+        "average_precision": 0.3212272977816327,
+        "confusion_matrix": [
+          [
+            5051,
+            664
+          ],
+          [
+            222,
+            48
+          ]
+        ],
+        "false_positive_rate": 0.11618547681539808,
+        "flagged_rows": 712,
+        "fraud_rows": 270,
+        "no_positive_predictions": false,
+        "precision": 0.06741573033707865,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.17777777777777778,
+        "roc_auc": 0.869440394024821,
+        "rows": 5985,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      }
+    },
+    "feasible": false,
+    "metrics": {
+      "average_precision": 0.26142300140268115,
+      "confusion_matrix": [
+        [
+          30884,
+          4071
+        ],
+        [
+          776,
+          187
+        ]
+      ],
+      "false_positive_rate": 0.11646402517522529,
+      "flagged_rows": 4258,
+      "fraud_rows": 963,
+      "no_positive_predictions": false,
+      "precision": 0.0439173320807891,
+      "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+      "recall": 0.19418483904465214,
+      "roc_auc": 0.8793070841861209,
+      "rows": 35918,
+      "zero_division_policy": "0; undefined ranking metrics are null"
+    },
+    "reason": "rules_alone_exceed_limits",
+    "threshold": null
+  },
+  "input_sha256": {
+    "auth-logs.jsonl": "dcff80c27828bdca26d451da9098f1873e26bcbb9ef23f4e0288ab5bb666cc4e",
+    "auth-traces.jsonl": "c8e4c96dfe8fac5eb37622c5cbb275fffda8b9682717b5118ea4be3a29e21fcb",
+    "case-ids.json": "65c02d43f54324c02493e1d6efc44f1a4cb67568c9c670f7cbef7061642c11a0",
+    "case-plans.jsonl": "8860aef5994988356bdd1b3ac723762bd0650cf0df2c4ca04021b27de71e8163",
+    "config.json": "25243ee5297bf861fe3aae82ce56ebe64de28a4530f0a13ed1f408eb25c1f5e1",
+    "events.jsonl": "a045603958309324c07f193a8756cf996659b305b46c8a386448414bb4cf0c54",
+    "matrix.npz": "62d2770e5ba3b0089c893db69ea3e53bb4a3e589a43bb1bd4e1c2163c2869e82",
+    "observations.jsonl": "665ad7c9c43765e0a4aa04a597121f2473c197ed83d9fd48c7c5212d6f7131e9",
+    "payment-access-links.jsonl": "275a466ef64d8e20bfe7f76bea848e83c393f462a756e78ca6ad07cb9536f81d",
+    "private-capabilities.jsonl": "b8e5e7505962b3654560271de392f626d8e46c6e748cadd3826185fadb332b25",
+    "private-infrastructure.json": "459c079e0c3c85b59a9ff3fa4280a817eec52533c81ae3cc5849a993122c4221",
+    "public-plans.jsonl": "da87edb319419d3db3d586257c9a237b90f78449a18e1808d76758518cad2d4f",
+    "recipient-traces.jsonl": "bd272bf30ac905dd51a515657eef21129a8948e67402614530219ffb39a921a7",
+    "replay.json": "f4a5cc25dc82ee1c6d8be231f1f53a94f7c3554717c3d1fc4bc1c26f79665519",
+    "schema.json": "1dc87bcee972c8d19e737046cdd1d3609552f5373c318cd15e7f1098ce3f07fd",
+    "split.json": "133710c27058192a9cf0a3f77a3b8ce5cd8e61b7d5d438931214439f5aed9f7a",
+    "truth.jsonl": "383034668143e26a42edb458d6985d715f4feb21271d744370204d8786d0a319",
+    "world.json": "f7c464a206f3b6b3d7d33ade9d3ee334266de31786d1d425eb5d1ad53fe2b5b7"
+  },
+  "metrics": {
+    "capability-fullauth-catboost": {
+      "acceptance": {
+        "average_precision": 0.3187261275007049,
+        "confusion_matrix": [
+          [
+            28516,
+            0
+          ],
+          [
+            1571,
+            0
+          ]
+        ],
+        "criteria": {
+          "false_positive_rate": true,
+          "positive_predictions": false,
+          "precision": false,
+          "recall": false
+        },
+        "false_positive_rate": 0.0,
+        "flagged_rows": 0,
+        "fraud_rows": 1571,
+        "no_positive_predictions": true,
+        "passed": false,
+        "precision": 0.0,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.0,
+        "roc_auc": 0.8670764663459843,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "metrics": {
+        "average_precision": 0.3187261275007049,
+        "confusion_matrix": [
+          [
+            28516,
+            0
+          ],
+          [
+            1571,
+            0
+          ]
+        ],
+        "false_positive_rate": 0.0,
+        "flagged_rows": 0,
+        "fraud_rows": 1571,
+        "no_positive_predictions": true,
+        "precision": 0.0,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.0,
+        "roc_auc": 0.8670764663459843,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "supplemental": {
+        "by_fraud_scenario": {
+          "ato": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 784,
+            "recall": 0.0
+          },
+          "social_engineering": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 787,
+            "recall": 0.0
+          }
+        },
+        "by_legitimate_kind": {
+          "existing_session": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 7228
+          },
+          "fresh_login": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 5217
+          },
+          "new_device": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 5235
+          },
+          "recovery": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 10836
+          }
+        },
+        "false_alerts": 0,
+        "false_alerts_per_1000_legitimate": 0.0,
+        "flagged_fraud_amount_minor": "0",
+        "flagged_fraud_episodes": 0,
+        "fraud_amount_minor": "628531159",
+        "fraud_amount_recall": 0.0,
+        "fraud_episode_recall": 0.0,
+        "fraud_episodes": 525,
+        "legitimate_rows": 28516,
+        "unknown_signal_slices": {
+          "any_unknown": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "device_changed": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "recipient_new": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          }
+        }
+      },
+      "uncertainty": {
+        "clusters": 10031,
+        "false_positive_rate": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_repeats": 500
+        },
+        "limitation": "conditional percentile case bootstrap; not a real-bank or across-world confidence guarantee",
+        "precision": {
+          "interval": null,
+          "valid_repeats": 0
+        },
+        "recall": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_repeats": 500
+        },
+        "repeats": 500,
+        "sampling_unit": "case within one seed and prevalence"
+      }
+    },
+    "capability-fullauth-hgb": {
+      "acceptance": {
+        "average_precision": 0.31248310014379466,
+        "confusion_matrix": [
+          [
+            28479,
+            37
+          ],
+          [
+            1452,
+            119
+          ]
+        ],
+        "criteria": {
+          "false_positive_rate": true,
+          "positive_predictions": true,
+          "precision": true,
+          "recall": false
+        },
+        "false_positive_rate": 0.0012975171833356713,
+        "flagged_rows": 156,
+        "fraud_rows": 1571,
+        "no_positive_predictions": false,
+        "passed": false,
+        "precision": 0.7628205128205128,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.07574793125397836,
+        "roc_auc": 0.8708528982891355,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "metrics": {
+        "average_precision": 0.31248310014379466,
+        "confusion_matrix": [
+          [
+            28479,
+            37
+          ],
+          [
+            1452,
+            119
+          ]
+        ],
+        "false_positive_rate": 0.0012975171833356713,
+        "flagged_rows": 156,
+        "fraud_rows": 1571,
+        "no_positive_predictions": false,
+        "precision": 0.7628205128205128,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.07574793125397836,
+        "roc_auc": 0.8708528982891355,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "supplemental": {
+        "by_fraud_scenario": {
+          "ato": {
+            "flagged_fraud_rows": 119,
+            "fraud_rows": 784,
+            "recall": 0.15178571428571427
+          },
+          "social_engineering": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 787,
+            "recall": 0.0
+          }
+        },
+        "by_legitimate_kind": {
+          "existing_session": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 7228
+          },
+          "fresh_login": {
+            "false_alerts": 8,
+            "false_positive_rate": 0.0015334483419589802,
+            "legitimate_rows": 5217
+          },
+          "new_device": {
+            "false_alerts": 6,
+            "false_positive_rate": 0.001146131805157593,
+            "legitimate_rows": 5235
+          },
+          "recovery": {
+            "false_alerts": 23,
+            "false_positive_rate": 0.0021225544481358436,
+            "legitimate_rows": 10836
+          }
+        },
+        "false_alerts": 37,
+        "false_alerts_per_1000_legitimate": 1.2975171833356711,
+        "flagged_fraud_amount_minor": "48418553",
+        "flagged_fraud_episodes": 41,
+        "fraud_amount_minor": "628531159",
+        "fraud_amount_recall": 0.07703445136599824,
+        "fraud_episode_recall": 0.07809523809523809,
+        "fraud_episodes": 525,
+        "legitimate_rows": 28516,
+        "unknown_signal_slices": {
+          "any_unknown": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "device_changed": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "recipient_new": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          }
+        }
+      },
+      "uncertainty": {
+        "clusters": 10031,
+        "false_positive_rate": {
+          "interval": [
+            0.0006295744232809912,
+            0.0020283767751840607
+          ],
+          "valid_repeats": 500
+        },
+        "limitation": "conditional percentile case bootstrap; not a real-bank or across-world confidence guarantee",
+        "precision": {
+          "interval": [
+            0.6622737068965517,
+            0.8716216216216216
+          ],
+          "valid_repeats": 500
+        },
+        "recall": {
+          "interval": [
+            0.05543159718491458,
+            0.10074345153087881
+          ],
+          "valid_repeats": 500
+        },
+        "repeats": 500,
+        "sampling_unit": "case within one seed and prevalence"
+      }
+    },
+    "capability-fullauth-rf": {
+      "acceptance": {
+        "average_precision": 0.2613699288885645,
+        "confusion_matrix": [
+          [
+            28468,
+            48
+          ],
+          [
+            1451,
+            120
+          ]
+        ],
+        "criteria": {
+          "false_positive_rate": true,
+          "positive_predictions": true,
+          "precision": true,
+          "recall": false
+        },
+        "false_positive_rate": 0.0016832655351381681,
+        "flagged_rows": 168,
+        "fraud_rows": 1571,
+        "no_positive_predictions": false,
+        "passed": false,
+        "precision": 0.7142857142857143,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.07638446849140675,
+        "roc_auc": 0.8462022593723613,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "metrics": {
+        "average_precision": 0.2613699288885645,
+        "confusion_matrix": [
+          [
+            28468,
+            48
+          ],
+          [
+            1451,
+            120
+          ]
+        ],
+        "false_positive_rate": 0.0016832655351381681,
+        "flagged_rows": 168,
+        "fraud_rows": 1571,
+        "no_positive_predictions": false,
+        "precision": 0.7142857142857143,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.07638446849140675,
+        "roc_auc": 0.8462022593723613,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "supplemental": {
+        "by_fraud_scenario": {
+          "ato": {
+            "flagged_fraud_rows": 120,
+            "fraud_rows": 784,
+            "recall": 0.15306122448979592
+          },
+          "social_engineering": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 787,
+            "recall": 0.0
+          }
+        },
+        "by_legitimate_kind": {
+          "existing_session": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 7228
+          },
+          "fresh_login": {
+            "false_alerts": 9,
+            "false_positive_rate": 0.0017251293847038527,
+            "legitimate_rows": 5217
+          },
+          "new_device": {
+            "false_alerts": 12,
+            "false_positive_rate": 0.002292263610315186,
+            "legitimate_rows": 5235
+          },
+          "recovery": {
+            "false_alerts": 27,
+            "false_positive_rate": 0.0024916943521594683,
+            "legitimate_rows": 10836
+          }
+        },
+        "false_alerts": 48,
+        "false_alerts_per_1000_legitimate": 1.683265535138168,
+        "flagged_fraud_amount_minor": "45943790",
+        "flagged_fraud_episodes": 41,
+        "fraud_amount_minor": "628531159",
+        "fraud_amount_recall": 0.07309707616261552,
+        "fraud_episode_recall": 0.07809523809523809,
+        "fraud_episodes": 525,
+        "legitimate_rows": 28516,
+        "unknown_signal_slices": {
+          "any_unknown": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "device_changed": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "recipient_new": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          }
+        }
+      },
+      "uncertainty": {
+        "clusters": 10031,
+        "false_positive_rate": {
+          "interval": [
+            0.0009115638278133031,
+            0.0025119233478412776
+          ],
+          "valid_repeats": 500
+        },
+        "limitation": "conditional percentile case bootstrap; not a real-bank or across-world confidence guarantee",
+        "precision": {
+          "interval": [
+            0.6101732364148708,
+            0.8261532738095237
+          ],
+          "valid_repeats": 500
+        },
+        "recall": {
+          "interval": [
+            0.05651458791309685,
+            0.09991607226886592
+          ],
+          "valid_repeats": 500
+        },
+        "repeats": 500,
+        "sampling_unit": "case within one seed and prevalence"
+      }
+    },
+    "capability-fullauth-xgboost": {
+      "acceptance": {
+        "average_precision": 0.3215265266611806,
+        "confusion_matrix": [
+          [
+            28492,
+            24
+          ],
+          [
+            1459,
+            112
+          ]
+        ],
+        "criteria": {
+          "false_positive_rate": true,
+          "positive_predictions": true,
+          "precision": true,
+          "recall": false
+        },
+        "false_positive_rate": 0.0008416327675690841,
+        "flagged_rows": 136,
+        "fraud_rows": 1571,
+        "no_positive_predictions": false,
+        "passed": false,
+        "precision": 0.8235294117647058,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.07129217059197963,
+        "roc_auc": 0.8711169130238696,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "metrics": {
+        "average_precision": 0.3215265266611806,
+        "confusion_matrix": [
+          [
+            28492,
+            24
+          ],
+          [
+            1459,
+            112
+          ]
+        ],
+        "false_positive_rate": 0.0008416327675690841,
+        "flagged_rows": 136,
+        "fraud_rows": 1571,
+        "no_positive_predictions": false,
+        "precision": 0.8235294117647058,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.07129217059197963,
+        "roc_auc": 0.8711169130238696,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "supplemental": {
+        "by_fraud_scenario": {
+          "ato": {
+            "flagged_fraud_rows": 112,
+            "fraud_rows": 784,
+            "recall": 0.14285714285714285
+          },
+          "social_engineering": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 787,
+            "recall": 0.0
+          }
+        },
+        "by_legitimate_kind": {
+          "existing_session": {
+            "false_alerts": 1,
+            "false_positive_rate": 0.0001383508577753182,
+            "legitimate_rows": 7228
+          },
+          "fresh_login": {
+            "false_alerts": 6,
+            "false_positive_rate": 0.0011500862564692352,
+            "legitimate_rows": 5217
+          },
+          "new_device": {
+            "false_alerts": 6,
+            "false_positive_rate": 0.001146131805157593,
+            "legitimate_rows": 5235
+          },
+          "recovery": {
+            "false_alerts": 11,
+            "false_positive_rate": 0.0010151347360649685,
+            "legitimate_rows": 10836
+          }
+        },
+        "false_alerts": 24,
+        "false_alerts_per_1000_legitimate": 0.841632767569084,
+        "flagged_fraud_amount_minor": "42220124",
+        "flagged_fraud_episodes": 39,
+        "fraud_amount_minor": "628531159",
+        "fraud_amount_recall": 0.06717268252408151,
+        "fraud_episode_recall": 0.07428571428571429,
+        "fraud_episodes": 525,
+        "legitimate_rows": 28516,
+        "unknown_signal_slices": {
+          "any_unknown": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "device_changed": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "recipient_new": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          }
+        }
+      },
+      "uncertainty": {
+        "clusters": 10031,
+        "false_positive_rate": {
+          "interval": [
+            0.0003857775367814975,
+            0.0014050284941480747
+          ],
+          "valid_repeats": 500
+        },
+        "limitation": "conditional percentile case bootstrap; not a real-bank or across-world confidence guarantee",
+        "precision": {
+          "interval": [
+            0.7271679245283018,
+            0.9146855269548324
+          ],
+          "valid_repeats": 500
+        },
+        "recall": {
+          "interval": [
+            0.051906929017906105,
+            0.09378975280653004
+          ],
+          "valid_repeats": 500
+        },
+        "repeats": 500,
+        "sampling_unit": "case within one seed and prevalence"
+      }
+    },
+    "capability-networkonly-catboost": {
+      "acceptance": {
+        "average_precision": 0.2811722182798654,
+        "confusion_matrix": [
+          [
+            28516,
+            0
+          ],
+          [
+            1571,
+            0
+          ]
+        ],
+        "criteria": {
+          "false_positive_rate": true,
+          "positive_predictions": false,
+          "precision": false,
+          "recall": false
+        },
+        "false_positive_rate": 0.0,
+        "flagged_rows": 0,
+        "fraud_rows": 1571,
+        "no_positive_predictions": true,
+        "passed": false,
+        "precision": 0.0,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.0,
+        "roc_auc": 0.871891780365813,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "metrics": {
+        "average_precision": 0.2811722182798654,
+        "confusion_matrix": [
+          [
+            28516,
+            0
+          ],
+          [
+            1571,
+            0
+          ]
+        ],
+        "false_positive_rate": 0.0,
+        "flagged_rows": 0,
+        "fraud_rows": 1571,
+        "no_positive_predictions": true,
+        "precision": 0.0,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.0,
+        "roc_auc": 0.871891780365813,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "supplemental": {
+        "by_fraud_scenario": {
+          "ato": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 784,
+            "recall": 0.0
+          },
+          "social_engineering": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 787,
+            "recall": 0.0
+          }
+        },
+        "by_legitimate_kind": {
+          "existing_session": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 7228
+          },
+          "fresh_login": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 5217
+          },
+          "new_device": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 5235
+          },
+          "recovery": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 10836
+          }
+        },
+        "false_alerts": 0,
+        "false_alerts_per_1000_legitimate": 0.0,
+        "flagged_fraud_amount_minor": "0",
+        "flagged_fraud_episodes": 0,
+        "fraud_amount_minor": "628531159",
+        "fraud_amount_recall": 0.0,
+        "fraud_episode_recall": 0.0,
+        "fraud_episodes": 525,
+        "legitimate_rows": 28516,
+        "unknown_signal_slices": {
+          "any_unknown": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "device_changed": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "recipient_new": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          }
+        }
+      },
+      "uncertainty": {
+        "clusters": 10031,
+        "false_positive_rate": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_repeats": 500
+        },
+        "limitation": "conditional percentile case bootstrap; not a real-bank or across-world confidence guarantee",
+        "precision": {
+          "interval": null,
+          "valid_repeats": 0
+        },
+        "recall": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_repeats": 500
+        },
+        "repeats": 500,
+        "sampling_unit": "case within one seed and prevalence"
+      }
+    },
+    "capability-networkonly-hgb": {
+      "acceptance": {
+        "average_precision": 0.2713318388371111,
+        "confusion_matrix": [
+          [
+            28516,
+            0
+          ],
+          [
+            1571,
+            0
+          ]
+        ],
+        "criteria": {
+          "false_positive_rate": true,
+          "positive_predictions": false,
+          "precision": false,
+          "recall": false
+        },
+        "false_positive_rate": 0.0,
+        "flagged_rows": 0,
+        "fraud_rows": 1571,
+        "no_positive_predictions": true,
+        "passed": false,
+        "precision": 0.0,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.0,
+        "roc_auc": 0.8730981787034766,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "metrics": {
+        "average_precision": 0.2713318388371111,
+        "confusion_matrix": [
+          [
+            28516,
+            0
+          ],
+          [
+            1571,
+            0
+          ]
+        ],
+        "false_positive_rate": 0.0,
+        "flagged_rows": 0,
+        "fraud_rows": 1571,
+        "no_positive_predictions": true,
+        "precision": 0.0,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.0,
+        "roc_auc": 0.8730981787034766,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "supplemental": {
+        "by_fraud_scenario": {
+          "ato": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 784,
+            "recall": 0.0
+          },
+          "social_engineering": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 787,
+            "recall": 0.0
+          }
+        },
+        "by_legitimate_kind": {
+          "existing_session": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 7228
+          },
+          "fresh_login": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 5217
+          },
+          "new_device": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 5235
+          },
+          "recovery": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 10836
+          }
+        },
+        "false_alerts": 0,
+        "false_alerts_per_1000_legitimate": 0.0,
+        "flagged_fraud_amount_minor": "0",
+        "flagged_fraud_episodes": 0,
+        "fraud_amount_minor": "628531159",
+        "fraud_amount_recall": 0.0,
+        "fraud_episode_recall": 0.0,
+        "fraud_episodes": 525,
+        "legitimate_rows": 28516,
+        "unknown_signal_slices": {
+          "any_unknown": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "device_changed": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "recipient_new": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          }
+        }
+      },
+      "uncertainty": {
+        "clusters": 10031,
+        "false_positive_rate": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_repeats": 500
+        },
+        "limitation": "conditional percentile case bootstrap; not a real-bank or across-world confidence guarantee",
+        "precision": {
+          "interval": null,
+          "valid_repeats": 0
+        },
+        "recall": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_repeats": 500
+        },
+        "repeats": 500,
+        "sampling_unit": "case within one seed and prevalence"
+      }
+    },
+    "capability-networkonly-rf": {
+      "acceptance": {
+        "average_precision": 0.2804275588857966,
+        "confusion_matrix": [
+          [
+            28516,
+            0
+          ],
+          [
+            1571,
+            0
+          ]
+        ],
+        "criteria": {
+          "false_positive_rate": true,
+          "positive_predictions": false,
+          "precision": false,
+          "recall": false
+        },
+        "false_positive_rate": 0.0,
+        "flagged_rows": 0,
+        "fraud_rows": 1571,
+        "no_positive_predictions": true,
+        "passed": false,
+        "precision": 0.0,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.0,
+        "roc_auc": 0.8628300758978464,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "metrics": {
+        "average_precision": 0.2804275588857966,
+        "confusion_matrix": [
+          [
+            28516,
+            0
+          ],
+          [
+            1571,
+            0
+          ]
+        ],
+        "false_positive_rate": 0.0,
+        "flagged_rows": 0,
+        "fraud_rows": 1571,
+        "no_positive_predictions": true,
+        "precision": 0.0,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.0,
+        "roc_auc": 0.8628300758978464,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "supplemental": {
+        "by_fraud_scenario": {
+          "ato": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 784,
+            "recall": 0.0
+          },
+          "social_engineering": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 787,
+            "recall": 0.0
+          }
+        },
+        "by_legitimate_kind": {
+          "existing_session": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 7228
+          },
+          "fresh_login": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 5217
+          },
+          "new_device": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 5235
+          },
+          "recovery": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 10836
+          }
+        },
+        "false_alerts": 0,
+        "false_alerts_per_1000_legitimate": 0.0,
+        "flagged_fraud_amount_minor": "0",
+        "flagged_fraud_episodes": 0,
+        "fraud_amount_minor": "628531159",
+        "fraud_amount_recall": 0.0,
+        "fraud_episode_recall": 0.0,
+        "fraud_episodes": 525,
+        "legitimate_rows": 28516,
+        "unknown_signal_slices": {
+          "any_unknown": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "device_changed": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "recipient_new": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          }
+        }
+      },
+      "uncertainty": {
+        "clusters": 10031,
+        "false_positive_rate": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_repeats": 500
+        },
+        "limitation": "conditional percentile case bootstrap; not a real-bank or across-world confidence guarantee",
+        "precision": {
+          "interval": null,
+          "valid_repeats": 0
+        },
+        "recall": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_repeats": 500
+        },
+        "repeats": 500,
+        "sampling_unit": "case within one seed and prevalence"
+      }
+    },
+    "capability-networkonly-xgboost": {
+      "acceptance": {
+        "average_precision": 0.28940339738023385,
+        "confusion_matrix": [
+          [
+            28516,
+            0
+          ],
+          [
+            1571,
+            0
+          ]
+        ],
+        "criteria": {
+          "false_positive_rate": true,
+          "positive_predictions": false,
+          "precision": false,
+          "recall": false
+        },
+        "false_positive_rate": 0.0,
+        "flagged_rows": 0,
+        "fraud_rows": 1571,
+        "no_positive_predictions": true,
+        "passed": false,
+        "precision": 0.0,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.0,
+        "roc_auc": 0.8729726168448521,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "metrics": {
+        "average_precision": 0.28940339738023385,
+        "confusion_matrix": [
+          [
+            28516,
+            0
+          ],
+          [
+            1571,
+            0
+          ]
+        ],
+        "false_positive_rate": 0.0,
+        "flagged_rows": 0,
+        "fraud_rows": 1571,
+        "no_positive_predictions": true,
+        "precision": 0.0,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.0,
+        "roc_auc": 0.8729726168448521,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "supplemental": {
+        "by_fraud_scenario": {
+          "ato": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 784,
+            "recall": 0.0
+          },
+          "social_engineering": {
+            "flagged_fraud_rows": 0,
+            "fraud_rows": 787,
+            "recall": 0.0
+          }
+        },
+        "by_legitimate_kind": {
+          "existing_session": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 7228
+          },
+          "fresh_login": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 5217
+          },
+          "new_device": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 5235
+          },
+          "recovery": {
+            "false_alerts": 0,
+            "false_positive_rate": 0.0,
+            "legitimate_rows": 10836
+          }
+        },
+        "false_alerts": 0,
+        "false_alerts_per_1000_legitimate": 0.0,
+        "flagged_fraud_amount_minor": "0",
+        "flagged_fraud_episodes": 0,
+        "fraud_amount_minor": "628531159",
+        "fraud_amount_recall": 0.0,
+        "fraud_episode_recall": 0.0,
+        "fraud_episodes": 525,
+        "legitimate_rows": 28516,
+        "unknown_signal_slices": {
+          "any_unknown": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "device_changed": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "recipient_new": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          }
+        }
+      },
+      "uncertainty": {
+        "clusters": 10031,
+        "false_positive_rate": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_repeats": 500
+        },
+        "limitation": "conditional percentile case bootstrap; not a real-bank or across-world confidence guarantee",
+        "precision": {
+          "interval": null,
+          "valid_repeats": 0
+        },
+        "recall": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_repeats": 500
+        },
+        "repeats": 500,
+        "sampling_unit": "case within one seed and prevalence"
+      }
+    },
+    "rules.v2": {
+      "acceptance": {
+        "average_precision": null,
+        "confusion_matrix": [
+          [
+            23523,
+            4993
+          ],
+          [
+            1261,
+            310
+          ]
+        ],
+        "criteria": {
+          "false_positive_rate": false,
+          "positive_predictions": true,
+          "precision": false,
+          "recall": false
+        },
+        "false_positive_rate": 0.17509468368635153,
+        "flagged_rows": 5303,
+        "fraud_rows": 1571,
+        "no_positive_predictions": false,
+        "passed": false,
+        "precision": 0.058457476899868,
+        "ranking_note": "fixed decision policy has no preregistered continuous ranking score",
+        "recall": 0.19732654360280077,
+        "roc_auc": null,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "metrics": {
+        "average_precision": null,
+        "confusion_matrix": [
+          [
+            23523,
+            4993
+          ],
+          [
+            1261,
+            310
+          ]
+        ],
+        "false_positive_rate": 0.17509468368635153,
+        "flagged_rows": 5303,
+        "fraud_rows": 1571,
+        "no_positive_predictions": false,
+        "precision": 0.058457476899868,
+        "ranking_note": "fixed decision policy has no preregistered continuous ranking score",
+        "recall": 0.19732654360280077,
+        "roc_auc": null,
+        "rows": 30087,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "supplemental": {
+        "by_fraud_scenario": {
+          "ato": {
+            "flagged_fraud_rows": 165,
+            "fraud_rows": 784,
+            "recall": 0.21045918367346939
+          },
+          "social_engineering": {
+            "flagged_fraud_rows": 145,
+            "fraud_rows": 787,
+            "recall": 0.18424396442185514
+          }
+        },
+        "by_legitimate_kind": {
+          "existing_session": {
+            "false_alerts": 659,
+            "false_positive_rate": 0.0911732152739347,
+            "legitimate_rows": 7228
+          },
+          "fresh_login": {
+            "false_alerts": 496,
+            "false_positive_rate": 0.09507379720145677,
+            "legitimate_rows": 5217
+          },
+          "new_device": {
+            "false_alerts": 1638,
+            "false_positive_rate": 0.31289398280802294,
+            "legitimate_rows": 5235
+          },
+          "recovery": {
+            "false_alerts": 2200,
+            "false_positive_rate": 0.20302694721299372,
+            "legitimate_rows": 10836
+          }
+        },
+        "false_alerts": 4993,
+        "false_alerts_per_1000_legitimate": 175.09468368635152,
+        "flagged_fraud_amount_minor": "167187471",
+        "flagged_fraud_episodes": 310,
+        "fraud_amount_minor": "628531159",
+        "fraud_amount_recall": 0.2659971086652205,
+        "fraud_episode_recall": 0.5904761904761905,
+        "fraud_episodes": 525,
+        "legitimate_rows": 28516,
+        "unknown_signal_slices": {
+          "any_unknown": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "device_changed": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          },
+          "recipient_new": {
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "false_positive_rate": null,
+            "fraud_rows": 0,
+            "legitimate_rows": 0,
+            "recall": null,
+            "rows": 0
+          }
+        }
+      },
+      "uncertainty": {
+        "clusters": 10031,
+        "false_positive_rate": {
+          "interval": [
+            0.1718629868084619,
+            0.17838624167016232
+          ],
+          "valid_repeats": 500
+        },
+        "limitation": "conditional percentile case bootstrap; not a real-bank or across-world confidence guarantee",
+        "precision": {
+          "interval": [
+            0.05189169000496427,
+            0.06525084766719774
+          ],
+          "valid_repeats": 500
+        },
+        "recall": {
+          "interval": [
+            0.18272211406321576,
+            0.21120900459823347
+          ],
+          "valid_repeats": 500
+        },
+        "repeats": 500,
+        "sampling_unit": "case within one seed and prevalence"
+      }
+    }
+  },
+  "paired_recall": {
+    "capability-fullauth-catboost__vs__capability-fullauth-hgb": {
+      "clusters": 10031,
+      "direction": "capability-fullauth-catboost minus capability-fullauth-hgb",
+      "discordance": {
+        "both_error": 1452,
+        "first_only_error": 119,
+        "neither_error": 28479,
+        "second_only_error": 37
+      },
+      "false_positive_rate": {
+        "difference": -0.0012975171833356713,
+        "interval": [
+          -0.0020323727207372188,
+          -0.0006335631760952377
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": null,
+        "interval": null,
+        "valid_repeats": 0
+      },
+      "recall": {
+        "difference": -0.07574793125397836,
+        "interval": [
+          -0.09829123311127246,
+          -0.05483777383995359
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    },
+    "capability-fullauth-catboost__vs__capability-fullauth-rf": {
+      "clusters": 10031,
+      "direction": "capability-fullauth-catboost minus capability-fullauth-rf",
+      "discordance": {
+        "both_error": 1451,
+        "first_only_error": 120,
+        "neither_error": 28468,
+        "second_only_error": 48
+      },
+      "false_positive_rate": {
+        "difference": -0.0016832655351381681,
+        "interval": [
+          -0.0024632256394628935,
+          -0.0009459209317240059
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": null,
+        "interval": null,
+        "valid_repeats": 0
+      },
+      "recall": {
+        "difference": -0.07638446849140675,
+        "interval": [
+          -0.09966686684682881,
+          -0.05544615384615387
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    },
+    "capability-fullauth-catboost__vs__capability-networkonly-catboost": {
+      "clusters": 10031,
+      "direction": "capability-fullauth-catboost minus capability-networkonly-catboost",
+      "discordance": {
+        "both_error": 1571,
+        "first_only_error": 0,
+        "neither_error": 28516,
+        "second_only_error": 0
+      },
+      "false_positive_rate": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": null,
+        "interval": null,
+        "valid_repeats": 0
+      },
+      "recall": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    },
+    "capability-fullauth-hgb__vs__capability-networkonly-hgb": {
+      "clusters": 10031,
+      "direction": "capability-fullauth-hgb minus capability-networkonly-hgb",
+      "discordance": {
+        "both_error": 1452,
+        "first_only_error": 37,
+        "neither_error": 28479,
+        "second_only_error": 119
+      },
+      "false_positive_rate": {
+        "difference": 0.0012975171833356713,
+        "interval": [
+          0.0006335631760952377,
+          0.0020323727207372188
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": null,
+        "interval": null,
+        "valid_repeats": 0
+      },
+      "recall": {
+        "difference": 0.07574793125397836,
+        "interval": [
+          0.054837773839953585,
+          0.09829123311127246
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    },
+    "capability-fullauth-rf__vs__capability-networkonly-rf": {
+      "clusters": 10031,
+      "direction": "capability-fullauth-rf minus capability-networkonly-rf",
+      "discordance": {
+        "both_error": 1451,
+        "first_only_error": 48,
+        "neither_error": 28468,
+        "second_only_error": 120
+      },
+      "false_positive_rate": {
+        "difference": 0.0016832655351381681,
+        "interval": [
+          0.0009459209317240059,
+          0.0024632256394628935
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": null,
+        "interval": null,
+        "valid_repeats": 0
+      },
+      "recall": {
+        "difference": 0.07638446849140675,
+        "interval": [
+          0.055446153846153846,
+          0.09966686684682881
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    },
+    "capability-fullauth-xgboost__vs__capability-fullauth-hgb": {
+      "clusters": 10031,
+      "direction": "capability-fullauth-xgboost minus capability-fullauth-hgb",
+      "discordance": {
+        "both_error": 1473,
+        "first_only_error": 10,
+        "neither_error": 28588,
+        "second_only_error": 16
+      },
+      "false_positive_rate": {
+        "difference": -0.0004558844157665872,
+        "interval": [
+          -0.0008423336008499276,
+          -0.0001404248540326953
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": 0.06070889894419307,
+        "interval": [
+          0.010075695394436852,
+          0.11694465816069774
+        ],
+        "valid_repeats": 500
+      },
+      "recall": {
+        "difference": -0.004455760661998723,
+        "interval": [
+          -0.01077286937123619,
+          0.0012916362574806608
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    },
+    "capability-fullauth-xgboost__vs__capability-fullauth-rf": {
+      "clusters": 10031,
+      "direction": "capability-fullauth-xgboost minus capability-fullauth-rf",
+      "discordance": {
+        "both_error": 1473,
+        "first_only_error": 10,
+        "neither_error": 28578,
+        "second_only_error": 26
+      },
+      "false_positive_rate": {
+        "difference": -0.0008416327675690841,
+        "interval": [
+          -0.0014012377316093918,
+          -0.00034929591007099785
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": 0.10924369747899154,
+        "interval": [
+          0.04189350433298212,
+          0.18220098592860084
+        ],
+        "valid_repeats": 500
+      },
+      "recall": {
+        "difference": -0.005092297899427112,
+        "interval": [
+          -0.010673468567447346,
+          -0.0006509244424099133
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    },
+    "capability-fullauth-xgboost__vs__capability-networkonly-xgboost": {
+      "clusters": 10031,
+      "direction": "capability-fullauth-xgboost minus capability-networkonly-xgboost",
+      "discordance": {
+        "both_error": 1459,
+        "first_only_error": 24,
+        "neither_error": 28492,
+        "second_only_error": 112
+      },
+      "false_positive_rate": {
+        "difference": 0.0008416327675690841,
+        "interval": [
+          0.0003505672246346025,
+          0.0013852256457511033
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": null,
+        "interval": null,
+        "valid_repeats": 0
+      },
+      "recall": {
+        "difference": 0.07129217059197963,
+        "interval": [
+          0.05075026159536672,
+          0.09359002647837597
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    },
+    "capability-networkonly-catboost__vs__capability-networkonly-hgb": {
+      "clusters": 10031,
+      "direction": "capability-networkonly-catboost minus capability-networkonly-hgb",
+      "discordance": {
+        "both_error": 1571,
+        "first_only_error": 0,
+        "neither_error": 28516,
+        "second_only_error": 0
+      },
+      "false_positive_rate": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": null,
+        "interval": null,
+        "valid_repeats": 0
+      },
+      "recall": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    },
+    "capability-networkonly-catboost__vs__capability-networkonly-rf": {
+      "clusters": 10031,
+      "direction": "capability-networkonly-catboost minus capability-networkonly-rf",
+      "discordance": {
+        "both_error": 1571,
+        "first_only_error": 0,
+        "neither_error": 28516,
+        "second_only_error": 0
+      },
+      "false_positive_rate": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": null,
+        "interval": null,
+        "valid_repeats": 0
+      },
+      "recall": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    },
+    "capability-networkonly-xgboost__vs__capability-networkonly-hgb": {
+      "clusters": 10031,
+      "direction": "capability-networkonly-xgboost minus capability-networkonly-hgb",
+      "discordance": {
+        "both_error": 1571,
+        "first_only_error": 0,
+        "neither_error": 28516,
+        "second_only_error": 0
+      },
+      "false_positive_rate": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": null,
+        "interval": null,
+        "valid_repeats": 0
+      },
+      "recall": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    },
+    "capability-networkonly-xgboost__vs__capability-networkonly-rf": {
+      "clusters": 10031,
+      "direction": "capability-networkonly-xgboost minus capability-networkonly-rf",
+      "discordance": {
+        "both_error": 1571,
+        "first_only_error": 0,
+        "neither_error": 28516,
+        "second_only_error": 0
+      },
+      "false_positive_rate": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "valid_repeats": 500
+      },
+      "limitation": "conditional percentile case bootstrap; not an across-world or real-bank guarantee",
+      "precision": {
+        "difference": null,
+        "interval": null,
+        "valid_repeats": 0
+      },
+      "recall": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "valid_repeats": 500
+      },
+      "repeats": 500,
+      "sampling_unit": "same case draws for both models within one synthetic world",
+      "seed": 6060
+    }
+  },
+  "rows": 30087,
+  "scores_sha256": "5bcb943f47f294acb5c8d6da3079cec42b6477cb25bb5b109f42d4fa5fef216c",
+  "selection_sha256": "fbf387af44ce7d72a6976e4eb19dffa42d7f3442a06a8cd4100a63c836d3eba2"
+}

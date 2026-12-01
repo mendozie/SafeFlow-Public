@@ -1,0 +1,409 @@
+{
+  "evidence_version": "ulb-external-benchmark.v1",
+  "recorded_at": "2026-09-13T19:18:52.067197+00:00",
+  "status": "completed",
+  "benchmark_only": true,
+  "safeflow_acceptance_evidence": false,
+  "activated": false,
+  "scope": "One fixed initial historical card experiment. No test-driven retuning or retraining. External result cannot fulfill the five frozen SafeFlow worlds goal.",
+  "source": {
+    "name": "Credit Card Fraud Detection",
+    "publisher": "Machine Learning Group ULB / Worldline",
+    "kaggle_id": 310,
+    "version": 3,
+    "canonical_url": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
+    "download_url": "https://www.kaggle.com/api/v1/datasets/download/mlg-ulb/creditcardfraud?datasetVersionNumber=3",
+    "metadata_url": "https://www.kaggle.com/api/v1/datasets/view/mlg-ulb/creditcardfraud",
+    "license_label": "Database: Open Database, Contents: Database Contents",
+    "license_urls": [
+      "https://opendatacommons.org/licenses/odbl/1-0/",
+      "https://opendatacommons.org/licenses/dbcl/1-0/"
+    ],
+    "license_boundaries": "Local research only; raw data remain outside Git. Retain publisher attribution and ODbL/DbCL notices; publication of derived data requires corresponding license conditions.",
+    "csv_sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+    "zip_sha256": "a0360ce715992212e9ac72d8ccdca97f4be87dc1fdf2bed011358f7ab409a28a",
+    "raw_rows": 284807,
+    "raw_fraud_rows": 492,
+    "raw_fraud_ratio": 0.001727485630620034
+  },
+  "frozen_config": {
+    "benchmark_version": "ulb-temporal.v1",
+    "source_sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+    "feature_names": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21",
+      "V22",
+      "V23",
+      "V24",
+      "V25",
+      "V26",
+      "V27",
+      "V28",
+      "Amount"
+    ],
+    "parameters": {
+      "logistic": {
+        "C": 1.0,
+        "solver": "lbfgs",
+        "max_iter": 2000,
+        "random_state": 42
+      },
+      "random_forest": {
+        "n_estimators": 100,
+        "max_depth": 8,
+        "min_samples_leaf": 5,
+        "n_jobs": 1,
+        "random_state": 42
+      },
+      "hist_gradient_boosting": {
+        "max_iter": 250,
+        "learning_rate": 0.08,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 1.0,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    "time_use": "Time is only for ordering and split; excluded from model features",
+    "split": "60/20/20 after exact-row deduplication; extend boundaries through timestamp groups",
+    "duplicates": "keep first numeric full-row match including Class; label used only for exact identity, never class-specific removal",
+    "row_ids": "zero-based original CSV data row, excluding header",
+    "constraints": {
+      "validation_max_fpr": 0.005,
+      "validation_min_precision": 0.5
+    },
+    "threshold_selection": "max recall; tie min FPR then higher threshold; score >= threshold; no feasible option explicitly fails",
+    "model_selection": "eligible validation recall; tie min FPR then max validation AP then logistic/RF/HGB order",
+    "test_policy": "all candidates evaluated once only after saved selection; no subsequent tuning",
+    "resampling": "none in any part; original prevalence is not rebalanced",
+    "environment": {
+      "python": "3.14.7",
+      "packages": {
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.9.0",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.6.0",
+        "psutil": "7.2.2"
+      },
+      "platform": "Windows-11-10.0.26200-SP0",
+      "script_sha256": "f400185d2d9d8803a19f135f32707ba79e93832c2b31084fd7ec5b613f1cf137"
+    },
+    "limitations": [
+      "External real 2013 card data; cannot satisfy SafeFlow five frozen worlds acceptance.",
+      "No customer/card/account/device/episode identifiers; entity separation cannot be established.",
+      "Upstream PCA fit provenance is unspecified; train-only upstream PCA cannot be verified.",
+      "Only two days; duplicate removal changes counts slightly and all exclusions are retained.",
+      "Class labels are used for exact duplicate identity and supervised learning/evaluation only."
+    ]
+  },
+  "partition": {
+    "parts": {
+      "train": {
+        "rows": 170235,
+        "fraud_rows": 342
+      },
+      "validation": {
+        "rows": 56745,
+        "fraud_rows": 57
+      },
+      "test": {
+        "rows": 56746,
+        "fraud_rows": 74
+      }
+    },
+    "time_boundaries": {
+      "train": {
+        "first": 0.0,
+        "last": 120392.0
+      },
+      "validation": {
+        "first": 120393.0,
+        "last": 145233.0
+      },
+      "test": {
+        "first": 145234.0,
+        "last": 172792.0
+      }
+    },
+    "excluded_exact_duplicates": 1081,
+    "retained_rows": 283726,
+    "retained_fraud_rows": 473,
+    "row_ids": "Zero-based original CSV data row; full lists retained in local partition.json.",
+    "duplicate_policy": "keep first numeric full-row match including Class; label used only for exact identity, never class-specific removal"
+  },
+  "selection": {
+    "selected_model": "random_forest",
+    "validation": {
+      "logistic": {
+        "threshold": 0.07767985991729422,
+        "feasible": true,
+        "rows": 56745,
+        "fraud_rows": 57,
+        "confusion_matrix": [
+          [
+            56654,
+            34
+          ],
+          [
+            14,
+            43
+          ]
+        ],
+        "precision": 0.5584415584415584,
+        "recall": 0.7543859649122807,
+        "false_positive_rate": 0.0005997742026531189,
+        "average_precision": 0.6433364752889098,
+        "roc_auc": 0.968592009943006,
+        "no_positive_predictions": false
+      },
+      "random_forest": {
+        "threshold": 0.1617625885580974,
+        "feasible": true,
+        "rows": 56745,
+        "fraud_rows": 57,
+        "confusion_matrix": [
+          [
+            56668,
+            20
+          ],
+          [
+            12,
+            45
+          ]
+        ],
+        "precision": 0.6923076923076923,
+        "recall": 0.7894736842105263,
+        "false_positive_rate": 0.0003528083545018346,
+        "average_precision": 0.7594293055901477,
+        "roc_auc": 0.9710844152789537,
+        "no_positive_predictions": false
+      },
+      "hist_gradient_boosting": {
+        "threshold": 0.012281907692035887,
+        "feasible": true,
+        "rows": 56745,
+        "fraud_rows": 57,
+        "confusion_matrix": [
+          [
+            56654,
+            34
+          ],
+          [
+            13,
+            44
+          ]
+        ],
+        "precision": 0.5641025641025641,
+        "recall": 0.7719298245614035,
+        "false_positive_rate": 0.0005997742026531189,
+        "average_precision": 0.747550862203276,
+        "roc_auc": 0.9813017761734282,
+        "no_positive_predictions": false
+      }
+    },
+    "activated": false
+  },
+  "test_metrics": {
+    "logistic": {
+      "rows": 56746,
+      "fraud_rows": 74,
+      "confusion_matrix": [
+        [
+          56632,
+          40
+        ],
+        [
+          19,
+          55
+        ]
+      ],
+      "precision": 0.5789473684210527,
+      "recall": 0.7432432432432432,
+      "false_positive_rate": 0.0007058159232072275,
+      "average_precision": 0.6960395482538201,
+      "roc_auc": 0.9724896321363713,
+      "no_positive_predictions": false
+    },
+    "random_forest": {
+      "rows": 56746,
+      "fraud_rows": 74,
+      "confusion_matrix": [
+        [
+          56657,
+          15
+        ],
+        [
+          17,
+          57
+        ]
+      ],
+      "precision": 0.7916666666666666,
+      "recall": 0.7702702702702703,
+      "false_positive_rate": 0.0002646809712027103,
+      "average_precision": 0.7803603619567021,
+      "roc_auc": 0.9815077420376332,
+      "no_positive_predictions": false
+    },
+    "hist_gradient_boosting": {
+      "rows": 56746,
+      "fraud_rows": 74,
+      "confusion_matrix": [
+        [
+          56644,
+          28
+        ],
+        [
+          18,
+          56
+        ]
+      ],
+      "precision": 0.6666666666666666,
+      "recall": 0.7567567567567568,
+      "false_positive_rate": 0.0004940711462450593,
+      "average_precision": 0.7911322283389859,
+      "roc_auc": 0.9831567521784913,
+      "no_positive_predictions": false
+    }
+  },
+  "resources": {
+    "by_model": {
+      "logistic": {
+        "fit_validation_seconds": 0.28759250000075554
+      },
+      "random_forest": {
+        "fit_validation_seconds": 58.78325479999694
+      },
+      "hist_gradient_boosting": {
+        "fit_validation_seconds": 7.583091000000422
+      }
+    },
+    "elapsed_seconds": 69.89764830000058,
+    "rss_end_bytes": 319496192,
+    "rss_is_peak": false
+  },
+  "selected_model_uncertainty": {
+    "method": "Two-sided Wilson score interval",
+    "confidence_level": 0.95,
+    "z": 1.9599639845400536,
+    "intervals": {
+      "recall": {
+        "successes": 57,
+        "trials": 74,
+        "estimate": 0.7702702702702703,
+        "lower": 0.6625368552184814,
+        "upper": 0.8513281288915802
+      },
+      "precision": {
+        "successes": 57,
+        "trials": 72,
+        "estimate": 0.7916666666666666,
+        "lower": 0.6843073658064067,
+        "upper": 0.8694794501789929
+      },
+      "false_positive_rate": {
+        "successes": 15,
+        "trials": 56672,
+        "estimate": 0.0002646809712027103,
+        "lower": 0.00016041339096903737,
+        "upper": 0.0004366921472924901
+      }
+    },
+    "interpretation": "Descriptive row-level binomial intervals, not simultaneous, clustered, or transfer confidence bounds. Same-card/episode dependencies cannot be measured without IDs; independence may not hold. No reinterpretation or relaxation of SafeFlow targets."
+  },
+  "artifacts": {
+    "local_run": ".local/phase2/research/external/benchmark-dev-2",
+    "source_provenance": ".local/phase2/research/external/kaggle-mlg-ulb-creditcardfraud-v3/PROVENANCE.json",
+    "source_provenance_sha256": "f31a8f2295ca7ec79595840da674304161e230d5557100342145f627cc055399",
+    "manifest_sha256": "f51079f3d2686de51cf0c982475f4162987da3e3d19cbf21d76ce3459e5e8456",
+    "frozen_config_sha256": "d2ccc7038fce8e8d6e6d746e16cb4d535ceeefcec4a29446a983e0a8975c9fb2",
+    "selection_sha256": "a4e55898107523e49ac9c9bfbbfdf36203386913e0d1a278ae2e2e7ed957da78",
+    "result_sha256": "ffd3b87095654e1d03b0ce7b4bad3c1a931295ee888e2c7544e3bbb8e53c6dfe",
+    "partition_sha256": "829ccbbf86bd0400c25b07e2ca2b5fbdacf84de49281b44b20cfb7dfff855097",
+    "models": {
+      "logistic": {
+        "pipeline_sha256": "7670a9c48b33d7eb2e60fdf3a4ea46bde738a6bb244e2a323aa89eadd7cebbf3",
+        "parameters_sha256": "8e3983886926bb168d2dfd37cd411ffacb881c97eb06b32e0aabd117f31717a5",
+        "validation_scores_sha256": "fc81f6c3b85a7b5d22e972959b935c725c2740cd198e10c77769a684890f5d72",
+        "test_scores_sha256": "a30cfdc04f28da13a16c396235fc7684e737d153b5b4e0af651e2eacdcb69b98"
+      },
+      "random_forest": {
+        "pipeline_sha256": "f6e4bcacff1737cfba929e2db7aa4078bec4a35a1ecdc10f393dacd0bb26ee99",
+        "parameters_sha256": "5e344bfa7c333e791fbc21998585454b6032295c4d8017d19e92092caeaff7f4",
+        "validation_scores_sha256": "be32a1128ea69dfb69e12f292a4bd65bc6a40539f4c5b3793fb9de471e7f5cec",
+        "test_scores_sha256": "e7c5b057d4d606f11c0f359d845083eeaac6a62ade41204e896c8f53b16fd989"
+      },
+      "hist_gradient_boosting": {
+        "pipeline_sha256": "deb0668ddee4d5d0d0f3a40a9231f9f3b31752a5d2e2ec31f905a7ed43e42e95",
+        "parameters_sha256": "50eedfe18127617895fb45ff31d4cc28c0ef0a34cf704f8fd86ddaf8a23a38b8",
+        "validation_scores_sha256": "d7bfc249d6dbdc7eef0224f8b11a25ff93b91aa450ffadf07225ac1a8230f1bd",
+        "test_scores_sha256": "4e24e27a5e28d50c9357a9f23ad394bc13404a2bf16e7973a281dd2a19b877d1"
+      }
+    }
+  },
+  "verification": {
+    "new_process": {
+      "verified": true,
+      "max_score_difference": 0.0,
+      "exit_code": 0,
+      "evidence_sha256": "7e37101bd3801242d9142c5e152de3cf71752cfd2812192458d47d07e4130f02",
+      "checks": "Pinned source bytes, environment/script, manifest files, partition, Pipeline feature count/parameters, validation and test score parity, threshold/metrics/selected model recomputation."
+    },
+    "manual_readback": {
+      "result_validation_equals_selection_validation": true,
+      "selected_model_agrees": true,
+      "external_only_and_nonactivation_flags": true,
+      "source_hash_unchanged": true,
+      "frozen_parameters_equal_declared_constants": true,
+      "saved_pipeline_parameters_equal_declared_estimators_with_current_version_defaults": true,
+      "frozen_environment_equals_current_environment": true
+    },
+    "exact_check_tally": {
+      "unit_tests_passed": 4,
+      "ruff_lint_passed": 1,
+      "ruff_format_check_passed": 1,
+      "successful_fixed_experiments": 1,
+      "models_fitted": 3,
+      "test_evaluations_per_model": 1,
+      "fresh_process_parity_runs": 1,
+      "retained_pretraining_parse_failures": 1
+    }
+  },
+  "failure_history": [
+    {
+      "path": ".local/phase2/research/external/benchmark-dev",
+      "stage": "source_and_partition",
+      "cause": "Original Class values are CSV-quoted; initial NumPy loader lacked quotechar.",
+      "resolution": "CSV quote handling fixed and regression test added. No models fit or holdout predictions evaluated in failed attempt."
+    }
+  ],
+  "limitations": [
+    "External real 2013 card data; cannot satisfy SafeFlow five frozen worlds acceptance.",
+    "No customer/card/account/device/episode identifiers; entity separation cannot be established.",
+    "Upstream PCA fit provenance is unspecified; train-only upstream PCA cannot be verified.",
+    "Only two days; duplicate removal changes counts slightly and all exclusions are retained.",
+    "Class labels are used for exact duplicate identity and supervised learning/evaluation only.",
+    "Test contains only 74 fraud rows after deduplication; uncertainty is material.",
+    "No independent second institution, new mechanism, or five-world external replication was evaluated.",
+    "Higher HGB test AP did not change the already validation-selected RF."
+  ]
+}

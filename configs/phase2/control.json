@@ -1,0 +1,21 @@
+{
+  "generator": {
+    "n": 3000,
+    "seed": 42,
+    "fraud_ratio": "0.05",
+    "duration_days": 30,
+    "clients": 30,
+    "initial_balance_minor": 10000000000,
+    "label_noise_ratio": "0",
+    "label_missing_ratio": "0",
+    "signal_noise_ratio": "0",
+    "signal_missing_ratio": "0",
+    "start_at": "2026-01-01T00:00:00Z",
+    "timezone_offset_minutes": 180
+  },
+  "rules": {
+    "enabled": ["new_recipient_device.v1", "new_recipient_amount.v1", "new_recipient_velocity.v1"],
+    "amount_threshold_rub": 5000,
+    "velocity_count_1h": 3
+  }
+}

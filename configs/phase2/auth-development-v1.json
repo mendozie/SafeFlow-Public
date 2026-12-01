@@ -1,0 +1,110 @@
+{
+  "protocol_version": "auth-development.v1",
+  "declared_on": "16-09-2026",
+  "purpose": "H3 finite access capabilities and common authentication; conditional authenticated-payment population",
+  "seeds": [
+    83001,
+    83002,
+    83003
+  ],
+  "conditions": [
+    "capability",
+    "access_overlap"
+  ],
+  "prevalences": [
+    "0.01",
+    "0.05"
+  ],
+  "generator": {
+    "generator_version": "generator.v5",
+    "n": 30000,
+    "clients": 300,
+    "duration_days": 30,
+    "active_slots": 2,
+    "ttl_days": 7,
+    "capacity_cases": 24,
+    "reserve_accounts": 128,
+    "lawful_service_ratio": "0.40",
+    "fundraiser_ratio": "0.10",
+    "initial_balance_minor": 10000000000,
+    "start_at": "2026-01-01T00:00:00Z",
+    "timezone_offset_minutes": 180,
+    "warmup_seconds": 86400,
+    "availability": "complete",
+    "label_noise_ratio": "0",
+    "label_missing_ratio": "0",
+    "signal_noise_ratio": "0",
+    "signal_missing_ratio": "0",
+    "session_ttl_seconds": 86400,
+    "owner_password_available_ratio": "0.75",
+    "attacker_resource_budget": 1
+  },
+  "representations": [
+    "fullauth",
+    "networkonly"
+  ],
+  "ablation": "full 61 public features versus first43 network/context features; remove all18 log-derived fields, retaining device novelty; historical H2 is not the paired baseline",
+  "models": {
+    "hgb": {
+      "max_iter": 250,
+      "max_leaf_nodes": 15,
+      "learning_rate": 0.05,
+      "l2_regularization": 1,
+      "early_stopping": false,
+      "class_weight": null,
+      "random_state": 42
+    },
+    "rf": {
+      "n_estimators": 100,
+      "max_depth": 8,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "n_jobs": 1,
+      "class_weight": null
+    }
+  },
+  "fit_count": 8,
+  "training": "pool train across three seeds and both prevalences separately in each condition; fit preprocessing only on train",
+  "validation": {
+    "groups": "seed x prevalence",
+    "groups_per_candidate": 6,
+    "max_fpr": 0.005,
+    "min_precision": 0.5
+  },
+  "selection": "one candidate and threshold per condition; exact maximum minimum recall, minimum maximum FPR, higher threshold, fixed candidate order; freeze both choices before any test score",
+  "test": "all eight fixed candidates on six groups; never revise parameters using test",
+  "final_gate": "if capability selection is null, preserve unused frozen final worlds and stop; otherwise audit frozen winner and same-estimator opposite representation on five worlds x both prevalences",
+  "quality_criteria": {
+    "min_recall": 0.6,
+    "max_fpr": 0.005,
+    "min_precision": 0.5
+  },
+  "uncertainty": {
+    "unit": "case within each world",
+    "repeats": 500,
+    "seed": 5050,
+    "paired_seed": 6060,
+    "percentiles": [
+      0.025,
+      0.975
+    ]
+  },
+  "resources": {
+    "cpu_threads": 4,
+    "rss_bytes": 8589934592,
+    "wall_seconds": 1800
+  },
+  "stop_rule": "one supervised run, no hidden data reduction, extra fits or revised lifecycle parameters after quality results; preserve incomplete runs",
+  "limitations": [
+    "All capability availability, capture budgets, timings and TTL are engineering assumptions, not measured bank frequencies.",
+    "APP uses owner capabilities and ordinary authentication; no APP-specific access signal is inserted.",
+    "Atomic authentication blocks do not model latency or concurrent recovery races; initial sessions are explicitly synthetic.",
+    "access_overlap is a negative control for added auth information, not the entire recipient-based task.",
+    "Graph measures observed transfer attempts, not settled flow; no banking activation.",
+    "Old v2/v3/v4/H1/H2, earlier holdouts and artifacts remain unchanged."
+  ],
+  "h3_attribution": "compare fullauth versus networkonly separately for ATO and APP, public auth methods, lawful recovery, and first-seen recipients; access_overlap removes actor-to-auth-resource association only, while recipient H2 mechanism remains",
+  "population": "Every evaluated payment is conditioned on an acquired viable capability. Failed-only intrusion attempts are outside payment population; finite failed credentials before successful login remain in public auth history. No label-based retries or resampling.",
+  "auth_policy": "Owner/APP holds only owner-owned eligible sessions, remembered password with availability 0.75, and OTP. Attacker recovery changes server credentials without updating owner memory or granting attacker-issued sessions to owner. ATO captures at most attacker_resource_budget distinct available resource types uniformly. Common policy session > credential > already-held OTP, including fallback after rejection of a stale remembered password; deliberately invalid probes 0/1/2 with shared probabilities 0.70/0.20/0.10 before nonsession exchange. Atomic ordered block at first_payment-900s; session expiry must exceed last planned payment. Recovery rotates credential but preserves already-issued sessions until expiry.",
+  "limits_experiment_scope": "one supervised full run; audits of saved artifacts after run do not train or predict; no further hypothesis search after negative H3"
+}

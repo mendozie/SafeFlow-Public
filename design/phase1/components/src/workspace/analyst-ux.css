@@ -1,0 +1,176 @@
+.analyst-workspace .analyst-verdict [data-conclusion] {
+  --verdict-line: var(--border);
+  --verdict-surface: var(--muted);
+  --verdict-ink: var(--foreground);
+}
+.analyst-workspace
+  .analyst-verdict
+  [aria-pressed="true"]
+  .analyst-verdict-mark {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+}
+.analyst-workspace .analyst-case-conclusion {
+  grid-column: 1 / -1;
+  justify-self: start;
+  white-space: normal;
+  text-align: left;
+  font-weight: 600;
+  padding: 5px 8px;
+}
+.analyst-workspace .analyst-case-conclusion[data-conclusion="legitimate"] {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--background);
+}
+.analyst-workspace .analyst-quick-guide {
+  margin-block: 12px;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  font-size: 13px;
+}
+.analyst-workspace .analyst-quick-guide summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.analyst-workspace .analyst-save-status {
+  display: block;
+  margin-top: 12px;
+  color: var(--muted-foreground);
+  font-size: 13px;
+}
+.analyst-workspace .analyst-action-feedback {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 13px 15px;
+  border: 1px solid #b8dec8;
+  border-radius: 14px;
+  color: #174e39;
+  background: #e9f6ee;
+  animation: analyst-feedback-enter 220ms ease-out both;
+}
+.analyst-workspace .analyst-action-feedback > svg {
+  flex: 0 0 23px;
+  width: 23px;
+  height: 23px;
+}
+.analyst-workspace .analyst-action-feedback strong,
+.analyst-workspace .analyst-action-feedback span {
+  display: block;
+}
+.analyst-workspace .analyst-action-feedback strong {
+  font-size: 14px;
+}
+.analyst-workspace .analyst-action-feedback span {
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.analyst-workspace .analyst-action-feedback [data-slot="button"] {
+  margin-top: 9px;
+}
+.analyst-workspace .analyst-action-feedback--neutral {
+  border-color: #bfd8d1;
+  color: #235244;
+  background: #edf6f2;
+}
+.analyst-workspace .analyst-action-feedback--warning {
+  border-color: #e6d5aa;
+  color: #755b1c;
+  background: #fff8e8;
+}
+.analyst-workspace .analyst-refund-list {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+.analyst-workspace .analyst-refund-result {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 11px 13px;
+  border: 1px solid #b8dec8;
+  border-radius: 13px;
+  background: #e9f6ee;
+  color: #174e39;
+}
+.analyst-workspace .analyst-refund-result[data-state="declined"],
+.analyst-workspace .analyst-refund-result[data-state="failed"] {
+  border-color: #edc5c1;
+  background: #fff0ee;
+  color: #923b37;
+}
+.analyst-workspace .analyst-refund-result:not([data-state="settled"]):not([data-state="declined"]):not([data-state="failed"]) {
+  border-color: #e6d5aa;
+  background: #fff8e8;
+  color: #755b1c;
+}
+.analyst-workspace .analyst-refund-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 29px;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.analyst-workspace .analyst-refund-icon svg {
+  width: 16px;
+  height: 16px;
+  color: white;
+}
+.analyst-workspace .analyst-refund-copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.analyst-workspace .analyst-refund-copy strong {
+  font-size: 14px;
+  line-height: 1.35;
+}
+.analyst-workspace .analyst-refund-copy > span {
+  font-size: 12px;
+  line-height: 1.4;
+}
+.analyst-workspace .analyst-disclosure:not([open]) > [data-slot="card-content"] {
+  display: none;
+}
+.analyst-workspace .analyst-journal-content {
+  max-height: 42rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.analyst-workspace .analyst-journal-content:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: -3px;
+  border-radius: 8px;
+}
+@keyframes analyst-feedback-enter {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="full"]) .analyst-workspace .analyst-action-feedback { animation: none; }
+}
+:root[data-motion="minimal"] .analyst-workspace .analyst-action-feedback {
+  animation: none;
+}
+.analyst-workspace .analyst-world-description {
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.analyst-workspace .analyst-case-conclusion[data-conclusion="fraud"] {
+  color: var(--destructive);
+  border-color: var(--destructive);
+}
+.analyst-workspace .analyst-case-conclusion[data-conclusion="inconclusive"] {
+  color: var(--foreground);
+  border-color: var(--foreground);
+}

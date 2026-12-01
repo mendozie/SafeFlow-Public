@@ -1,0 +1,3240 @@
+{
+  "candidate_manifest_sha256": {
+    "access_overlap-fullauth-catboost": "0112423fac04df23a898c846d7d9eef1015601550c372bf58ad9f4c4a727a11e",
+    "access_overlap-fullauth-hgb": "c219076e5dd0e2972fdc59709d1256e8809661ce3baa9efadb8c766fd470498a",
+    "access_overlap-fullauth-rf": "ef80135a7bc462ed255cc87ccac8f9231df4d3cef12a4575abd48c4f30f48ee7",
+    "access_overlap-fullauth-xgboost": "b769cf91ac2b06b8e02c7f466d6ff8a6d912d3c35481b54ce74e3969074e5606",
+    "access_overlap-networkonly-catboost": "af02e7df9db3fce7952186b7af633c899b85fc8471424b4c2601f84b545061f6",
+    "access_overlap-networkonly-hgb": "c161f1a67ad213a1c607ae6128a946a7ca7009901f75f98b8adaa91fbfe68141",
+    "access_overlap-networkonly-rf": "794e13cd0b54b6f1c537f00a6bd7fdfd9db4df596ed888bb25b6b5a731820b0f",
+    "access_overlap-networkonly-xgboost": "e219b6572441e75b041dc226a20daa1d4b70a096121430b3b2cdffb66c78eeed",
+    "capability-fullauth-catboost": "3aba7f527c80256599ca4533ce0e2a100cda669d1c7f00db2acd76ff3b269162",
+    "capability-fullauth-hgb": "158b9ff3bf3b489b96a4125cbed985446850d2f87b6f9e00cd9464b0e8b24e66",
+    "capability-fullauth-rf": "09f806e9fd96a9759fabf8cdad595acf2fb1b820d486f666f6693c0c49c59745",
+    "capability-fullauth-xgboost": "10dd72bbb0349dfeb59b04d897b46b5919c75aff6a942489d9d157c369e6dbff",
+    "capability-networkonly-catboost": "3aef819648fa41c56180d5ad5306e183c070cb47b8237eca4ea5a78fc3d39a3c",
+    "capability-networkonly-hgb": "4b1b807b708c1e4c24bfa0761df91c113c7ef14f7b8e6196b484a8d44057edb3",
+    "capability-networkonly-rf": "ff31a1c5cc9471588d45962b7579d219653ef5b084991e17578b2aaa9d86aeb9",
+    "capability-networkonly-xgboost": "2a9dbcbb94cfad98650b96141582bcb7bf68ed4eb4b0e4bf3e3876464d9e2b5e"
+  },
+  "conditions": {
+    "access_overlap": {
+      "candidates": {
+        "access_overlap-fullauth-catboost": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.030733181988390774,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8247891306148041,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.033061961047792375,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8399269873434007,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.027092563422019697,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8179071729957805,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.276152434347109,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.887425954054854,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.17697853170355848,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8670637311206962,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.18437973863163937,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8488448203233855,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.12171415081612907,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8619389444936845,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.446755605493945
+        },
+        "access_overlap-fullauth-hgb": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.03277436664398367,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8502886515006328,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.04083257544008409,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8440466809261136,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.02731294174459706,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8300450070323488,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.19094142790423693,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8739150764599606,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.1519038378830837,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8600160378697211,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.16347479949043728,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.850721622760118,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.10217492567947507,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8593584571648489,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.5265301250624634
+        },
+        "access_overlap-fullauth-rf": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.03420158173612053,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8108711596928937,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.03165670535918408,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8183635944527535,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.021522822120047504,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.7816540084388186,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.20008273150122585,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8686595781767473,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.15045263251831525,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8514957522403485,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.1716996231998146,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8396493956773922,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.10258363683496959,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8454031017182305,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.19008180222222162
+        },
+        "access_overlap-fullauth-xgboost": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.03494445609687941,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8465237605138943,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.03333940805045034,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8387583559822668,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.02857549780940538,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8179437412095639,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.25513435606784246,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8835095772083745,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.16537880559123033,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8640603120289377,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.18434475796349142,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8561705712711837,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.11813783730620504,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8630048157154437,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.45278209447860723
+        },
+        "access_overlap-networkonly-catboost": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.03155886346939464,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.796512522033337,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.029578142237850283,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.80985885291863,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.023024299266387233,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.7852489451476792,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.24793830605132208,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8794700786595504,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.16566500279417792,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8560474014099403,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.1681165261245221,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8379806227925214,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.11050485417891752,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8480915753870168,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.6477135214347607
+        },
+        "access_overlap-networkonly-hgb": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.02781427312458174,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8111077592835765,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.03487215706088829,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8121934352937392,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.03159042563791718,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8176146272855134,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.21193924579448314,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.869272419908641,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.15420883213453376,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8486677055136537,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.16395644895203404,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8367292051456531,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.10575569514481757,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8458576395433797,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.4521910575579686
+        },
+        "access_overlap-networkonly-rf": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.02384188914929695,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.7853952987661331,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.033293831347707595,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.808918051065974,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.02007661065271311,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.7587341772151899,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.246084742794566,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8735007511807232,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.183056658493307,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8496978508183598,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.18071086450733226,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8295758400570298,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.11464100802224854,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8398870644099156,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.15186931289258265
+        },
+        "access_overlap-networkonly-xgboost": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.030439400236450233,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8207491926038968,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.033636913867408934,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8082988908723459,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.025074778945593415,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.7938424753867792,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.2505865362561281,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8776592212621497,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.17141357056548617,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8531922455962795,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.17341965732332384,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.838453387770973,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.1169750661811869,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8487262884946423,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.3619129359722138
+        }
+      },
+      "hybrid": null,
+      "rules": {
+        "by_group": {
+          "0.01:83001": {
+            "average_precision": 0.011564316384001967,
+            "confusion_matrix": [
+              [
+                5242,
+                690
+              ],
+              [
+                44,
+                13
+              ]
+            ],
+            "false_positive_rate": 0.11631827376938637,
+            "flagged_rows": 703,
+            "fraud_rows": 57,
+            "no_positive_predictions": false,
+            "precision": 0.01849217638691323,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.22807017543859648,
+            "roc_auc": 0.5558759508346051,
+            "rows": 5989,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.01:83002": {
+            "average_precision": 0.01217006480164375,
+            "confusion_matrix": [
+              [
+                5232,
+                690
+              ],
+              [
+                50,
+                13
+              ]
+            ],
+            "false_positive_rate": 0.11651469098277609,
+            "flagged_rows": 703,
+            "fraud_rows": 63,
+            "no_positive_predictions": false,
+            "precision": 0.01849217638691323,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.20634920634920634,
+            "roc_auc": 0.5449172576832151,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.01:83003": {
+            "average_precision": 0.010241031983160228,
+            "confusion_matrix": [
+              [
+                5246,
+                679
+              ],
+              [
+                52,
+                8
+              ]
+            ],
+            "false_positive_rate": 0.11459915611814346,
+            "flagged_rows": 687,
+            "fraud_rows": 60,
+            "no_positive_predictions": false,
+            "precision": 0.011644832605531296,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.13333333333333333,
+            "roc_auc": 0.5093670886075949,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.05:83001": {
+            "average_precision": 0.04731488035838265,
+            "confusion_matrix": [
+              [
+                5076,
+                661
+              ],
+              [
+                203,
+                49
+              ]
+            ],
+            "false_positive_rate": 0.11521701237580617,
+            "flagged_rows": 710,
+            "fraud_rows": 252,
+            "no_positive_predictions": false,
+            "precision": 0.06901408450704226,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.19444444444444445,
+            "roc_auc": 0.5396137160343192,
+            "rows": 5989,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.05:83002": {
+            "average_precision": 0.046733052298690535,
+            "confusion_matrix": [
+              [
+                5040,
+                684
+              ],
+              [
+                216,
+                45
+              ]
+            ],
+            "false_positive_rate": 0.11949685534591195,
+            "flagged_rows": 729,
+            "fraud_rows": 261,
+            "no_positive_predictions": false,
+            "precision": 0.06172839506172839,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.1724137931034483,
+            "roc_auc": 0.5264584688787682,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.05:83003": {
+            "average_precision": 0.047903035917626846,
+            "confusion_matrix": [
+              [
+                5052,
+                663
+              ],
+              [
+                226,
+                44
+              ]
+            ],
+            "false_positive_rate": 0.11601049868766404,
+            "flagged_rows": 707,
+            "fraud_rows": 270,
+            "no_positive_predictions": false,
+            "precision": 0.06223479490806223,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.16296296296296298,
+            "roc_auc": 0.5234762321376495,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          }
+        },
+        "metrics": {
+          "average_precision": 0.02926953331484399,
+          "confusion_matrix": [
+            [
+              30888,
+              4067
+            ],
+            [
+              791,
+              172
+            ]
+          ],
+          "false_positive_rate": 0.11634959233299957,
+          "flagged_rows": 4239,
+          "fraud_rows": 963,
+          "no_positive_predictions": false,
+          "precision": 0.040575607454588346,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.1786085150571132,
+          "roc_auc": 0.5311294613620569,
+          "rows": 35918,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        }
+      },
+      "selected_candidate_id": null
+    },
+    "capability": {
+      "candidates": {
+        "capability-fullauth-catboost": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.058804198929008636,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8682524754232175,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.1698973155804534,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8577271728234241,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.07516774942144916,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.811395218002813,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.36529097866009846,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8943989309162745,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.3162956405555227,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8790827623691068,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.3301278418360386,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8658241793849842,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.254792562361765,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8758094407986058,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.9704258288767346
+        },
+        "capability-fullauth-hgb": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.08237849479777754,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  55,
+                  2
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 2,
+              "fraud_rows": 57,
+              "no_positive_predictions": false,
+              "precision": 1.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.03508771929824561,
+              "roc_auc": 0.8866599235783321,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.1737967653129675,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  57,
+                  6
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 6,
+              "fraud_rows": 63,
+              "no_positive_predictions": false,
+              "precision": 1.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.09523809523809523,
+              "roc_auc": 0.8655805899980166,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.0912955670279165,
+              "confusion_matrix": [
+                [
+                  5924,
+                  1
+                ],
+                [
+                  57,
+                  3
+                ]
+              ],
+              "false_positive_rate": 0.00016877637130801687,
+              "flagged_rows": 4,
+              "fraud_rows": 60,
+              "no_positive_predictions": false,
+              "precision": 0.75,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.05,
+              "roc_auc": 0.8577946554149086,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.3239195108842238,
+              "confusion_matrix": [
+                [
+                  5730,
+                  7
+                ],
+                [
+                  224,
+                  28
+                ]
+              ],
+              "false_positive_rate": 0.001220149904131079,
+              "flagged_rows": 35,
+              "fraud_rows": 252,
+              "no_positive_predictions": false,
+              "precision": 0.8,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.1111111111111111,
+              "roc_auc": 0.8867653853709283,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.29649511202774864,
+              "confusion_matrix": [
+                [
+                  5719,
+                  5
+                ],
+                [
+                  233,
+                  28
+                ]
+              ],
+              "false_positive_rate": 0.0008735150244584207,
+              "flagged_rows": 33,
+              "fraud_rows": 261,
+              "no_positive_predictions": false,
+              "precision": 0.8484848484848485,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.10727969348659004,
+              "roc_auc": 0.8697786559783234,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.3279191227188812,
+              "confusion_matrix": [
+                [
+                  5711,
+                  4
+                ],
+                [
+                  244,
+                  26
+                ]
+              ],
+              "false_positive_rate": 0.0006999125109361329,
+              "flagged_rows": 30,
+              "fraud_rows": 270,
+              "no_positive_predictions": false,
+              "precision": 0.8666666666666667,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0962962962962963,
+              "roc_auc": 0.869753410453323,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": true,
+          "max_fpr": 0.001220149904131079,
+          "metrics": {
+            "average_precision": 0.2467048631765314,
+            "confusion_matrix": [
+              [
+                34938,
+                17
+              ],
+              [
+                870,
+                93
+              ]
+            ],
+            "false_positive_rate": 0.00048633957945930483,
+            "flagged_rows": 110,
+            "fraud_rows": 963,
+            "no_positive_predictions": false,
+            "precision": 0.8454545454545455,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.09657320872274143,
+            "roc_auc": 0.8765015634253386,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.03508771929824561,
+          "threshold": 0.4799946466730848
+        },
+        "capability-fullauth-rf": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.06320098870267975,
+              "confusion_matrix": [
+                [
+                  5929,
+                  3
+                ],
+                [
+                  54,
+                  3
+                ]
+              ],
+              "false_positive_rate": 0.0005057316250842886,
+              "flagged_rows": 6,
+              "fraud_rows": 57,
+              "no_positive_predictions": false,
+              "precision": 0.5,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.05263157894736842,
+              "roc_auc": 0.8736853935242692,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.16417294076830133,
+              "confusion_matrix": [
+                [
+                  5920,
+                  2
+                ],
+                [
+                  57,
+                  6
+                ]
+              ],
+              "false_positive_rate": 0.00033772374197906115,
+              "flagged_rows": 8,
+              "fraud_rows": 63,
+              "no_positive_predictions": false,
+              "precision": 0.75,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.09523809523809523,
+              "roc_auc": 0.8512514540883335,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.07233638025939204,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  57,
+                  3
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 3,
+              "fraud_rows": 60,
+              "no_positive_predictions": false,
+              "precision": 1.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.05,
+              "roc_auc": 0.7921997187060479,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.32511069124381,
+              "confusion_matrix": [
+                [
+                  5732,
+                  5
+                ],
+                [
+                  221,
+                  31
+                ]
+              ],
+              "false_positive_rate": 0.0008715356458079135,
+              "flagged_rows": 36,
+              "fraud_rows": 252,
+              "no_positive_predictions": false,
+              "precision": 0.8611111111111112,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.12301587301587301,
+              "roc_auc": 0.8753067667134252,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.2924525945163523,
+              "confusion_matrix": [
+                [
+                  5714,
+                  10
+                ],
+                [
+                  228,
+                  33
+                ]
+              ],
+              "false_positive_rate": 0.0017470300489168414,
+              "flagged_rows": 43,
+              "fraud_rows": 261,
+              "no_positive_predictions": false,
+              "precision": 0.7674418604651163,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.12643678160919541,
+              "roc_auc": 0.8621506274582252,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.31135587579917007,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  240,
+                  30
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 30,
+              "fraud_rows": 270,
+              "no_positive_predictions": false,
+              "precision": 1.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.1111111111111111,
+              "roc_auc": 0.8592067658209391,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": true,
+          "max_fpr": 0.0017470300489168414,
+          "metrics": {
+            "average_precision": 0.23721733019451763,
+            "confusion_matrix": [
+              [
+                34935,
+                20
+              ],
+              [
+                857,
+                106
+              ]
+            ],
+            "false_positive_rate": 0.0005721642111285939,
+            "flagged_rows": 126,
+            "fraud_rows": 963,
+            "no_positive_predictions": false,
+            "precision": 0.8412698412698413,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.11007268951194185,
+            "roc_auc": 0.8637617004387632,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.05,
+          "threshold": 0.3416677387174488
+        },
+        "capability-fullauth-xgboost": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.08086665046646231,
+              "confusion_matrix": [
+                [
+                  5930,
+                  2
+                ],
+                [
+                  54,
+                  3
+                ]
+              ],
+              "false_positive_rate": 0.00033715441672285906,
+              "flagged_rows": 5,
+              "fraud_rows": 57,
+              "no_positive_predictions": false,
+              "precision": 0.6,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.05263157894736842,
+              "roc_auc": 0.8818687818670073,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.1839980526664633,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  57,
+                  6
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 6,
+              "fraud_rows": 63,
+              "no_positive_predictions": false,
+              "precision": 1.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.09523809523809523,
+              "roc_auc": 0.8623253083739406,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.09398451259752214,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  57,
+                  3
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 3,
+              "fraud_rows": 60,
+              "no_positive_predictions": false,
+              "precision": 1.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.05,
+              "roc_auc": 0.8407960618846694,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.3604338413964918,
+              "confusion_matrix": [
+                [
+                  5734,
+                  3
+                ],
+                [
+                  222,
+                  30
+                ]
+              ],
+              "false_positive_rate": 0.0005229213874847481,
+              "flagged_rows": 33,
+              "fraud_rows": 252,
+              "no_positive_predictions": false,
+              "precision": 0.9090909090909091,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.11904761904761904,
+              "roc_auc": 0.8927437048841964,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.3217009356265796,
+              "confusion_matrix": [
+                [
+                  5720,
+                  4
+                ],
+                [
+                  231,
+                  30
+                ]
+              ],
+              "false_positive_rate": 0.0006988120195667365,
+              "flagged_rows": 34,
+              "fraud_rows": 261,
+              "no_positive_predictions": false,
+              "precision": 0.8823529411764706,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.11494252873563218,
+              "roc_auc": 0.8791008350937506,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.3212272977816327,
+              "confusion_matrix": [
+                [
+                  5713,
+                  2
+                ],
+                [
+                  237,
+                  33
+                ]
+              ],
+              "false_positive_rate": 0.00034995625546806647,
+              "flagged_rows": 35,
+              "fraud_rows": 270,
+              "no_positive_predictions": false,
+              "precision": 0.9428571428571428,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.12222222222222222,
+              "roc_auc": 0.869440394024821,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": true,
+          "max_fpr": 0.0006988120195667365,
+          "metrics": {
+            "average_precision": 0.26142300140268115,
+            "confusion_matrix": [
+              [
+                34944,
+                11
+              ],
+              [
+                858,
+                105
+              ]
+            ],
+            "false_positive_rate": 0.00031469031612072667,
+            "flagged_rows": 116,
+            "fraud_rows": 963,
+            "no_positive_predictions": false,
+            "precision": 0.9051724137931034,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.10903426791277258,
+            "roc_auc": 0.8793070841861209,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.05,
+          "threshold": 0.5597977638244629
+        },
+        "capability-networkonly-catboost": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.03320919300577806,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.7975358152630396,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.03248278203224752,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8224189597036609,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.02151736004243767,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.7747426160337553,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.2714930254252455,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8804031751565305,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.1763317683043125,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8574945581018016,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.16963974384087444,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8386993292505104,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.11497282528578981,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.849430799100401,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.5994214273912899
+        },
+        "capability-networkonly-hgb": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.02776926786331417,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8129088736676486,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.03890383949668191,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.819282953528141,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.030849190875193538,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8139971870604783,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.23382068088853647,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8744193220836065,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.17442870607353433,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8514422034265885,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.17343742474471388,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8411347655617122,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.11673428405095969,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8499635713206699,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.6622848042717365
+        },
+        "capability-networkonly-rf": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.023895804226203125,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.7812400184547681,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.040370572100455464,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.814297507813212,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.019928234452696883,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.7592995780590717,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.2356743860803811,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8720537253306995,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.18846146121991963,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8520613615856876,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.17681507980472322,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8325336184828748,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.11623023800706443,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8409875001726741,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.15199169785589384
+        },
+        "capability-networkonly-xgboost": {
+          "by_group": {
+            "0.01:83001": {
+              "average_precision": 0.029173320622656887,
+              "confusion_matrix": [
+                [
+                  5932,
+                  0
+                ],
+                [
+                  57,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 57,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8173037110645799,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83002": {
+              "average_precision": 0.03618479696090545,
+              "confusion_matrix": [
+                [
+                  5922,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 63,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8201594270489914,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.01:83003": {
+              "average_precision": 0.026020254302103876,
+              "confusion_matrix": [
+                [
+                  5925,
+                  0
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 60,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.7965710267229255,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83001": {
+              "average_precision": 0.2494269023235655,
+              "confusion_matrix": [
+                [
+                  5737,
+                  0
+                ],
+                [
+                  252,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 252,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8802060420937883,
+              "rows": 5989,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83002": {
+              "average_precision": 0.18504183602805754,
+              "confusion_matrix": [
+                [
+                  5724,
+                  0
+                ],
+                [
+                  261,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 261,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.85514644261843,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            },
+            "0.05:83003": {
+              "average_precision": 0.16937774491134186,
+              "confusion_matrix": [
+                [
+                  5715,
+                  0
+                ],
+                [
+                  270,
+                  0
+                ]
+              ],
+              "false_positive_rate": 0.0,
+              "flagged_rows": 0,
+              "fraud_rows": 270,
+              "no_positive_predictions": true,
+              "precision": 0.0,
+              "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+              "recall": 0.0,
+              "roc_auc": 0.8399805579858073,
+              "rows": 5985,
+              "zero_division_policy": "0; undefined ranking metrics are null"
+            }
+          },
+          "feasible": false,
+          "max_fpr": 0.0,
+          "metrics": {
+            "average_precision": 0.12110666705701534,
+            "confusion_matrix": [
+              [
+                34955,
+                0
+              ],
+              [
+                963,
+                0
+              ]
+            ],
+            "false_positive_rate": 0.0,
+            "flagged_rows": 0,
+            "fraud_rows": 963,
+            "no_positive_predictions": true,
+            "precision": 0.0,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.0,
+            "roc_auc": 0.8514045131160327,
+            "rows": 35918,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "min_recall": 0.0,
+          "threshold": 0.4004394412040711
+        }
+      },
+      "hybrid": {
+        "by_group": {
+          "0.01:83001": {
+            "average_precision": 0.08086665046646231,
+            "confusion_matrix": [
+              [
+                5242,
+                690
+              ],
+              [
+                43,
+                14
+              ]
+            ],
+            "false_positive_rate": 0.11631827376938637,
+            "flagged_rows": 704,
+            "fraud_rows": 57,
+            "no_positive_predictions": false,
+            "precision": 0.019886363636363636,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.24561403508771928,
+            "roc_auc": 0.8818687818670073,
+            "rows": 5989,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.01:83002": {
+            "average_precision": 0.1839980526664633,
+            "confusion_matrix": [
+              [
+                5232,
+                690
+              ],
+              [
+                49,
+                14
+              ]
+            ],
+            "false_positive_rate": 0.11651469098277609,
+            "flagged_rows": 704,
+            "fraud_rows": 63,
+            "no_positive_predictions": false,
+            "precision": 0.019886363636363636,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.2222222222222222,
+            "roc_auc": 0.8623253083739406,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.01:83003": {
+            "average_precision": 0.09398451259752214,
+            "confusion_matrix": [
+              [
+                5246,
+                679
+              ],
+              [
+                52,
+                8
+              ]
+            ],
+            "false_positive_rate": 0.11459915611814346,
+            "flagged_rows": 687,
+            "fraud_rows": 60,
+            "no_positive_predictions": false,
+            "precision": 0.011644832605531296,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.13333333333333333,
+            "roc_auc": 0.8407960618846694,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.05:83001": {
+            "average_precision": 0.3604338413964918,
+            "confusion_matrix": [
+              [
+                5075,
+                662
+              ],
+              [
+                199,
+                53
+              ]
+            ],
+            "false_positive_rate": 0.11539131950496775,
+            "flagged_rows": 715,
+            "fraud_rows": 252,
+            "no_positive_predictions": false,
+            "precision": 0.07412587412587412,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.21031746031746032,
+            "roc_auc": 0.8927437048841964,
+            "rows": 5989,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.05:83002": {
+            "average_precision": 0.3217009356265796,
+            "confusion_matrix": [
+              [
+                5038,
+                686
+              ],
+              [
+                211,
+                50
+              ]
+            ],
+            "false_positive_rate": 0.11984626135569532,
+            "flagged_rows": 736,
+            "fraud_rows": 261,
+            "no_positive_predictions": false,
+            "precision": 0.06793478260869565,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.19157088122605365,
+            "roc_auc": 0.8791008350937506,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.05:83003": {
+            "average_precision": 0.3212272977816327,
+            "confusion_matrix": [
+              [
+                5051,
+                664
+              ],
+              [
+                222,
+                48
+              ]
+            ],
+            "false_positive_rate": 0.11618547681539808,
+            "flagged_rows": 712,
+            "fraud_rows": 270,
+            "no_positive_predictions": false,
+            "precision": 0.06741573033707865,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.17777777777777778,
+            "roc_auc": 0.869440394024821,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          }
+        },
+        "feasible": false,
+        "metrics": {
+          "average_precision": 0.26142300140268115,
+          "confusion_matrix": [
+            [
+              30884,
+              4071
+            ],
+            [
+              776,
+              187
+            ]
+          ],
+          "false_positive_rate": 0.11646402517522529,
+          "flagged_rows": 4258,
+          "fraud_rows": 963,
+          "no_positive_predictions": false,
+          "precision": 0.0439173320807891,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.19418483904465214,
+          "roc_auc": 0.8793070841861209,
+          "rows": 35918,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        },
+        "reason": "rules_alone_exceed_limits",
+        "threshold": null
+      },
+      "rules": {
+        "by_group": {
+          "0.01:83001": {
+            "average_precision": 0.012064199703709859,
+            "confusion_matrix": [
+              [
+                5242,
+                690
+              ],
+              [
+                43,
+                14
+              ]
+            ],
+            "false_positive_rate": 0.11631827376938637,
+            "flagged_rows": 704,
+            "fraud_rows": 57,
+            "no_positive_predictions": false,
+            "precision": 0.019886363636363636,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.24561403508771928,
+            "roc_auc": 0.5646478806591664,
+            "rows": 5989,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.01:83002": {
+            "average_precision": 0.012606326422115895,
+            "confusion_matrix": [
+              [
+                5232,
+                690
+              ],
+              [
+                49,
+                14
+              ]
+            ],
+            "false_positive_rate": 0.11651469098277609,
+            "flagged_rows": 704,
+            "fraud_rows": 63,
+            "no_positive_predictions": false,
+            "precision": 0.019886363636363636,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.2222222222222222,
+            "roc_auc": 0.5528537656197231,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.01:83003": {
+            "average_precision": 0.010241031983160228,
+            "confusion_matrix": [
+              [
+                5246,
+                679
+              ],
+              [
+                52,
+                8
+              ]
+            ],
+            "false_positive_rate": 0.11459915611814346,
+            "flagged_rows": 687,
+            "fraud_rows": 60,
+            "no_positive_predictions": false,
+            "precision": 0.011644832605531296,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.13333333333333333,
+            "roc_auc": 0.5093670886075949,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.05:83001": {
+            "average_precision": 0.04881754949378926,
+            "confusion_matrix": [
+              [
+                5075,
+                662
+              ],
+              [
+                199,
+                53
+              ]
+            ],
+            "false_positive_rate": 0.11539131950496775,
+            "flagged_rows": 715,
+            "fraud_rows": 252,
+            "no_positive_predictions": false,
+            "precision": 0.07412587412587412,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.21031746031746032,
+            "roc_auc": 0.5474630704062463,
+            "rows": 5989,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.05:83002": {
+            "average_precision": 0.048269129846104514,
+            "confusion_matrix": [
+              [
+                5038,
+                686
+              ],
+              [
+                211,
+                50
+              ]
+            ],
+            "false_positive_rate": 0.11984626135569532,
+            "flagged_rows": 736,
+            "fraud_rows": 261,
+            "no_positive_predictions": false,
+            "precision": 0.06793478260869565,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.19157088122605365,
+            "roc_auc": 0.5358623099351792,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          },
+          "0.05:83003": {
+            "average_precision": 0.04907775055616569,
+            "confusion_matrix": [
+              [
+                5051,
+                664
+              ],
+              [
+                222,
+                48
+              ]
+            ],
+            "false_positive_rate": 0.11618547681539808,
+            "flagged_rows": 712,
+            "fraud_rows": 270,
+            "no_positive_predictions": false,
+            "precision": 0.06741573033707865,
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+            "recall": 0.17777777777777778,
+            "roc_auc": 0.5307961504811899,
+            "rows": 5985,
+            "zero_division_policy": "0; undefined ranking metrics are null"
+          }
+        },
+        "metrics": {
+          "average_precision": 0.030132846473762333,
+          "confusion_matrix": [
+            [
+              30884,
+              4071
+            ],
+            [
+              776,
+              187
+            ]
+          ],
+          "false_positive_rate": 0.11646402517522529,
+          "flagged_rows": 4258,
+          "fraud_rows": 963,
+          "no_positive_predictions": false,
+          "precision": 0.0439173320807891,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.19418483904465214,
+          "roc_auc": 0.5388604069347134,
+          "rows": 35918,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        }
+      },
+      "selected_candidate_id": "capability-fullauth-xgboost"
+    }
+  },
+  "development_records_sha256": "02c9ecd54c830a53fff39cbb18738fefc2f52a457c9e5028cbfaf37c3d732686",
+  "historical_selection_sha256": "04ed36f101a99378c09095b4d2930143b63029ccf8d7c4c4ccf75afd7dca47f9",
+  "protocol_sha256": "3c0c8f4767d3cdf4e5d285e3d6d1ba04d8ff94b237933c91cf77a44fe597f75c",
+  "rules_source_sha256": "a618c92ad6a55da0eb684b71650547d339f62532b1a1be55dfc9623273c15852",
+  "validation_only": true
+}

@@ -1,0 +1,140 @@
+/* A single moving surface preserves continuity without moving labels. */
+.sf-roles, .safeflow-app .analyst-workspace .analyst-filters {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  padding: 5px;
+}
+.sf-header .sf-roles {
+  grid-template-columns: repeat(var(--role-count, 3), minmax(0, 1fr));
+}
+.sf-header .sf-roles::before {
+  width: calc((100% - 10px) / var(--role-count, 3));
+}
+.sf-roles::before, .safeflow-app .analyst-workspace .analyst-filters::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 5px auto 5px 5px;
+  width: calc((100% - 10px) / 3);
+  border-radius: inherit;
+  background: linear-gradient(155deg, #28775b, #15523f);
+  border: 1px solid #15523f;
+  box-shadow: inset 0 1px 0 #ffffff50, 0 3px 9px #164e3c26;
+  transform: translateX(0);
+  transition: transform 420ms var(--motion-ease);
+  pointer-events: none;
+}
+.sf-roles:has(a:nth-child(2)[aria-current])::before,
+.analyst-filters:has(button:nth-child(2)[aria-pressed="true"])::before { transform: translateX(100%); }
+.sf-roles:has(a:nth-child(3)[aria-current])::before,
+.analyst-filters:has(button:nth-child(3)[aria-pressed="true"])::before { transform: translateX(200%); }
+.sf-roles a { justify-content: center; }
+.sf-header .sf-roles a[aria-current], .sf-header .sf-roles a[aria-current]:hover {
+  color: white;
+  background: transparent;
+  box-shadow: none;
+  font-weight: 600;
+}
+.safeflow-app .analyst-workspace .analyst-filters::before {
+  background: linear-gradient(145deg, #fff, #dfefe5);
+  border-color: #b3d1c0;
+  border-radius: 14px;
+}
+.safeflow-app .analyst-workspace .analyst-filters [data-slot="toggle-group-item"][aria-pressed="true"] {
+  background: transparent;
+  box-shadow: none;
+  border-color: transparent;
+}
+.safeflow-app :is(button, a, input, textarea, select), .safeflow-app .analyst-row {
+  transition: background-color var(--motion-state) var(--motion-ease), color var(--motion-state) var(--motion-ease), border-color var(--motion-state) var(--motion-ease), box-shadow var(--motion-state) var(--motion-ease), transform var(--motion-state) var(--motion-ease);
+}
+.safeflow-app .analyst-disclosure-body { animation-duration: 360ms; }
+.safeflow-app .client-transfer-state { animation-duration: 360ms; }
+@media (prefers-reduced-motion: reduce) {
+:root:not([data-motion="full"]) {
+  .sf-dialog-popup[data-starting-style], .sf-dialog-popup[data-ending-style] { scale: 1; }
+
+}
+}
+@supports (interpolate-size: allow-keywords) {
+  .safeflow-app details { interpolate-size: allow-keywords; }
+  .safeflow-app details::details-content {
+    height: 0;
+    opacity: 0;
+    overflow: clip;
+    transition: height var(--motion-panel) var(--motion-ease), opacity var(--motion-panel) var(--motion-ease), content-visibility var(--motion-panel) allow-discrete;
+  }
+  .safeflow-app details[open]::details-content { height: auto; opacity: 1; }
+}
+.safeflow-app .analyst-workspace .analyst-filters [data-filter="all"] { grid-column: auto; }
+@media (prefers-reduced-motion: reduce) {
+:root:not([data-motion="full"]) {
+  .safeflow-app details::details-content { transition: none; }
+
+}
+}
+
+.motion-setting { display: flex; align-items: center; gap: .6rem; }
+.motion-setting select { border: 1px solid var(--border); border-radius: 999px; padding: .35rem .7rem; color: var(--foreground); background: var(--card); }
+:root[data-motion="minimal"] *, :root[data-motion="minimal"] *::before, :root[data-motion="minimal"] *::after, :root[data-motion="minimal"] details::details-content {
+ animation: none !important; transition: none !important; scroll-behavior: auto !important;
+}
+@media (hover: hover) and (pointer: fine) {
+  .safeflow-app .recipient-button:hover { transform: translateY(-4px); }
+  .safeflow-app [data-slot="button"]:hover:not(:disabled):not([aria-pressed]) { transform: translateY(-2px); }
+  .safeflow-app [data-slot="button"]:active:not(:disabled) { transform: translateY(0) scale(.98); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="full"]) .safeflow-app :is(.recipient-button,[data-slot="button"]) { transform: none !important; }
+}
+:root[data-motion="minimal"] .safeflow-app :is(.recipient-button,[data-slot="button"]) { transform: none !important; }
+.motion-setting { flex-wrap: wrap; min-width: 0; max-width: 100%; }
+.motion-setting select { min-width: 0; max-width: 100%; }
+
+/* Keep one surface underneath segmented controls instead of crossfading buttons. */
+.safeflow-app .moving-segments.moving-segments {
+  --segments: 3;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: repeat(var(--segments), minmax(0, 1fr));
+  align-items: stretch;
+  padding: 5px;
+  gap: 0;
+}
+.safeflow-app .cash-flow-period.moving-segments { --segments: 2; }
+.safeflow-app .moving-segments::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 5px;
+  top: 5px;
+  bottom: 5px;
+  width: calc((100% - 10px) / var(--segments));
+  border-radius: inherit;
+  border: 1px solid #c3dece;
+  background: linear-gradient(130deg, #fff, #e6f4eb);
+  box-shadow: 0 2px 7px #1b503312, inset 0 0 0 1px #fff;
+  pointer-events: none;
+  transform: translateX(0);
+  transition: transform 420ms var(--motion-ease);
+}
+.safeflow-app .moving-segments:has(> button:nth-child(2):is([aria-pressed="true"], [aria-selected="true"]))::before { transform: translateX(100%); }
+.safeflow-app .moving-segments:has(> button:nth-child(3):is([aria-pressed="true"], [aria-selected="true"]))::before { transform: translateX(200%); }
+.safeflow-app .moving-segments.moving-segments > button:is([aria-pressed="true"], [aria-selected="true"]) {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+.safeflow-app .cash-flow-period.moving-segments::before {
+  background: linear-gradient(145deg, #27785c, #14503d);
+  border-color: #14503d;
+  box-shadow: 0 2px 7px #1b503312;
+}
+:root[data-motion="minimal"] .moving-segments::before { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="full"]) .moving-segments::before { transition: none; }
+}

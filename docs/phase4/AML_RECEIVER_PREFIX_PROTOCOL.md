@@ -1,0 +1,37 @@
+# AML-RP01: причинная история получателя
+
+Принято к исполнению 09-10-2026 в рамках [автономного исследования](../PROJECT_SPEC.md#автономное-исследование-ml-после-lc01---09-10-2026). Новый эксперимент не возобновляет ATO01/H04 и не активирует банковскую модель.
+
+## Вопрос и данные
+
+Даёт ли прошлое поведение получателя измеримый прирост к ML на признаках самого распоряжения, и сохраняется ли он в ограниченной видимости одного банка? Источник - [IBM AML-Data](https://github.com/IBM/AML-Data), автор Erik Altman, synthetic multi-agent AML transactions; данные CDLA-Sharing-1.0, repository code Apache-2.0. Используется version-pinned [HI-Small_Trans.csv v8](https://www.kaggle.com/api/v1/datasets/download/ealtman2019/ibm-transactions-for-anti-money-laundering-aml/HI-Small_Trans.csv?datasetVersionNumber=8). Raw data не публикуются; attribution/license сохраняются в локальном source receipt. Results не являются data redistribution.
+
+Файл 475664283 B, SHA256 `b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040`. Actual positional header из 11 columns содержит два `Account`; bank/account strings и их составной ключ сохраняются. Full download/prefix/source/census receipts находятся через `.local/SOURCES.md`. Label `Is Laundering` означает происхождение средств/AML внутри внешнего симулятора, не отсутствие согласия владельца. Label delivery/revisions, native source visibility и exact simulator config неизвестны.
+
+До full census выбран primary interval 01-09-2022 00:00–11-09-2022 00:00 (right exclusive) по декларации автора; tail запрещён во всех features/learning/evaluation. Его actual 1108 rows/655 positives отчётны отдельно; поздняя часть не объявляется целиком positive. Rows shuffled; сортировка по timestamp обязательна, одинаковые минуты не имеют доказанного внутреннего порядка.
+
+Target rows - ACH/Wire, выбранные до full counts. История содержит все виды прежних операций primary interval. Train: 01-09-2022–05-09-2022; validation: 06-09-2022–07-09-2022; chronological development-test: 08-09-2022–10-09-2022. Это continuation известных/новых accounts одного внешнего корпуса, не unseen-person или независимый real-bank final. Support соответственно 392128/1639, 153163/890, 226253/1299. Test label census разрешён для support; ни predictions, ни test-derived tuning до threshold freeze нет. Timestamps naive, timezone неизвестен; календарное смещение не выдумывается.
+
+## Наблюдения и контрасты
+
+Payment view: log amount paid, payment currency/format, cyclic time of day, same-bank/self-payment equality. Currency/format encoding обучается только на train; unseen categories явные. Absolute date, row index, account/bank tokens, `Amount Received`, `Receiving Currency`, `Is Laundering`, pattern membership и future/whole graph запрещены.
+
+Sender baseline добавляет strict-earlier-minute историю самого отправителя и его прежних переводов этому получателю. Это отдельный контроль: прирост одновременно от sender и receiver не доказывает пользу receiver. Global prefix view добавляет receiver counts, distinct counterpart counts, ages, currency-matched prior paid means и относительные суммы к тому же sender baseline. Это идеальная видимость опубликованной сети, не заявление о доступе одного банка. Current event и все события той же минуты исключены; текущая/future truth не меняет features.
+
+Bank-local view видит только прежние исходящие распоряжения банка текущего отправителя. История внешнего получателя содержит прошлые платежи к нему из этого банка; его собственный отток недоступен и имеет явный coverage flag. Это консервативный outgoing-visible subset: банк может видеть и свои поступления, но их Amount Paid не подменяет полученную сумму. Отрицательный результат subset не закрывает всю доступную банковскую историю. Эта ограниченная видимость не доказывает actual online availability конкретного внешнего банка. Современные AML consortium/полный граф не присваиваются native SafeFlow.
+
+Точный ordered feature contract фиксируется из проверенного producer до регистрации. Raw IDs остаются только ключами join/history. Прежние выводы ATO01 об одинаковых manual12 inputs не запрещают обучение на новом внешнем контексте и другой цели.
+
+## Learners и выбор
+
+Одинаковые train rows и label для четырёх views: payment, sender, bank_local, global. Первая зарегистрированная семья - LogisticRegression с train-only StandardScaler/one-hot, `C=1`, `class_weight="balanced"`, `max_iter=2000`, `random_state=91009`; вторая - HistGradientBoostingClassifier с train-only ordinal categories и categorical mask, `learning_rate=0.08`, `max_iter=160`, `max_leaf_nodes=31`, `min_samples_leaf=100`, `l2_regularization=1`, `class_weight="balanced"`, `early_stopping=False`, `random_state=91009`. Восемь fits проверяют конкретные контрасты; это не общий лимит будущих исследований. Runtime - существующий project Python 3.14.7, numpy 2.5.3, pandas 3.0.5, sklearn 1.9.0, scipy 1.18.1. Thread cap 4, последовательные fits; не заменять среду ради другого learner.
+
+Для каждого кандидата сохранить validation AP, counts и два общих порога: максимальный pooled recall при FPR <=0,1% в КАЖДОМ validation day; отдельно такой же выбор при FPR <=0,5% и precision >=50% в КАЖДОМ validation day. Ненулевые flags обязательны. Невозможный порог имеет status failed/null, а не успешный нулевой FPR. Порог применяется целиком, нельзя split ties или назначать индивидуальные cutoffs дням/клиентам. Tie-break: меньший FPR, затем больший threshold. Эти ограничения именуются corpus-negative FPR; не original-lawful P2P FPR.
+
+Primary utility - matched-family разница recall bank-local prefix минус sender baseline при первом operating point на development-test, AP и flags/precision/FPR по каждому дню. Payment-vs-sender отдельно измеряет пользу sender history. Содержательный положительный development-сигнал: pooled recall delta >=5 percentage points, delta >=0 во всех трёх днях и actual FPR <=0,1% в каждом дне у обеих сравниваемых моделей. Numeric AML strict gate отдельно показывает recall >=60%, FPR <=0,5%, precision >=50% в каждом test day; он не проходит автоматически из utility signal и не закрывает payment gate. Global-vs-local разница измеряет цену сетевой видимости. Публикуются все зарегистрированные кандидаты, включая failure. AP selection family определяется только validation bank-local AP (fixed tie-break HGB затем logistic), до test. Новая гипотеза после просмотра test требует новой регистрации, viewed test не превращается обратно в final.
+
+## Исполнение и следующие решения
+
+До fits сохранить machine registration с source/code/runtime hashes и source snapshot, выполнить behavioural tests tie/label/future/visibility и независимый code/science check. Producer/registration публикуются в task branch до model calls; сырые данные и trustable own model artifacts остаются task-owned локально. Для каждой модели - fit/predict timing, saved hash, отдельный process reload prediction parity; ошибку reload не скрывать.
+
+После frozen test - разбор ошибок и независимая ретроспектива. Возможные новые направления: перенос неизменной модели на отдельно pinned LI-Small с естественной меньшей prevalence; additional causal motif/sequence contrast при подтверждённых false negatives; пересмотр ML target/inputs, если gains отсутствуют. Эти варианты оцениваются по текущему результату, а не запускаются повторением уже failed recipe. Исходная цель работающего ML в обычном SafeFlow сохраняется открытой. Research artifact не подменяет активный payment scorer, score не является банковским решением или ground truth.

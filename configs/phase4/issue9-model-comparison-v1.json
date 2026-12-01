@@ -1,0 +1,193 @@
+{
+  "protocol_version": "issue9-model-comparison.v1",
+  "declared_on": "23-09-2026",
+  "status": "completed_quality_target_not_met",
+  "run_approved_on": "23-09-2026",
+  "reapproved_after_prefit_stop": {
+    "on": "23-09-2026",
+    "prior_run": "run-20260923-0114",
+    "scope": "one new bounded run with unchanged model, data, selection and resource conditions"
+  },
+  "run_consumed": {
+    "on": "23-09-2026",
+    "run": "run-20260923-0123",
+    "source_git_head": "c7f63fd46aacd73ed3c556c8e0b57d723b5a9241",
+    "approved_protocol_sha256": "3c0c8f4767d3cdf4e5d285e3d6d1ba04d8ff94b237933c91cf77a44fe597f75c",
+    "result_sha256": "7247a3dcc92d91702ce14ca3ed824ecf7e65d27560dd14c5154d79959cd3e75e"
+  },
+  "accepted_bank_main_sha": "1d5e5032183f9af938bee76669fbba3128df1f07",
+  "accepted_bank_code_sha": "69f2564ee39a2971fbe673206cc15ef12ad46013",
+  "source_h3": {
+    "published_base_commit": "77d2f89b40c1707bee3be1159c9cd53f3e5f7a3c",
+    "archive": ".local/phase2/models/auth-development-16-09-2026",
+    "evidence": "docs/phase2/auth-development-evidence.json",
+    "evidence_sha256": "6e3c57bcbc941ca3d23a0e12595dc3a0e1a05f95c150dbb9d39ee974896bca60",
+    "development_config": "configs/phase2/auth-development-v1.json",
+    "development_config_sha256": "209ec8a72558c179302e0ad1e92847d2de1b5121fa047879c1e9f73d0338e6c7",
+    "final_template": "configs/phase2/auth-holdout-v1.json",
+    "final_template_sha256": "d76498faadb7bed56ab823e089de66ef847638a24c2439b0d1de526ff449bbe9",
+    "development_datasets": 12,
+    "historical_control_fits": 8,
+    "control_refits": 0,
+    "representations": ["fullauth", "networkonly"],
+    "conditions": ["capability", "access_overlap"],
+    "prevalences": ["0.01", "0.05"],
+    "seeds": [83001, 83002, 83003],
+    "feature_version": "features.v6",
+    "full_feature_count": 61,
+    "network_only_feature_count": 43
+  },
+  "environment": {
+    "python": "CPython 3.14.7 64-bit Windows",
+    "base_lock": "requirements-phase0.lock",
+    "base_lock_sha256": "dbf3f459529fc56b6cd47d1699074ee74c89ebc97edc2a6badaba08dbcebde96",
+    "additional_pins": {
+      "catboost": "1.2.10",
+      "xgboost": "3.4.1",
+      "graphviz": "0.21",
+      "plotly": "7.1.0"
+    },
+    "catboost_win_amd64_cp314_wheel_sha256": "951c5bdf27b8edb6ca624f41134888c666ae68275488803d3c91ce83e154f0c5",
+    "xgboost_win_amd64_wheel_sha256": "2d30fa513673101f542fdcbd18f30c8f96c064046f798635ac08663e9969f81b",
+    "isolated_venv": ".venv-issue9 in this worktree; create only after run confirmation",
+    "pre_fit_gate": "reproduce exact base lock and additional pins, pip check, import both packages, frozen controls reload, source and input hashes"
+  },
+  "new_candidates": {
+    "catboost": {
+      "package_version": "1.2.10",
+      "class": "catboost.CatBoostClassifier",
+      "parameters": {
+        "iterations": 250,
+        "learning_rate": 0.05,
+        "depth": 4,
+        "l2_leaf_reg": 3,
+        "loss_function": "Logloss",
+        "eval_metric": "Logloss",
+        "boosting_type": "Plain",
+        "bootstrap_type": "Bayesian",
+        "bagging_temperature": 1.0,
+        "random_strength": 1.0,
+        "border_count": 128,
+        "nan_mode": "Min",
+        "class_weights": null,
+        "auto_class_weights": null,
+        "random_seed": 42,
+        "thread_count": 4,
+        "task_type": "CPU",
+        "use_best_model": false,
+        "allow_writing_files": false,
+        "verbose": false
+      }
+    },
+    "xgboost": {
+      "package_version": "3.4.1",
+      "class": "xgboost.XGBClassifier",
+      "parameters": {
+        "n_estimators": 250,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_weight": 1,
+        "tree_method": "hist",
+        "max_bin": 128,
+        "booster": "gbtree",
+        "grow_policy": "depthwise",
+        "subsample": 1.0,
+        "colsample_bytree": 1.0,
+        "gamma": 0.0,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.0,
+        "scale_pos_weight": 1.0,
+        "base_score": 0.5,
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "device": "cpu",
+        "n_jobs": 4,
+        "random_state": 42,
+        "validate_parameters": true,
+        "verbosity": 0
+      }
+    }
+  },
+  "training": {
+    "new_fits": 8,
+    "one_fit_per_algorithm_representation_condition": true,
+    "fit_labels": "observed_labels from frozen train only",
+    "preprocessing": "float64; fixed 61-column schema; representation; all-NaN-column exclusion fitted only on train; remaining NaN kept; no imputation, class weights or resampling",
+    "xgboost_missing_argument": "numpy.nan",
+    "fit_order": [
+      "capability-fullauth-catboost",
+      "capability-fullauth-xgboost",
+      "capability-networkonly-catboost",
+      "capability-networkonly-xgboost",
+      "access_overlap-fullauth-catboost",
+      "access_overlap-fullauth-xgboost",
+      "access_overlap-networkonly-catboost",
+      "access_overlap-networkonly-xgboost"
+    ],
+    "early_stopping": false,
+    "validation_as_fit_eval_set": false
+  },
+  "selection": {
+    "groups": "prevalence x seed, six per condition",
+    "max_fpr": 0.005,
+    "min_precision": 0.5,
+    "requires_positive_predictions_in_each_group": true,
+    "rank": ["largest minimum recall", "smallest maximum FPR", "highest threshold", "fixed candidate order"],
+    "candidate_order_within_condition": [
+      "fullauth-hgb", "fullauth-rf", "fullauth-catboost", "fullauth-xgboost",
+      "networkonly-hgb", "networkonly-rf", "networkonly-catboost", "networkonly-xgboost"
+    ],
+    "no_feasible_candidate": null
+  },
+  "rules_and_hybrid": {
+    "rules_version": "rules.v2",
+    "rules_config": {
+      "enabled": ["new_recipient_device.v1", "new_recipient_amount.v1", "new_recipient_velocity.v1"],
+      "amount_threshold_rub": 5000,
+      "velocity_count_1h": 3
+    },
+    "rules_source_hash_frozen_before_execution": true,
+    "rule_input": "the same frozen H3 public features containing the 12 features.v2 fields",
+    "hybrid": "fixed rules.flagged OR selected ML score >= a separately chosen validation threshold",
+    "hybrid_selection": "same six-group FPR and precision limits, maximum minimum recall, then smallest maximum FPR and highest threshold",
+    "if_rules_alone_exceed_limits": "hybrid infeasible; preserve rules metrics and do not retune rules",
+    "if_no_selected_ml": "no hybrid candidate",
+    "if_no_incremental_ml_alerts_on_validation": "report as degenerate rules-only hybrid, not an ML gain"
+  },
+  "new_final": {
+    "condition": "capability",
+    "prevalences": ["0.01", "0.05"],
+    "history_rows": 6000,
+    "minimum_scored_rows_per_world_and_prevalence": 30000,
+    "worlds": [
+      {"name": "new_participants", "seed": 104001, "overrides": {}},
+      {"name": "short_sessions", "seed": 104002, "overrides": {"clients": 450, "session_ttl_seconds": 21600}},
+      {"name": "stronger_attacker_long_sessions", "seed": 104003, "overrides": {"attacker_resource_budget": 2, "session_ttl_seconds": 259200}},
+      {"name": "lawful_recovery_and_concentration", "seed": 104004, "overrides": {"clients": 600, "owner_password_available_ratio": "0.50", "lawful_service_ratio": "0.60", "fundraiser_ratio": "0.20"}},
+      {"name": "narrow_recipient_infrastructure", "seed": 104005, "overrides": {"clients": 450, "active_slots": 1, "ttl_days": 14, "capacity_cases": 48}}
+    ],
+    "scores": "all eight fixed capability ML candidates: RF/HGB/CatBoost/XGBoost x fullauth/networkonly",
+    "decisions": "validation threshold or no flags when infeasible; rules.v2 and the preselected hybrid separately",
+    "no_feasible_validation_candidate": "generate and score the same ten preregistered groups for diagnostic comparison, with no model activation or post-test selection",
+    "quality_gate": "recall >= 0.60, FPR <= 0.005 and precision >= 0.50 with positive predictions in each of ten groups"
+  },
+  "resources": {
+    "max_simultaneous_fit_workers": 1,
+    "logical_cpu_affinity": 4,
+    "numerical_library_threads": 1,
+    "sampled_total_rss_bytes": 5368709120,
+    "windows_job_commit_bytes": 6442450944,
+    "minimum_free_ram_before_start_bytes": 10737418240,
+    "minimum_free_disk_before_start_bytes": 21474836480,
+    "maximum_new_output_bytes": 8589934592,
+    "sampling_interval_seconds": 0.25,
+    "per_fit_wall_seconds": 900,
+    "total_wall_seconds": 10800,
+    "maximum_completed_new_fits": 8,
+    "maximum_fit_attempts": 9,
+    "maximum_same_config_technical_retries_total": 1
+  },
+  "stop_rule": "stop on source/data/hash/schema mismatch, missing dependency or failed import, incompatible baseline reload, CPU/RAM/disk/time limit, final group under 30000 rows, leakage, non-finite score or unverifiable output; no retry after resource limit or quality failure; preserve partial evidence",
+  "output": ".local/phase4/issue9/<unique-run-id> in this worktree only",
+  "activation": "research only; no bank model registration or risk-flow change"
+}

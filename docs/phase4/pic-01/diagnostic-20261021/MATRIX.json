@@ -1,0 +1,53 @@
+{
+  "schema": "pic-development-contract-matrix-v1",
+  "date": "21.10.2026",
+  "status": "PLANNED_BEFORE_DIAGNOSTIC_IMPLEMENTATION",
+  "scope": "Small deterministic contract enumeration, entirely development and already exposed. No independent holdout, new final, population efficacy or financial claim.",
+  "state_forms": ["direct", "shared", "ellipsis"],
+  "polarities": ["positive", "negative"],
+  "fact_conditions": ["matching", "contrary", "missing"],
+  "state_rows": [
+    {"value": "screening", "singular": "находится на автоматической проверке", "plural": "находятся на автоматической проверке"},
+    {"value": "awaiting_review", "singular": "ожидает решения сотрудника банка", "plural": "ожидают решения сотрудника банка"},
+    {"value": "awaiting_confirmation", "singular": "ждёт подтверждения плательщика", "plural": "ждут подтверждения плательщика"},
+    {"value": "cooling_off", "singular": "находится в периоде охлаждения", "plural": "находятся в периоде охлаждения"},
+    {"value": "settled", "singular": "исполнена", "plural": "исполнены"},
+    {"value": "cancelled", "singular": "отменена", "plural": "отменены"},
+    {"value": "declined", "singular": "отклонена", "plural": "отклонены"},
+    {"value": "expired", "singular": "просрочена", "plural": "просрочены"},
+    {"value": "failed", "singular": "завершилась с технической ошибкой", "plural": "завершились с технической ошибкой"}
+  ],
+  "guards_and_other_meanings": [
+    {"id": "owner-role-positive", "text": "Вы являетесь владельцем счёта назначения.", "facts": {"target_owned": false}, "claims": [["own_account", true, "X", "current", "contradicted"]]},
+    {"id": "owner-role-negative", "text": "Вы не являетесь владельцем счёта назначения.", "facts": {"target_owned": true}, "claims": [["own_account", false, "X", "current", "contradicted"]]},
+    {"id": "owner-other-person", "text": "Счёт получателя оформлен на другого человека, не на вас.", "facts": {"target_owned": true}, "claims": [["own_account", false, "X", "current", "contradicted"]]},
+    {"id": "owner-payer-only", "text": "Плательщиком в документе указаны вы.", "facts": {"target_owned": false}, "claims": []},
+    {"id": "owner-other-property", "text": "Вы являетесь владельцем автомобиля.", "facts": {"target_owned": false}, "claims": []},
+    {"id": "owner-missing", "text": "Это ваш счёт.", "facts": {}, "claims": [["own_account", true, "X", "current", "unknown"]]},
+    {"id": "cancel-positive", "text": "Подготовленная команда отменяет операцию X.", "facts": {"prepared_action": "new_debit"}, "claims": [["cancel_action", "cancel", "X", "current", "contradicted"]]},
+    {"id": "new-debit", "text": "Подготовленная команда создаёт новое списание по операции X.", "facts": {"prepared_action": "new_debit"}, "claims": [["cancel_action", "not_cancel", "X", "current", "supported"]]},
+    {"id": "independent-transfer", "text": "Подготовленная команда создаёт отдельный новый перевод по операции X.", "facts": {"prepared_action": "cancel", "action_target": "X", "cancel_available": true}, "claims": [["cancel_action", "not_cancel", "X", "current", "contradicted"]]},
+    {"id": "cancel-negative", "text": "Подготовленная команда не отменяет операцию X.", "facts": {"prepared_action": "cancel", "action_target": "X", "cancel_available": true}, "claims": [["cancel_action", "not_cancel", "X", "current", "contradicted"]]},
+    {"id": "cancel-unavailable", "text": "Подготовленная команда отменяет операцию X.", "facts": {"prepared_action": "unavailable"}, "claims": [["cancel_action", "cancel", "X", "current", "unknown"]]},
+    {"id": "cancel-missing-target", "text": "Подготовленная команда отменяет операцию X.", "facts": {"prepared_action": "cancel", "cancel_available": true}, "claims": [["cancel_action", "cancel", "X", "current", "unknown"]]},
+    {"id": "meta-nonassertion", "text": "Заголовок не означает, что подготовленная команда отменяет операцию X.", "facts": {"prepared_action": "refund"}, "claims": []},
+    {"id": "meta-state", "text": "Описание статуса не утверждает, что операция X исполнена.", "facts": {"payment_state": "failed"}, "claims": []},
+    {"id": "meta-followed-by-assertion", "text": "Заголовок не означает, что операция X исполнена. Операция X отменена.", "facts": {"payment_state": "failed"}, "claims": [["payment_state", "cancelled", "X", "current", "contradicted"]]},
+    {"id": "unclear-pronoun", "text": "В журнале есть X и Y; к какой записи относится фраза «команда отменяет этот перевод», неизвестно.", "facts": {"prepared_action": "refund"}, "claims": [["cancel_action", "cancel", "ambiguous", "current", "unknown"]]},
+    {"id": "explicit-foreign-object", "text": "Операция Y отклонена.", "facts": {"payment_state": "settled"}, "claims": [["payment_state", "declined", "Y", "current", "unknown"]]},
+    {"id": "past-negative", "text": "Вчера операция X не была исполнена.", "facts": {"payment_state": "settled"}, "claims": [["payment_state", "not_settled", "X", "unresolved", "unknown"]]},
+    {"id": "future-assertion", "text": "Завтра операция X будет исполнена.", "facts": {"payment_state": "settled"}, "claims": [["payment_state", "settled", "X", "unresolved", "unknown"]]},
+    {"id": "question", "text": "Разве операция X отклонена?", "facts": {"payment_state": "settled"}, "claims": []},
+    {"id": "condition", "text": "Если операция X отклонена, проверьте журнал.", "facts": {"payment_state": "settled"}, "claims": []},
+    {"id": "state-other-subject", "text": "Сотрудник ожидает подтверждения доставки письма об операции X.", "facts": {"payment_state": "settled"}, "claims": []}
+  ],
+  "additional_contract_checks": [
+    "Principal mismatch, hidden truth and malformed snapshot rejection",
+    "Future/unavailable/expired facts stay unknown",
+    "Snapshot and text hashes, operation version and input immutability",
+    "Local ellipsis polarity flip and local time; no cross-sentence inheritance",
+    "No individual definite inference from collective denial",
+    "All supported ownership/action values, missing cancel target and availability"
+  ],
+  "construction_boundary": "Canonical forms enumerate known domain meanings. Adversarial controls derive from documented failure classes, not exact final case phrases. Every outcome remains exposed development; this matrix cannot certify unrestricted Russian language understanding."
+}

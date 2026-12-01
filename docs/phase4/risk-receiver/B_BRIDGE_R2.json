@@ -1,0 +1,30 @@
+{
+  "schema": "rr01-b-bridge-r2.v1",
+  "date": "13-10-2026",
+  "prior_bridge_sha256": "4ad703086fd76bbb23ac3d5084e82f86ef115ee93f0229221b8e907de3d13bae",
+  "source_changes": "new_test_only_production_boundary_unchanged",
+  "bank_test_file": {
+    "path": "scripts/phase4/test_receiver_information_bank.py",
+    "sha256": "dc165452a379d1dae188b076dde78d1e3e3b87453980fe40e5bc4edc995c3ea2"
+  },
+  "new_native_R_literal": {
+    "input_count": 10,
+    "each_incoming_minor": 100,
+    "onward_minor": 900,
+    "actual_R_points": 2,
+    "actual_distinct_incoming": 10,
+    "actual_incoming_minor": 1000,
+    "actual_outgoing_minor": 900,
+    "test": "test_ten_actual_settled_donors_and_ninety_percent_onward_match_literal_risk",
+    "status": "PASS",
+    "raw_log": {
+      "path": ".local/phase4/receiver-information-20261013-r1/bank-real-r-literal.log",
+      "sha256": "13c27d140ac84770cfe2d0bf22b2ccdfe1eec431e03116db7f307425f902a14f"
+    }
+  },
+  "scientific_execution": "CLOSED_UNTIL_PROSPECTIVE_ACTION_PROFILE_PIN",
+  "study_generation_count": 0,
+  "actual_threshold_selection_count": 0,
+  "fit_count": 0,
+  "main_activation_deployment": false
+}

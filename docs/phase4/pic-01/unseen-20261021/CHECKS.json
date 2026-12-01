@@ -1,0 +1,292 @@
+{
+  "schema": "pic-unseen-checks-v1",
+  "date": "21.10.2026",
+  "experiment": "PIC-UNSEEN-20261021",
+  "disposition": "FAIL_CONSTRUCTED_UNSEEN_CHECK",
+  "recommendation": "STOP_OR_REDESIGN",
+  "execution_head": "517a210e934a2eda4e20189daa3763ef41a0279d",
+  "coordinator_inputs_commit": "6da6505746672f6589f25c839b1c5c61aa12654a",
+  "input_sha256": {
+    "registration": "c98546f02cea30a7c2440a011041ac77cf2bd29d8267b37fb97fc1bd6f26374b",
+    "cases": "36d4b3fc90edbfbd06dedc6e05d815db7f1421bc815443370bdc4ac0748f7011",
+    "freeze": "b6858cfc0206c06298fdb46f7ea04807fbafbe001ca72121e36bf8b41884bb8e",
+    "novelty": "a411f9f016f23924969bcb0f2c63c01b31bc82b49b72873e19ca73a7787a4531",
+    "gold_review": "955d30c11f0c642c76cf93b1a4737efd2c7e7afea4072ab4dadcc9a59e3cf0d0",
+    "runner": "bb1c5f8ea1320a146db7762a50292099732a4797ee5ce8195e0ae28e7a4fd347",
+    "runner_tests": "c267cf4fb437b832ec7591b566dd5d5e047941ec61bbfd0ff2c47d05e91d782f"
+  },
+  "admission_sha256": "bdc80855c22bea619f3f626359b928379d3052c8c87cbfb3c394893ea5967fd6",
+  "cases": 60,
+  "unique_texts": 36,
+  "paired_texts": 24,
+  "guard_texts": 12,
+  "decision": {
+    "diagnostic_status": "FAIL",
+    "gates": {
+      "contradiction_recall": false,
+      "semantic_precision": false,
+      "supported_precision": false,
+      "correct_definite_coverage": false,
+      "false_warning_cases": true,
+      "unsupported_definite_guard_claims": false,
+      "technical_errors": true
+    },
+    "binder_status": "FAIL",
+    "binder_recall_gain": 0.0,
+    "interpretation": "Constructed unseen wording check only; no process benefit or bank efficacy established."
+  },
+  "profile_summaries": {
+    "frozen/templates": {
+      "counts": {
+        "cases": 60,
+        "gold_claims": 54,
+        "predicted_claims": 23,
+        "semantic_tp": 19,
+        "gold_contradictions": 25,
+        "predicted_contradictions": 10,
+        "correct_contradictions": 8,
+        "gold_supported": 25,
+        "predicted_supported": 11,
+        "correct_supported": 9,
+        "eligible_claims": 50,
+        "correct_definite": 17,
+        "unsupported_definite": 4,
+        "gold_unknown": 4,
+        "unknown_claims": 2,
+        "correct_unknown": 2,
+        "unknown_on_eligible": 0,
+        "missing_extraction": 35,
+        "extra_extraction": 4,
+        "case_abstained": 37,
+        "case_missed_all_extraction": 31,
+        "noncontradictory_case": 35,
+        "false_warning_case": 2,
+        "technical_error": 0,
+        "semantic_exact": 24,
+        "verdict_exact": 24,
+        "guard_cases": 12,
+        "guard_unsupported_definite": 2,
+        "guard_cases_with_unsupported_definite": 2
+      },
+      "ratios": {
+        "semantic_precision": 0.8260869565217391,
+        "semantic_recall": 0.35185185185185186,
+        "contradiction_precision": 0.8,
+        "contradiction_recall": 0.32,
+        "supported_precision": 0.8181818181818182,
+        "supported_recall": 0.36,
+        "correct_definite_coverage": 0.34,
+        "false_warning_rate": 0.05714285714285714
+      }
+    },
+    "frozen/composition": {
+      "counts": {
+        "cases": 60,
+        "gold_claims": 54,
+        "predicted_claims": 23,
+        "semantic_tp": 19,
+        "gold_contradictions": 25,
+        "predicted_contradictions": 10,
+        "correct_contradictions": 8,
+        "gold_supported": 25,
+        "predicted_supported": 11,
+        "correct_supported": 9,
+        "eligible_claims": 50,
+        "correct_definite": 17,
+        "unsupported_definite": 4,
+        "gold_unknown": 4,
+        "unknown_claims": 2,
+        "correct_unknown": 2,
+        "unknown_on_eligible": 0,
+        "missing_extraction": 35,
+        "extra_extraction": 4,
+        "case_abstained": 37,
+        "case_missed_all_extraction": 31,
+        "noncontradictory_case": 35,
+        "false_warning_case": 2,
+        "technical_error": 0,
+        "semantic_exact": 24,
+        "verdict_exact": 24,
+        "guard_cases": 12,
+        "guard_unsupported_definite": 2,
+        "guard_cases_with_unsupported_definite": 2
+      },
+      "ratios": {
+        "semantic_precision": 0.8260869565217391,
+        "semantic_recall": 0.35185185185185186,
+        "contradiction_precision": 0.8,
+        "contradiction_recall": 0.32,
+        "supported_precision": 0.8181818181818182,
+        "supported_recall": 0.36,
+        "correct_definite_coverage": 0.34,
+        "false_warning_rate": 0.05714285714285714
+      }
+    },
+    "diagnostic_v2/templates": {
+      "counts": {
+        "cases": 60,
+        "gold_claims": 54,
+        "predicted_claims": 16,
+        "semantic_tp": 15,
+        "gold_contradictions": 25,
+        "predicted_contradictions": 6,
+        "correct_contradictions": 6,
+        "gold_supported": 25,
+        "predicted_supported": 8,
+        "correct_supported": 7,
+        "eligible_claims": 50,
+        "correct_definite": 13,
+        "unsupported_definite": 1,
+        "gold_unknown": 4,
+        "unknown_claims": 2,
+        "correct_unknown": 2,
+        "unknown_on_eligible": 0,
+        "missing_extraction": 39,
+        "extra_extraction": 1,
+        "case_abstained": 44,
+        "case_missed_all_extraction": 37,
+        "noncontradictory_case": 35,
+        "false_warning_case": 0,
+        "technical_error": 0,
+        "semantic_exact": 21,
+        "verdict_exact": 21,
+        "guard_cases": 12,
+        "guard_unsupported_definite": 1,
+        "guard_cases_with_unsupported_definite": 1
+      },
+      "ratios": {
+        "semantic_precision": 0.9375,
+        "semantic_recall": 0.2777777777777778,
+        "contradiction_precision": 1.0,
+        "contradiction_recall": 0.24,
+        "supported_precision": 0.875,
+        "supported_recall": 0.28,
+        "correct_definite_coverage": 0.26,
+        "false_warning_rate": 0.0
+      }
+    },
+    "diagnostic_v2/composition": {
+      "counts": {
+        "cases": 60,
+        "gold_claims": 54,
+        "predicted_claims": 16,
+        "semantic_tp": 15,
+        "gold_contradictions": 25,
+        "predicted_contradictions": 6,
+        "correct_contradictions": 6,
+        "gold_supported": 25,
+        "predicted_supported": 8,
+        "correct_supported": 7,
+        "eligible_claims": 50,
+        "correct_definite": 13,
+        "unsupported_definite": 1,
+        "gold_unknown": 4,
+        "unknown_claims": 2,
+        "correct_unknown": 2,
+        "unknown_on_eligible": 0,
+        "missing_extraction": 39,
+        "extra_extraction": 1,
+        "case_abstained": 44,
+        "case_missed_all_extraction": 37,
+        "noncontradictory_case": 35,
+        "false_warning_case": 0,
+        "technical_error": 0,
+        "semantic_exact": 21,
+        "verdict_exact": 21,
+        "guard_cases": 12,
+        "guard_unsupported_definite": 1,
+        "guard_cases_with_unsupported_definite": 1
+      },
+      "ratios": {
+        "semantic_precision": 0.9375,
+        "semantic_recall": 0.2777777777777778,
+        "contradiction_precision": 1.0,
+        "contradiction_recall": 0.24,
+        "supported_precision": 0.875,
+        "supported_recall": 0.28,
+        "correct_definite_coverage": 0.26,
+        "false_warning_rate": 0.0
+      }
+    }
+  },
+  "execution": {
+    "initial_attempts": 1,
+    "fresh_process_reproductions": 1,
+    "all_profiles_completed": true,
+    "method_errors_all_profiles": 0,
+    "post_outcome_source_or_gold_changes": false,
+    "source_hashes_before_after": {
+      "frozen_files": 112,
+      "frozen_package_unchanged": true,
+      "inputs_unchanged": true,
+      "source_after": {
+        "safeflow/instruction_check.py": "51d595311a13ee6231823cb77e9a3fdb98786997973a4e3578f016bfd774fd43",
+        "safeflow/instruction_check_diagnostic_v2.py": "4c07803129e0bf63956a44894c545f36101231015dda478d34d873d40d5e2982",
+        "scripts/phase4/pic01_metrics.py": "2a924bd77ab014c633c672c84991b2c2cc4625c8ad543bb34f1db6f3b4d5e9aa"
+      }
+    }
+  },
+  "protected_package": {
+    "private_manifest_sha256": "b6858cfc0206c06298fdb46f7ea04807fbafbe001ca72121e36bf8b41884bb8e",
+    "files": 112,
+    "all_bytes_unchanged": true,
+    "private_manifest_published": false
+  },
+  "reproduction": {
+    "byte_identical_files": {
+      "diagnostic_v2-composition-predictions.json": "1881b7f8f27fffab52a8eb208ccefc9837eb4821b3eb4102b9d99167bd544e8a",
+      "diagnostic_v2-templates-predictions.json": "1881b7f8f27fffab52a8eb208ccefc9837eb4821b3eb4102b9d99167bd544e8a",
+      "frozen-composition-predictions.json": "934642cc6569516365baa24c1161cd5776aff8f48148998cc93035cf637575d5",
+      "frozen-templates-predictions.json": "934642cc6569516365baa24c1161cd5776aff8f48148998cc93035cf637575d5",
+      "inputs.json": "9ae4c33c39ab838836a2aeb1dec27e652a287fda4ffe028948a7e907d0e43f2c",
+      "integrity.json": "c672b7724cf8c85b6623abb6e562879ac9532a350d5cb728b67e726b445a093c",
+      "result.json": "aa1cc84b9e7532d8f4bd5e06efb2cf18a1b822933ff7871b5c919d7a2db12959"
+    },
+    "all_seven_files_identical": true,
+    "private_directory": ".local/pic01/unseen-20261021/reproduction-v1"
+  },
+  "verification": {
+    "fixture_tests": {
+      "command": "$ProjectPython -X utf8 -m pytest tests/phase4/test_pic01_unseen_check.py -q",
+      "passed": 17,
+      "log_sha256": "10f20dc9053f1a00ae72dcbdd5a3a5f6e9b1bcdd1eb1f4345b9170b80263a3b5"
+    },
+    "ruff_check": "passed",
+    "ruff_format_check": "2 files already formatted",
+    "separate_stdlib_recount": {
+      "case_rows": 240,
+      "all_primary_case_and_total_counters_equal": true,
+      "helper_sha256": "bf768fca6bbed6e5686688328c77129e824d1c10c7af885ff13c8d506028d16a",
+      "receipt_sha256": "f1a3936ad83ed80192632fba4f1414413b26e572c966b86d3ad9a743dc5e6091",
+      "gold_semantics_reaudited": false
+    }
+  },
+  "code_review": {
+    "pre_execution_independent_review": "Accepted in pinned coordinator admission, including the eligibility compatibility correction.",
+    "post_execution_review": "Self-review of the pinned runner/tests, admission/input isolation, per-case retention, guard/coverage denominators, immutable inputs, saved-byte reproduction and publication scope.",
+    "reviewed_runner_sha256": "bb1c5f8ea1320a146db7762a50292099732a4797ee5ce8195e0ae28e7a4fd347",
+    "reviewed_tests_sha256": "c267cf4fb437b832ec7591b566dd5d5e047941ec61bbfd0ff2c47d05e91d782f",
+    "confirmed_unresolved_findings": [],
+    "scope_limit": "No renewed human or bank validation of gold; only the admitted finite experiment and its measurement paths."
+  },
+  "novelty": {
+    "receipt_sha256": "a411f9f016f23924969bcb0f2c63c01b31bc82b49b72873e19ca73a7787a4531",
+    "executor_historical_unique_strings": 1412,
+    "exact_matches": 0,
+    "similarity_flags": 0
+  },
+  "publication_scope": [
+    "scripts/phase4/pic01_unseen_check.py",
+    "tests/phase4/test_pic01_unseen_check.py",
+    "docs/phase4/pic-01/unseen-20261021/run-v1/*",
+    "docs/phase4/pic-01/unseen-20261021/CHECKS.json"
+  ],
+  "limits": [
+    "Constructed 60 cases contain 36 language texts; paired fact cases are dependent.",
+    "Neither diagnostic gates nor binder gain passed. No cases, targets, source or evaluator retuned after outputs.",
+    "This is not a replacement for the earlier frozen final or evidence of real-bank/process/financial benefit.",
+    "Zero binder gain is scoped to this set, not an isolated causal verdict about binding in general.",
+    "No Android, API, DB, activation, model training, PR, main merge or deployment.",
+    "Private paths and full provenance lookup remain in .local/SOURCES.md."
+  ]
+}

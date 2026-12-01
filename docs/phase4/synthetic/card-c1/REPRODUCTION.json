@@ -1,0 +1,9 @@
+{
+  "results_equal": true,
+  "data_manifest_equal": true,
+  "scores_equal": true,
+  "predictions_equal": true,
+  "fresh_process": true,
+  "new_fits": 0,
+  "model_reload": "own trusted artifacts with exact SHA and versions"
+}

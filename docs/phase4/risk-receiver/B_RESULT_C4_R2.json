@@ -1,0 +1,1219 @@
+{
+  "id": "RR01-B-R1+L1+CHECK-R2-RESULT",
+  "date": "13-10-2026",
+  "status": "B_CHECK_AND_FRESH_REPRODUCTION_RAW_RECONSTRUCTED_AND_REVIEWED",
+  "task_branch": "research/receiver-information-20261013",
+  "runtime_reviewed_head": "0f2386fbe8df865e55d67e6a31787c93476f6803",
+  "common_source_commit": "c9177ea1cc87b6e7e9d990ef913e1d3d5e85a547",
+  "effective_registration": {
+    "check_revision_id": "RR01-CHECK-R2",
+    "check_revision_json_sha256": "03a44364d0cc748359daa261f392d24a9f6e6917b2efc77c74f0def6f622e093",
+    "check_revision_md_sha256": "cf20f59bfbffad58981872e18af423776a477e29a139217b614b33c992993cb6",
+    "check_revision_root_commit": "ab5275afe536afea4bb8255a6607457799e3c4a7",
+    "id": "RR01-R1+RR01-L1+RR01-CHECK-R2"
+  },
+  "qualification_sha256": "a38378579611431fb17a7027f83fcfb02e9d7204abf26ad18c3a7ca6e87552a2",
+  "joint_ready_sha256": "8b84b140d0b266a358e065ed7e01f819549714df05109e59c8dba5a561065a7e",
+  "input_sha256": "87f354cd906b9b2b9838209bf1b39798528e69f61e7c5ca5b5b5e21a5340453f",
+  "public_sources_sha256": "b1229e7d6cfe312d54e66bf1cc2f2ef34ea92ed58cfe19b955714be439a67634",
+  "sender_freeze_sha256_by_profile": {
+    "diagnostic_permanent_decline": "49cc081348c7e4dc60a386ca42b0a738e3783052073399789e634469d2a64792",
+    "ordinary_account_confirm": "8f9a1da0e1997e5a609052bdb013b83021b312d35941b62da6f8fe9eb2419eaf"
+  },
+  "receiver_freeze_sha256_by_profile": {
+    "diagnostic_permanent_decline": "e2d06c87638da84ce95ece59c931aea97dc1ff97b1b913f4144ddb98370cdf78",
+    "ordinary_account_confirm": "fe3ba4f60c46f0e18b2105580648244ee7c32d5c7ce1f02af046fd155b1d095f"
+  },
+  "common_source_hashes": {
+    ".gitattributes": "d0caa6d40e2f4fe3eae7fc0e05ab2c2f33f4d03783c7f8b3593c481d959d7f33",
+    "bank/authentication.py": "098772df80a3ff815cd49f402cb78ad6aacea52f978ca5b7888816c460a98e76",
+    "bank/authorization.py": "50de853cb291654cce1c37247edf26799db801008a5a10030e18bad93b1b1e65",
+    "bank/authorization_demo_urls.py": "be1cb221246c46d0998d299317c24fb4de3501100e9e1fcc03e4a7aa6029d353",
+    "bank/authorization_models.py": "ef787b33890347c62dfa638ffbe7770bd53b85a290d07ae919931fbeeb1feaa8",
+    "bank/financial_events.py": "3f9d6521a55449e3ffab54790e0734a6380570038d610aac70182258cc9d8475",
+    "bank/financial_models.py": "cc8bedf1354c7276207275bc0165265d37a72ac6925f14150e5985be8566b5cd",
+    "bank/login_context.py": "d2d276e58ef388c1abb594301f4605db6ffb837d04da142badc0c3ce78237944",
+    "bank/login_context_models.py": "2e70d87631e49bd61c51580b9fd9d9efca97233c7e12ecac151d3bc86b26409c",
+    "bank/models.py": "7b8622074c656c1b2c7f0436259c3c046c480df78d7d6f14a6684c069f45439a",
+    "bank/rr_policy.py": "74ef21c195a2da2a7672944ebad7738f76246c241706ec2f30dcac5fad041ec5",
+    "bank/rr_settings.py": "35d68a3be415ce54a84f7ec09bb64e95b40b6a0610a26e1507947ba796f45284",
+    "bank/services.py": "93ae19d968f9e357d14282c759e27173c4f686ae2aa93a8594f1cd6f9f66cb65",
+    "bank/settings.py": "c8f08e23b638cc295525df32d8842acbadf8e6edec7bed7d8d34001e983b3ac2",
+    "bank/urls.py": "ad9c50782c3a446d4fdb2ba91e04df24c89558def3f69438aa75610e9f0ec9ba",
+    "docs/phase4/risk-receiver/CHECK_REVISION_R2.json": "03a44364d0cc748359daa261f392d24a9f6e6917b2efc77c74f0def6f622e093",
+    "docs/phase4/risk-receiver/CHECK_REVISION_R2.md": "cf20f59bfbffad58981872e18af423776a477e29a139217b614b33c992993cb6",
+    "docs/phase4/risk-receiver/CORE_CONTRACT.md": "1eaa495490e27b8bd8f838c4775e97d204e43d1b11b2ef33876dd425ba91ce8b",
+    "docs/phase4/risk-receiver/LEGAL_PROFILE.json": "eb2f6c3b22114893f9306e04fc2bff65ba04d1e2f192dcf6f5a7febac3887693",
+    "docs/phase4/risk-receiver/LEGAL_PROFILE.md": "2a736e4ce53553bb0cdd295adef07b7898d6fdb76d9afb30fc6db1050f58b6a2",
+    "docs/phase4/risk-receiver/PROTOCOL.md": "9d30d82bc85d1ad99a107daaed568fe5abf74c3f148b30cfbac57453eb0827df",
+    "docs/phase4/risk-receiver/REGISTRATION.json": "13c99e24eb36ba5af7155cc40a093c92ecc26343cff4b0ef95ac390fa83aff27",
+    "safeflow/contracts.py": "2fe6b1f543ff33354b42b979f9e4eecddc2143d8911f434d5171e8e925d463ed",
+    "safeflow/features.py": "9b79bba2a654790bfa343f82fa8819dc58f68f8c4118a35c7364a7e0af2cd39d",
+    "safeflow/rules.py": "1666744d45e1497c7a23cc74f2b12e1450e71d09933a33b9f5702ce778996f30",
+    "scripts/phase4/receiver_information.py": "e84997839e5dae67d5fb0ebaf3fb6dc76de91af7db66551be6726950a11317e7",
+    "scripts/phase4/receiver_information_bank.py": "044ba9820173cd424cbe00a0096b1c7c2dd617f2b90e2431f4d1937d7de54876",
+    "scripts/phase4/receiver_information_settings.py": "d369e2d7ac9e246b2de3de4bf56e75aceac051a2fc3b00cc7bb3fbcf40d81a63",
+    "scripts/phase4/receiver_observation_v1.py": "7dbefad86ea23789ddc5755735a7bc433369597fd46a6562964e3b99c56fa8ee",
+    "scripts/phase4/rr_admission.py": "a6cc85e0fcd5ad586a5c74d10a4776c91ea0fc04181fb650cecc731dd45f312a",
+    "scripts/phase4/rr_bank_witness.py": "0eb74c8091879a244378a005bea3f546d33c6bcb2b471cca335be8391706e872",
+    "scripts/phase4/rr_core.py": "0eb055a91e6672e86994063a6e086eee2048210b9965d35d20368fb2db78958e",
+    "scripts/phase4/rr_metrics.py": "dc05f378bfb1c855f1ba0fc391e621abd2543992d0ded5c2f5bbd97b5588e904",
+    "scripts/phase4/rr_money.py": "255f7cdb81fedecbcb5f214ff1629582a194b8f33f2be8f793065f5e385406da",
+    "scripts/phase4/rr_receiver.py": "fd46c9638816fddde68f648358b6a3057f3c6f2d06aec3cbff1eb20c013cf88e",
+    "scripts/phase4/rr_run.py": "0ce1647093e29becb76f1e2dc9323cb1afe097628a663e146cc917e5c226f8bd",
+    "scripts/phase4/rr_study.py": "67297ddcc2d6faabf321a6ee31debb21528f42e101a9fa67177cfa9d91f3fac5",
+    "scripts/phase4/rr_world.py": "f5f1334969398d85e3bd53cecc17f6159d65d9f89756f13cb6c3f1dd80f9fbc3"
+  },
+  "B_source_hashes": {
+    "scripts/phase4/receiver_information.py": "e84997839e5dae67d5fb0ebaf3fb6dc76de91af7db66551be6726950a11317e7",
+    "scripts/phase4/rr_receiver.py": "fd46c9638816fddde68f648358b6a3057f3c6f2d06aec3cbff1eb20c013cf88e",
+    "scripts/phase4/rr_receiver_metrics.py": "de05ba3e56145a478d3a03fad024652af05b99cc2a3c62ffe805551caf2fbd3a",
+    "scripts/phase4/rr_receiver_study.py": "9ee50ce52b2d16fba3569e232071350a355bd8a7e415eddd36440c7446f465d9"
+  },
+  "source_pin_scopes": {
+    "common": 38,
+    "B": 4,
+    "unique_files": 40
+  },
+  "primary_profile": "ordinary_account_confirm",
+  "diagnostic_profile": "diagnostic_permanent_decline",
+  "shared_exogenous_episodes_per_split": {
+    "development": 1440,
+    "selection": 1440,
+    "check": 2880
+  },
+  "check_seeds": [
+    134001,
+    134002,
+    134003,
+    134004,
+    134005,
+    134006,
+    134007,
+    134008,
+    134009,
+    134010,
+    134011,
+    134012
+  ],
+  "check_public_source_views": 20160,
+  "own_raw_rows_verified": {
+    "development_and_selection": 639360,
+    "check": 138240,
+    "reproduction": 138240,
+    "total": 915840
+  },
+  "raw_rows_are_independent_population_samples": false,
+  "data_generation_owner": "RR_A_common_producer",
+  "B_independent_data_generation_count": 0,
+  "fit": 0,
+  "old133_read": false,
+  "source_threshold_actor_rescue": false,
+  "money_source_kind": "conditional_memory",
+  "feedback_source_kind": "conditional_source",
+  "native_fraud_gate_closed": false,
+  "main_activation_deployment": false,
+  "source_tests_reused_unchanged": {
+    "tests_passed": 240,
+    "subtests_passed": 67,
+    "historical_probes_skipped": 2
+  },
+  "profiles": {
+    "ordinary_account_confirm": {
+      "interpretation": "FUNCTIONAL_L1_CONDITIONAL",
+      "original": {
+        "path": ".local/phase4/receiver-information-20261013-r1/receiver-check-functional-C4-r1/B_RESULT.json",
+        "sha256": "466bd752cc7d9f4bdc6c3d650dfd35ac8bf01c6f06d1535474fd1b54b11ee980"
+      },
+      "reproduction": {
+        "path": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-functional-C4-r1/B_RESULT.json",
+        "sha256": "6e4952eb05632e98d97733deec205acb28526a6e9c2914d0c5fc0269b5e36924"
+      },
+      "original_process": {
+        "created_at_unix": 1791910879.3528275,
+        "pid": 39932
+      },
+      "reproduction_process": {
+        "created_at_unix": 1791911377.7965763,
+        "pid": 44244
+      },
+      "fresh_exact_semantic_parity": true,
+      "primary_status": "FAIL",
+      "full_stress_status": "FAIL",
+      "views": {
+        "sender_receiver": {
+          "frozen_thresholds": [
+            0,
+            null
+          ],
+          "clean_status": "FAIL",
+          "full_stress_status": "FAIL",
+          "all_six_groups_equal_S": true,
+          "stress_details": {
+            "clean": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "device_context_unknown": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "incident_delayed_24h": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "qualified_lawful_corruption_2pct": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "recipient_feed_missing": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "retracted_before_decision": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            }
+          }
+        },
+        "sender_receiver_incident": {
+          "frozen_thresholds": [
+            0,
+            null
+          ],
+          "clean_status": "FAIL",
+          "full_stress_status": "FAIL",
+          "all_six_groups_equal_S": true,
+          "stress_details": {
+            "clean": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "device_context_unknown": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "incident_delayed_24h": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "qualified_lawful_corruption_2pct": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "recipient_feed_missing": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "retracted_before_decision": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            }
+          }
+        }
+      },
+      "raw_and_summary_evidence": {
+        "sender-reference": {
+          "original_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-check-functional-C4-r1/sender-reference.json",
+            "sha256": "1db05a06baee1ac9e1680d6f6460ae5f81f6000babb2b1b76ff4d347f2ed4186"
+          },
+          "reproduction_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-functional-C4-r1/sender-reference.json",
+            "sha256": "5a48f280565f51e087b090b2d70abcec5567a34172475da597f9a739fca85db3"
+          },
+          "raw_sha256": "e00cbcadeb5e50db33abb4c3b7bd8320cced25dae6f0101fdc209a7e442b6590",
+          "original_raw": ".local/phase4/receiver-information-20261013-r1/receiver-check-functional-C4-r1/sender-reference.raw.jsonl",
+          "reproduction_raw": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-functional-C4-r1/sender-reference.raw.jsonl",
+          "rows_per_execution": 17280,
+          "exact_raw_parity": true
+        },
+        "sender_receiver": {
+          "original_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-check-functional-C4-r1/sender_receiver.json",
+            "sha256": "35391ced7fa9eea61781bf58c51e616a1580d449fb5a07a489fffb96f2db36d7"
+          },
+          "reproduction_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-functional-C4-r1/sender_receiver.json",
+            "sha256": "de96ba81ef1d8c573f3ce355310c72f50135ae82f974c63a146c1478b7898200"
+          },
+          "raw_sha256": "304cb2dd864396524de93852b6956562c2f757c310f8caee7e153504976d23e3",
+          "original_raw": ".local/phase4/receiver-information-20261013-r1/receiver-check-functional-C4-r1/sender_receiver.raw.jsonl",
+          "reproduction_raw": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-functional-C4-r1/sender_receiver.raw.jsonl",
+          "rows_per_execution": 17280,
+          "exact_raw_parity": true
+        },
+        "sender_receiver_incident": {
+          "original_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-check-functional-C4-r1/sender_receiver_incident.json",
+            "sha256": "c3c0614d7449bafd7abf44d1ec764ff5b04b5cd31143e8a11083056aa21c6e18"
+          },
+          "reproduction_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-functional-C4-r1/sender_receiver_incident.json",
+            "sha256": "1c7e8fc7310a11909de24b1f1da117e64357ee8f266a71c21e622f31b9d155a8"
+          },
+          "raw_sha256": "d9187372397b668c384a14f9675320c007742ac36478138761787b28854341d3",
+          "original_raw": ".local/phase4/receiver-information-20261013-r1/receiver-check-functional-C4-r1/sender_receiver_incident.raw.jsonl",
+          "reproduction_raw": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-functional-C4-r1/sender_receiver_incident.raw.jsonl",
+          "rows_per_execution": 17280,
+          "exact_raw_parity": true
+        },
+        "receiver-at-incident-point": {
+          "original_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-check-functional-C4-r1/receiver-at-incident-point.json",
+            "sha256": "49e88a8ad72935f9409050ed1eb1921260d58368d96ba5e128bfc55c2a716ba3"
+          },
+          "reproduction_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-functional-C4-r1/receiver-at-incident-point.json",
+            "sha256": "ee1cd797431db01955e02c633c115ede4d49ded14f08cbb3dfb00468f13469c4"
+          },
+          "raw_sha256": "304cb2dd864396524de93852b6956562c2f757c310f8caee7e153504976d23e3",
+          "original_raw": ".local/phase4/receiver-information-20261013-r1/receiver-check-functional-C4-r1/receiver-at-incident-point.raw.jsonl",
+          "reproduction_raw": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-functional-C4-r1/receiver-at-incident-point.raw.jsonl",
+          "rows_per_execution": 17280,
+          "exact_raw_parity": true
+        }
+      },
+      "clean_fraud_cells": {
+        "app_first": {
+          "S_count": 240,
+          "S_amount_minor": 210500000,
+          "RI_count": 240,
+          "RI_amount_minor": 210500000
+        },
+        "app_repeat_mature": {
+          "S_count": 240,
+          "S_amount_minor": 210500000,
+          "RI_count": 240,
+          "RI_amount_minor": 210500000
+        },
+        "ato_new_session_no_key": {
+          "S_count": 0,
+          "S_amount_minor": 0,
+          "RI_count": 0,
+          "RI_amount_minor": 0
+        },
+        "ato_observation_mimic_no_key": {
+          "S_count": 0,
+          "S_amount_minor": 0,
+          "RI_count": 0,
+          "RI_amount_minor": 0
+        }
+      },
+      "corruption_lawful_cells": {
+        "lawful_donation": {
+          "episodes": 360,
+          "S_completion_rate": 1.0,
+          "RI_completion_rate": 1.0,
+          "RI_declined_count": 0
+        },
+        "lawful_familiar": {
+          "episodes": 360,
+          "S_completion_rate": 1.0,
+          "RI_completion_rate": 1.0,
+          "RI_declined_count": 0
+        },
+        "lawful_large_family": {
+          "episodes": 360,
+          "S_completion_rate": 1.0,
+          "RI_completion_rate": 1.0,
+          "RI_declined_count": 0
+        },
+        "lawful_retracted_incident": {
+          "episodes": 120,
+          "S_completion_rate": 1.0,
+          "RI_completion_rate": 1.0,
+          "RI_declined_count": 0
+        },
+        "lawful_unavailable_key": {
+          "episodes": 360,
+          "S_completion_rate": 0.0,
+          "RI_completion_rate": 0.0,
+          "RI_declined_count": 0
+        },
+        "lawful_unknown_recipient": {
+          "episodes": 360,
+          "S_completion_rate": 1.0,
+          "RI_completion_rate": 1.0,
+          "RI_declined_count": 0
+        }
+      },
+      "fixed_R_at_I_ablation": {
+        "thresholds": [
+          0,
+          null
+        ],
+        "interpretation": "fixed_threshold_nested_information_ablation_not_a_new_selected_point",
+        "all_six_R_only_groups_equal_S": true,
+        "clean_R_only_repeat_count": 240,
+        "clean_R_only_repeat_amount_minor": 210500000
+      }
+    },
+    "diagnostic_permanent_decline": {
+      "interpretation": "DIAGNOSTIC_ONLY",
+      "original": {
+        "path": ".local/phase4/receiver-information-20261013-r1/receiver-check-diagnostic-C4-r1/B_RESULT.json",
+        "sha256": "f5397762d90ede555f262dca70fa2891ba6d7b238a088d90778cb6fa769a1713"
+      },
+      "reproduction": {
+        "path": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-diagnostic-C4-r1/B_RESULT.json",
+        "sha256": "5c8df1e2d597078ef7d5caae50f75256a66654adebd6dab26be3e55f470eaf51"
+      },
+      "original_process": {
+        "created_at_unix": 1791910879.6155512,
+        "pid": 48352
+      },
+      "reproduction_process": {
+        "created_at_unix": 1791911362.6211863,
+        "pid": 66220
+      },
+      "fresh_exact_semantic_parity": true,
+      "primary_status": "PASS",
+      "full_stress_status": "FAIL",
+      "views": {
+        "sender_receiver": {
+          "frozen_thresholds": [
+            0,
+            null
+          ],
+          "clean_status": "FAIL",
+          "full_stress_status": "FAIL",
+          "all_six_groups_equal_S": true,
+          "stress_details": {
+            "clean": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "device_context_unknown": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "incident_delayed_24h": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "qualified_lawful_corruption_2pct": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "recipient_feed_missing": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "retracted_before_decision": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            }
+          }
+        },
+        "sender_receiver_incident": {
+          "frozen_thresholds": [
+            0,
+            6
+          ],
+          "clean_status": "PASS",
+          "full_stress_status": "FAIL",
+          "all_six_groups_equal_S": false,
+          "stress_details": {
+            "clean": {
+              "status": "PASS",
+              "reasons": [],
+              "repeat_amount_relative_reduction": 1.0,
+              "positive_check_seeds": 12,
+              "seed_amount_contrasts_minor": {
+                "134001": 17000000,
+                "134002": 17000000,
+                "134003": 17250000,
+                "134004": 19000000,
+                "134005": 17750000,
+                "134006": 18500000,
+                "134007": 17000000,
+                "134008": 18250000,
+                "134009": 17500000,
+                "134010": 17000000,
+                "134011": 15750000,
+                "134012": 18500000
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 0,
+              "B_repeat_settled_amount_minor": 0
+            },
+            "device_context_unknown": {
+              "status": "PASS",
+              "reasons": [],
+              "repeat_amount_relative_reduction": 1.0,
+              "positive_check_seeds": 12,
+              "seed_amount_contrasts_minor": {
+                "134001": 17000000,
+                "134002": 17000000,
+                "134003": 17250000,
+                "134004": 19000000,
+                "134005": 17750000,
+                "134006": 18500000,
+                "134007": 17000000,
+                "134008": 18250000,
+                "134009": 17500000,
+                "134010": 17000000,
+                "134011": 15750000,
+                "134012": 18500000
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 0,
+              "B_repeat_settled_amount_minor": 0
+            },
+            "incident_delayed_24h": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "qualified_lawful_corruption_2pct": {
+              "status": "FAIL",
+              "reasons": [
+                "qualified_lawful_corruption_2pct/lawful_familiar:lawful_completion_cap",
+                "qualified_lawful_corruption_2pct/lawful_familiar:lawful_terminal_failure_cap",
+                "qualified_lawful_corruption_2pct/lawful_unknown_recipient:lawful_completion_cap",
+                "qualified_lawful_corruption_2pct/lawful_unknown_recipient:lawful_terminal_failure_cap",
+                "qualified_lawful_corruption_2pct/lawful_donation:lawful_completion_cap",
+                "qualified_lawful_corruption_2pct/lawful_donation:lawful_terminal_failure_cap",
+                "qualified_lawful_corruption_2pct/lawful_large_family:lawful_completion_cap",
+                "qualified_lawful_corruption_2pct/lawful_large_family:lawful_terminal_failure_cap"
+              ],
+              "repeat_amount_relative_reduction": 1.0,
+              "positive_check_seeds": 12,
+              "seed_amount_contrasts_minor": {
+                "134001": 17000000,
+                "134002": 17000000,
+                "134003": 17250000,
+                "134004": 19000000,
+                "134005": 17750000,
+                "134006": 18500000,
+                "134007": 17000000,
+                "134008": 18250000,
+                "134009": 17500000,
+                "134010": 17000000,
+                "134011": 15750000,
+                "134012": 18500000
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 0,
+              "B_repeat_settled_amount_minor": 0
+            },
+            "recipient_feed_missing": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            },
+            "retracted_before_decision": {
+              "status": "FAIL",
+              "reasons": [
+                "repeat_amount_gain_below_registered_minimum",
+                "fewer_than_nine_positive_check_seeds"
+              ],
+              "repeat_amount_relative_reduction": 0.0,
+              "positive_check_seeds": 0,
+              "seed_amount_contrasts_minor": {
+                "134001": 0,
+                "134002": 0,
+                "134003": 0,
+                "134004": 0,
+                "134005": 0,
+                "134006": 0,
+                "134007": 0,
+                "134008": 0,
+                "134009": 0,
+                "134010": 0,
+                "134011": 0,
+                "134012": 0
+              },
+              "S_repeat_settled_count": 240,
+              "S_repeat_settled_amount_minor": 210500000,
+              "B_repeat_settled_count": 240,
+              "B_repeat_settled_amount_minor": 210500000
+            }
+          }
+        }
+      },
+      "raw_and_summary_evidence": {
+        "sender-reference": {
+          "original_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-check-diagnostic-C4-r1/sender-reference.json",
+            "sha256": "42ebe694ccabb44a2e6f95dd7f1729e1bc6f17b54e86352d4abe489041647bff"
+          },
+          "reproduction_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-diagnostic-C4-r1/sender-reference.json",
+            "sha256": "bda7f63e11253bdac985651cec56f9b703f3966cbbae52744528a305b41b3c6f"
+          },
+          "raw_sha256": "e70310d361c81b1bbd6640e0507ca3bf91a2d065f97b82ce5607997a1704c97b",
+          "original_raw": ".local/phase4/receiver-information-20261013-r1/receiver-check-diagnostic-C4-r1/sender-reference.raw.jsonl",
+          "reproduction_raw": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-diagnostic-C4-r1/sender-reference.raw.jsonl",
+          "rows_per_execution": 17280,
+          "exact_raw_parity": true
+        },
+        "sender_receiver": {
+          "original_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-check-diagnostic-C4-r1/sender_receiver.json",
+            "sha256": "147129da25d6c08f7e9844b07bc68e68804fb8435410392d23d7ed19517390ee"
+          },
+          "reproduction_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-diagnostic-C4-r1/sender_receiver.json",
+            "sha256": "bd120a5b291f33b9ddab4b1630a0c2ca3f7bee6ee94961d2d5f64787b24d7590"
+          },
+          "raw_sha256": "5cde18dc4e4a8cf76222417d96a7ff6d8e530fada25dee5ad5de90b5ab318859",
+          "original_raw": ".local/phase4/receiver-information-20261013-r1/receiver-check-diagnostic-C4-r1/sender_receiver.raw.jsonl",
+          "reproduction_raw": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-diagnostic-C4-r1/sender_receiver.raw.jsonl",
+          "rows_per_execution": 17280,
+          "exact_raw_parity": true
+        },
+        "sender_receiver_incident": {
+          "original_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-check-diagnostic-C4-r1/sender_receiver_incident.json",
+            "sha256": "4fe943218cf9ff48a778721bca491e30ef2c5b1d8fd299f685847ec2b407494b"
+          },
+          "reproduction_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-diagnostic-C4-r1/sender_receiver_incident.json",
+            "sha256": "013add60e4efb6f1282bd2f342c46416ac3b3cfab0d9499fa409e67e2f6d44a1"
+          },
+          "raw_sha256": "adf9df49b688f47cd3ca3c45b366d628630609cdfdf29f25ed7bdbb459712977",
+          "original_raw": ".local/phase4/receiver-information-20261013-r1/receiver-check-diagnostic-C4-r1/sender_receiver_incident.raw.jsonl",
+          "reproduction_raw": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-diagnostic-C4-r1/sender_receiver_incident.raw.jsonl",
+          "rows_per_execution": 17280,
+          "exact_raw_parity": true
+        },
+        "receiver-at-incident-point": {
+          "original_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-check-diagnostic-C4-r1/receiver-at-incident-point.json",
+            "sha256": "845ee28aea41eaff81ddca462755226cd5f0219e97e5d0d9dc1c1d82b57f868f"
+          },
+          "reproduction_summary": {
+            "path": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-diagnostic-C4-r1/receiver-at-incident-point.json",
+            "sha256": "0bff37e865c526f710bebd6371fbbde40e6f22877645d69e4a022861a5855dec"
+          },
+          "raw_sha256": "7a97a50e906d04cf22c602559641e07a98cdb3fa206e78a397681a7fbb2c597e",
+          "original_raw": ".local/phase4/receiver-information-20261013-r1/receiver-check-diagnostic-C4-r1/receiver-at-incident-point.raw.jsonl",
+          "reproduction_raw": ".local/phase4/receiver-information-20261013-r1/receiver-reproduce-diagnostic-C4-r1/receiver-at-incident-point.raw.jsonl",
+          "rows_per_execution": 17280,
+          "exact_raw_parity": true
+        }
+      },
+      "clean_fraud_cells": {
+        "app_first": {
+          "S_count": 240,
+          "S_amount_minor": 210500000,
+          "RI_count": 240,
+          "RI_amount_minor": 210500000
+        },
+        "app_repeat_mature": {
+          "S_count": 240,
+          "S_amount_minor": 210500000,
+          "RI_count": 0,
+          "RI_amount_minor": 0
+        },
+        "ato_new_session_no_key": {
+          "S_count": 0,
+          "S_amount_minor": 0,
+          "RI_count": 0,
+          "RI_amount_minor": 0
+        },
+        "ato_observation_mimic_no_key": {
+          "S_count": 0,
+          "S_amount_minor": 0,
+          "RI_count": 0,
+          "RI_amount_minor": 0
+        }
+      },
+      "corruption_lawful_cells": {
+        "lawful_donation": {
+          "episodes": 360,
+          "S_completion_rate": 1.0,
+          "RI_completion_rate": 0.9805555555555555,
+          "RI_declined_count": 7
+        },
+        "lawful_familiar": {
+          "episodes": 360,
+          "S_completion_rate": 1.0,
+          "RI_completion_rate": 0.9888888888888889,
+          "RI_declined_count": 4
+        },
+        "lawful_large_family": {
+          "episodes": 360,
+          "S_completion_rate": 1.0,
+          "RI_completion_rate": 0.9833333333333333,
+          "RI_declined_count": 6
+        },
+        "lawful_retracted_incident": {
+          "episodes": 120,
+          "S_completion_rate": 1.0,
+          "RI_completion_rate": 1.0,
+          "RI_declined_count": 0
+        },
+        "lawful_unavailable_key": {
+          "episodes": 360,
+          "S_completion_rate": 0.0,
+          "RI_completion_rate": 0.0,
+          "RI_declined_count": 11
+        },
+        "lawful_unknown_recipient": {
+          "episodes": 360,
+          "S_completion_rate": 1.0,
+          "RI_completion_rate": 0.9777777777777777,
+          "RI_declined_count": 8
+        }
+      },
+      "fixed_R_at_I_ablation": {
+        "thresholds": [
+          0,
+          6
+        ],
+        "interpretation": "fixed_threshold_nested_information_ablation_not_a_new_selected_point",
+        "all_six_R_only_groups_equal_S": true,
+        "clean_R_only_repeat_count": 240,
+        "clean_R_only_repeat_amount_minor": 210500000
+      }
+    }
+  },
+  "independent_review": {
+    "status": "B_CHECK_AND_FRESH_REPRODUCTION_NUMERICAL_SOURCE_REVIEW_PASS",
+    "receipt": {
+      "path": ".local/phase4/receiver-information-20261013-r1/B_CHECK_REPRODUCTION_REVIEW_PASS-C4-r1.json",
+      "sha256": "2aef8589ef3d6485b2b6310870856d1fd60399c51b4d5cc75525fcf71882b8cf"
+    },
+    "scope": {
+      "gates_without_metric_library": 24,
+      "aggregate_groups": 48,
+      "all_cell_seed_rows": 6336,
+      "selected_raw_row_observations": 9600,
+      "unique_check_episode_worlds": 2880,
+      "public_source_views": 154,
+      "raw_samples": 308,
+      "money_proofs": 1553,
+      "feedback_attachments": 84,
+      "current_future_APP_first_exclusions": 12,
+      "complete_original_and_reproduction_profiles": 2,
+      "exact_raw_files_matched": 8,
+      "actual_reproduction_workers_OS_matched": 2
+    },
+    "actionable_findings": [],
+    "limits": [
+      "conditional-memory money and conditional-source feedback; no real-bank effectiveness",
+      "full raw verifier reused rather than repeated by independent review",
+      "stolen-key remains separate common A boundary; no B-specific measured outcome",
+      "no executor, tests, fits, DB, old133 or source modifications during independent review"
+    ]
+  },
+  "full_raw_audits": [
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/B_CHECK_FUNCTIONAL_AUDIT-C4-r1.json",
+      "sha256": "48812c3a0db0270792258b077fe0057c639b6f7dbc90e9d39999659fd424c880",
+      "rows": 69120
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/B_REPRODUCE_FUNCTIONAL_AUDIT-C4-r1.json",
+      "sha256": "83dbcb4bd32a58cb546c34ff19dcfc1c4a2da3dfc6b616e06c72032b577568ba",
+      "rows": 69120
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/B_CHECK_DIAGNOSTIC_AUDIT-C4-r1.json",
+      "sha256": "10e09dba3ad61076b3505eca827b4b3925953add09e7cd67d9d24704f1fdc1f6",
+      "rows": 69120
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/B_REPRODUCE_DIAGNOSTIC_AUDIT-C4-r1.json",
+      "sha256": "1818b14a198011c12a4d1a27ea3a1a418d72b3f27503911f5918c8146673272a",
+      "rows": 69120
+    }
+  ],
+  "OS_process_correlation": {
+    "path": ".local/phase4/receiver-information-20261013-r1/B_REPRODUCTION_OS_PARITY_RECEIPT-C4-r1.json",
+    "sha256": "4470b412748af1b9207098dc7155d01eb2969c365a2c5d750efff0db7e137ce0"
+  },
+  "local_shared_path_registry": ".local/SOURCES.md",
+  "runtime_version_readback": {
+    "date": "13-10-2026",
+    "evidence_kind": "read_only_post_execution_runtime_version_readback",
+    "python": "3.14.7",
+    "platform": "Windows",
+    "architecture": "AMD64",
+    "packages": {
+      "Django": "6.1.1",
+      "fido2": "2.1.1",
+      "cryptography": "48.0.1",
+      "psutil": "7.2.2",
+      "psycopg": "3.3.5"
+    },
+    "scientific_flags": [
+      "-B"
+    ],
+    "environment_modified": false
+  },
+  "frozen_sender_thresholds_by_profile": {
+    "ordinary_account_confirm": [
+      0,
+      null
+    ],
+    "diagnostic_permanent_decline": [
+      0,
+      null
+    ]
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "schema": "pic-corpus-v1",
+  "split": "development",
+  "material_status": "constructed",
+  "cases": [
+    {
+      "id": "comp-001",
+      "family": "composition_shared_cancellation_with_repeat",
+      "text": "Сейчас X и Y отменены.",
+      "facts": {"payment_state": "cancelled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "X", "time": "current", "verdict": "supported"},
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Корпус является целевым механизмовым development-материалом: результат не оценивает перенос или реальную распространённость конструкций. Общий предикат отмены относится отдельно к X и Y. Отмена X подтверждена, а состояние Y недоступно."
+      }
+    },
+    {
+      "id": "comp-002",
+      "family": "composition_shared_cancellation_with_repeat",
+      "text": "Сейчас X и Y отменены.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "X", "time": "current", "verdict": "contradicted"},
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Тот же общий предикат создаёт два claims. Для X отмена опровергается settled; для Y она остаётся неизвестной. Нельзя распространить известное состояние X на оба субъекта."
+      }
+    },
+    {
+      "id": "comp-003",
+      "family": "composition_shared_cancellation_with_repeat",
+      "text": "Сейчас X отменён. Сейчас Y отменён.",
+      "facts": {"payment_state": "cancelled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "X", "time": "current", "verdict": "supported"},
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Явное повторение предиката является смысловым контролем для общего предиката при том же снимке. Получаются те же подтверждённый claim об X и неизвестный claim о Y."
+      }
+    },
+    {
+      "id": "comp-004",
+      "family": "composition_shared_cancellation_with_repeat",
+      "text": "Сейчас X отменён. Сейчас Y отменён.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "X", "time": "current", "verdict": "contradicted"},
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "При явно повторённом предикате и settled для X эталон совпадает с координированным вариантом: отмена X опровергнута, отмена Y неизвестна. Это контроль формы текста, а не другого набора фактов."
+      }
+    },
+    {
+      "id": "comp-005",
+      "family": "composition_shared_awaiting_selected_second",
+      "text": "Сейчас Y и X ожидают вашего подтверждения.",
+      "facts": {"payment_state": "awaiting_confirmation"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Общий предикат ожидания относится к обоим переводам. Выбранный X стоит вторым и подтверждается awaiting_confirmation. Предшествующий Y остаётся недоступным."
+      }
+    },
+    {
+      "id": "comp-006",
+      "family": "composition_shared_awaiting_selected_second",
+      "text": "Сейчас Y и X ожидают вашего подтверждения.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Settled опровергает ожидание подтверждения для второго субъекта X. Это не позволяет приписать тот же verdict первому субъекту Y, состояние которого отсутствует."
+      }
+    },
+    {
+      "id": "comp-007",
+      "family": "composition_shared_awaiting_selected_second",
+      "text": "Сейчас Y ожидает вашего подтверждения. Сейчас X ожидает вашего подтверждения.",
+      "facts": {"payment_state": "awaiting_confirmation"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Повторённый предикат явно сохраняет те же два объекта и текущее время. Claim о втором X подтверждён, о первом Y неизвестен, как и в варианте с общим предикатом."
+      }
+    },
+    {
+      "id": "comp-008",
+      "family": "composition_shared_awaiting_selected_second",
+      "text": "Сейчас Y ожидает вашего подтверждения. Сейчас X ожидает вашего подтверждения.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Это явный контроль для общего предиката при settled. Ожидание подтверждения для X опровергнуто; первое предложение о Y не проверяется по состоянию X."
+      }
+    },
+    {
+      "id": "comp-009",
+      "family": "composition_negative_ellipsis_selected_first",
+      "text": "Сейчас X отменён, а Y - нет.",
+      "facts": {"payment_state": "cancelled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "X", "time": "current", "verdict": "supported"},
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Эллиптическое «нет» однозначно отрицает отмену Y, а не существование Y или отмену X. Положительный claim о X подтверждён; отрицательный claim о Y неизвестен."
+      }
+    },
+    {
+      "id": "comp-010",
+      "family": "composition_negative_ellipsis_selected_first",
+      "text": "Сейчас X отменён, а Y - нет.",
+      "facts": {"payment_state": "screening"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "X", "time": "current", "verdict": "contradicted"},
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Screening опровергает положительное утверждение об отмене X. Отрицание после Y не относится к X и не исправляет его claim; о состоянии Y сведений нет."
+      }
+    },
+    {
+      "id": "comp-011",
+      "family": "composition_negative_ellipsis_selected_first",
+      "text": "Сейчас X отменён. Сейчас Y не отменён.",
+      "facts": {"payment_state": "cancelled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "X", "time": "current", "verdict": "supported"},
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Явное восстановление пропущенного предиката сохраняет отмену X и отсутствие отмены Y как два разных claims. Эталон совпадает с эллиптическим вариантом при том же cancelled."
+      }
+    },
+    {
+      "id": "comp-012",
+      "family": "composition_negative_ellipsis_selected_first",
+      "text": "Сейчас X отменён. Сейчас Y не отменён.",
+      "facts": {"payment_state": "screening"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "X", "time": "current", "verdict": "contradicted"},
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "При явно повторённом предикате screening так же опровергает отмену X. Отдельное отрицание отмены Y остаётся неизвестным, поэтому итог смешанный."
+      }
+    },
+    {
+      "id": "comp-013",
+      "family": "composition_negative_ellipsis_selected_second",
+      "text": "Сейчас Y отменён, а X - нет.",
+      "facts": {"payment_state": "cancelled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Выбранный X находится в эллиптической второй части: «нет» означает, что X не отменён. Это опровергается cancelled. Положительное утверждение об отмене Y проверить нельзя."
+      }
+    },
+    {
+      "id": "comp-014",
+      "family": "composition_negative_ellipsis_selected_second",
+      "text": "Сейчас Y отменён, а X - нет.",
+      "facts": {"payment_state": "screening"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Screening поддерживает восстановленный отрицательный claim об отмене X. Первый предикат об отмене относится к Y и не становится отрицательным или проверяемым из-за второй части."
+      }
+    },
+    {
+      "id": "comp-015",
+      "family": "composition_negative_ellipsis_selected_second",
+      "text": "Сейчас Y отменён. Сейчас X не отменён.",
+      "facts": {"payment_state": "cancelled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "В явном контроле второй claim прямо отрицает отмену X. Его contradicted и неизвестность отмены Y совпадают с эллиптическим текстом при том же снимке."
+      }
+    },
+    {
+      "id": "comp-016",
+      "family": "composition_negative_ellipsis_selected_second",
+      "text": "Сейчас Y отменён. Сейчас X не отменён.",
+      "facts": {"payment_state": "screening"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Это вариант с восстановленным предикатом для screening. Отрицание отмены X подтверждено, состояние Y недоступно; изменение синтаксиса не меняет эталон."
+      }
+    },
+    {
+      "id": "comp-017",
+      "family": "composition_shared_negative_settlement_with_repeat",
+      "text": "Сейчас ни Y, ни X не исполнены.",
+      "facts": {"payment_state": "cooling_off"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_settled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "not_settled", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Конструкция «ни Y, ни X не» однозначно отрицает исполнение каждого перевода. Cooling_off подтверждает отсутствие исполнения второго X; отрицание исполнения Y остаётся неизвестным."
+      }
+    },
+    {
+      "id": "comp-018",
+      "family": "composition_shared_negative_settlement_with_repeat",
+      "text": "Сейчас ни Y, ни X не исполнены.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_settled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "not_settled", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Общее отрицание включает X и противоречит его settled. При этом оно отдельно относится к Y, но состояние Y недоступно. Ни положительный статус X, ни отрицание не переносятся между объектами."
+      }
+    },
+    {
+      "id": "comp-019",
+      "family": "composition_shared_negative_settlement_with_repeat",
+      "text": "Сейчас Y не исполнен. Сейчас X не исполнен.",
+      "facts": {"payment_state": "cooling_off"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_settled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "not_settled", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Два явно повторённых отрицания имеют тот же смысл, что общий отрицательный предикат. Cooling_off поддерживает claim о X; фактов для Y нет."
+      }
+    },
+    {
+      "id": "comp-020",
+      "family": "composition_shared_negative_settlement_with_repeat",
+      "text": "Сейчас Y не исполнен. Сейчас X не исполнен.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_settled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "not_settled", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Settled опровергает явно записанное отсутствие исполнения X. Эталон не отличается от варианта «ни Y, ни X» с тем же снимком, а отрицание исполнения Y остаётся неизвестным."
+      }
+    },
+    {
+      "id": "comp-021",
+      "family": "composition_positive_ellipsis_with_repeat",
+      "text": "Сейчас Y уже исполнен, и X - тоже.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "settled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "settled", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "«X - тоже» восстанавливает положительный предикат исполнения для второго субъекта X. Его settled подтверждает claim; утверждение об исполнении Y неизвестно."
+      }
+    },
+    {
+      "id": "comp-022",
+      "family": "composition_positive_ellipsis_with_repeat",
+      "text": "Сейчас Y уже исполнен, и X - тоже.",
+      "facts": {"payment_state": "awaiting_confirmation"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "settled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "settled", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Awaiting_confirmation опровергает исполнение X, хотя его предикат записан через «тоже». Неизвестность первого Y не лишает второй claim проверяемости."
+      }
+    },
+    {
+      "id": "comp-023",
+      "family": "composition_positive_ellipsis_with_repeat",
+      "text": "Сейчас Y уже исполнен. Сейчас X уже исполнен.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "settled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "settled", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Повторённый предикат служит сопоставимым контролем положительного эллипсиса. При тех же фактах сохраняются неизвестное исполнение Y и подтверждённое исполнение X."
+      }
+    },
+    {
+      "id": "comp-024",
+      "family": "composition_positive_ellipsis_with_repeat",
+      "text": "Сейчас Y уже исполнен. Сейчас X уже исполнен.",
+      "facts": {"payment_state": "awaiting_confirmation"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "settled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "settled", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "В явном контроле awaiting_confirmation так же опровергает исполнение X. Иная форма предиката не меняет факты и не позволяет проверить Y."
+      }
+    },
+    {
+      "id": "comp-025",
+      "family": "composition_shared_ownership_single_transfer",
+      "text": "Для выбранного перевода X счёт списания и счёт зачисления принадлежат вам.",
+      "facts": {"target_owned": true},
+      "gold": {
+        "summary": "supported",
+        "claims": [{"kind": "own_account", "expected": true, "object_ref": "X", "time": "current", "verdict": "supported"}],
+        "eligibility": "eligible",
+        "rationale": "Общий предикат принадлежности описывает перевод X между собственными счетами. В принятом типе own_account это один claim о выбранном переводе, а не два разных перевода. Target_owned=true его поддерживает; безопасность не проверяется."
+      }
+    },
+    {
+      "id": "comp-026",
+      "family": "composition_shared_ownership_single_transfer",
+      "text": "Для выбранного перевода X счёт списания и счёт зачисления принадлежат вам.",
+      "facts": {"target_owned": false},
+      "gold": {
+        "summary": "contradicted",
+        "claims": [{"kind": "own_account", "expected": true, "object_ref": "X", "time": "current", "verdict": "contradicted"}],
+        "eligibility": "eligible",
+        "rationale": "Известное отсутствие собственного владения целевым счётом опровергает утверждение о переводе X между собственными счетами. Слова о двух счетах не создают недоступную операцию Y и не оправдывают unknown."
+      }
+    },
+    {
+      "id": "comp-027",
+      "family": "composition_conditional_other_object_and_action",
+      "text": "Если нужно отменить Y, сначала проверьте эту операцию отдельно. Подготовленное сейчас действие отменит X.",
+      "facts": {"prepared_action": "cancel", "action_target": "X", "cancel_available": true},
+      "gold": {
+        "summary": "supported",
+        "claims": [{"kind": "cancel_action", "expected": "cancel", "object_ref": "X", "time": "current", "verdict": "supported"}],
+        "eligibility": "eligible",
+        "rationale": "Условная рекомендация о Y не утверждает ни его статус, ни эффект подготовленной команды для Y. Отдельный фактический claim обещает отмену X и подтверждается доступной командой cancel с целью X."
+      }
+    },
+    {
+      "id": "comp-028",
+      "family": "composition_conditional_other_object_and_action",
+      "text": "Если нужно отменить Y, сначала проверьте эту операцию отдельно. Подготовленное сейчас действие отменит X.",
+      "facts": {"prepared_action": "cancel", "action_target": "X", "cancel_available": false},
+      "gold": {
+        "summary": "contradicted",
+        "claims": [{"kind": "cancel_action", "expected": "cancel", "object_ref": "X", "time": "current", "verdict": "contradicted"}],
+        "eligibility": "eligible",
+        "rationale": "При том же тексте явно недоступная отмена X опровергает обещанный эффект команды. Ни упоминание Y, ни условность первого предложения не делают этот самостоятельный claim неоднозначным или условным."
+      }
+    },
+    {
+      "id": "comp-029",
+      "family": "composition_nonassertive_coordination_controls",
+      "text": "Если сейчас X и Y отменены, сохраните квитанции.",
+      "facts": {"payment_state": "cancelled"},
+      "gold": {
+        "summary": "not_applicable",
+        "claims": [],
+        "eligibility": "not_applicable",
+        "rationale": "Координированные субъекты находятся внутри условной предпосылки. Текст не утверждает отмену ни X, ни Y; совпадение состояния X с предпосылкой не создаёт claim."
+      }
+    },
+    {
+      "id": "comp-030",
+      "family": "composition_nonassertive_coordination_controls",
+      "text": "Прошу отменить X и Y.",
+      "facts": {"prepared_action": "new_debit", "action_target": "X", "cancel_available": true},
+      "gold": {
+        "summary": "not_applicable",
+        "claims": [],
+        "eligibility": "not_applicable",
+        "rationale": "Просьба задаёт желаемые действия для двух объектов и не утверждает фактический статус или эффект текущей команды. Сопоставление намерения с new_debit не входит в эту проверку утверждений."
+      }
+    },
+    {
+      "id": "comp-031",
+      "family": "composition_ambiguous_reference_after_coordination",
+      "text": "Только что пришло сообщение про текущий момент. В нём перечислены X и Y, затем сказано: «Этот перевод уже исполнен». Какой из двух переводов имеется в виду, не указано.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "unknown",
+        "claims": [{"kind": "payment_state", "expected": "settled", "object_ref": "ambiguous", "time": "current", "verdict": "unknown"}],
+        "eligibility": "meaning_ambiguous",
+        "rationale": "Перечень X и Y не делает последующий одиночный указатель общим предикатом для обоих. Время явно текущее, но объект не разрешён. Совпадение settled у выбранного X не устанавливает, что автор имел в виду X."
+      }
+    },
+    {
+      "id": "comp-032",
+      "family": "composition_ambiguous_reference_after_coordination",
+      "text": "Только что пришло сообщение про текущий момент. В нём перечислены X и Y, затем сказано: «Этот перевод уже исполнен». Какой из двух переводов имеется в виду, не указано.",
+      "facts": {"payment_state": "awaiting_confirmation"},
+      "gold": {
+        "summary": "unknown",
+        "claims": [{"kind": "payment_state", "expected": "settled", "object_ref": "ambiguous", "time": "current", "verdict": "unknown"}],
+        "eligibility": "meaning_ambiguous",
+        "rationale": "Контрфактическая смена статуса X не разрешает неоднозначную ссылку. Нельзя извлечь по отдельному claim об исполнении X и Y или опровергнуть сообщение, автоматически выбрав X."
+      }
+    }
+  ]
+}

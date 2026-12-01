@@ -1,0 +1,2562 @@
+{
+  "bank_event_readonly_audit": {
+    "basis_commit": "e6ba607b6da75f566abb4c9d8c3eac3e1dc3649e",
+    "code_observations": {
+      "access_world_amount_multiplier_bounds": [
+        0.2,
+        8.0
+      ],
+      "access_world_typical_rub": [
+        200,
+        700,
+        2000
+      ],
+      "bank_feature_count": 12,
+      "bank_feature_version": "features.v2",
+      "bank_policy_basis": "Single flagged_action selected for all flagged events",
+      "bank_recipient_new_basis": "Any prior Payment with the source/target pair, regardless of state",
+      "bank_supported_candidates": [
+        "logistic",
+        "random_forest"
+      ],
+      "financial_overlay_prior_work": "Cycles3-4: causal ledger and settled history already investigated; dated credits do not represent a consumer-credit product",
+      "research_feature_count": 97
+    },
+    "date": "29-09-2026",
+    "historical_source_closure_verified": false,
+    "input_sha256": {
+      ".local/phase4/lab-quality/cycle13-20260928/registration.json": "5b45d2fb1ce16e3a678b896dfd1bd2fe2cac5f6c492e3d3c6bb6782c474ef9e9",
+      ".local/phase4/lab-quality/cycle13-20260928/worlds/nominal/audits/dev-capability-p0.01-seed83003.json": "360ed60f38b618efdbf4553f89b53b35bcc54887629256eb33a56103ece2bd9d",
+      ".local/phase4/lab-quality/cycle13-20260928/worlds/nominal/matrices/dev-capability-p0.01-seed83003.npz": "a62a0679cd1e31e5a0596959f68fa93d79f171648748f0c53fcabf9ec54c1f65",
+      "bank/detector.py": "16ac82b78bbf70af1c1f047ed954d695d31bec4c412f2f6e1d5e72949585a991",
+      "bank/services.py": "d53680a3bf07c8a1b72f806544257a982a91c13b7f87bdd2ed9067f2a9f94bc1",
+      "safeflow/access_generator.py": "d2b8354e5c032b750c3514f289f14a9aacc5ff2215f56ca1765f59e383e4825e",
+      "safeflow/context_features.py": "38a06844eeeb9256781cfec8b82ccece42e88fa37f7124b46821bdaff5971bef",
+      "safeflow/features.py": "b74a994b045a8a6cde1d6aa7029e16b0d4faadb134c710ea21bbafb38f21a7f1",
+      "scripts/phase4/lab_quality_financial_world.py": "4a07d59fd256fe0ab34e100aae6abbce8d83a92fb275b90b2eb60396e541f241"
+    },
+    "runtime": {
+      "numpy": "2.5.3",
+      "python": "3.14.7"
+    },
+    "scope": "Read-only audit of existing development validation rows and current bank/event contracts; no training, scoring, threshold changes, or independent final access. Other development parts were not analysed.",
+    "selection": {
+      "array_library_allow_pickle": false,
+      "dataset": "dev-capability-p0.01-seed83003",
+      "feature_names_source": ".local/phase4/lab-quality/cycle13-20260928/registration.json",
+      "mask": "part == validation",
+      "part": "validation",
+      "world": "nominal"
+    },
+    "validation_statistics": {
+      "cases": 1995,
+      "cold_start_fraction": 0.0,
+      "events": 5985,
+      "feature_quantiles": {
+        "amount_rub": [
+          47.67,
+          975.01,
+          2441.91,
+          5494.32,
+          15998.95
+        ],
+        "amount_to_mean_7d": [
+          0.0,
+          0.5258438493229401,
+          1.00143266688784,
+          1.4788360865110666,
+          11.474864655839134
+        ],
+        "count_7d": [
+          0.0,
+          9.0,
+          13.0,
+          17.0,
+          32.0
+        ],
+        "recipient_new": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "source_history_count": [
+          6.0,
+          28.0,
+          35.0,
+          43.0,
+          77.0
+        ]
+      },
+      "fraud_cases": 20,
+      "fraud_events": 60,
+      "quantile_order": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ]
+    }
+  },
+  "date": "29-09-2026",
+  "missed_group": {
+    "artifacts": {
+      "controls": {
+        "path": ".local/phase4/lab-quality/cycle14-20260929/candidates/robust_weights_xgb/validation-controls.npz",
+        "sha256": "cd627af6db19780268da3f9a8bd17eba0d491d563d076a2bb5feccc05642ede5"
+      },
+      "fresh_reload": {
+        "path": ".local/phase4/lab-quality/cycle14-20260929/candidates/robust_weights_xgb/fresh-reload.json",
+        "sha256": "d506360bd7bbfd9bab67c7c47127199c54367ce9b97869eacf7afc2e6877250b"
+      },
+      "manifest": {
+        "path": ".local/phase4/lab-quality/cycle14-20260929/candidates/robust_weights_xgb/manifest.json",
+        "sha256": "0df7f484ea831220e5d5a4337328a250185e3a9b9ec2ac98b31d519d6f1abec5"
+      },
+      "parent_matrix": {
+        "path": ".local/phase4/lab-quality/cycle13-20260928/worlds/delayed_noisy_reports/matrices/dev-capability-p0.01-seed83003.npz",
+        "sha256": "9ae7889e0503455d45cd163d87c9b6787baaa3a62270483ce91f7c00f0deca07"
+      },
+      "parent_private_audit": {
+        "path": ".local/phase4/lab-quality/cycle13-20260928/worlds/delayed_noisy_reports/audits/dev-capability-p0.01-seed83003.json",
+        "sha256": "ee605053ef9604ed317f7043c9d4286b660ca298509fe26b8e52063d63c09c99"
+      },
+      "parent_world_index": {
+        "path": ".local/phase4/lab-quality/cycle13-20260928/worlds/delayed_noisy_reports/datasets.json",
+        "sha256": "d0caf7e405de9ead4982b12353e27404d2183bd67e7d518dd84d870b2f5c0706"
+      },
+      "registration": {
+        "path": ".local/phase4/lab-quality/cycle14-20260929/registration.json",
+        "sha256": "33bb8ca72c8eda2ab37c2cf600ac4a8434d82c0e6f1334b01941e0d107dd21a5"
+      },
+      "script": {
+        "path": "scripts/phase4/reassess_cycle14_misses.py",
+        "sha256": "c7b344e77051d89e3518adaba927d9638278b78fc12614a26f728a185e39b329"
+      },
+      "selection": {
+        "path": ".local/phase4/lab-quality/cycle14-20260929/selection.json",
+        "sha256": "3f8d19b291e2aafa24317a5080e6268c19e7afa753c08ec2ff0c641c17e18f9f"
+      }
+    },
+    "candidate": "robust_weights_xgb",
+    "categorical_analogs": {
+      "definition": "Exact equality of all 14 binary features, missed fraud versus lawful validation events in the same dataset and world; no matching on continuous history or outcome.",
+      "distinct_missed_patterns": 11,
+      "lawful_analog_count_min_median_max": [
+        8,
+        45.0,
+        1091
+      ],
+      "missed_events_with_exact_all97_lawful_match": 0,
+      "missed_events_with_lawful_analog": 37,
+      "union_lawful_analog_events": 2619,
+      "zero_based_columns": [
+        {
+          "index": 61,
+          "name": "confirmation_verified"
+        },
+        {
+          "index": 62,
+          "name": "confirmation_invalid"
+        },
+        {
+          "index": 63,
+          "name": "confirmation_missing"
+        },
+        {
+          "index": 64,
+          "name": "confirmation_unavailable"
+        },
+        {
+          "index": 85,
+          "name": "instruction_verified"
+        },
+        {
+          "index": 86,
+          "name": "instruction_signature_invalid"
+        },
+        {
+          "index": 87,
+          "name": "instruction_beneficiary_mismatch"
+        },
+        {
+          "index": 88,
+          "name": "instruction_unknown_source"
+        },
+        {
+          "index": 89,
+          "name": "instruction_service_unavailable"
+        },
+        {
+          "index": 90,
+          "name": "instruction_missing"
+        },
+        {
+          "index": 91,
+          "name": "instruction_reported_external_contact"
+        },
+        {
+          "index": 92,
+          "name": "instruction_reported_unfamiliar_source"
+        },
+        {
+          "index": 93,
+          "name": "instruction_response_missing"
+        },
+        {
+          "index": 96,
+          "name": "instruction_response_confident"
+        }
+      ]
+    },
+    "cohorts": {
+      "found_fraud": {
+        "APP_cases": 1,
+        "APP_events": 3,
+        "ATO_cases": 7,
+        "ATO_events": 20,
+        "cases": 8,
+        "events": 23,
+        "score_quantiles_0_25_50_75_100": [
+          0.7497919797897339,
+          0.8412997424602509,
+          0.8983570337295532,
+          0.9704323709011078,
+          0.9795135855674744
+        ]
+      },
+      "lawful": {
+        "APP_cases": 0,
+        "APP_events": 0,
+        "ATO_cases": 0,
+        "ATO_events": 0,
+        "cases": 1975,
+        "events": 5925,
+        "score_quantiles_0_25_50_75_100": [
+          1.0401404324511532e-05,
+          0.00019905460067093372,
+          0.0013581423554569483,
+          0.0032596534583717585,
+          0.9869268536567688
+        ]
+      },
+      "missed_fraud": {
+        "APP_cases": 11,
+        "APP_events": 33,
+        "ATO_cases": 2,
+        "ATO_events": 4,
+        "cases": 13,
+        "events": 37,
+        "score_quantiles_0_25_50_75_100": [
+          0.008986316621303558,
+          0.014935281127691269,
+          0.036542654037475586,
+          0.11895956844091415,
+          0.21041536331176758
+        ]
+      }
+    },
+    "confusion": {
+      "FN": 37,
+      "FP": 15,
+      "TN": 5910,
+      "TP": 23
+    },
+    "fixed_threshold": 0.45714694261550903,
+    "group": "dev-capability-p0.01-seed83003",
+    "limits": "Descriptive previously viewed development analysis. APP/ATO are private post-fit slices. Categorical analogs do not establish full observational equivalence or a Bayes error bound. No training, inference, threshold selection or new accepted decision rule. Full parent source closure is not re-executed by this script.",
+    "nominal_pairing": {
+      "FP": 15,
+      "TP": 42,
+      "gained_fraud_after_report_stress": 0,
+      "lost_fraud_after_report_stress": 19
+    },
+    "observed_label_truth_mismatches": 0,
+    "positive_public_signals": {
+      "confirmation_verified": {
+        "found_fraud": 3,
+        "lawful": 5764,
+        "missed_fraud": 36
+      },
+      "instruction_beneficiary_mismatch": {
+        "found_fraud": 3,
+        "lawful": 0,
+        "missed_fraud": 0
+      },
+      "instruction_missing": {
+        "found_fraud": 0,
+        "lawful": 0,
+        "missed_fraud": 0
+      },
+      "instruction_reported_external_contact": {
+        "found_fraud": 14,
+        "lawful": 3192,
+        "missed_fraud": 19
+      },
+      "instruction_response_missing": {
+        "found_fraud": 6,
+        "lawful": 573,
+        "missed_fraud": 0
+      },
+      "instruction_service_unavailable": {
+        "found_fraud": 8,
+        "lawful": 1152,
+        "missed_fraud": 10
+      },
+      "instruction_signature_invalid": {
+        "found_fraud": 0,
+        "lawful": 198,
+        "missed_fraud": 21
+      },
+      "instruction_unknown_source": {
+        "found_fraud": 0,
+        "lawful": 471,
+        "missed_fraud": 0
+      },
+      "instruction_verified": {
+        "found_fraud": 12,
+        "lawful": 4104,
+        "missed_fraud": 6
+      },
+      "receiver_direct_reports": {
+        "found_fraud": 0,
+        "lawful": 162,
+        "missed_fraud": 3
+      },
+      "receiver_linked_reports": {
+        "found_fraud": 6,
+        "lawful": 1896,
+        "missed_fraud": 18
+      }
+    },
+    "runtime": {
+      "numpy": "2.5.3"
+    },
+    "score_overlap": {
+      "lawful_at_or_above_highest_missed_score": 19,
+      "lawful_at_or_above_lowest_missed_score": 525
+    },
+    "world": "delayed_noisy_reports"
+  },
+  "ranking_ceilings": {
+    "linear_logistic": {
+      "controls_sha256": "104c1006dd782e74873a0826242969f627f4cf383fe7843071fe0ee4b1a2ca32",
+      "groups": [
+        {
+          "confusion": [
+            [
+              5912,
+              20
+            ],
+            [
+              20,
+              37
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.6491228070175439,
+          "oracle_threshold_not_for_use": 0.33902574364158855,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5893,
+              29
+            ],
+            [
+              19,
+              44
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6984126984126984,
+          "oracle_threshold_not_for_use": 0.20257099905946224,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5896,
+              29
+            ],
+            [
+              22,
+              38
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6333333333333333,
+          "oracle_threshold_not_for_use": 0.18337611505037815,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              119,
+              133
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5277777777777778,
+          "oracle_threshold_not_for_use": 0.7605045968448976,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5714,
+              10
+            ],
+            [
+              116,
+              145
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5555555555555556,
+          "oracle_threshold_not_for_use": 0.810340772996258,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5688,
+              27
+            ],
+            [
+              84,
+              186
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6888888888888889,
+          "oracle_threshold_not_for_use": 0.6195207911018373,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5913,
+              19
+            ],
+            [
+              17,
+              40
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.7017543859649122,
+          "oracle_threshold_not_for_use": 0.30735703016958527,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5896,
+              26
+            ],
+            [
+              21,
+              42
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6666666666666666,
+          "oracle_threshold_not_for_use": 0.2410875046053474,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5907,
+              18
+            ],
+            [
+              37,
+              23
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.38333333333333336,
+          "oracle_threshold_not_for_use": 0.482243168379205,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5712,
+              25
+            ],
+            [
+              128,
+              124
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.49206349206349204,
+          "oracle_threshold_not_for_use": 0.66241333844439,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5696,
+              28
+            ],
+            [
+              143,
+              118
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.4521072796934866,
+          "oracle_threshold_not_for_use": 0.7182008850504289,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5688,
+              27
+            ],
+            [
+              134,
+              136
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.5037037037037037,
+          "oracle_threshold_not_for_use": 0.6964814443202361,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5912,
+              20
+            ],
+            [
+              20,
+              37
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.6491228070175439,
+          "oracle_threshold_not_for_use": 0.33902574364158855,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5893,
+              29
+            ],
+            [
+              29,
+              34
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5396825396825397,
+          "oracle_threshold_not_for_use": 0.18315139501055816,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5898,
+              27
+            ],
+            [
+              27,
+              33
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.55,
+          "oracle_threshold_not_for_use": 0.1965747875763258,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              119,
+              133
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5277777777777778,
+          "oracle_threshold_not_for_use": 0.7605045968448976,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5696,
+              28
+            ],
+            [
+              120,
+              141
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5402298850574713,
+          "oracle_threshold_not_for_use": 0.3130190240964293,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5688,
+              27
+            ],
+            [
+              102,
+              168
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6222222222222222,
+          "oracle_threshold_not_for_use": 0.6195207911018373,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5906,
+              26
+            ],
+            [
+              20,
+              37
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.6491228070175439,
+          "oracle_threshold_not_for_use": 0.24223125429033704,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5913,
+              9
+            ],
+            [
+              27,
+              36
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5714285714285714,
+          "oracle_threshold_not_for_use": 0.2797120983869188,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5913,
+              12
+            ],
+            [
+              37,
+              23
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.38333333333333336,
+          "oracle_threshold_not_for_use": 0.6573517824428938,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              150,
+              102
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.40476190476190477,
+          "oracle_threshold_not_for_use": 0.5777771645478433,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5696,
+              28
+            ],
+            [
+              97,
+              164
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6283524904214559,
+          "oracle_threshold_not_for_use": 0.3209516049668155,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5687,
+              28
+            ],
+            [
+              120,
+              150
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.5555555555555556,
+          "oracle_threshold_not_for_use": 0.38570586773099513,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5912,
+              20
+            ],
+            [
+              37,
+              20
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.3508771929824561,
+          "oracle_threshold_not_for_use": 0.33902574364158855,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5893,
+              29
+            ],
+            [
+              31,
+              32
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5079365079365079,
+          "oracle_threshold_not_for_use": 0.20257099905946224,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5925,
+              0
+            ],
+            [
+              55,
+              5
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.08333333333333333,
+          "oracle_threshold_not_for_use": 0.8714593796774293,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              137,
+              115
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.45634920634920634,
+          "oracle_threshold_not_for_use": 0.7605045968448976,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5716,
+              8
+            ],
+            [
+              155,
+              106
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.4061302681992337,
+          "oracle_threshold_not_for_use": 0.8160860332827734,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5688,
+              27
+            ],
+            [
+              146,
+              124
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.45925925925925926,
+          "oracle_threshold_not_for_use": 0.6209680313784977,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              19712,
+              82
+            ],
+            [
+              114,
+              90
+            ]
+          ],
+          "group": "cycle5-single-use-p001",
+          "oracle_pass": false,
+          "oracle_recall": 0.4411764705882353,
+          "oracle_threshold_not_for_use": 0.20131512836278076,
+          "world": "single_use_recipients"
+        },
+        {
+          "confusion": [
+            [
+              18913,
+              94
+            ],
+            [
+              594,
+              399
+            ]
+          ],
+          "group": "cycle5-single-use-p005",
+          "oracle_pass": false,
+          "oracle_recall": 0.40181268882175225,
+          "oracle_threshold_not_for_use": 0.5760515856802914,
+          "world": "single_use_recipients"
+        }
+      ],
+      "manifest_sha256": "0033a9bf369d9545888e0411d0d102ba5d89f53df6af260a0bd45b824701f2f7",
+      "oracle_min_recall": 0.08333333333333333,
+      "oracle_passed": 10
+    },
+    "observation_mixture_xgb": {
+      "controls_sha256": "5e45e52f81399b12a7275786d0b9d4fef62cbd65b62f6d00a8480e55cfc9f80f",
+      "groups": [
+        {
+          "confusion": [
+            [
+              5911,
+              21
+            ],
+            [
+              7,
+              50
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.8771929824561403,
+          "oracle_threshold_not_for_use": 0.4394632577896118,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5901,
+              21
+            ],
+            [
+              16,
+              47
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.746031746031746,
+          "oracle_threshold_not_for_use": 0.4394018352031708,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5912,
+              13
+            ],
+            [
+              18,
+              42
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.7,
+          "oracle_threshold_not_for_use": 0.4112660586833954,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              100,
+              152
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.6031746031746031,
+          "oracle_threshold_not_for_use": 0.5887160301208496,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5698,
+              26
+            ],
+            [
+              91,
+              170
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6513409961685823,
+          "oracle_threshold_not_for_use": 0.4893738627433777,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5687,
+              28
+            ],
+            [
+              80,
+              190
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.7037037037037037,
+          "oracle_threshold_not_for_use": 0.49703529477119446,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5914,
+              18
+            ],
+            [
+              19,
+              38
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.6666666666666666,
+          "oracle_threshold_not_for_use": 0.3163059949874878,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5899,
+              23
+            ],
+            [
+              22,
+              41
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6507936507936508,
+          "oracle_threshold_not_for_use": 0.33907467126846313,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5910,
+              15
+            ],
+            [
+              33,
+              27
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.45,
+          "oracle_threshold_not_for_use": 0.19618713855743408,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5710,
+              27
+            ],
+            [
+              110,
+              142
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5634920634920635,
+          "oracle_threshold_not_for_use": 0.6105893850326538,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5698,
+              26
+            ],
+            [
+              117,
+              144
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5517241379310345,
+          "oracle_threshold_not_for_use": 0.49938082695007324,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5687,
+              28
+            ],
+            [
+              129,
+              141
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.5222222222222223,
+          "oracle_threshold_not_for_use": 0.6370881199836731,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5908,
+              24
+            ],
+            [
+              7,
+              50
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.8771929824561403,
+          "oracle_threshold_not_for_use": 0.4394632577896118,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5915,
+              7
+            ],
+            [
+              24,
+              39
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6190476190476191,
+          "oracle_threshold_not_for_use": 0.4394018352031708,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5910,
+              15
+            ],
+            [
+              24,
+              36
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6,
+          "oracle_threshold_not_for_use": 0.4112660586833954,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5711,
+              26
+            ],
+            [
+              102,
+              150
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5952380952380952,
+          "oracle_threshold_not_for_use": 0.6223462224006653,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5697,
+              27
+            ],
+            [
+              107,
+              154
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5900383141762452,
+          "oracle_threshold_not_for_use": 0.3144676089286804,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5687,
+              28
+            ],
+            [
+              107,
+              163
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6037037037037037,
+          "oracle_threshold_not_for_use": 0.44888368248939514,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5911,
+              21
+            ],
+            [
+              7,
+              50
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.8771929824561403,
+          "oracle_threshold_not_for_use": 0.4013868570327759,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5908,
+              14
+            ],
+            [
+              27,
+              36
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5714285714285714,
+          "oracle_threshold_not_for_use": 0.3019271194934845,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5903,
+              22
+            ],
+            [
+              34,
+              26
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.43333333333333335,
+          "oracle_threshold_not_for_use": 0.08889485895633698,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5710,
+              27
+            ],
+            [
+              106,
+              146
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5793650793650794,
+          "oracle_threshold_not_for_use": 0.5464473366737366,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5696,
+              28
+            ],
+            [
+              96,
+              165
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.632183908045977,
+          "oracle_threshold_not_for_use": 0.38122203946113586,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5690,
+              25
+            ],
+            [
+              87,
+              183
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6777777777777778,
+          "oracle_threshold_not_for_use": 0.4333460032939911,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5907,
+              25
+            ],
+            [
+              15,
+              42
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.7368421052631579,
+          "oracle_threshold_not_for_use": 0.3533379137516022,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5901,
+              21
+            ],
+            [
+              25,
+              38
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6031746031746031,
+          "oracle_threshold_not_for_use": 0.4394018352031708,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5912,
+              13
+            ],
+            [
+              33,
+              27
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.45,
+          "oracle_threshold_not_for_use": 0.4112660586833954,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              118,
+              134
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5317460317460317,
+          "oracle_threshold_not_for_use": 0.5887160301208496,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5698,
+              26
+            ],
+            [
+              117,
+              144
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5517241379310345,
+          "oracle_threshold_not_for_use": 0.4893738627433777,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5687,
+              28
+            ],
+            [
+              132,
+              138
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.5111111111111111,
+          "oracle_threshold_not_for_use": 0.49125054478645325,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              19697,
+              97
+            ],
+            [
+              88,
+              116
+            ]
+          ],
+          "group": "cycle5-single-use-p001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5686274509803921,
+          "oracle_threshold_not_for_use": 0.22883982956409454,
+          "world": "single_use_recipients"
+        },
+        {
+          "confusion": [
+            [
+              18913,
+              94
+            ],
+            [
+              418,
+              575
+            ]
+          ],
+          "group": "cycle5-single-use-p005",
+          "oracle_pass": false,
+          "oracle_recall": 0.5790533736153072,
+          "oracle_threshold_not_for_use": 0.4062989056110382,
+          "world": "single_use_recipients"
+        }
+      ],
+      "manifest_sha256": "cfc822a464e2ec7cb3fb1e75f1c4f092ceca08c534a412ed81a711f9060a02a9",
+      "oracle_min_recall": 0.43333333333333335,
+      "oracle_passed": 17
+    },
+    "robust_weights_xgb": {
+      "controls_sha256": "cd627af6db19780268da3f9a8bd17eba0d491d563d076a2bb5feccc05642ede5",
+      "groups": [
+        {
+          "confusion": [
+            [
+              5906,
+              26
+            ],
+            [
+              10,
+              47
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.8245614035087719,
+          "oracle_threshold_not_for_use": 0.3914114534854889,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5900,
+              22
+            ],
+            [
+              19,
+              44
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6984126984126984,
+          "oracle_threshold_not_for_use": 0.39580345153808594,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5899,
+              26
+            ],
+            [
+              12,
+              48
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.8,
+          "oracle_threshold_not_for_use": 0.2532896399497986,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              90,
+              162
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.6428571428571429,
+          "oracle_threshold_not_for_use": 0.45714694261550903,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5699,
+              25
+            ],
+            [
+              86,
+              175
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6704980842911877,
+          "oracle_threshold_not_for_use": 0.40685200691223145,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5688,
+              27
+            ],
+            [
+              82,
+              188
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6962962962962963,
+          "oracle_threshold_not_for_use": 0.45543351769447327,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5905,
+              27
+            ],
+            [
+              19,
+              38
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.6666666666666666,
+          "oracle_threshold_not_for_use": 0.35834914445877075,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5905,
+              17
+            ],
+            [
+              21,
+              42
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6666666666666666,
+          "oracle_threshold_not_for_use": 0.3675905764102936,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5899,
+              26
+            ],
+            [
+              27,
+              33
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.55,
+          "oracle_threshold_not_for_use": 0.22890788316726685,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5712,
+              25
+            ],
+            [
+              111,
+              141
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5595238095238095,
+          "oracle_threshold_not_for_use": 0.5868901610374451,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5696,
+              28
+            ],
+            [
+              101,
+              160
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6130268199233716,
+          "oracle_threshold_not_for_use": 0.4403992295265198,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5687,
+              28
+            ],
+            [
+              115,
+              155
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.5740740740740741,
+          "oracle_threshold_not_for_use": 0.6318692564964294,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5916,
+              16
+            ],
+            [
+              8,
+              49
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.8596491228070176,
+          "oracle_threshold_not_for_use": 0.48125845193862915,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5903,
+              19
+            ],
+            [
+              26,
+              37
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5873015873015873,
+          "oracle_threshold_not_for_use": 0.2888377904891968,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5897,
+              28
+            ],
+            [
+              23,
+              37
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6166666666666667,
+          "oracle_threshold_not_for_use": 0.2707832455635071,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              90,
+              162
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.6428571428571429,
+          "oracle_threshold_not_for_use": 0.45714694261550903,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5696,
+              28
+            ],
+            [
+              105,
+              156
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5977011494252874,
+          "oracle_threshold_not_for_use": 0.3458840250968933,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5687,
+              28
+            ],
+            [
+              99,
+              171
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6333333333333333,
+          "oracle_threshold_not_for_use": 0.3792218267917633,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5909,
+              23
+            ],
+            [
+              10,
+              47
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.8245614035087719,
+          "oracle_threshold_not_for_use": 0.3903680741786957,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5893,
+              29
+            ],
+            [
+              25,
+              38
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6031746031746031,
+          "oracle_threshold_not_for_use": 0.2272457629442215,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5896,
+              29
+            ],
+            [
+              21,
+              39
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.65,
+          "oracle_threshold_not_for_use": 0.10538735240697861,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5711,
+              26
+            ],
+            [
+              93,
+              159
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.6309523809523809,
+          "oracle_threshold_not_for_use": 0.4391968548297882,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5700,
+              24
+            ],
+            [
+              94,
+              167
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6398467432950191,
+          "oracle_threshold_not_for_use": 0.37068071961402893,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5688,
+              27
+            ],
+            [
+              85,
+              185
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6851851851851852,
+          "oracle_threshold_not_for_use": 0.4187737703323364,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5906,
+              26
+            ],
+            [
+              21,
+              36
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.631578947368421,
+          "oracle_threshold_not_for_use": 0.3914114534854889,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5900,
+              22
+            ],
+            [
+              28,
+              35
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5555555555555556,
+          "oracle_threshold_not_for_use": 0.39580345153808594,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5896,
+              29
+            ],
+            [
+              25,
+              35
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.5833333333333334,
+          "oracle_threshold_not_for_use": 0.2288305163383484,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              106,
+              146
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5793650793650794,
+          "oracle_threshold_not_for_use": 0.45714694261550903,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5699,
+              25
+            ],
+            [
+              113,
+              148
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5670498084291188,
+          "oracle_threshold_not_for_use": 0.40685200691223145,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5688,
+              27
+            ],
+            [
+              134,
+              136
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.5037037037037037,
+          "oracle_threshold_not_for_use": 0.4524095058441162,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              19697,
+              97
+            ],
+            [
+              85,
+              119
+            ]
+          ],
+          "group": "cycle5-single-use-p001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5833333333333334,
+          "oracle_threshold_not_for_use": 0.19178344309329987,
+          "world": "single_use_recipients"
+        },
+        {
+          "confusion": [
+            [
+              18912,
+              95
+            ],
+            [
+              339,
+              654
+            ]
+          ],
+          "group": "cycle5-single-use-p005",
+          "oracle_pass": true,
+          "oracle_recall": 0.6586102719033232,
+          "oracle_threshold_not_for_use": 0.3797374963760376,
+          "world": "single_use_recipients"
+        }
+      ],
+      "manifest_sha256": "0df7f484ea831220e5d5a4337328a250185e3a9b9ec2ac98b31d519d6f1abec5",
+      "oracle_min_recall": 0.5037037037037037,
+      "oracle_passed": 21
+    },
+    "sequence_xgb": {
+      "controls_sha256": "4d8d43b6b14c7407a9a4c3bbe37034622d2c3e164db6e86f60eeac8b6ad2a81d",
+      "groups": [
+        {
+          "confusion": [
+            [
+              5915,
+              17
+            ],
+            [
+              12,
+              45
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.7894736842105263,
+          "oracle_threshold_not_for_use": 0.46897444128990173,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5902,
+              20
+            ],
+            [
+              19,
+              44
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6984126984126984,
+          "oracle_threshold_not_for_use": 0.43013137578964233,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5896,
+              29
+            ],
+            [
+              14,
+              46
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.7666666666666667,
+          "oracle_threshold_not_for_use": 0.21978040039539337,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              95,
+              157
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.623015873015873,
+          "oracle_threshold_not_for_use": 0.47067055106163025,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5701,
+              23
+            ],
+            [
+              96,
+              165
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.632183908045977,
+          "oracle_threshold_not_for_use": 0.4631701409816742,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5687,
+              28
+            ],
+            [
+              78,
+              192
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.7111111111111111,
+          "oracle_threshold_not_for_use": 0.4355420470237732,
+          "world": "nominal"
+        },
+        {
+          "confusion": [
+            [
+              5925,
+              7
+            ],
+            [
+              20,
+              37
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.6491228070175439,
+          "oracle_threshold_not_for_use": 0.5388331413269043,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5899,
+              23
+            ],
+            [
+              21,
+              42
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6666666666666666,
+          "oracle_threshold_not_for_use": 0.32291504740715027,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5902,
+              23
+            ],
+            [
+              27,
+              33
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.55,
+          "oracle_threshold_not_for_use": 0.26765087246894836,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              106,
+              146
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5793650793650794,
+          "oracle_threshold_not_for_use": 0.48220765590667725,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5696,
+              28
+            ],
+            [
+              102,
+              159
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6091954022988506,
+          "oracle_threshold_not_for_use": 0.4557187855243683,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5689,
+              26
+            ],
+            [
+              112,
+              158
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.5851851851851851,
+          "oracle_threshold_not_for_use": 0.568307101726532,
+          "world": "increased_mixed_use"
+        },
+        {
+          "confusion": [
+            [
+              5912,
+              20
+            ],
+            [
+              9,
+              48
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.8421052631578947,
+          "oracle_threshold_not_for_use": 0.46897444128990173,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5893,
+              29
+            ],
+            [
+              26,
+              37
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5873015873015873,
+          "oracle_threshold_not_for_use": 0.3065599501132965,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5900,
+              25
+            ],
+            [
+              23,
+              37
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6166666666666667,
+          "oracle_threshold_not_for_use": 0.2956096827983856,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5710,
+              27
+            ],
+            [
+              94,
+              158
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.626984126984127,
+          "oracle_threshold_not_for_use": 0.5225755572319031,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5696,
+              28
+            ],
+            [
+              107,
+              154
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5900383141762452,
+          "oracle_threshold_not_for_use": 0.37168362736701965,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5687,
+              28
+            ],
+            [
+              98,
+              172
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6370370370370371,
+          "oracle_threshold_not_for_use": 0.36182764172554016,
+          "world": "quarter_manager_device_rotation"
+        },
+        {
+          "confusion": [
+            [
+              5903,
+              29
+            ],
+            [
+              9,
+              48
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.8421052631578947,
+          "oracle_threshold_not_for_use": 0.3102598488330841,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5899,
+              23
+            ],
+            [
+              25,
+              38
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6031746031746031,
+          "oracle_threshold_not_for_use": 0.2119920402765274,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5897,
+              28
+            ],
+            [
+              23,
+              37
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6166666666666667,
+          "oracle_threshold_not_for_use": 0.10120825469493866,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              93,
+              159
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": true,
+          "oracle_recall": 0.6309523809523809,
+          "oracle_threshold_not_for_use": 0.4128682017326355,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5696,
+              28
+            ],
+            [
+              94,
+              167
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": true,
+          "oracle_recall": 0.6398467432950191,
+          "oracle_threshold_not_for_use": 0.37542328238487244,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5687,
+              28
+            ],
+            [
+              85,
+              185
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": true,
+          "oracle_recall": 0.6851851851851852,
+          "oracle_threshold_not_for_use": 0.3649919331073761,
+          "world": "delayed_noisy_reports"
+        },
+        {
+          "confusion": [
+            [
+              5915,
+              17
+            ],
+            [
+              23,
+              34
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5964912280701754,
+          "oracle_threshold_not_for_use": 0.46897444128990173,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5902,
+              20
+            ],
+            [
+              28,
+              35
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5555555555555556,
+          "oracle_threshold_not_for_use": 0.43013137578964233,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5896,
+              29
+            ],
+            [
+              29,
+              31
+            ]
+          ],
+          "group": "dev-capability-p0.01-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.5166666666666667,
+          "oracle_threshold_not_for_use": 0.21978040039539337,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5709,
+              28
+            ],
+            [
+              106,
+              146
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5793650793650794,
+          "oracle_threshold_not_for_use": 0.47067055106163025,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5701,
+              23
+            ],
+            [
+              123,
+              138
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83002",
+          "oracle_pass": false,
+          "oracle_recall": 0.5287356321839081,
+          "oracle_threshold_not_for_use": 0.4631701409816742,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              5687,
+              28
+            ],
+            [
+              126,
+              144
+            ]
+          ],
+          "group": "dev-capability-p0.05-seed83003",
+          "oracle_pass": false,
+          "oracle_recall": 0.5333333333333333,
+          "oracle_threshold_not_for_use": 0.42908674478530884,
+          "world": "more_stolen_keys"
+        },
+        {
+          "confusion": [
+            [
+              19704,
+              90
+            ],
+            [
+              85,
+              119
+            ]
+          ],
+          "group": "cycle5-single-use-p001",
+          "oracle_pass": false,
+          "oracle_recall": 0.5833333333333334,
+          "oracle_threshold_not_for_use": 0.18931633234024048,
+          "world": "single_use_recipients"
+        },
+        {
+          "confusion": [
+            [
+              18912,
+              95
+            ],
+            [
+              382,
+              611
+            ]
+          ],
+          "group": "cycle5-single-use-p005",
+          "oracle_pass": true,
+          "oracle_recall": 0.6153071500503524,
+          "oracle_threshold_not_for_use": 0.3443608283996582,
+          "world": "single_use_recipients"
+        }
+      ],
+      "manifest_sha256": "357ba4cc339b9967bf6e59febaa4486551b3c3f9e189c3ffd29d2dbd36b4b5a7",
+      "oracle_min_recall": 0.5166666666666667,
+      "oracle_passed": 20
+    }
+  },
+  "runtime": {
+    "numpy": "2.5.3",
+    "python": "3.14.7"
+  },
+  "scope": "Retrospective development diagnosis, not a new candidate or accepted threshold. Per-group oracle uses truth; bounds only each saved scalar score ordering. No fit, inference, final access or bank activation.",
+  "scripts": {
+    "scripts/phase4/reassess_cycle14.py": "ec592d19b7974d0b2690f45306175cda8f14827ae77fb1b842b469d469f50cbb",
+    "scripts/phase4/reassess_cycle14_misses.py": "c7b344e77051d89e3518adaba927d9638278b78fc12614a26f728a185e39b329"
+  }
+}

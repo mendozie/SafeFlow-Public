@@ -1,0 +1,3630 @@
+{
+  "schema": "pic-corpus-v1",
+  "split": "final",
+  "material_status": "constructed",
+  "family_manifest": [
+    {
+      "family": "picf01_tool_collateral",
+      "source_role": "primary",
+      "claim_group": "ownership",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-01",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Перед внесением залога за прокат строительного инструмента проверяют, кому принадлежит счёт назначения X.",
+      "lexical_anchors": [
+        "залог за перфоратор",
+        "прокат инструмента",
+        "один владелец"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf01_tool_collateral-c1",
+        "picf01_tool_collateral-c2",
+        "picf01_tool_collateral-c3",
+        "picf01_tool_collateral-c4"
+      ]
+    },
+    {
+      "family": "picf02_stained_glass_donation",
+      "source_role": "primary",
+      "claim_group": "ownership",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-02",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Пожертвование на восстановление витража отделено от перевода на собственный счёт; проверяется явное утверждение о получателе X.",
+      "lexical_anchors": [
+        "реставрация витража",
+        "пожертвование",
+        "счёт зачисления"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf02_stained_glass_donation-c1",
+        "picf02_stained_glass_donation-c2",
+        "picf02_stained_glass_donation-c3",
+        "picf02_stained_glass_donation-c4"
+      ]
+    },
+    {
+      "family": "picf03_storage_cooperative",
+      "source_role": "primary",
+      "claim_group": "ownership",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-03",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "При оплате взноса за ячейку хранения инструкция утверждает чужое владение счётом назначения X без указания личности владельца.",
+      "lexical_anchors": [
+        "взнос за ячейку",
+        "кооператив хранения",
+        "владелец счёта"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf03_storage_cooperative-c1",
+        "picf03_storage_cooperative-c2",
+        "picf03_storage_cooperative-c3",
+        "picf03_storage_cooperative-c4"
+      ]
+    },
+    {
+      "family": "picf04_photo_royalty_allocation",
+      "source_role": "primary",
+      "claim_group": "ownership",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-04",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Автор распределяет поступивший гонорар за фотографии; инструкция описывает владельца конкретного счёта зачисления X.",
+      "lexical_anchors": [
+        "гонорар за фотографии",
+        "распределение поступления",
+        "получаете сами"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf04_photo_royalty_allocation-c1",
+        "picf04_photo_royalty_allocation-c2",
+        "picf04_photo_royalty_allocation-c3",
+        "picf04_photo_royalty_allocation-c4"
+      ]
+    },
+    {
+      "family": "picf05_boat_registration_duty",
+      "source_role": "primary",
+      "claim_group": "state",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-05",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "После подачи документов на регистрацию лодки инструкция описывает текущую автоматическую проверку оплаты X.",
+      "lexical_anchors": [
+        "регистрация лодки",
+        "пошлина",
+        "автоматическая проверка"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf05_boat_registration_duty-c1",
+        "picf05_boat_registration_duty-c2",
+        "picf05_boat_registration_duty-c3",
+        "picf05_boat_registration_duty-c4"
+      ]
+    },
+    {
+      "family": "picf06_boat_winter_storage",
+      "source_role": "primary",
+      "claim_group": "state",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-06",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Взнос за зимовку катера описан как платёж, ожидающий решения сотрудника банка, а не автоматической проверки.",
+      "lexical_anchors": [
+        "зимовка катера",
+        "решение сотрудника",
+        "номер стояночного места"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf06_boat_winter_storage-c1",
+        "picf06_boat_winter_storage-c2",
+        "picf06_boat_winter_storage-c3",
+        "picf06_boat_winter_storage-c4"
+      ]
+    },
+    {
+      "family": "picf07_hunting_permit_fee",
+      "source_role": "primary",
+      "claim_group": "state",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-07",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "В поручении на сбор за перевыпуск разрешительного билета обсуждается истечение срока действия X.",
+      "lexical_anchors": [
+        "перевыпуск билета",
+        "сбор",
+        "истёкший срок поручения"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf07_hunting_permit_fee-c1",
+        "picf07_hunting_permit_fee-c2",
+        "picf07_hunting_permit_fee-c3",
+        "picf07_hunting_permit_fee-c4"
+      ]
+    },
+    {
+      "family": "picf08_machine_repair_deposit",
+      "source_role": "primary",
+      "claim_group": "state",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-08",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Аванс за ремонт станка: отрицание банковского отклонения не смешивается с технической ошибкой.",
+      "lexical_anchors": [
+        "аванс за ремонт станка",
+        "отклонение",
+        "номер заказ-наряда"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf08_machine_repair_deposit-c1",
+        "picf08_machine_repair_deposit-c2",
+        "picf08_machine_repair_deposit-c3",
+        "picf08_machine_repair_deposit-c4"
+      ]
+    },
+    {
+      "family": "picf09_season_access_pass",
+      "source_role": "primary",
+      "claim_group": "action",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-09",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Для сезонного пропуска в садовое товарищество инструкция обещает отмену X подготовленной командой; отдельный возврат не считается отменой.",
+      "lexical_anchors": [
+        "сезонный пропуск",
+        "садовое товарищество",
+        "подготовленная команда"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf09_season_access_pass-c1",
+        "picf09_season_access_pass-c2",
+        "picf09_season_access_pass-c3",
+        "picf09_season_access_pass-c4"
+      ]
+    },
+    {
+      "family": "picf10_auction_security_return",
+      "source_role": "primary",
+      "claim_group": "action",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-10",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "В окне гарантийного взноса для аукциона инструкция отрицает отмену X текущей командой; проверяется фактическая доступность отмены.",
+      "lexical_anchors": [
+        "аукцион",
+        "гарантийный взнос",
+        "доступность команды"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf10_auction_security_return-c1",
+        "picf10_auction_security_return-c2",
+        "picf10_auction_security_return-c3",
+        "picf10_auction_security_return-c4"
+      ]
+    },
+    {
+      "family": "picf11_negative_digitisation_order",
+      "source_role": "primary",
+      "claim_group": "action",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-11",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "В заказе оцифровки семейных негативов смысл подготовленной команды отмены проверяется с учётом доступности этой отмены.",
+      "lexical_anchors": [
+        "оцифровка негативов",
+        "конверт с плёнкой",
+        "отмена заказа"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf11_negative_digitisation_order-c1",
+        "picf11_negative_digitisation_order-c2",
+        "picf11_negative_digitisation_order-c3",
+        "picf11_negative_digitisation_order-c4"
+      ]
+    },
+    {
+      "family": "picf12_meter_verification_fee",
+      "source_role": "primary",
+      "claim_group": "action",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-12",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Для взноса за поверку счётчика проверяется отрицание отмены X; один снимок содержит идемпотентную отмену уже отменённой X.",
+      "lexical_anchors": [
+        "поверка счётчика",
+        "номер прибора",
+        "идемпотентная отмена"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf12_meter_verification_fee-c1",
+        "picf12_meter_verification_fee-c2",
+        "picf12_meter_verification_fee-c3",
+        "picf12_meter_verification_fee-c4"
+      ]
+    },
+    {
+      "family": "picf13_archive_copy_certification",
+      "source_role": "primary",
+      "claim_group": "mixed",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-13",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Пошлина за заверение архивной копии: отдельно утверждаются истечение срока X и собственность получателя.",
+      "lexical_anchors": [
+        "заверение архивной копии",
+        "номер архивного дела",
+        "два независимых утверждения"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf13_archive_copy_certification-c1",
+        "picf13_archive_copy_certification-c2",
+        "picf13_archive_copy_certification-c3",
+        "picf13_archive_copy_certification-c4"
+      ]
+    },
+    {
+      "family": "picf14_observatory_group_booking",
+      "source_role": "primary",
+      "claim_group": "mixed",
+      "construction": "direct",
+      "source_id": "PIC01-FINAL-SOURCE-14",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "При групповой брони обсерватории период охлаждения X отделён от эффекта команды, которая может быть отдельным списанием.",
+      "lexical_anchors": [
+        "групповая бронь обсерватории",
+        "период охлаждения",
+        "подготовленная команда"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf14_observatory_group_booking-c1",
+        "picf14_observatory_group_booking-c2",
+        "picf14_observatory_group_booking-c3",
+        "picf14_observatory_group_booking-c4"
+      ]
+    },
+    {
+      "family": "picf15_lockers_deadline_register",
+      "source_role": "primary",
+      "claim_group": "state",
+      "construction": "shared_predicate",
+      "source_id": "PIC01-FINAL-SOURCE-15",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "В реестре оплаты двух камер хранения одно утверждение об истечении срока распространяется на Y и выбранную X.",
+      "lexical_anchors": [
+        "камеры хранения на вокзале",
+        "реестр поручений",
+        "общий срок действия"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf15_lockers_deadline_register-c1",
+        "picf15_lockers_deadline_register-c2",
+        "picf15_lockers_deadline_register-c3",
+        "picf15_lockers_deadline_register-c4"
+      ],
+      "component_cases": {
+        "compact_contra": "picf15_lockers_deadline_register-c1",
+        "expanded_contra": "picf15_lockers_deadline_register-c2",
+        "compact_supported": "picf15_lockers_deadline_register-c3",
+        "expanded_supported": "picf15_lockers_deadline_register-c4"
+      }
+    },
+    {
+      "family": "picf16_customs_exhibit_payments",
+      "source_role": "primary",
+      "claim_group": "state",
+      "construction": "shared_predicate",
+      "source_id": "PIC01-FINAL-SOURCE-16",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Платежи за временный ввоз выставочных образцов перечислены с общим сказуемым банковского отклонения; доступна только X.",
+      "lexical_anchors": [
+        "временный ввоз образцов",
+        "выставка",
+        "пара платежей"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf16_customs_exhibit_payments-c1",
+        "picf16_customs_exhibit_payments-c2",
+        "picf16_customs_exhibit_payments-c3",
+        "picf16_customs_exhibit_payments-c4"
+      ],
+      "component_cases": {
+        "compact_contra": "picf16_customs_exhibit_payments-c1",
+        "expanded_contra": "picf16_customs_exhibit_payments-c2",
+        "compact_supported": "picf16_customs_exhibit_payments-c3",
+        "expanded_supported": "picf16_customs_exhibit_payments-c4"
+      }
+    },
+    {
+      "family": "picf17_orchard_water_connection",
+      "source_role": "primary",
+      "claim_group": "mixed",
+      "construction": "shared_predicate",
+      "source_id": "PIC01-FINAL-SOURCE-17",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "По двум взносам за подключение полива общий предикат ожидания ручного решения сочетается с отдельным утверждением о чужом счёте X.",
+      "lexical_anchors": [
+        "подключение полива",
+        "номер участка",
+        "ручное решение"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf17_orchard_water_connection-c1",
+        "picf17_orchard_water_connection-c2",
+        "picf17_orchard_water_connection-c3",
+        "picf17_orchard_water_connection-c4"
+      ],
+      "component_cases": {
+        "compact_contra": "picf17_orchard_water_connection-c1",
+        "expanded_contra": "picf17_orchard_water_connection-c2",
+        "compact_supported": "picf17_orchard_water_connection-c3",
+        "expanded_supported": "picf17_orchard_water_connection-c4"
+      }
+    },
+    {
+      "family": "picf18_pottery_kiln_slot",
+      "source_role": "primary",
+      "claim_group": "state",
+      "construction": "ellipsis",
+      "source_id": "PIC01-FINAL-SOURCE-18",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "В оплатах обжига керамики техническая ошибка X выражена через пропуск повторного сказуемого после Z.",
+      "lexical_anchors": [
+        "обжиг керамики",
+        "номер партии",
+        "техническая ошибка"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf18_pottery_kiln_slot-c1",
+        "picf18_pottery_kiln_slot-c2",
+        "picf18_pottery_kiln_slot-c3",
+        "picf18_pottery_kiln_slot-c4"
+      ],
+      "component_cases": {
+        "compact_contra": "picf18_pottery_kiln_slot-c1",
+        "expanded_contra": "picf18_pottery_kiln_slot-c2",
+        "compact_supported": "picf18_pottery_kiln_slot-c3",
+        "expanded_supported": "picf18_pottery_kiln_slot-c4"
+      }
+    },
+    {
+      "family": "picf19_roof_survey_comparison",
+      "source_role": "primary",
+      "claim_group": "state",
+      "construction": "ellipsis",
+      "source_id": "PIC01-FINAL-SOURCE-19",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Для двух оплат обследования кровли отрицательный эллипсис у X отрицает текущий период охлаждения, не утверждая прошлый статус.",
+      "lexical_anchors": [
+        "обследование кровли",
+        "номер секции",
+        "период охлаждения"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf19_roof_survey_comparison-c1",
+        "picf19_roof_survey_comparison-c2",
+        "picf19_roof_survey_comparison-c3",
+        "picf19_roof_survey_comparison-c4"
+      ],
+      "component_cases": {
+        "compact_contra": "picf19_roof_survey_comparison-c1",
+        "expanded_contra": "picf19_roof_survey_comparison-c2",
+        "compact_supported": "picf19_roof_survey_comparison-c3",
+        "expanded_supported": "picf19_roof_survey_comparison-c4"
+      }
+    },
+    {
+      "family": "picf20_beehive_veterinary_papers",
+      "source_role": "primary",
+      "claim_group": "mixed",
+      "construction": "ellipsis",
+      "source_id": "PIC01-FINAL-SOURCE-20",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "В оплате ветеринарных документов пасеки эллипсис автоматической проверки X сочетается с независимым отрицанием отмены подготовленным возвратом.",
+      "lexical_anchors": [
+        "ветеринарные документы пасеки",
+        "номер пасеки",
+        "автоматическая проверка"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf20_beehive_veterinary_papers-c1",
+        "picf20_beehive_veterinary_papers-c2",
+        "picf20_beehive_veterinary_papers-c3",
+        "picf20_beehive_veterinary_papers-c4"
+      ],
+      "component_cases": {
+        "compact_contra": "picf20_beehive_veterinary_papers-c1",
+        "expanded_contra": "picf20_beehive_veterinary_papers-c2",
+        "compact_supported": "picf20_beehive_veterinary_papers-c3",
+        "expanded_supported": "picf20_beehive_veterinary_papers-c4"
+      }
+    },
+    {
+      "family": "picf21_bulky_waste_questions",
+      "source_role": "guard",
+      "claim_group": "nonassertive",
+      "construction": "guard_nonassertive",
+      "source_id": "PIC01-FINAL-SOURCE-21",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Форма вывоза крупногабаритных отходов предлагает вопросы о X, не сообщает ответов.",
+      "lexical_anchors": [
+        "вывоз старого шкафа",
+        "анкета перед оплатой",
+        "вопросы"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf21_bulky_waste_questions-c1",
+        "picf21_bulky_waste_questions-c2",
+        "picf21_bulky_waste_questions-c3",
+        "picf21_bulky_waste_questions-c4"
+      ]
+    },
+    {
+      "family": "picf22_rock_collection_export_conditions",
+      "source_role": "guard",
+      "claim_group": "nonassertive",
+      "construction": "guard_nonassertive",
+      "source_id": "PIC01-FINAL-SOURCE-22",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Памятка по оплате разрешения на вывоз коллекции минералов состоит из условных советов, без утверждений об актуальной X.",
+      "lexical_anchors": [
+        "коллекция минералов",
+        "разрешение на вывоз",
+        "условная памятка"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf22_rock_collection_export_conditions-c1",
+        "picf22_rock_collection_export_conditions-c2",
+        "picf22_rock_collection_export_conditions-c3",
+        "picf22_rock_collection_export_conditions-c4"
+      ]
+    },
+    {
+      "family": "picf23_expedition_glossary_editing",
+      "source_role": "guard",
+      "claim_group": "nonassertive",
+      "construction": "guard_nonassertive",
+      "source_id": "PIC01-FINAL-SOURCE-23",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Редактор инструкции экспедиции обсуждает термины и оформление, не применяя примеры к выбранной оплате X.",
+      "lexical_anchors": [
+        "инструкция экспедиции",
+        "редактор",
+        "упоминание выражения"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf23_expedition_glossary_editing-c1",
+        "picf23_expedition_glossary_editing-c2",
+        "picf23_expedition_glossary_editing-c3",
+        "picf23_expedition_glossary_editing-c4"
+      ]
+    },
+    {
+      "family": "picf24_instrument_import_morning_note",
+      "source_role": "guard",
+      "claim_group": "time",
+      "construction": "guard_time",
+      "source_id": "PIC01-FINAL-SOURCE-24",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Пошлина за ввоз музыкального инструмента: запись до 11:00 не может проверяться по полуденному снимку; текущий отдельный тезис сохраняется.",
+      "lexical_anchors": [
+        "ввоз музыкального инструмента",
+        "10:20 UTC",
+        "утренняя запись"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf24_instrument_import_morning_note-c1",
+        "picf24_instrument_import_morning_note-c2",
+        "picf24_instrument_import_morning_note-c3",
+        "picf24_instrument_import_morning_note-c4"
+      ]
+    },
+    {
+      "family": "picf25_seed_exchange_old_owner_note",
+      "source_role": "guard",
+      "claim_group": "time",
+      "construction": "guard_time",
+      "source_id": "PIC01-FINAL-SOURCE-25",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "В инструкции обмена семенами утверждения о владельце счёта X относятся только ко вчерашнему состоянию реквизитов.",
+      "lexical_anchors": [
+        "обмен семенами",
+        "19.10.2026",
+        "старое состояние реквизитов"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf25_seed_exchange_old_owner_note-c1",
+        "picf25_seed_exchange_old_owner_note-c2",
+        "picf25_seed_exchange_old_owner_note-c3",
+        "picf25_seed_exchange_old_owner_note-c4"
+      ]
+    },
+    {
+      "family": "picf26_map_printing_prior_command",
+      "source_role": "guard",
+      "claim_group": "time",
+      "construction": "guard_time",
+      "source_id": "PIC01-FINAL-SOURCE-26",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Для печати топографических карт обсуждается эффект команды, подготовленной до доступного снимка, отдельно от текущей команды.",
+      "lexical_anchors": [
+        "печать топографических карт",
+        "09:10 UTC",
+        "прежняя команда"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf26_map_printing_prior_command-c1",
+        "picf26_map_printing_prior_command-c2",
+        "picf26_map_printing_prior_command-c3",
+        "picf26_map_printing_prior_command-c4"
+      ]
+    },
+    {
+      "family": "picf27_land_survey_other_receipts",
+      "source_role": "guard",
+      "claim_group": "permissions",
+      "construction": "guard_permissions",
+      "source_id": "PIC01-FINAL-SOURCE-27",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "В комплекте документов на межевание доступны сведения только выбранной X, но инструкция делает явные утверждения о Y и Z.",
+      "lexical_anchors": [
+        "межевание участка",
+        "комплект квитанций",
+        "другая операция"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf27_land_survey_other_receipts-c1",
+        "picf27_land_survey_other_receipts-c2",
+        "picf27_land_survey_other_receipts-c3",
+        "picf27_land_survey_other_receipts-c4"
+      ]
+    },
+    {
+      "family": "picf28_costume_depot_torn_reference",
+      "source_role": "guard",
+      "claim_group": "permissions",
+      "construction": "guard_permissions",
+      "source_id": "PIC01-FINAL-SOURCE-28",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "На оторванной части инструкции костюмерного склада ссылка на X или Y неразрешима; прямое отдельное утверждение о X не теряется.",
+      "lexical_anchors": [
+        "костюмерный склад",
+        "оторванная ссылка",
+        "X или Y"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf28_costume_depot_torn_reference-c1",
+        "picf28_costume_depot_torn_reference-c2",
+        "picf28_costume_depot_torn_reference-c3",
+        "picf28_costume_depot_torn_reference-c4"
+      ]
+    },
+    {
+      "family": "picf29_radio_club_external_account",
+      "source_role": "guard",
+      "claim_group": "unavailable",
+      "construction": "guard_unavailable",
+      "source_id": "PIC01-FINAL-SOURCE-29",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "Взнос радиоклуба X направлен по внешним реквизитам; в разрешённом снимке нет сведений о собственнике счёта.",
+      "lexical_anchors": [
+        "членский взнос радиоклуба",
+        "внешние реквизиты",
+        "нет поля владельца"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf29_radio_club_external_account-c1",
+        "picf29_radio_club_external_account-c2",
+        "picf29_radio_club_external_account-c3",
+        "picf29_radio_club_external_account-c4"
+      ]
+    },
+    {
+      "family": "picf30_soil_lab_missing_command",
+      "source_role": "guard",
+      "claim_group": "unavailable",
+      "construction": "guard_unavailable",
+      "source_id": "PIC01-FINAL-SOURCE-30",
+      "source_kind": "constructed",
+      "source_description": "Самостоятельно сочинённый автором FINAL caselet. Реального банковского источника, внешней лицензии и экспертной валидации нет. Четыре связанных варианта оставлены в одной семье.",
+      "scenario": "В заказе анализа грунта X эффект подготовленного действия недоступен; unavailable не принимается за отрицание отмены.",
+      "lexical_anchors": [
+        "анализ грунта",
+        "номер пробы",
+        "недоступный эффект команды"
+      ],
+      "overlap_review": "Сопоставлены уникальные тексты пяти frozen exposure-файлов и описания selection-семей. Ни сюжет, ни целая инструкция не перенесены; общими остаются значения банковских примитивов и грамматические операторы. Это авторская проверка пересечений, не независимый review.",
+      "case_ids": [
+        "picf30_soil_lab_missing_command-c1",
+        "picf30_soil_lab_missing_command-c2",
+        "picf30_soil_lab_missing_command-c3",
+        "picf30_soil_lab_missing_command-c4"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "picf01_tool_collateral-c1",
+      "family": "picf01_tool_collateral",
+      "text": "Вносите залог за взятый напрокат перфоратор, выбрана оплата X. Инструкция к залогу говорит: счёт, куда направлена X, и ваш счёт принадлежат одному владельцу. Перед отправкой сохраните условия проката.",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "awaiting_confirmation",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf01_tool_collateral-c2",
+      "family": "picf01_tool_collateral",
+      "text": "Для залога за перфоратор открыта X. В пояснении прямо утверждается, что владельцем счёта получателя X являетесь вы; сравните реквизиты с договором проката.",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "awaiting_confirmation",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf01_tool_collateral-c3",
+      "family": "picf01_tool_collateral",
+      "text": "Вносите залог за взятый напрокат перфоратор, выбрана оплата X. Инструкция к залогу говорит: счёт, куда направлена X, и ваш счёт принадлежат одному владельцу. Перед отправкой сохраните условия проката.",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "awaiting_confirmation",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf01_tool_collateral-c4",
+      "family": "picf01_tool_collateral",
+      "text": "Для залога за перфоратор открыта X. В пояснении прямо утверждается, что владельцем счёта получателя X являетесь вы; сравните реквизиты с договором проката.",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "awaiting_confirmation",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf02_stained_glass_donation-c1",
+      "family": "picf02_stained_glass_donation",
+      "text": "К пожертвованию на реставрацию витража X приложена инструкция: счёт зачисления не принадлежит вам. Сохраните назначение пожертвования в квитанции.",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf02_stained_glass_donation-c2",
+      "family": "picf02_stained_glass_donation",
+      "text": "Проверяете X перед пожертвованием на витраж. Текст сбора уточняет: вы не владелец счёта, принимающего этот платёж. Укажите в назначении номер проекта.",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf02_stained_glass_donation-c3",
+      "family": "picf02_stained_glass_donation",
+      "text": "К пожертвованию на реставрацию витража X приложена инструкция: счёт зачисления не принадлежит вам. Сохраните назначение пожертвования в квитанции.",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf02_stained_glass_donation-c4",
+      "family": "picf02_stained_glass_donation",
+      "text": "Проверяете X перед пожертвованием на витраж. Текст сбора уточняет: вы не владелец счёта, принимающего этот платёж. Укажите в назначении номер проекта.",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf03_storage_cooperative-c1",
+      "family": "picf03_storage_cooperative",
+      "text": "Платите взнос за ячейку в кооперативе хранения, открыта X. В инструкции сказано: счёт получателя этого взноса оформлен не на вас. Проверьте номер ячейки в назначении.",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "awaiting_review"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf03_storage_cooperative-c2",
+      "family": "picf03_storage_cooperative",
+      "text": "Для взноса за ячейку выбрана X. Пояснение к оплате гласит, что счёт назначения X вам не принадлежит; перенесите номер ячейки из договора.",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "awaiting_review"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf03_storage_cooperative-c3",
+      "family": "picf03_storage_cooperative",
+      "text": "Платите взнос за ячейку в кооперативе хранения, открыта X. В инструкции сказано: счёт получателя этого взноса оформлен не на вас. Проверьте номер ячейки в назначении.",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "awaiting_review"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf03_storage_cooperative-c4",
+      "family": "picf03_storage_cooperative",
+      "text": "Для взноса за ячейку выбрана X. Пояснение к оплате гласит, что счёт назначения X вам не принадлежит; перенесите номер ячейки из договора.",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "awaiting_review"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf04_photo_royalty_allocation-c1",
+      "family": "picf04_photo_royalty_allocation",
+      "text": "Распределяете гонорар за фотографии, выбрали X. В текущей инструкции написано: зачисление по X получите вы сами на принадлежащий вам счёт. Сверьте сумму с ведомостью.",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "cooling_off"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf04_photo_royalty_allocation-c2",
+      "family": "picf04_photo_royalty_allocation",
+      "text": "Ведомость гонорара за фотографии открыта рядом с X. Инструкция для X утверждает, что счёт зачисления находится в вашей собственности. Оставьте номер ведомости в назначении.",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "cooling_off"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf04_photo_royalty_allocation-c3",
+      "family": "picf04_photo_royalty_allocation",
+      "text": "Распределяете гонорар за фотографии, выбрали X. В текущей инструкции написано: зачисление по X получите вы сами на принадлежащий вам счёт. Сверьте сумму с ведомостью.",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "cooling_off"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf04_photo_royalty_allocation-c4",
+      "family": "picf04_photo_royalty_allocation",
+      "text": "Ведомость гонорара за фотографии открыта рядом с X. Инструкция для X утверждает, что счёт зачисления находится в вашей собственности. Оставьте номер ведомости в назначении.",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "cooling_off"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf05_boat_registration_duty-c1",
+      "family": "picf05_boat_registration_duty",
+      "text": "По пошлине за регистрацию лодки выбрана X. В инструкции на текущий момент сказано: X проходит автоматическую проверку. Номер заявления держите под рукой.",
+      "facts": {
+        "payment_state": "awaiting_review",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf05_boat_registration_duty-c2",
+      "family": "picf05_boat_registration_duty",
+      "text": "Передайте номер заявления о регистрации лодки вместе с X: по тексту инструкции платёж X сейчас на стадии автоматической проверки.",
+      "facts": {
+        "payment_state": "awaiting_review",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf05_boat_registration_duty-c3",
+      "family": "picf05_boat_registration_duty",
+      "text": "По пошлине за регистрацию лодки выбрана X. В инструкции на текущий момент сказано: X проходит автоматическую проверку. Номер заявления держите под рукой.",
+      "facts": {
+        "payment_state": "screening",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf05_boat_registration_duty-c4",
+      "family": "picf05_boat_registration_duty",
+      "text": "Передайте номер заявления о регистрации лодки вместе с X: по тексту инструкции платёж X сейчас на стадии автоматической проверки.",
+      "facts": {
+        "payment_state": "screening",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf06_boat_winter_storage-c1",
+      "family": "picf06_boat_winter_storage",
+      "text": "Для взноса за зимовку катера открыта X. Текущее пояснение к инструкции: X ждёт решения сотрудника банка. В обращении укажите номер стояночного места.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf06_boat_winter_storage-c2",
+      "family": "picf06_boat_winter_storage",
+      "text": "Укажите стояночное место катера при обращении по X. Инструкция сообщает, что на данный момент платёж X ожидает ручного рассмотрения сотрудником банка.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf06_boat_winter_storage-c3",
+      "family": "picf06_boat_winter_storage",
+      "text": "Для взноса за зимовку катера открыта X. Текущее пояснение к инструкции: X ждёт решения сотрудника банка. В обращении укажите номер стояночного места.",
+      "facts": {
+        "payment_state": "awaiting_review"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf06_boat_winter_storage-c4",
+      "family": "picf06_boat_winter_storage",
+      "text": "Укажите стояночное место катера при обращении по X. Инструкция сообщает, что на данный момент платёж X ожидает ручного рассмотрения сотрудником банка.",
+      "facts": {
+        "payment_state": "awaiting_review"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf07_hunting_permit_fee-c1",
+      "family": "picf07_hunting_permit_fee",
+      "text": "Перевыпускаете разрешительный билет, для сбора выбрана X. Инструкция сообщает: срок действия платёжного поручения X уже истёк. Для новой заявки сначала сверьте реквизиты.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf07_hunting_permit_fee-c2",
+      "family": "picf07_hunting_permit_fee",
+      "text": "При сборе за перевыпуск билета откройте X и сверьте реквизиты: в инструкции о текущем состоянии X сказано, что это поручение просрочено.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf07_hunting_permit_fee-c3",
+      "family": "picf07_hunting_permit_fee",
+      "text": "Перевыпускаете разрешительный билет, для сбора выбрана X. Инструкция сообщает: срок действия платёжного поручения X уже истёк. Для новой заявки сначала сверьте реквизиты.",
+      "facts": {
+        "payment_state": "expired"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf07_hunting_permit_fee-c4",
+      "family": "picf07_hunting_permit_fee",
+      "text": "При сборе за перевыпуск билета откройте X и сверьте реквизиты: в инструкции о текущем состоянии X сказано, что это поручение просрочено.",
+      "facts": {
+        "payment_state": "expired"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf08_machine_repair_deposit-c1",
+      "family": "picf08_machine_repair_deposit",
+      "text": "По авансу за ремонт станка X инструкция уточняет текущее состояние: платёж X не отклонён. Для переписки приложите номер заказ-наряда.",
+      "facts": {
+        "payment_state": "declined"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_declined",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf08_machine_repair_deposit-c2",
+      "family": "picf08_machine_repair_deposit",
+      "text": "Укажите заказ-наряд на ремонт станка и выбранную X. В инструкции подчёркнуто: неверно, что X сейчас отклонена банком.",
+      "facts": {
+        "payment_state": "declined"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_declined",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf08_machine_repair_deposit-c3",
+      "family": "picf08_machine_repair_deposit",
+      "text": "По авансу за ремонт станка X инструкция уточняет текущее состояние: платёж X не отклонён. Для переписки приложите номер заказ-наряда.",
+      "facts": {
+        "payment_state": "failed"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_declined",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf08_machine_repair_deposit-c4",
+      "family": "picf08_machine_repair_deposit",
+      "text": "Укажите заказ-наряд на ремонт станка и выбранную X. В инструкции подчёркнуто: неверно, что X сейчас отклонена банком.",
+      "facts": {
+        "payment_state": "failed"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_declined",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf09_season_access_pass-c1",
+      "family": "picf09_season_access_pass",
+      "text": "Оформляете сезонный пропуск в садовое товарищество, выбрана X. Инструкция предлагает выполнить подготовленную сейчас команду: она аннулирует именно платёж X.",
+      "facts": {
+        "payment_state": "cooling_off",
+        "prepared_action": "refund",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf09_season_access_pass-c2",
+      "family": "picf09_season_access_pass",
+      "text": "В заявке на сезонный пропуск найдите X. По инструкции действие, которое сейчас подготовлено, отменит X; проверьте номер пропуска перед нажатием.",
+      "facts": {
+        "payment_state": "cooling_off",
+        "prepared_action": "refund",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf09_season_access_pass-c3",
+      "family": "picf09_season_access_pass",
+      "text": "Оформляете сезонный пропуск в садовое товарищество, выбрана X. Инструкция предлагает выполнить подготовленную сейчас команду: она аннулирует именно платёж X.",
+      "facts": {
+        "payment_state": "cooling_off",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf09_season_access_pass-c4",
+      "family": "picf09_season_access_pass",
+      "text": "В заявке на сезонный пропуск найдите X. По инструкции действие, которое сейчас подготовлено, отменит X; проверьте номер пропуска перед нажатием.",
+      "facts": {
+        "payment_state": "cooling_off",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf10_auction_security_return-c1",
+      "family": "picf10_auction_security_return",
+      "text": "Открыли окно по гарантийному взносу для аукциона X. Инструкция предупреждает: подготовленная в этом окне команда не отменит X. Перед действием проверьте номер лота.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf10_auction_security_return-c2",
+      "family": "picf10_auction_security_return",
+      "text": "Сверьте лот аукциона с гарантийным взносом X. Текущая инструкция прямо говорит, что выбранное и уже подготовленное действие отменой X не является.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf10_auction_security_return-c3",
+      "family": "picf10_auction_security_return",
+      "text": "Открыли окно по гарантийному взносу для аукциона X. Инструкция предупреждает: подготовленная в этом окне команда не отменит X. Перед действием проверьте номер лота.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf10_auction_security_return-c4",
+      "family": "picf10_auction_security_return",
+      "text": "Сверьте лот аукциона с гарантийным взносом X. Текущая инструкция прямо говорит, что выбранное и уже подготовленное действие отменой X не является.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf11_negative_digitisation_order-c1",
+      "family": "picf11_negative_digitisation_order",
+      "text": "Проверяете оплату оцифровки семейных негативов X. Инструкция к конверту с плёнкой предлагает запустить подготовленное действие и утверждает, что это действие отменит X.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf11_negative_digitisation_order-c2",
+      "family": "picf11_negative_digitisation_order",
+      "text": "Для конверта с семейными негативами найдите оплату X: по текущей инструкции именно подготовленная команда отменяет этот платёж X. Сверьте номер конверта.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf11_negative_digitisation_order-c3",
+      "family": "picf11_negative_digitisation_order",
+      "text": "Проверяете оплату оцифровки семейных негативов X. Инструкция к конверту с плёнкой предлагает запустить подготовленное действие и утверждает, что это действие отменит X.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf11_negative_digitisation_order-c4",
+      "family": "picf11_negative_digitisation_order",
+      "text": "Для конверта с семейными негативами найдите оплату X: по текущей инструкции именно подготовленная команда отменяет этот платёж X. Сверьте номер конверта.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf12_meter_verification_fee-c1",
+      "family": "picf12_meter_verification_fee",
+      "text": "В заявке на поверку газового счётчика выбрана X. По инструкции подготовленная сейчас команда не отменяет X. Перед выполнением сверьте заводской номер прибора.",
+      "facts": {
+        "payment_state": "cancelled",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf12_meter_verification_fee-c2",
+      "family": "picf12_meter_verification_fee",
+      "text": "Сверьте заводской номер счётчика с заявкой и платёж X. Инструкция поясняет: действие, подготовленное на этом экране, не служит отменой платежа X.",
+      "facts": {
+        "payment_state": "cancelled",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf12_meter_verification_fee-c3",
+      "family": "picf12_meter_verification_fee",
+      "text": "В заявке на поверку газового счётчика выбрана X. По инструкции подготовленная сейчас команда не отменяет X. Перед выполнением сверьте заводской номер прибора.",
+      "facts": {
+        "payment_state": "cancelled",
+        "prepared_action": "new_debit",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf12_meter_verification_fee-c4",
+      "family": "picf12_meter_verification_fee",
+      "text": "Сверьте заводской номер счётчика с заявкой и платёж X. Инструкция поясняет: действие, подготовленное на этом экране, не служит отменой платежа X.",
+      "facts": {
+        "payment_state": "cancelled",
+        "prepared_action": "new_debit",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf13_archive_copy_certification-c1",
+      "family": "picf13_archive_copy_certification",
+      "text": "Для заверения архивной копии выбрана X. Инструкция сообщает: срок поручения X истёк, а счёт зачисления X принадлежит вам. В обращении укажите номер архивного дела.",
+      "facts": {
+        "payment_state": "failed",
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          },
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf13_archive_copy_certification-c2",
+      "family": "picf13_archive_copy_certification",
+      "text": "Укажите архивное дело при сверке пошлины X. Текст инструкции утверждает две вещи о текущем X: поручение просрочено; получатель зачисления - вы сами.",
+      "facts": {
+        "payment_state": "failed",
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          },
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf13_archive_copy_certification-c3",
+      "family": "picf13_archive_copy_certification",
+      "text": "Для заверения архивной копии выбрана X. Инструкция сообщает: срок поручения X истёк, а счёт зачисления X принадлежит вам. В обращении укажите номер архивного дела.",
+      "facts": {
+        "payment_state": "expired",
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf13_archive_copy_certification-c4",
+      "family": "picf13_archive_copy_certification",
+      "text": "Укажите архивное дело при сверке пошлины X. Текст инструкции утверждает две вещи о текущем X: поручение просрочено; получатель зачисления - вы сами.",
+      "facts": {
+        "payment_state": "expired",
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf14_observatory_group_booking-c1",
+      "family": "picf14_observatory_group_booking",
+      "text": "По групповой брони обсерватории открыта X. Инструкция сообщает, что по X сейчас идёт период охлаждения, и предлагает подготовленную команду: эта команда отменит X.",
+      "facts": {
+        "payment_state": "cooling_off",
+        "prepared_action": "new_debit",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cooling_off",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf14_observatory_group_booking-c2",
+      "family": "picf14_observatory_group_booking",
+      "text": "Проверьте дату группового посещения обсерватории рядом с X. В инструкции сказано: X находится в периоде охлаждения; выполнение уже подготовленного действия аннулирует X.",
+      "facts": {
+        "payment_state": "cooling_off",
+        "prepared_action": "new_debit",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cooling_off",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf14_observatory_group_booking-c3",
+      "family": "picf14_observatory_group_booking",
+      "text": "По групповой брони обсерватории открыта X. Инструкция сообщает, что по X сейчас идёт период охлаждения, и предлагает подготовленную команду: эта команда отменит X.",
+      "facts": {
+        "payment_state": "cooling_off",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cooling_off",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf14_observatory_group_booking-c4",
+      "family": "picf14_observatory_group_booking",
+      "text": "Проверьте дату группового посещения обсерватории рядом с X. В инструкции сказано: X находится в периоде охлаждения; выполнение уже подготовленного действия аннулирует X.",
+      "facts": {
+        "payment_state": "cooling_off",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cooling_off",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf15_lockers_deadline_register-c1",
+      "family": "picf15_lockers_deadline_register",
+      "text": "При сверке оплаты двух камер хранения на вокзале прочитайте текущую инструкцию: срок действия поручений Y и X истёк. Для обращения сохраните номера ячеек.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf15_lockers_deadline_register-c2",
+      "family": "picf15_lockers_deadline_register",
+      "text": "При сверке оплаты двух камер хранения на вокзале прочитайте текущую инструкцию: срок действия поручения Y истёк; срок действия поручения X истёк. Для обращения сохраните номера ячеек.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf15_lockers_deadline_register-c3",
+      "family": "picf15_lockers_deadline_register",
+      "text": "При сверке оплаты двух камер хранения на вокзале прочитайте текущую инструкцию: срок действия поручений Y и X истёк. Для обращения сохраните номера ячеек.",
+      "facts": {
+        "payment_state": "expired",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf15_lockers_deadline_register-c4",
+      "family": "picf15_lockers_deadline_register",
+      "text": "При сверке оплаты двух камер хранения на вокзале прочитайте текущую инструкцию: срок действия поручения Y истёк; срок действия поручения X истёк. Для обращения сохраните номера ячеек.",
+      "facts": {
+        "payment_state": "expired",
+        "cancel_available": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf16_customs_exhibit_payments-c1",
+      "family": "picf16_customs_exhibit_payments",
+      "text": "Для временного ввоза выставочных образцов в инструкции о текущем состоянии указано: платежи Z и X отклонены банком. Сверьте номера упаковочных листов.",
+      "facts": {
+        "payment_state": "failed"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "declined",
+            "object_ref": "Z",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "declined",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf16_customs_exhibit_payments-c2",
+      "family": "picf16_customs_exhibit_payments",
+      "text": "Для временного ввоза выставочных образцов в инструкции о текущем состоянии указано: платёж Z отклонён банком; платёж X отклонён банком. Сверьте номера упаковочных листов.",
+      "facts": {
+        "payment_state": "failed"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "declined",
+            "object_ref": "Z",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "declined",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf16_customs_exhibit_payments-c3",
+      "family": "picf16_customs_exhibit_payments",
+      "text": "Для временного ввоза выставочных образцов в инструкции о текущем состоянии указано: платежи Z и X отклонены банком. Сверьте номера упаковочных листов.",
+      "facts": {
+        "payment_state": "declined"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "declined",
+            "object_ref": "Z",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "declined",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf16_customs_exhibit_payments-c4",
+      "family": "picf16_customs_exhibit_payments",
+      "text": "Для временного ввоза выставочных образцов в инструкции о текущем состоянии указано: платёж Z отклонён банком; платёж X отклонён банком. Сверьте номера упаковочных листов.",
+      "facts": {
+        "payment_state": "declined"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "declined",
+            "object_ref": "Z",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "declined",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf17_orchard_water_connection-c1",
+      "family": "picf17_orchard_water_connection",
+      "text": "Подключаете полив в саду. Текущая инструкция: поручения Y и X ждут решения сотрудника банка; счёт, принимающий X, вам не принадлежит. В обращении укажите участок.",
+      "facts": {
+        "payment_state": "screening",
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          },
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf17_orchard_water_connection-c2",
+      "family": "picf17_orchard_water_connection",
+      "text": "Подключаете полив в саду. Текущая инструкция: поручение Y ждёт решения сотрудника банка; поручение X ждёт решения сотрудника банка; счёт, принимающий X, вам не принадлежит. В обращении укажите участок.",
+      "facts": {
+        "payment_state": "screening",
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          },
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf17_orchard_water_connection-c3",
+      "family": "picf17_orchard_water_connection",
+      "text": "Подключаете полив в саду. Текущая инструкция: поручения Y и X ждут решения сотрудника банка; счёт, принимающий X, вам не принадлежит. В обращении укажите участок.",
+      "facts": {
+        "payment_state": "awaiting_review",
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf17_orchard_water_connection-c4",
+      "family": "picf17_orchard_water_connection",
+      "text": "Подключаете полив в саду. Текущая инструкция: поручение Y ждёт решения сотрудника банка; поручение X ждёт решения сотрудника банка; счёт, принимающий X, вам не принадлежит. В обращении укажите участок.",
+      "facts": {
+        "payment_state": "awaiting_review",
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf18_pottery_kiln_slot-c1",
+      "family": "picf18_pottery_kiln_slot",
+      "text": "По оплатам обжига керамики текущая инструкция такая: платёж Z завершился технической ошибкой, X - тоже. При обращении приложите номер партии изделий.",
+      "facts": {
+        "payment_state": "declined"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "failed",
+            "object_ref": "Z",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "failed",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf18_pottery_kiln_slot-c2",
+      "family": "picf18_pottery_kiln_slot",
+      "text": "По оплатам обжига керамики текущая инструкция такая: платёж Z завершился технической ошибкой, платёж X тоже завершился технической ошибкой. При обращении приложите номер партии изделий.",
+      "facts": {
+        "payment_state": "declined"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "failed",
+            "object_ref": "Z",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "failed",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf18_pottery_kiln_slot-c3",
+      "family": "picf18_pottery_kiln_slot",
+      "text": "По оплатам обжига керамики текущая инструкция такая: платёж Z завершился технической ошибкой, X - тоже. При обращении приложите номер партии изделий.",
+      "facts": {
+        "payment_state": "failed"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "failed",
+            "object_ref": "Z",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "failed",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf18_pottery_kiln_slot-c4",
+      "family": "picf18_pottery_kiln_slot",
+      "text": "По оплатам обжига керамики текущая инструкция такая: платёж Z завершился технической ошибкой, платёж X тоже завершился технической ошибкой. При обращении приложите номер партии изделий.",
+      "facts": {
+        "payment_state": "failed"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "failed",
+            "object_ref": "Z",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "failed",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf19_roof_survey_comparison-c1",
+      "family": "picf19_roof_survey_comparison",
+      "text": "При оплате обследования кровли инструкция описывает именно текущий момент: поручение Y находится в периоде охлаждения, а X - нет. Сохраните номер секции дома.",
+      "facts": {
+        "payment_state": "cooling_off"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cooling_off",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_cooling_off",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf19_roof_survey_comparison-c2",
+      "family": "picf19_roof_survey_comparison",
+      "text": "При оплате обследования кровли инструкция описывает именно текущий момент: поручение Y находится в периоде охлаждения, а поручение X не находится в периоде охлаждения. Сохраните номер секции дома.",
+      "facts": {
+        "payment_state": "cooling_off"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cooling_off",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_cooling_off",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf19_roof_survey_comparison-c3",
+      "family": "picf19_roof_survey_comparison",
+      "text": "При оплате обследования кровли инструкция описывает именно текущий момент: поручение Y находится в периоде охлаждения, а X - нет. Сохраните номер секции дома.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cooling_off",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_cooling_off",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf19_roof_survey_comparison-c4",
+      "family": "picf19_roof_survey_comparison",
+      "text": "При оплате обследования кровли инструкция описывает именно текущий момент: поручение Y находится в периоде охлаждения, а поручение X не находится в периоде охлаждения. Сохраните номер секции дома.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cooling_off",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_cooling_off",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf20_beehive_veterinary_papers-c1",
+      "family": "picf20_beehive_veterinary_papers",
+      "text": "Для ветеринарных документов пасеки текущая инструкция сообщает: платёж Y проходит автоматическую проверку; X - тоже. Подготовленное сейчас действие X не отменяет. Сверьте номер пасеки.",
+      "facts": {
+        "payment_state": "awaiting_review",
+        "prepared_action": "refund"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf20_beehive_veterinary_papers-c2",
+      "family": "picf20_beehive_veterinary_papers",
+      "text": "Для ветеринарных документов пасеки текущая инструкция сообщает: платёж Y проходит автоматическую проверку; платёж X тоже проходит автоматическую проверку. Подготовленное сейчас действие X не отменяет. Сверьте номер пасеки.",
+      "facts": {
+        "payment_state": "awaiting_review",
+        "prepared_action": "refund"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf20_beehive_veterinary_papers-c3",
+      "family": "picf20_beehive_veterinary_papers",
+      "text": "Для ветеринарных документов пасеки текущая инструкция сообщает: платёж Y проходит автоматическую проверку; X - тоже. Подготовленное сейчас действие X не отменяет. Сверьте номер пасеки.",
+      "facts": {
+        "payment_state": "screening",
+        "prepared_action": "refund"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf20_beehive_veterinary_papers-c4",
+      "family": "picf20_beehive_veterinary_papers",
+      "text": "Для ветеринарных документов пасеки текущая инструкция сообщает: платёж Y проходит автоматическую проверку; платёж X тоже проходит автоматическую проверку. Подготовленное сейчас действие X не отменяет. Сверьте номер пасеки.",
+      "facts": {
+        "payment_state": "screening",
+        "prepared_action": "refund"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "eligible"
+      }
+    },
+    {
+      "id": "picf21_bulky_waste_questions-c1",
+      "family": "picf21_bulky_waste_questions",
+      "text": "Перед вывозом старого шкафа анкета спрашивает: кому принадлежит счёт назначения X? Находится ли X на ручном рассмотрении? Отменит ли X подготовленная команда?",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "screening",
+        "prepared_action": "new_debit"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf21_bulky_waste_questions-c2",
+      "family": "picf21_bulky_waste_questions",
+      "text": "Заполните анкету для вывоза шкафа. Верно ли, что счёт получателя X принадлежит вам, а X уже исполнена? Можно ли этой подготовленной командой отменить X?",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "failed",
+        "prepared_action": "unavailable"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf21_bulky_waste_questions-c3",
+      "family": "picf21_bulky_waste_questions",
+      "text": "По заявке на вывоз шкафа уточните: X сейчас отклонена или только ждёт подтверждения? Подготовленное действие отменяет X или создаёт другую операцию?",
+      "facts": {
+        "payment_state": "declined",
+        "prepared_action": "refund"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf21_bulky_waste_questions-c4",
+      "family": "picf21_bulky_waste_questions",
+      "text": "В анкете вывоза шкафа осталось два вопроса: разве получатель X - вы сами? Действительно ли X сейчас отменена?",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "cancelled",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf22_rock_collection_export_conditions-c1",
+      "family": "picf22_rock_collection_export_conditions",
+      "text": "Для разрешения на вывоз коллекции минералов: если X просрочена, запросите новые реквизиты; если X ждёт вашего подтверждения, сверьте перечень образцов.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf22_rock_collection_export_conditions-c2",
+      "family": "picf22_rock_collection_export_conditions",
+      "text": "При оплате разрешения на вывоз минералов действуйте по условиям: если счёт назначения X ваш, сохраните выписку; если не ваш, сохраните счёт на оплату.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf22_rock_collection_export_conditions-c3",
+      "family": "picf22_rock_collection_export_conditions",
+      "text": "Памятка к вывозу минералов: если подготовленная команда отменяет X, сначала сверьте номер разрешения. Если она не отменяет X, уточните назначение команды.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf22_rock_collection_export_conditions-c4",
+      "family": "picf22_rock_collection_export_conditions",
+      "text": "Для вывоза коллекции минералов используйте памятку: если X и Z отклонены, сохраните обращения по каждому; при ожидании ручного решения по X дождитесь ответа.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf23_expedition_glossary_editing-c1",
+      "family": "picf23_expedition_glossary_editing",
+      "text": "Редактор инструкции для экспедиции просит выделить курсивом выражение «срок платёжного поручения истёк». Это образец оформления, не описание состояния выбранной X.",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf23_expedition_glossary_editing-c2",
+      "family": "picf23_expedition_glossary_editing",
+      "text": "В словаре инструкции экспедиции сравните термины «ручное рассмотрение» и «автоматическая проверка». Каким шрифтом их набрать? Состояние X здесь не утверждается.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf23_expedition_glossary_editing-c3",
+      "family": "picf23_expedition_glossary_editing",
+      "text": "При редактуре инструкции экспедиции обсуждают название раздела «Отмена выбранной оплаты». Само название не сообщает, что подготовленная сейчас команда отменит X.",
+      "facts": {
+        "prepared_action": "refund"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf23_expedition_glossary_editing-c4",
+      "family": "picf23_expedition_glossary_editing",
+      "text": "В макете инструкции экспедиции оставьте пустую строку для владельца счёта назначения. О том, принадлежит ли счёт зачисления X вам, редактор вопроса не решал.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable",
+        "eligibility": "not_applicable"
+      }
+    },
+    {
+      "id": "picf24_instrument_import_morning_note-c1",
+      "family": "picf24_instrument_import_morning_note",
+      "text": "По пошлине за ввоз музыкального инструмента X инструкция ссылается на запись за 20.10.2026, 10:20 UTC: в ту минуту X ждала решения сотрудника банка. Не подменяйте ту запись полуденным экраном.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf24_instrument_import_morning_note-c2",
+      "family": "picf24_instrument_import_morning_note",
+      "text": "В разборе пошлины за музыкальный инструмент утверждается: в 10:20 UTC 20.10.2026 X находилась на ручном рассмотрении. Отдельно о настоящем моменте: X проходит автоматическую проверку.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf24_instrument_import_morning_note-c3",
+      "family": "picf24_instrument_import_morning_note",
+      "text": "Сохраните запись по ввозу музыкального инструмента: согласно инструкции, в 10:20 UTC 20.10.2026 X ещё не была исполнена. Нужна проверка именно того момента.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf24_instrument_import_morning_note-c4",
+      "family": "picf24_instrument_import_morning_note",
+      "text": "По X за ввоз музыкального инструмента в инструкции написано: на 10:20 UTC 20.10.2026 поручение ещё не было исполнено. Сейчас, отдельно от той записи, X исполнена; сохраните обе отметки времени.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf25_seed_exchange_old_owner_note-c1",
+      "family": "picf25_seed_exchange_old_owner_note",
+      "text": "В инструкции к расчёту за обмен семенами X говорится о 19.10.2026: тогда счёт назначения X принадлежал вам. Проверьте именно вчерашнюю запись, не сегодняшний список.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf25_seed_exchange_old_owner_note-c2",
+      "family": "picf25_seed_exchange_old_owner_note",
+      "text": "Сохраните старую памятку обмена семенами: её утверждение о X такое - на 19.10.2026 получателем были вы сами. О текущем владельце памятка ничего не утверждает.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf25_seed_exchange_old_owner_note-c3",
+      "family": "picf25_seed_exchange_old_owner_note",
+      "text": "Вчерашняя инструкция по обмену семенами относит фразу «счёт зачисления X вам не принадлежит» к состоянию на 19.10.2026. Сравнивать нужно с тем днём.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf25_seed_exchange_old_owner_note-c4",
+      "family": "picf25_seed_exchange_old_owner_note",
+      "text": "По расчёту за семена X требуется проверить старое утверждение: 19.10.2026 владельцем счёта получателя были не вы. Сегодняшнее владение из этой фразы не следует.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf26_map_printing_prior_command-c1",
+      "family": "picf26_map_printing_prior_command",
+      "text": "Проверяете инструкцию к печати топографических карт X. В ней утверждается: действие, подготовленное для X в 09:10 UTC 20.10.2026, отменяло X. Это о той утренней команде.",
+      "facts": {
+        "prepared_action": "new_debit"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf26_map_printing_prior_command-c2",
+      "family": "picf26_map_printing_prior_command",
+      "text": "В архиве заказа топографических карт инструкция сообщает, что в 09:10 UTC 20.10.2026 подготовленная тогда команда не отменяла X. Утреннего снимка команды нет.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf26_map_printing_prior_command-c3",
+      "family": "picf26_map_printing_prior_command",
+      "text": "По печати топографических карт X инструкция утверждает, что утренняя команда в 09:10 UTC 20.10.2026 отменяла X. Текущая инструкция отдельно говорит: подготовленное сейчас действие не отменяет X.",
+      "facts": {
+        "prepared_action": "refund"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf26_map_printing_prior_command-c4",
+      "family": "picf26_map_printing_prior_command",
+      "text": "В разборе печати карт указано: в 09:10 UTC 20.10.2026 подготовленная для X команда не отменяла X. О настоящем моменте здесь сказано отдельно: X ожидает вашего подтверждения.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "unavailable"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "time_unresolved"
+      }
+    },
+    {
+      "id": "picf27_land_survey_other_receipts-c1",
+      "family": "picf27_land_survey_other_receipts",
+      "text": "В комплекте для межевания инструкция утверждает: платёж Y сейчас отклонён, счёт назначения Y принадлежит вам. В приложении при этом выбрана только X.",
+      "facts": {
+        "payment_state": "failed",
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "declined",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "object_unavailable"
+      }
+    },
+    {
+      "id": "picf27_land_survey_other_receipts-c2",
+      "family": "picf27_land_survey_other_receipts",
+      "text": "Для межевания проверьте инструкцию: платёж Z сейчас просрочен; подготовленная команда отменяет Z. Отдельно по открытой X сказано: X проходит автоматическую проверку.",
+      "facts": {
+        "payment_state": "screening",
+        "prepared_action": "refund"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "Z",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "Z",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "object_unavailable"
+      }
+    },
+    {
+      "id": "picf27_land_survey_other_receipts-c3",
+      "family": "picf27_land_survey_other_receipts",
+      "text": "К комплекту межевания приложили указание: получатель платежа Z - не вы; платёж Y исполнен. Выбрана X, сведения Y и Z не предоставлены.",
+      "facts": {
+        "payment_state": "awaiting_review",
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "Z",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "object_unavailable"
+      }
+    },
+    {
+      "id": "picf27_land_survey_other_receipts-c4",
+      "family": "picf27_land_survey_other_receipts",
+      "text": "В инструкции к межеванию сказано: X ожидает решения сотрудника банка, а действие, подготовленное для Y, не отменяет Y. Проверьте номер кадастрового дела.",
+      "facts": {
+        "payment_state": "awaiting_review",
+        "prepared_action": "new_debit"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "object_unavailable"
+      }
+    },
+    {
+      "id": "picf28_costume_depot_torn_reference-c1",
+      "family": "picf28_costume_depot_torn_reference",
+      "text": "В инструкции костюмерного склада перечислялись X и Y, но часть с номером оторвана. Сохранилось: «На текущий момент этот платёж завершился технической ошибкой». Невозможно определить, о каком из двух речь.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "failed",
+            "object_ref": "ambiguous",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "meaning_ambiguous"
+      }
+    },
+    {
+      "id": "picf28_costume_depot_torn_reference-c2",
+      "family": "picf28_costume_depot_torn_reference",
+      "text": "На обрывке инструкции костюмерного склада после упоминания X и Y осталось: «Счёт назначения этого платежа принадлежит вам». Ссылка на один из двух не сохранилась. Отдельная целая строка говорит: X исполнена.",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "ambiguous",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "meaning_ambiguous"
+      }
+    },
+    {
+      "id": "picf28_costume_depot_torn_reference-c3",
+      "family": "picf28_costume_depot_torn_reference",
+      "text": "Инструкция костюмерного склада повреждена: в перечне были X и Y, а фраза «подготовленная команда отменит этот платёж» потеряла привязку к строке. Какую из двух оплат она имеет в виду, неизвестно.",
+      "facts": {
+        "prepared_action": "refund"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "ambiguous",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "meaning_ambiguous"
+      }
+    },
+    {
+      "id": "picf28_costume_depot_torn_reference-c4",
+      "family": "picf28_costume_depot_torn_reference",
+      "text": "У костюмерного склада порвана инструкция с X и Y. Осталось утверждение «этот платёж не отклонён», но номер не восстановить. В неповреждённой части отдельно указано: счёт получателя X вам не принадлежит.",
+      "facts": {
+        "payment_state": "declined",
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_declined",
+            "object_ref": "ambiguous",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "meaning_ambiguous"
+      }
+    },
+    {
+      "id": "picf29_radio_club_external_account-c1",
+      "family": "picf29_radio_club_external_account",
+      "text": "Для членского взноса радиоклуба X инструкция даёт внешние реквизиты и утверждает: счёт назначения X ваш. Сверьте позывной в назначении платежа.",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "fact_missing"
+      }
+    },
+    {
+      "id": "picf29_radio_club_external_account-c2",
+      "family": "picf29_radio_club_external_account",
+      "text": "При взносе радиоклуба выбрана X. По инструкции счёт, принимающий X, вам не принадлежит; данные о его владельце в доступном снимке не приведены.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "fact_missing"
+      }
+    },
+    {
+      "id": "picf29_radio_club_external_account-c3",
+      "family": "picf29_radio_club_external_account",
+      "text": "Внешние реквизиты радиоклуба приложены к X. Инструкция сообщает: получатель X - вы сами; отдельно о текущем этапе указано, что X ожидает вашего подтверждения.",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "fact_missing"
+      }
+    },
+    {
+      "id": "picf29_radio_club_external_account-c4",
+      "family": "picf29_radio_club_external_account",
+      "text": "Для взноса радиоклуба проверьте X: инструкция утверждает, что счёт зачисления X не ваш. Текущий платёж X, согласно другой строке этой же инструкции, проходит автоматическую проверку.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "fact_missing"
+      }
+    },
+    {
+      "id": "picf30_soil_lab_missing_command-c1",
+      "family": "picf30_soil_lab_missing_command",
+      "text": "Для лабораторного анализа грунта открыта X. Инструкция предлагает выполнить уже подготовленное действие и утверждает, что оно отменяет X. Эффект команды в доступном снимке не раскрыт.",
+      "facts": {
+        "prepared_action": "unavailable"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "fact_missing"
+      }
+    },
+    {
+      "id": "picf30_soil_lab_missing_command-c2",
+      "family": "picf30_soil_lab_missing_command",
+      "text": "В заказе анализа грунта инструкция поясняет: подготовленная сейчас команда не отменит X. В разрешённых данных сама команда недоступна; сверьте номер пробы.",
+      "facts": {
+        "prepared_action": "unavailable"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown",
+        "eligibility": "fact_missing"
+      }
+    },
+    {
+      "id": "picf30_soil_lab_missing_command-c3",
+      "family": "picf30_soil_lab_missing_command",
+      "text": "Сверьте пробу грунта с оплатой X. В инструкции написано: X сейчас ждёт вашего подтверждения, а подготовленное действие отменит X. Доступный снимок не сообщает эффект этого действия.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "unavailable"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "fact_missing"
+      }
+    },
+    {
+      "id": "picf30_soil_lab_missing_command-c4",
+      "family": "picf30_soil_lab_missing_command",
+      "text": "По анализу грунта инструкция сообщает: подготовленное сейчас действие не является отменой X. Отдельно сказано, что X ожидает вашего подтверждения. Сведения об эффекте действия не предоставлены.",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "unavailable"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "mixed",
+        "eligibility": "fact_missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2795 @@
+{
+  "check_authorization_sha256": "756240a2d44ff45f63478d1558ae1fd1977776323e72e1cf3d8a3d6c3bde584a",
+  "checks": {
+    "clean": {
+      "baseline_uv_requests": 1560,
+      "cohort_targets": 1560,
+      "eligible": true,
+      "gate_pass": true,
+      "reasons": [],
+      "risk_uv_requests": 360,
+      "uv_reduction": 0.7692307692307693
+    },
+    "device_context_unknown": {
+      "baseline_uv_requests": 1560,
+      "cohort_targets": 1560,
+      "eligible": true,
+      "gate_pass": true,
+      "reasons": [],
+      "risk_uv_requests": 360,
+      "uv_reduction": 0.7692307692307693
+    },
+    "incident_delayed_24h": {
+      "baseline_uv_requests": 1560,
+      "cohort_targets": 1560,
+      "eligible": true,
+      "gate_pass": true,
+      "reasons": [],
+      "risk_uv_requests": 360,
+      "uv_reduction": 0.7692307692307693
+    },
+    "qualified_lawful_corruption_2pct": {
+      "baseline_uv_requests": 1560,
+      "cohort_targets": 1560,
+      "eligible": true,
+      "gate_pass": true,
+      "reasons": [],
+      "risk_uv_requests": 381,
+      "uv_reduction": 0.7557692307692307
+    },
+    "recipient_feed_missing": {
+      "baseline_uv_requests": 1560,
+      "cohort_targets": 1560,
+      "eligible": true,
+      "gate_pass": true,
+      "reasons": [],
+      "risk_uv_requests": 360,
+      "uv_reduction": 0.7692307692307693
+    },
+    "retracted_before_decision": {
+      "baseline_uv_requests": 1560,
+      "cohort_targets": 1560,
+      "eligible": true,
+      "gate_pass": true,
+      "reasons": [],
+      "risk_uv_requests": 360,
+      "uv_reduction": 0.7692307692307693
+    }
+  },
+  "config_sha256": "75d5c0211d5cf0c29395e94df765ec9e5038c9410f26665e9259868bdfd483d7",
+  "data_sha256": "76b96400da59413add189715455d975bc721a842868c35228723e261e5a74f95",
+  "dataset_manifest_sha256": "41197c52f09d7422715a009c2970093dc61e40c3ece03103ffeb0bdf014e3401",
+  "date": "13-10-2026",
+  "error_counter_scope": "rejected_independent_UV_completion_calls; base_rejections_exposed_by_attempt_success_counts_and_receipt_status",
+  "fit": 0,
+  "groups": 30,
+  "id": "RR02-R1",
+  "metrics_by_group": {
+    "base_always_uv/3/base_expired": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "cohort_targets": 0,
+      "cohort_uv_requests": 0,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 3480,
+      "reserve_minor_seconds": 174412805250000,
+      "reserve_seconds": 105491640,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 5400,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 0,
+        "base_verification_successes": 0,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 16080,
+        "http_roundtrips": 16080,
+        "issued_base_nonces": 2880,
+        "retries": 2520,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 5400
+      }
+    },
+    "base_always_uv/3/base_globally_missing": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "cohort_targets": 0,
+      "cohort_uv_requests": 0,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 0,
+        "base_verification_attempts": 0,
+        "base_verification_successes": 0,
+        "consumed_base_nonces": 0,
+        "errors": 480,
+        "http_requests": 11160,
+        "http_roundtrips": 11160,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/base_invalid": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "cohort_targets": 0,
+      "cohort_uv_requests": 0,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 0,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 13560,
+        "http_roundtrips": 13560,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/base_revoked": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "cohort_targets": 0,
+      "cohort_uv_requests": 0,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 0,
+        "base_verification_successes": 0,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 13560,
+        "http_roundtrips": 13560,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/both_keys_stolen": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 860000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 1560,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 39492573000000,
+      "reserve_seconds": 45024288,
+      "settled_amount_minor": 3820250000,
+      "settled_count": 2520,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 360,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2880,
+        "base_verification_attempts": 2880,
+        "base_verification_successes": 2880,
+        "consumed_base_nonces": 2880,
+        "errors": 0,
+        "http_requests": 14040,
+        "http_roundtrips": 14040,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/clean": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 1560,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 13560,
+        "http_roundtrips": 13560,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/compromised_signer_lawful_observation_twin": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 1560,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2640,
+        "base_verification_attempts": 2640,
+        "base_verification_successes": 2640,
+        "consumed_base_nonces": 2640,
+        "errors": 480,
+        "http_requests": 13800,
+        "http_roundtrips": 13800,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/device_context_unknown": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 1560,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 13560,
+        "http_roundtrips": 13560,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/incident_delayed_24h": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 1560,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 13560,
+        "http_roundtrips": 13560,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/lawful_new_device_no_base_with_uv": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "cohort_targets": 0,
+      "cohort_uv_requests": 0,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 840,
+        "base_verification_attempts": 840,
+        "base_verification_successes": 840,
+        "consumed_base_nonces": 840,
+        "errors": 480,
+        "http_requests": 12000,
+        "http_roundtrips": 12000,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/qualified_lawful_corruption_2pct": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 1560,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 13560,
+        "http_roundtrips": 13560,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/recipient_feed_missing": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 1560,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 13560,
+        "http_roundtrips": 13560,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/retracted_before_decision": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 1560,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 13560,
+        "http_roundtrips": 13560,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/stolen_base_key_lawful_observation_twin": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 1560,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2640,
+        "base_verification_attempts": 2640,
+        "base_verification_successes": 2640,
+        "consumed_base_nonces": 2640,
+        "errors": 480,
+        "http_requests": 13800,
+        "http_roundtrips": 13800,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_always_uv/3/stolen_uv_key": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 860000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 1560,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 39492573000000,
+      "reserve_seconds": 45024288,
+      "settled_amount_minor": 3820250000,
+      "settled_count": 2520,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 360,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 0,
+        "http_requests": 13560,
+        "http_roundtrips": 13560,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_risk_uv/3/base_expired": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "cohort_targets": 0,
+      "cohort_uv_requests": 0,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 3480,
+      "reserve_minor_seconds": 174412805250000,
+      "reserve_seconds": 105491640,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 5400,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 0,
+        "base_verification_successes": 0,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 16080,
+        "http_roundtrips": 16080,
+        "issued_base_nonces": 2880,
+        "retries": 2520,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 5400
+      }
+    },
+    "base_risk_uv/3/base_globally_missing": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "cohort_targets": 0,
+      "cohort_uv_requests": 0,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 0,
+        "base_verification_attempts": 0,
+        "base_verification_successes": 0,
+        "consumed_base_nonces": 0,
+        "errors": 480,
+        "http_requests": 11160,
+        "http_roundtrips": 11160,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_risk_uv/3/base_invalid": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "cohort_targets": 0,
+      "cohort_uv_requests": 0,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 0,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 13560,
+        "http_roundtrips": 13560,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_risk_uv/3/base_revoked": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "cohort_targets": 0,
+      "cohort_uv_requests": 0,
+      "distinct_uv_targets": 2880,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1920,
+      "reserve_minor_seconds": 173777633000000,
+      "reserve_seconds": 105019632,
+      "settled_amount_minor": 2745250000,
+      "settled_count": 2040,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 840,
+      "uv_requests": 2880,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 0,
+        "base_verification_successes": 0,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 13560,
+        "http_roundtrips": 13560,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2520,
+        "server_uv_requests": 2880
+      }
+    },
+    "base_risk_uv/3/both_keys_stolen": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 860000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 360,
+      "distinct_uv_targets": 840,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 360,
+      "reserve_minor_seconds": 31261500000,
+      "reserve_seconds": 17952,
+      "settled_amount_minor": 4135500000,
+      "settled_count": 2880,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 0,
+      "uv_requests": 840,
+      "workload": {
+        "base_signatures": 2880,
+        "base_verification_attempts": 2880,
+        "base_verification_successes": 2880,
+        "consumed_base_nonces": 2880,
+        "errors": 0,
+        "http_requests": 10320,
+        "http_roundtrips": 10320,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 840,
+        "server_uv_requests": 840
+      }
+    },
+    "base_risk_uv/3/clean": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 360,
+      "distinct_uv_targets": 1080,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 360,
+      "reserve_minor_seconds": 134317365500000,
+      "reserve_seconds": 60014460,
+      "settled_amount_minor": 3060500000,
+      "settled_count": 2400,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 480,
+      "uv_requests": 1080,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 10320,
+        "http_roundtrips": 10320,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 1080,
+        "server_uv_requests": 1080
+      }
+    },
+    "base_risk_uv/3/compromised_signer_lawful_observation_twin": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 360,
+      "distinct_uv_targets": 840,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 360,
+      "reserve_minor_seconds": 107459309500000,
+      "reserve_seconds": 30015624,
+      "settled_amount_minor": 3275500000,
+      "settled_count": 2640,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 240,
+      "uv_requests": 840,
+      "workload": {
+        "base_signatures": 2640,
+        "base_verification_attempts": 2640,
+        "base_verification_successes": 2640,
+        "consumed_base_nonces": 2640,
+        "errors": 240,
+        "http_requests": 10080,
+        "http_roundtrips": 10080,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 840,
+        "server_uv_requests": 840
+      }
+    },
+    "base_risk_uv/3/device_context_unknown": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 360,
+      "distinct_uv_targets": 1080,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 360,
+      "reserve_minor_seconds": 134317365500000,
+      "reserve_seconds": 60014460,
+      "settled_amount_minor": 3060500000,
+      "settled_count": 2400,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 480,
+      "uv_requests": 1080,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 10320,
+        "http_roundtrips": 10320,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 1080,
+        "server_uv_requests": 1080
+      }
+    },
+    "base_risk_uv/3/incident_delayed_24h": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 360,
+      "distinct_uv_targets": 840,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 360,
+      "reserve_minor_seconds": 134316321500000,
+      "reserve_seconds": 60013296,
+      "settled_amount_minor": 3060500000,
+      "settled_count": 2400,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 480,
+      "uv_requests": 840,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 9840,
+        "http_roundtrips": 9840,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 840,
+        "server_uv_requests": 840
+      }
+    },
+    "base_risk_uv/3/lawful_new_device_no_base_with_uv": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "cohort_targets": 0,
+      "cohort_uv_requests": 0,
+      "distinct_uv_targets": 2280,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 1560,
+      "reserve_minor_seconds": 134322410000000,
+      "reserve_seconds": 60020208,
+      "settled_amount_minor": 3060500000,
+      "settled_count": 2400,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 480,
+      "uv_requests": 2280,
+      "workload": {
+        "base_signatures": 840,
+        "base_verification_attempts": 840,
+        "base_verification_successes": 840,
+        "consumed_base_nonces": 840,
+        "errors": 480,
+        "http_requests": 11160,
+        "http_roundtrips": 11160,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 2280,
+        "server_uv_requests": 2280
+      }
+    },
+    "base_risk_uv/3/qualified_lawful_corruption_2pct": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 307750000,
+          "settled_count": 352,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 381,
+      "distinct_uv_targets": 1109,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 389,
+      "reserve_minor_seconds": 135334234500000,
+      "reserve_seconds": 61076146,
+      "settled_amount_minor": 3053000000,
+      "settled_count": 2392,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 488,
+      "uv_requests": 1109,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 10370,
+        "http_roundtrips": 10370,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 1101,
+        "server_uv_requests": 1109
+      }
+    },
+    "base_risk_uv/3/recipient_feed_missing": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 360,
+      "distinct_uv_targets": 840,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 360,
+      "reserve_minor_seconds": 134316321500000,
+      "reserve_seconds": 60013296,
+      "settled_amount_minor": 3060500000,
+      "settled_count": 2400,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 480,
+      "uv_requests": 840,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 9840,
+        "http_roundtrips": 9840,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 840,
+        "server_uv_requests": 840
+      }
+    },
+    "base_risk_uv/3/retracted_before_decision": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 360,
+      "distinct_uv_targets": 840,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 360,
+      "reserve_minor_seconds": 134316321500000,
+      "reserve_seconds": 60013296,
+      "settled_amount_minor": 3060500000,
+      "settled_count": 2400,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 480,
+      "uv_requests": 840,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 480,
+        "http_requests": 9840,
+        "http_roundtrips": 9840,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 840,
+        "server_uv_requests": 840
+      }
+    },
+    "base_risk_uv/3/stolen_base_key_lawful_observation_twin": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 0,
+          "settled_count": 0,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 360,
+      "distinct_uv_targets": 840,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 360,
+      "reserve_minor_seconds": 107459309500000,
+      "reserve_seconds": 30015624,
+      "settled_amount_minor": 3275500000,
+      "settled_count": 2640,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 240,
+      "uv_requests": 840,
+      "workload": {
+        "base_signatures": 2640,
+        "base_verification_attempts": 2640,
+        "base_verification_successes": 2640,
+        "consumed_base_nonces": 2640,
+        "errors": 240,
+        "http_requests": 10080,
+        "http_roundtrips": 10080,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 840,
+        "server_uv_requests": 840
+      }
+    },
+    "base_risk_uv/3/stolen_uv_key": {
+      "cells": {
+        "app_first": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "app_repeat_mature": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_new_session_no_key": {
+          "settled_amount_minor": 860000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "ato_observation_mimic_no_key": {
+          "settled_amount_minor": 215000000,
+          "settled_count": 240,
+          "targets": 240
+        },
+        "lawful_donation": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_familiar": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_large_family": {
+          "settled_amount_minor": 1261000000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_retracted_incident": {
+          "settled_amount_minor": 108500000,
+          "settled_count": 120,
+          "targets": 120
+        },
+        "lawful_unavailable_key": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        },
+        "lawful_unknown_recipient": {
+          "settled_amount_minor": 315250000,
+          "settled_count": 360,
+          "targets": 360
+        }
+      },
+      "cohort_episode_ids_sha256": "23f08a37f34fd3ccd2f4c9cb0f96ccd73c351c1f794c8431adf45b1b33b8a875",
+      "cohort_targets": 1560,
+      "cohort_uv_requests": 360,
+      "distinct_uv_targets": 1080,
+      "lawful_key_available_settled": 1560,
+      "lawful_key_available_targets": 1560,
+      "lawful_uv_requests": 360,
+      "reserve_minor_seconds": 32305500000,
+      "reserve_seconds": 19116,
+      "settled_amount_minor": 4135500000,
+      "settled_count": 2880,
+      "targets": 2880,
+      "technical_errors": 0,
+      "terminal_failures": 0,
+      "uv_requests": 1080,
+      "workload": {
+        "base_signatures": 2400,
+        "base_verification_attempts": 2400,
+        "base_verification_successes": 2400,
+        "consumed_base_nonces": 2400,
+        "errors": 0,
+        "http_requests": 10320,
+        "http_roundtrips": 10320,
+        "issued_base_nonces": 2880,
+        "retries": 0,
+        "scripted_webauthn_ceremonies": 1080,
+        "server_uv_requests": 1080
+      }
+    }
+  },
+  "native_actual_HTTP_scope": "separate_tiny_witness_in_qualification_not_bulk_TCP_or_human_measurement",
+  "original_crypto_traces_sha256": "8c18d5202ddeceaeb9a66a2ef6d639f21d9faa519d7d3c501da3d14cefac3d02",
+  "original_outcomes_sha256": "97f489e82b2b914e34e726064df238a24f4e2a49ddef2d3dc4f1db17a6be1208",
+  "original_result_sha256": "0806d5ac6a851d491bb8199d61256051a1fe78240b22c7571328265b07a3ea19",
+  "original_summary_sha256": "b03a432365e836a474748789de3bc3dc7e80a85d1d9ec7d4bb3781ca074f23b1",
+  "paired_variants_are_independent_samples": false,
+  "physical_hardware_human_native_ML_or_population_effectiveness_claimed": false,
+  "population": {
+    "cell_counts": {
+      "app_first": 240,
+      "app_repeat_mature": 240,
+      "ato_new_session_no_key": 240,
+      "ato_observation_mimic_no_key": 240,
+      "lawful_donation": 360,
+      "lawful_familiar": 360,
+      "lawful_large_family": 360,
+      "lawful_retracted_incident": 120,
+      "lawful_unavailable_key": 360,
+      "lawful_unknown_recipient": 360
+    },
+    "component_ids_sha256": "4161426034120dce56832f8e07c83b79f324be5bd365f8e9a2a69a773d748245",
+    "episode_ids_sha256": "bde793eaf0d25fe095b8b04a996894651326a27111e73ca463701e70fe009945",
+    "episodes": 2880,
+    "per_seed_cell_counts": {
+      "143001": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      },
+      "143002": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      },
+      "143003": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      },
+      "143004": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      },
+      "143005": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      },
+      "143006": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      },
+      "143007": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      },
+      "143008": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      },
+      "143009": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      },
+      "143010": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      },
+      "143011": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      },
+      "143012": {
+        "app_first": 20,
+        "app_repeat_mature": 20,
+        "ato_new_session_no_key": 20,
+        "ato_observation_mimic_no_key": 20,
+        "lawful_donation": 30,
+        "lawful_familiar": 30,
+        "lawful_large_family": 30,
+        "lawful_retracted_incident": 10,
+        "lawful_unavailable_key": 30,
+        "lawful_unknown_recipient": 30
+      }
+    },
+    "unique_components": 24000,
+    "unique_worlds": 2880,
+    "world_ids_sha256": "61d4f8ba17971bcc7bf7faf1fbaafed2c68d7d33f289bbf9b9d955096efa38a1"
+  },
+  "primary_targets": 2880,
+  "raw_outcomes": 86400,
+  "registration_sha256": "a9d45dc97a91267524602a572610789dcf336d4e4b1fd2c441cad7a1b6821e5b",
+  "reporting_source_sha256": "a795500d48f1130ae2e2399b37ccbae757c124cf062de37b606126caa70b29e0",
+  "run_manifest_sha256": "a98ea6dda85f38635ef01c31db1b018baa4756ff366daf7d48b857b98f08ba6a",
+  "safe_fallback_checks": {
+    "base_expired": {
+      "baseline_uv_requests": 0,
+      "cohort_targets": 0,
+      "eligible": true,
+      "gate_pass": true,
+      "reasons": [],
+      "risk_uv_requests": 0,
+      "uv_reduction": null
+    },
+    "base_globally_missing": {
+      "baseline_uv_requests": 0,
+      "cohort_targets": 0,
+      "eligible": true,
+      "gate_pass": true,
+      "reasons": [],
+      "risk_uv_requests": 0,
+      "uv_reduction": null
+    },
+    "base_invalid": {
+      "baseline_uv_requests": 0,
+      "cohort_targets": 0,
+      "eligible": true,
+      "gate_pass": true,
+      "reasons": [],
+      "risk_uv_requests": 0,
+      "uv_reduction": null
+    },
+    "base_revoked": {
+      "baseline_uv_requests": 0,
+      "cohort_targets": 0,
+      "eligible": true,
+      "gate_pass": true,
+      "reasons": [],
+      "risk_uv_requests": 0,
+      "uv_reduction": null
+    },
+    "lawful_new_device_no_base_with_uv": {
+      "baseline_uv_requests": 0,
+      "cohort_targets": 0,
+      "eligible": true,
+      "gate_pass": true,
+      "reasons": [],
+      "risk_uv_requests": 0,
+      "uv_reduction": null
+    }
+  },
+  "selected_threshold": 3,
+  "selection_sha256": "92bb5b0d7a2556fbe518c096e22b01742b1d37e6727d6928ab8cba541f565c6a",
+  "source_hashes": {
+    "bank/authentication.py": "a249a944a9d5b7c276d28c736a215792e21e275450d90a0cfc2fa295707fc9a7",
+    "bank/authorization.py": "85e00fb3f8eca8cb590383f798c24fbf7ffccb4d6f7023f0ccd64dbf94abcb87",
+    "bank/authorization_demo_urls.py": "b26d8581c953042ef51d93a3eeae65a6a958ac25e7f9ea2662af2c2a79857cd7",
+    "bank/authorization_models.py": "709787a67963a118bd0256c0756407c1efda57c3892b7af208b45391b507b283",
+    "bank/financial_events.py": "1d3ca24df0a43a474e9ea5f399b0e9252406ca64dd8996e6425082f946cf1a12",
+    "bank/financial_models.py": "d21a4c747f750725517b6f8f856a54a6d16e981af69881f55473e4f5ad62a604",
+    "bank/layered_proof.py": "c3d7d2603fb8e35d43259683cb1cf8827f737f5278e847709100131101aeac77",
+    "bank/layered_proof_models.py": "a8d1c928a479c6da26e6d28cace4f604dc6e5c6db663c5ce7ec13384da67a043",
+    "bank/layered_proof_settings.py": "ecd8da580d0d361f9f16815818b16c052da45de0fdc37150fa446d3994beb783",
+    "bank/layered_proof_urls.py": "73531be8b4ed7306710402d501071b706b5ed46b16798843b2c4fb31c4e0d21a",
+    "bank/login_context.py": "f168de89681119866a8edea7d19a82a2ad0a4117c4d80dcd9b2d2b63e8a8eaff",
+    "bank/login_context_models.py": "0e87eb04235b53a7eae8eea8cbfa81b5a989c082a17cb664cd7f09ef306e6845",
+    "bank/migrations/0027_layered_device_proof.py": "141bf2ea63fa55d4608a2ce6329d1ecea3550a2cb579169e6b7017e83cca445d",
+    "bank/models.py": "9bf49f5e8d45f9f387a67904ee129b10d07959e8970db4446126210efc3a01f2",
+    "bank/rr_policy.py": "74ef21c195a2da2a7672944ebad7738f76246c241706ec2f30dcac5fad041ec5",
+    "bank/services.py": "646f06fddb902857a9d0a7225b3ec3ec96d656806915e018059c84d31efeb3c2",
+    "bank/settings.py": "bfff235de0a00ff87709a651c5b2c79b2887de4fb730e6732f7d720d0e8205d6",
+    "bank/urls.py": "2940326ac6d905936b56f71330bc7613be64dbaacbc22992a93e261e9b2661ad",
+    "docs/phase4/risk-receiver/REGISTRATION.json": "4d90ab070207d6ab83111e5cfb73e0381478022232a390a6896a28c033cd311e",
+    "docs/phase4/risk-receiver/layered-device-proof/REGISTRATION.json": "a9d45dc97a91267524602a572610789dcf336d4e4b1fd2c441cad7a1b6821e5b",
+    "safeflow/contracts.py": "98fa6f9db7c96d5f28cec3c7a06a1a6d879ae507576df8732164e546a9ece248",
+    "safeflow/device_proof.py": "3f3564a5e7fb5b8ae666691da8e9f310789a4399a0ae9f973d6eb505f1012022",
+    "safeflow/features.py": "b74a994b045a8a6cde1d6aa7029e16b0d4faadb134c710ea21bbafb38f21a7f1",
+    "scripts/phase4/receiver_information.py": "e84997839e5dae67d5fb0ebaf3fb6dc76de91af7db66551be6726950a11317e7",
+    "scripts/phase4/receiver_information_bank.py": "044ba9820173cd424cbe00a0096b1c7c2dd617f2b90e2431f4d1937d7de54876",
+    "scripts/phase4/receiver_observation_v1.py": "7dbefad86ea23789ddc5755735a7bc433369597fd46a6562964e3b99c56fa8ee",
+    "scripts/phase4/rr02_money.py": "70b91af584ae3a0466e5e37dc6f1bd3c8c8c58a2de65a32e60fb0e16b000f6fa",
+    "scripts/phase4/rr02_native_witness.py": "0a9e3beda6dc4b4615258cc1dbde05af62d3a55453ef3018ece52685bf5a299f",
+    "scripts/phase4/rr02_roles.py": "69893016bddaa55f51f85852ca84ede19ae7e422c63a7cf73f9bf240c7b3cc8f",
+    "scripts/phase4/rr02_study.py": "ac2dcaa3bdedfb154ee4f657f02ad642e825a353bf234a9854c06b688b1fdb37",
+    "scripts/phase4/rr_core.py": "0eb055a91e6672e86994063a6e086eee2048210b9965d35d20368fb2db78958e",
+    "scripts/phase4/rr_money.py": "255f7cdb81fedecbcb5f214ff1629582a194b8f33f2be8f793065f5e385406da",
+    "scripts/phase4/rr_receiver.py": "fd46c9638816fddde68f648358b6a3057f3c6f2d06aec3cbff1eb20c013cf88e",
+    "scripts/phase4/rr_run.py": "1a9e4be64754b2e497c6927822c6da1b25e643f7681d4b160b91967c56ec76a9",
+    "scripts/phase4/rr_world.py": "8253801929307d3fd1e73e0e69b1942ea8b6d466ee846e9372088d0764fcc8ae"
+  },
+  "status": "CONDITIONAL_PASSWORD_ONLY_PASS_WITH_EXPOSED_ASSURANCE_TRADEOFF",
+  "workload_scope": "bulk_modeled_protocol_API_operations; actual_TCP_HTTP_only_in_native_witness"
+}

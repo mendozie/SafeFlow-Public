@@ -1,0 +1,60 @@
+{
+  "protocol_version": "lab-quality-cycle9.train-only-tail-pairlogit.v1",
+  "declared_on": "27-09-2026",
+  "status": "prefit_frozen_before_preparation",
+  "hypothesis": "On the unchanged 85 public features, train-only pairs against high-scoring observed negatives may improve ranking at the required 0.005 FPR edge. This is a bounded approximation to low-FPR ranking, not a proof that the available observations suffice.",
+  "adaptivity_disclosure": "Defined after negative cycle7 and cycle8 development results on reused worlds. It is not an independent final test. In-sample cycle7 CatBoost train scores mine hard negatives and may underestimate out-of-sample difficulty; no OOF model is fitted in this one-attempt cycle.",
+  "source": {
+    "cycle7_protocol_sha256": "e21e5767b2c0c0ed72b516d5fb986b1edc398effd667ed52e7c2aabd380745a0",
+    "cycle7_preregistration_sha256": "569977c494307bbe672a5cf6765f6d7d4d1f92cbec74499193c897841aaa96df",
+    "cycle7_fit_preregistration_sha256": "cbc28cdf9e5fbdb27beb2ab16c422034956ee02514897310251e1f44af8aa90a",
+    "cycle7_worlds_index_sha256": "7357a64ec49de9a90ee9a16d8cd6adf447d1fdaf9b69d86c37de010119fcfa93",
+    "cycle7_selection_sha256": "9159535b4134998dcdf75ea62a7bf94cf5978ab35bf0bf93618569663e5177aa",
+    "cycle7_catboost_manifest_sha256": "6517953a278265416ca1bbfe879cfb1ed89af06eefc6f31382e2f48532bd4765",
+    "cycle7_catboost_resource_report_sha256": "f295eabd0641f75673787c303d2e0e70ed5a36a78db99eb6edc86ea03c22b8db",
+    "cycle8_protocol_sha256": "ad239a1c7082bf4845ff06acdb5b629d4741176026aa44ce818e6d78793cbcc7",
+    "cycle8_selection_sha256": "a877c8279fc90219de0523a6a89c7a7ad51c4414030292ceaa50092dd798383b"
+  },
+  "input": "Reuse exact cycle7-v2 85-column public matrices, five aligned weighted train worlds, six nominal validation groups, required development stresses and diagnostic controls. No generator, feature or label changes. Only observed train labels select explicit pairs.",
+  "training_worlds": [
+    "nominal",
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys"
+  ],
+  "pair_mining": {
+    "source": "frozen cycle7 CatBoost in-sample predict_proba[:,1] on aligned train rows only",
+    "hard_negative_fraction_per_world_dataset": 0.005,
+    "hard_negatives_per_observed_positive": 8,
+    "uniform_nonhard_negatives_per_observed_positive": 2,
+    "seed": 9109,
+    "tie_break": "public event_id",
+    "group": "world and dataset, never cross-group",
+    "positive_version_pair_mass": 0.2,
+    "pair_weight": 0.02,
+    "freeze_before_fit": "Save and hash baseline train scores, sorted row identities, pair indices, group IDs and pair weights before any cycle9 fit. No private truth, case ID or validation scores enter pair mining."
+  },
+  "candidate": {
+    "name": "tail_pairlogit_85_catboost",
+    "family": "catboost_ranker",
+    "parameters": {
+      "iterations": 500,
+      "depth": 6,
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 5.0,
+      "loss_function": "PairLogit",
+      "thread_count": 4,
+      "random_seed": 42,
+      "verbose": false,
+      "allow_writing_files": false
+    },
+    "preprocessing": "ObservedTrainingColumns fit only on all five aligned train worlds, then one CatBoost Pool with contiguous world×dataset group IDs and explicit pairs/pairs_weight; no object sample_weight substitution."
+  },
+  "score_rule": "Use CatBoostRanker.predict raw scores, then one fixed float64 sigmoid(raw) for the existing [0,1] common-threshold selector. The transformed value is an uncalibrated monotone ranking score, not a fraud probability. Save both raw and transformed scores, fail if distinct finite raw scores collide after transform on scored development rows. No validation-fitted calibration.",
+  "selection_and_gates": "Choose one threshold on six nominal validation groups by greatest minimum recall with FPR<=0.005, precision>=0.50 and nonzero alerts in every group; ties lower worst FPR then higher threshold. Transfer unchanged to all required development stresses: increased mixed use, quarter manager device rotation, delayed noisy reports, more stolen keys and two single-use groups. Passing requires recall>=0.60, FPR<=0.005, precision>=0.50 and nonzero alerts in every nominal and required stress group. Diagnostic information-removal controls do not become gates.",
+  "resources_from_cycle5": true,
+  "maximum_new_fit_attempts": 1,
+  "fresh_final_status": "closed_until_cycle9_development_gates_pass",
+  "stopping_rule": "No post-score changes to data, pair construction, model, threshold or gate. If the single candidate fails or resource supervision is incomplete, save null selection and keep final closed. No bank activation."
+}

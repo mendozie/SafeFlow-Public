@@ -1,0 +1,940 @@
+{
+  "schema": "source-target-bridge.e00.published-result.v1",
+  "reported_on": "05-10-2026",
+  "executed_on": "05-10-2026",
+  "status": "complete_with_gaps",
+  "output_alias": "E00Run",
+  "alias_resolution": "E00Run is resolved by the private source-target-bridge-e00.local.json in the existing local phase4 storage; physical mapping is not published.",
+  "provenance": {
+    "source_commit": "70c2397b68e0492ef07a21eeb42be948d09fef58",
+    "registration_published_commit": "14308f0c24272755cfb1627df08885fba2455265",
+    "registration_sha256": "4bf0c9cdeca5426b31dbe2c50c6aa9c1d62a2cd87ec7d2a694a1c19c5bb1ef9f",
+    "result_sha256": "41f9614304899e5bffc6b1ed0d4c4c85778faec1166307b2f09ced7c9273ba8c",
+    "resources_sha256": "5e978912b3b74e2fe84201ce96d73a5801239d7666cf319e1bd4801a8fef6dfc",
+    "attempt_started_sha256": "e531c6182daeaa0a6771403084e47986323f72ac9b32f2a54290551775e2eae2",
+    "attempt_ended_sha256": "815fb8c374e3e2f541e31089e66c111abee2388c4b0c88885cfd9ad88934b5ee",
+    "closure_sha256": "dd156eeb2e3d15849ac73741b21f7175ee7a4bdb900aa8160db5c52e126eb831",
+    "registered_worker_date_literal": "03-10-2026",
+    "date_scope": "Source/marker/result retained the literal registration-era date03-10-2026. Actual formal execution was05-10-2026 after explicit resume; this independent receipt disambiguates the dates without changing registered bytes."
+  },
+  "execution": {
+    "scientific_attempts": 1,
+    "fits": 0,
+    "new_worlds": 0,
+    "final_allowed": false,
+    "activation_allowed": false,
+    "resources": {
+      "cpu_affinity": [
+        0
+      ],
+      "descendants_after_cleanup": false,
+      "descendants_after_worker_exit": false,
+      "elapsed_seconds": 0.336342699942179,
+      "job_commit_limit_bytes": 1073741824,
+      "limit_exceeded": null,
+      "monitor_error": null,
+      "numerical_threads": 1,
+      "peak_rss_bytes": 165175296,
+      "reason": null,
+      "returncode": 0,
+      "rss_scope": "supervisor plus complete owned Windows job; sampled total RSS",
+      "sampling_interval_seconds": 0.25,
+      "stage": "intake",
+      "status": "succeeded",
+      "stdout_stderr_path": "worker-intake.log"
+    },
+    "attempt_elapsed_seconds": 8.59636159997899,
+    "files_before_closure": 46,
+    "bytes_before_closure": 2594459
+  },
+  "verification": {
+    "pinned_inputs_verified_before_after": 71,
+    "pause_inventory_unchanged": true,
+    "live_runtime_unchanged": true,
+    "reviewed_execution_bytes_unchanged": true,
+    "saved_examples_exact_actual_expected": 14
+  },
+  "registered_intake": {
+    "schema": "source-target-bridge.e00.result.v1",
+    "checked_on": "03-10-2026",
+    "status": "intake_complete_with_gaps",
+    "registration_sha256": "4bf0c9cdeca5426b31dbe2c50c6aa9c1d62a2cd87ec7d2a694a1c19c5bb1ef9f",
+    "fits": 0,
+    "new_worlds": 0,
+    "inference": 0,
+    "threshold_searches": 0,
+    "final_evaluations": 0,
+    "activation": false,
+    "existing_source_rows_obtained": 0,
+    "readiness": {
+      "dimensions": {
+        "rights": null,
+        "version": null,
+        "rows": false,
+        "keys": null,
+        "settlement": null,
+        "timing": null,
+        "labels": null,
+        "coverage": null,
+        "entitlement": null,
+        "target": false
+      },
+      "statuses": [
+        "ACCESS_LIMITED",
+        "VERSION_UNBOUND",
+        "SCHEMA_GAPS",
+        "SEMANTIC_GAPS",
+        "TIMING_ASSUMPTIONS",
+        "LABEL_GAPS",
+        "COVERAGE_UNKNOWN",
+        "ENTITLEMENT_UNVERIFIED",
+        "INAPPLICABLE_TARGET"
+      ],
+      "source_ready_within_scope": false
+    },
+    "scope_targets": {
+      "consumer_APP_bank_transfer": "Documented candidate population; predecision attempt/settlement bridge and row support unestablished",
+      "ATO": "No documented ATO outcome or session observation support in inspected source",
+      "historical_v2_transfer_credit_purchase_APP_ATO": "INAPPLICABLE_TARGET: no composite FCA APP plus external ATO mixture and no purchase-scam to credit-purchase substitution",
+      "Russian_bank_population": "Not calibrated or measured; UK synthetic source remains separately labelled",
+      "first_vs_subsequent": "First quiet receiver may have valid empty history; later history does not establish first-payment fraud discrimination",
+      "support_unit": "Existing rows/cases/owners/components and linked repeated scam payments must be counted separately; current rows=0, all such support unknown"
+    },
+    "field_groups": [
+      {
+        "table_template": "bank_personal_transactions and bank_business_transactions",
+        "source_fields": [
+          "tid",
+          "sort_code",
+          "account_number",
+          "counterparty_sort_code",
+          "counterparty_account_number"
+        ],
+        "role": "join_only",
+        "target": "instruction/event identity and namespaced sender/receiver account keys",
+        "first_availability": "unknown",
+        "bank_view": "Own bank export or separately established feed; matching foreign IDs does not confer visibility",
+        "nr05_mapping": "event_id/instruction_id/account keys only after uniqueness, nullable endpoint, direction and namespace proof",
+        "conditions": "Keep sort_code/account_number as strings including leading zeros; tid uniqueness and cross-bank replication are unknown; no raw ID predictor",
+        "evidence": "Unversioned ER diagram, not exact v9.3 DDL"
+      },
+      {
+        "table_template": "bank_personal_transactions and bank_business_transactions",
+        "source_fields": [
+          "timestamp",
+          "amount",
+          "original_currency",
+          "transaction_type",
+          "account_type",
+          "transaction_category"
+        ],
+        "role": "conditional_past_observation",
+        "target": "Settled historical transfer amount, event time, direction, currency and operation type",
+        "first_availability": "No source_observed_at/bank_received_at/decision_available_at visible in inspected ER; unknown",
+        "bank_view": "Own available past only; foreign onward unknown without entitled feed",
+        "nr05_mapping": "occurred_at/positive amount_minor require documented settlement, debit-credit direction, unit conversion and currency-homogeneous windows; observed_at must not be invented",
+        "conditions": "No direct float-to-minor truncation, GBP-as-RUB import or treating every transaction as an assessed instruction; category c.refunds is separate retrospective event",
+        "evidence": "ER; overview pages 6 and 9; paymentcodes.csv lookup only"
+      },
+      {
+        "table_template": "bank_personal_transactions and bank_business_transactions",
+        "source_fields": [
+          "balance",
+          "narrative",
+          "merchant_name",
+          "first_party_agent_id",
+          "counterparty_agent_id"
+        ],
+        "role": "excluded_or_separate_future_contract",
+        "target": "Post-transaction balance, free text and synthetic cross-organisation IDs",
+        "first_availability": "unknown",
+        "bank_view": "Research export access is separate from a bank's predecision entitlement",
+        "nr05_mapping": "Not in fixed numeric 57; current balance/outcome cannot enter history; global IDs are not receiver roles or source-routing rules",
+        "conditions": "Historical causally available balance/text would need a separately registered projection, redaction and timestamp semantics; no unannounced feature expansion",
+        "evidence": "ER; overview pages 6 and 10"
+      },
+      {
+        "table_template": "bank_cop",
+        "source_fields": [
+          "tid",
+          "timestamp",
+          "transaction_timestamp",
+          "first_party_sort_code",
+          "first_party_account_number",
+          "counterparty_sort_code",
+          "counterparty_account_number",
+          "first_party_agent_id",
+          "counterparty_agent_id",
+          "counterparty_name_check",
+          "cop_check_result",
+          "cop_overridden"
+        ],
+        "role": "conditional_predecision_response_or_later_action",
+        "target": "CoP query/response and distinct customer override action",
+        "first_availability": "Response received_at/expiry and override ordering unknown; timestamp alone insufficient",
+        "bank_view": "Querying bank response only if separately documented; no raw onward ledger entitlement",
+        "nr05_mapping": "Risk response cannot be imported as complete receiver edges; no CoP predictor in existing 57",
+        "conditions": "Do not route observation by fraud.kind/success; distinguish absent, failed, expired, negative and positive response; override may occur after chosen decision point",
+        "evidence": "ER; overview pages 9-10, modelled CoP likelihoods, not measured banking frequencies"
+      },
+      {
+        "table_template": "bank_personal_accounts, credit_card_accounts, loan_accounts, savings_accounts, mortgage_accounts",
+        "source_fields": [
+          "account_id",
+          "customer_id",
+          "account_number",
+          "sort_code",
+          "account_currency",
+          "open_date",
+          "balance_amount",
+          "current_balance",
+          "available_credit",
+          "credit_limit",
+          "loan_status",
+          "interest_rate"
+        ],
+        "role": "join_only_or_excluded_end_state",
+        "target": "Account linkage, funding capabilities and final product state",
+        "first_availability": "Historical product terms and balances unversioned; final snapshot not predecision history",
+        "bank_view": "Own account only after namespaced relationship proof",
+        "nr05_mapping": "Keys only where proved; no final balance/available credit, final SETTLED loan or later product state as historical capacity",
+        "conditions": "No attempt/hold/credit-reserve model inferred from final account tables. Documented credit bills paid in full without interest are a simplification, not RF product coverage",
+        "evidence": "ER; overview pages 7-8"
+      },
+      {
+        "table_template": "people, people_vulnerabilities, people_credit_history and bank_personal_customers",
+        "source_fields": [
+          "agent_id",
+          "is_fraudster",
+          "credit_score",
+          "date",
+          "category",
+          "subtype",
+          "customer_id"
+        ],
+        "role": "private_or_excluded_end_state_join_only",
+        "target": "Private roles, final vulnerability/credit and customer joins",
+        "first_availability": "End-state/static vulnerability and credit score; no proved historical value",
+        "bank_view": "Bank customer knowledge is not access to global person/telco records",
+        "nr05_mapping": "is_fraudster/private role excluded; IDs join-only after entitlement; no static final state in 57",
+        "conditions": "Consumer vulnerability is not fraud truth; roles cannot determine which records are made available",
+        "evidence": "ER; overview pages 5-6, 8 and 10"
+      },
+      {
+        "table_template": "fraud",
+        "source_fields": [
+          "fraud_id",
+          "tid",
+          "timestamp",
+          "kind",
+          "fraudster_agent_id",
+          "victim_agent_id",
+          "victim_account_number",
+          "victim_sort_code",
+          "fraudster_account_number",
+          "fraudster_sort_code",
+          "amount",
+          "success",
+          "failure_reason",
+          "refunded_fraud"
+        ],
+        "role": "truth_outcome_case_grouping_only",
+        "target": "Attempted/successful consumer APP event and linked recurring scam case; distinct from action or investigation",
+        "first_availability": "Report/adjudication/label-arrival/maturity clocks unknown; event timestamp is not label-arrival",
+        "bank_view": "Ground truth evaluation layer; not a predecision feature or automatic mature lawful label",
+        "nr05_mapping": "No predictor/private routing. Join case and transaction separately, keep repeated payments and unsuccessful attempts; successful recurring scam may coexist with failure_reason",
+        "conditions": "No fraud table absence=lawful inference without completeness; outcome success/refund separate from intent truth; ATO unsupported; pending/censored retained",
+        "evidence": "ER; overview pages 8-9"
+      },
+      {
+        "table_template": "operator_cdrs and operator_tmdrs",
+        "source_fields": [
+          "cdrid",
+          "tmdrid",
+          "start_time",
+          "stop_time",
+          "time",
+          "origin_number",
+          "destination_number",
+          "duration"
+        ],
+        "role": "unestablished_external_observation",
+        "target": "Calls/texts potentially preceding APP or external risk-response metadata",
+        "first_availability": "Bank receipt, entitlement, consent/provider scope and retention unknown; call start is not receipt or call end",
+        "bank_view": "Telco export does not imply bank access; separate authorised source required",
+        "nr05_mapping": "No raw telco history in receiver ledger or fixed 57; cannot create session ATO support",
+        "conditions": "Cross-sector global agent_id linkage is a simulation simplification, not bank permissions",
+        "evidence": "ER; overview pages 6 and 10"
+      },
+      {
+        "table_template": "external_payment_codes",
+        "source_fields": [
+          "bank_id",
+          "transaction_type",
+          "description"
+        ],
+        "role": "schema_lookup_only",
+        "target": "Bank-specific transaction type descriptions",
+        "first_availability": "Document lookup known now; temporal validity per row unknown",
+        "bank_view": "Public lookup, not a transaction feed",
+        "nr05_mapping": "Can guide future direction/operation decoding after exact table/version and semantics proof",
+        "conditions": "CSV lookup rows do not count as the requested 100-500 linked transaction/CoP/fraud samples",
+        "evidence": "ER; overview page 4; pinned paymentcodes.csv"
+      }
+    ],
+    "missing_contract": [
+      "Exact v9.3 live DDL/export hashes, nullable keys and uniqueness/order constraints",
+      "Documented export/research/training/redistribution terms; source bank entitlement separately",
+      "Existing linked 100-500 transaction/CoP/fraud rows including lawful/attempted/blocked/successful/repeated and quiet-first cases",
+      "Settlement/attempt/funding/debit-credit/refund and revision semantics, currency and minor units",
+      "source_observed_at/bank_received_at/decision_available_at/revision_available_at or explicitly declared timing assumptions",
+      "Label report/adjudication/arrival/maturity, pending/censored and lawful completeness",
+      "Own-bank/foreign/telco scope, coverage from/until, completeness and known zero vs partial vs unknown",
+      "Separately defined target population/operations and support units; no composite APP/ATO quality gate"
+    ],
+    "asof_examples": {
+      "scope": "14_literal_contract_examples_no_FCA_rows_no_population_inference",
+      "status": "passed",
+      "examples": [
+        {
+          "name": "late_receipt_changes_oracle_but_not_available_prefix",
+          "actual": {
+            "canonical_records": 2,
+            "bank_prefix_records": 1,
+            "projection": {
+              "source_available": 1,
+              "receiver_missing": 0,
+              "onward_available": 0,
+              "incoming_observed_count_1h": 1,
+              "incoming_observed_minor_1h": 100,
+              "incoming_distinct_counterparties_lower_bound_1h": 1,
+              "incoming_counterparty_missing_count_1h": 0,
+              "incoming_complete_1h": 0,
+              "incoming_total_count_1h": null,
+              "incoming_total_minor_1h": null,
+              "incoming_total_distinct_counterparties_1h": null,
+              "outgoing_observed_count_1h": null,
+              "outgoing_observed_minor_1h": null,
+              "outgoing_distinct_counterparties_lower_bound_1h": null,
+              "outgoing_counterparty_missing_count_1h": null,
+              "outgoing_complete_1h": 0,
+              "outgoing_total_count_1h": null,
+              "outgoing_total_minor_1h": null,
+              "outgoing_total_distinct_counterparties_1h": null,
+              "incoming_observed_count_24h": 1,
+              "incoming_observed_minor_24h": 100,
+              "incoming_distinct_counterparties_lower_bound_24h": 1,
+              "incoming_counterparty_missing_count_24h": 0,
+              "incoming_complete_24h": 0,
+              "incoming_total_count_24h": null,
+              "incoming_total_minor_24h": null,
+              "incoming_total_distinct_counterparties_24h": null,
+              "outgoing_observed_count_24h": null,
+              "outgoing_observed_minor_24h": null,
+              "outgoing_distinct_counterparties_lower_bound_24h": null,
+              "outgoing_counterparty_missing_count_24h": null,
+              "outgoing_complete_24h": 0,
+              "outgoing_total_count_24h": null,
+              "outgoing_total_minor_24h": null,
+              "outgoing_total_distinct_counterparties_24h": null,
+              "incoming_observed_count_30d": 1,
+              "incoming_observed_minor_30d": 100,
+              "incoming_distinct_counterparties_lower_bound_30d": 1,
+              "incoming_counterparty_missing_count_30d": 0,
+              "incoming_complete_30d": 0,
+              "incoming_total_count_30d": null,
+              "incoming_total_minor_30d": null,
+              "incoming_total_distinct_counterparties_30d": null,
+              "outgoing_observed_count_30d": null,
+              "outgoing_observed_minor_30d": null,
+              "outgoing_distinct_counterparties_lower_bound_30d": null,
+              "outgoing_counterparty_missing_count_30d": null,
+              "outgoing_complete_30d": 0,
+              "outgoing_total_count_30d": null,
+              "outgoing_total_minor_30d": null,
+              "outgoing_total_distinct_counterparties_30d": null,
+              "unresolved_receiver_count_1h": 0,
+              "unresolved_sender_count_1h": 0,
+              "unresolved_receiver_count_24h": 0,
+              "unresolved_sender_count_24h": 0,
+              "unresolved_receiver_count_30d": 0,
+              "unresolved_sender_count_30d": 0
+            }
+          },
+          "expected": {
+            "canonical_records": 2,
+            "bank_prefix_records": 1,
+            "projection": {
+              "source_available": 1,
+              "receiver_missing": 0,
+              "onward_available": 0,
+              "incoming_observed_count_1h": 1,
+              "incoming_observed_minor_1h": 100,
+              "incoming_distinct_counterparties_lower_bound_1h": 1,
+              "incoming_counterparty_missing_count_1h": 0,
+              "incoming_complete_1h": 0,
+              "incoming_total_count_1h": null,
+              "incoming_total_minor_1h": null,
+              "incoming_total_distinct_counterparties_1h": null,
+              "outgoing_observed_count_1h": null,
+              "outgoing_observed_minor_1h": null,
+              "outgoing_distinct_counterparties_lower_bound_1h": null,
+              "outgoing_counterparty_missing_count_1h": null,
+              "outgoing_complete_1h": 0,
+              "outgoing_total_count_1h": null,
+              "outgoing_total_minor_1h": null,
+              "outgoing_total_distinct_counterparties_1h": null,
+              "incoming_observed_count_24h": 1,
+              "incoming_observed_minor_24h": 100,
+              "incoming_distinct_counterparties_lower_bound_24h": 1,
+              "incoming_counterparty_missing_count_24h": 0,
+              "incoming_complete_24h": 0,
+              "incoming_total_count_24h": null,
+              "incoming_total_minor_24h": null,
+              "incoming_total_distinct_counterparties_24h": null,
+              "outgoing_observed_count_24h": null,
+              "outgoing_observed_minor_24h": null,
+              "outgoing_distinct_counterparties_lower_bound_24h": null,
+              "outgoing_counterparty_missing_count_24h": null,
+              "outgoing_complete_24h": 0,
+              "outgoing_total_count_24h": null,
+              "outgoing_total_minor_24h": null,
+              "outgoing_total_distinct_counterparties_24h": null,
+              "incoming_observed_count_30d": 1,
+              "incoming_observed_minor_30d": 100,
+              "incoming_distinct_counterparties_lower_bound_30d": 1,
+              "incoming_counterparty_missing_count_30d": 0,
+              "incoming_complete_30d": 0,
+              "incoming_total_count_30d": null,
+              "incoming_total_minor_30d": null,
+              "incoming_total_distinct_counterparties_30d": null,
+              "outgoing_observed_count_30d": null,
+              "outgoing_observed_minor_30d": null,
+              "outgoing_distinct_counterparties_lower_bound_30d": null,
+              "outgoing_counterparty_missing_count_30d": null,
+              "outgoing_complete_30d": 0,
+              "outgoing_total_count_30d": null,
+              "outgoing_total_minor_30d": null,
+              "outgoing_total_distinct_counterparties_30d": null,
+              "unresolved_receiver_count_1h": 0,
+              "unresolved_sender_count_1h": 0,
+              "unresolved_receiver_count_24h": 0,
+              "unresolved_sender_count_24h": 0,
+              "unresolved_receiver_count_30d": 0,
+              "unresolved_sender_count_30d": 0
+            }
+          },
+          "passed": true
+        },
+        {
+          "name": "available_old_record_changes_prefix_but_not_57_windows",
+          "actual": {
+            "canonical_records": 2,
+            "bank_prefix_records": 2,
+            "projection": {
+              "source_available": 1,
+              "receiver_missing": 0,
+              "onward_available": 0,
+              "incoming_observed_count_1h": 1,
+              "incoming_observed_minor_1h": 100,
+              "incoming_distinct_counterparties_lower_bound_1h": 1,
+              "incoming_counterparty_missing_count_1h": 0,
+              "incoming_complete_1h": 0,
+              "incoming_total_count_1h": null,
+              "incoming_total_minor_1h": null,
+              "incoming_total_distinct_counterparties_1h": null,
+              "outgoing_observed_count_1h": null,
+              "outgoing_observed_minor_1h": null,
+              "outgoing_distinct_counterparties_lower_bound_1h": null,
+              "outgoing_counterparty_missing_count_1h": null,
+              "outgoing_complete_1h": 0,
+              "outgoing_total_count_1h": null,
+              "outgoing_total_minor_1h": null,
+              "outgoing_total_distinct_counterparties_1h": null,
+              "incoming_observed_count_24h": 1,
+              "incoming_observed_minor_24h": 100,
+              "incoming_distinct_counterparties_lower_bound_24h": 1,
+              "incoming_counterparty_missing_count_24h": 0,
+              "incoming_complete_24h": 0,
+              "incoming_total_count_24h": null,
+              "incoming_total_minor_24h": null,
+              "incoming_total_distinct_counterparties_24h": null,
+              "outgoing_observed_count_24h": null,
+              "outgoing_observed_minor_24h": null,
+              "outgoing_distinct_counterparties_lower_bound_24h": null,
+              "outgoing_counterparty_missing_count_24h": null,
+              "outgoing_complete_24h": 0,
+              "outgoing_total_count_24h": null,
+              "outgoing_total_minor_24h": null,
+              "outgoing_total_distinct_counterparties_24h": null,
+              "incoming_observed_count_30d": 1,
+              "incoming_observed_minor_30d": 100,
+              "incoming_distinct_counterparties_lower_bound_30d": 1,
+              "incoming_counterparty_missing_count_30d": 0,
+              "incoming_complete_30d": 0,
+              "incoming_total_count_30d": null,
+              "incoming_total_minor_30d": null,
+              "incoming_total_distinct_counterparties_30d": null,
+              "outgoing_observed_count_30d": null,
+              "outgoing_observed_minor_30d": null,
+              "outgoing_distinct_counterparties_lower_bound_30d": null,
+              "outgoing_counterparty_missing_count_30d": null,
+              "outgoing_complete_30d": 0,
+              "outgoing_total_count_30d": null,
+              "outgoing_total_minor_30d": null,
+              "outgoing_total_distinct_counterparties_30d": null,
+              "unresolved_receiver_count_1h": 0,
+              "unresolved_sender_count_1h": 0,
+              "unresolved_receiver_count_24h": 0,
+              "unresolved_sender_count_24h": 0,
+              "unresolved_receiver_count_30d": 0,
+              "unresolved_sender_count_30d": 0
+            }
+          },
+          "expected": {
+            "canonical_records": 2,
+            "bank_prefix_records": 2,
+            "projection": {
+              "source_available": 1,
+              "receiver_missing": 0,
+              "onward_available": 0,
+              "incoming_observed_count_1h": 1,
+              "incoming_observed_minor_1h": 100,
+              "incoming_distinct_counterparties_lower_bound_1h": 1,
+              "incoming_counterparty_missing_count_1h": 0,
+              "incoming_complete_1h": 0,
+              "incoming_total_count_1h": null,
+              "incoming_total_minor_1h": null,
+              "incoming_total_distinct_counterparties_1h": null,
+              "outgoing_observed_count_1h": null,
+              "outgoing_observed_minor_1h": null,
+              "outgoing_distinct_counterparties_lower_bound_1h": null,
+              "outgoing_counterparty_missing_count_1h": null,
+              "outgoing_complete_1h": 0,
+              "outgoing_total_count_1h": null,
+              "outgoing_total_minor_1h": null,
+              "outgoing_total_distinct_counterparties_1h": null,
+              "incoming_observed_count_24h": 1,
+              "incoming_observed_minor_24h": 100,
+              "incoming_distinct_counterparties_lower_bound_24h": 1,
+              "incoming_counterparty_missing_count_24h": 0,
+              "incoming_complete_24h": 0,
+              "incoming_total_count_24h": null,
+              "incoming_total_minor_24h": null,
+              "incoming_total_distinct_counterparties_24h": null,
+              "outgoing_observed_count_24h": null,
+              "outgoing_observed_minor_24h": null,
+              "outgoing_distinct_counterparties_lower_bound_24h": null,
+              "outgoing_counterparty_missing_count_24h": null,
+              "outgoing_complete_24h": 0,
+              "outgoing_total_count_24h": null,
+              "outgoing_total_minor_24h": null,
+              "outgoing_total_distinct_counterparties_24h": null,
+              "incoming_observed_count_30d": 1,
+              "incoming_observed_minor_30d": 100,
+              "incoming_distinct_counterparties_lower_bound_30d": 1,
+              "incoming_counterparty_missing_count_30d": 0,
+              "incoming_complete_30d": 0,
+              "incoming_total_count_30d": null,
+              "incoming_total_minor_30d": null,
+              "incoming_total_distinct_counterparties_30d": null,
+              "outgoing_observed_count_30d": null,
+              "outgoing_observed_minor_30d": null,
+              "outgoing_distinct_counterparties_lower_bound_30d": null,
+              "outgoing_counterparty_missing_count_30d": null,
+              "outgoing_complete_30d": 0,
+              "outgoing_total_count_30d": null,
+              "outgoing_total_minor_30d": null,
+              "outgoing_total_distinct_counterparties_30d": null,
+              "unresolved_receiver_count_1h": 0,
+              "unresolved_sender_count_1h": 0,
+              "unresolved_receiver_count_24h": 0,
+              "unresolved_sender_count_24h": 0,
+              "unresolved_receiver_count_30d": 0,
+              "unresolved_sender_count_30d": 0
+            }
+          },
+          "passed": true
+        },
+        {
+          "name": "at_cutoff_sequence_is_excluded",
+          "actual": 0,
+          "expected": 0,
+          "passed": true
+        },
+        {
+          "name": "earlier_sequence_at_same_time_is_available",
+          "actual": 1,
+          "expected": 1,
+          "passed": true
+        },
+        {
+          "name": "current_instruction_is_not_history",
+          "actual": 0,
+          "expected": 0,
+          "passed": true
+        },
+        {
+          "name": "unknown_source_is_not_zero",
+          "actual": null,
+          "expected": null,
+          "passed": true
+        },
+        {
+          "name": "partial_empty_source_is_not_proven_zero",
+          "actual": null,
+          "expected": null,
+          "passed": true
+        },
+        {
+          "name": "verified_complete_empty_window_is_zero",
+          "actual": 0,
+          "expected": 0,
+          "passed": true
+        },
+        {
+          "name": "partial_observation_is_lower_bound",
+          "actual": {
+            "incoming_observed_count_1h": 1,
+            "incoming_total_count_1h": null
+          },
+          "expected": {
+            "incoming_observed_count_1h": 1,
+            "incoming_total_count_1h": null
+          },
+          "passed": true
+        },
+        {
+          "name": "foreign_onward_unknown_without_established_feed",
+          "actual": null,
+          "expected": null,
+          "passed": true
+        },
+        {
+          "name": "global_join_key_does_not_bypass_bank_view",
+          "actual": "record_source_mismatch",
+          "expected": "record_source_mismatch",
+          "passed": true
+        },
+        {
+          "name": "revisions_need_separate_adapter_contract",
+          "actual": "unsupported_revision",
+          "expected": "unsupported_revision",
+          "passed": true
+        },
+        {
+          "name": "mutable_history_not_silently_replayed",
+          "actual": "unsupported_mutable_source",
+          "expected": "unsupported_mutable_source",
+          "passed": true
+        },
+        {
+          "name": "unknown_receiver_is_not_zero",
+          "actual": null,
+          "expected": null,
+          "passed": true
+        }
+      ]
+    },
+    "inputs": [
+      {
+        "name": "fca-overview",
+        "sha256": "5e88d78a4d4be659e913452f3b31e25c1fe933b3b285f5dbcf6d508f563911a6"
+      },
+      {
+        "name": "fca-er",
+        "sha256": "e865d6fda8ad609e69215057d3a8606c3a531a9b03390a07a451ddf517850b17"
+      },
+      {
+        "name": "fca-payment-codes",
+        "sha256": "095472fed4c636e30d56c5b9450204a381e02ef0fb08ba664f5320a21ff8f270"
+      },
+      {
+        "name": "council-synthesis",
+        "sha256": "839082d41fb3740b01633bf4da794964abefdb0ae0dd81bbb5af6318a94342c1"
+      },
+      {
+        "name": "council-recommendations",
+        "sha256": "4ed030e8bdeba5d952de9435f4986158b482a8b80d3927dd0c1ae4a9056d05e7"
+      },
+      {
+        "name": "catalogue-readback",
+        "sha256": "9465b140f4d0557e66b42e94c156ad55a500bb724e0ccb0889422c0a50c9937a"
+      },
+      {
+        "name": "bridge-contract",
+        "sha256": "b21ce50a5beefed0ba83ed73f12389d7cbbb776e41845aa79f1c74d7964f96e8"
+      },
+      {
+        "name": "live-bridge-contract",
+        "sha256": "b21ce50a5beefed0ba83ed73f12389d7cbbb776e41845aa79f1c74d7964f96e8"
+      },
+      {
+        "name": "protocol-json",
+        "sha256": "2dc83161927141085c10e9c9b50605ec9822a2a9fc0705ead3764dea851d2d79"
+      },
+      {
+        "name": "live-protocol-json",
+        "sha256": "2dc83161927141085c10e9c9b50605ec9822a2a9fc0705ead3764dea851d2d79"
+      },
+      {
+        "name": "protocol-md",
+        "sha256": "ce017b47734b79db5434dcfeb6d8a2c4fed0f7b70e8e0aee3fd080e5f37065e9"
+      },
+      {
+        "name": "live-protocol-md",
+        "sha256": "ce017b47734b79db5434dcfeb6d8a2c4fed0f7b70e8e0aee3fd080e5f37065e9"
+      },
+      {
+        "name": "workflow-v2",
+        "sha256": "0a5f631b276963491161cd9090cf7ffb9c3ce34c234044400bb6429e388080db"
+      },
+      {
+        "name": "live-workflow-v2",
+        "sha256": "0a5f631b276963491161cd9090cf7ffb9c3ce34c234044400bb6429e388080db"
+      },
+      {
+        "name": "workflow-tests",
+        "sha256": "fa1c75b462f1aad17f89eb98c8fe9b39f9c86b806fe1d97f74d42c90bedbb961"
+      },
+      {
+        "name": "registration-preparation",
+        "sha256": "c899e2341c5986f099e8e9c3e357b75a428206a96b041b11ce396c9f743bd699"
+      },
+      {
+        "name": "snapshot-source:safeflow/__init__.py",
+        "sha256": "917a0ee337ba047e235656a604c91727dbf99414aeca3a69e6004a297b905570"
+      },
+      {
+        "name": "live-source:safeflow/__init__.py",
+        "sha256": "917a0ee337ba047e235656a604c91727dbf99414aeca3a69e6004a297b905570"
+      },
+      {
+        "name": "snapshot-source:safeflow/access_generator.py",
+        "sha256": "d2b8354e5c032b750c3514f289f14a9aacc5ff2215f56ca1765f59e383e4825e"
+      },
+      {
+        "name": "live-source:safeflow/access_generator.py",
+        "sha256": "d2b8354e5c032b750c3514f289f14a9aacc5ff2215f56ca1765f59e383e4825e"
+      },
+      {
+        "name": "snapshot-source:safeflow/context_features.py",
+        "sha256": "38a06844eeeb9256781cfec8b82ccece42e88fa37f7124b46821bdaff5971bef"
+      },
+      {
+        "name": "live-source:safeflow/context_features.py",
+        "sha256": "38a06844eeeb9256781cfec8b82ccece42e88fa37f7124b46821bdaff5971bef"
+      },
+      {
+        "name": "snapshot-source:safeflow/contracts.py",
+        "sha256": "98fa6f9db7c96d5f28cec3c7a06a1a6d879ae507576df8732164e546a9ece248"
+      },
+      {
+        "name": "live-source:safeflow/contracts.py",
+        "sha256": "98fa6f9db7c96d5f28cec3c7a06a1a6d879ae507576df8732164e546a9ece248"
+      },
+      {
+        "name": "snapshot-source:safeflow/evaluation.py",
+        "sha256": "5180f036fe6aea80ffa3b87b18aee192b8cd25d068f0727a40c36e21f37b2407"
+      },
+      {
+        "name": "live-source:safeflow/evaluation.py",
+        "sha256": "5180f036fe6aea80ffa3b87b18aee192b8cd25d068f0727a40c36e21f37b2407"
+      },
+      {
+        "name": "snapshot-source:safeflow/experiment.py",
+        "sha256": "8841807e7bd570c9cbed37a91f6f25eb75b710070ef398d4d6d286c666fe74e3"
+      },
+      {
+        "name": "live-source:safeflow/experiment.py",
+        "sha256": "8841807e7bd570c9cbed37a91f6f25eb75b710070ef398d4d6d286c666fe74e3"
+      },
+      {
+        "name": "snapshot-source:safeflow/features.py",
+        "sha256": "b74a994b045a8a6cde1d6aa7029e16b0d4faadb134c710ea21bbafb38f21a7f1"
+      },
+      {
+        "name": "live-source:safeflow/features.py",
+        "sha256": "b74a994b045a8a6cde1d6aa7029e16b0d4faadb134c710ea21bbafb38f21a7f1"
+      },
+      {
+        "name": "snapshot-source:safeflow/generator.py",
+        "sha256": "967fc99b12643764086f9cb3f6378ed68b33b6281bd3881bf653701229eaa9f6"
+      },
+      {
+        "name": "live-source:safeflow/generator.py",
+        "sha256": "967fc99b12643764086f9cb3f6378ed68b33b6281bd3881bf653701229eaa9f6"
+      },
+      {
+        "name": "snapshot-source:safeflow/network_features.py",
+        "sha256": "d596d42f281cb1d50479f9f3d76c5e9b286a946907995fde9acaee05c81ff534"
+      },
+      {
+        "name": "live-source:safeflow/network_features.py",
+        "sha256": "d596d42f281cb1d50479f9f3d76c5e9b286a946907995fde9acaee05c81ff534"
+      },
+      {
+        "name": "snapshot-source:safeflow/observation_projection.py",
+        "sha256": "38a8bf7cbb311ef6fd3e67c77f05bb1b5505d5fe738677dfcbba2fd15ee70cdd"
+      },
+      {
+        "name": "live-source:safeflow/observation_projection.py",
+        "sha256": "38a8bf7cbb311ef6fd3e67c77f05bb1b5505d5fe738677dfcbba2fd15ee70cdd"
+      },
+      {
+        "name": "snapshot-source:safeflow/order_ablation.py",
+        "sha256": "6b4b93e622efc8f8990b3dffdd2b3bca2ecf6c30b535e46ff640aeb288f9e1d0"
+      },
+      {
+        "name": "live-source:safeflow/order_ablation.py",
+        "sha256": "6b4b93e622efc8f8990b3dffdd2b3bca2ecf6c30b535e46ff640aeb288f9e1d0"
+      },
+      {
+        "name": "snapshot-source:safeflow/quality_metrics.py",
+        "sha256": "80749890a98e5e28990e49ac3f03387ce0ba1a74565b4a4f6ecc5cd230ea2565"
+      },
+      {
+        "name": "live-source:safeflow/quality_metrics.py",
+        "sha256": "80749890a98e5e28990e49ac3f03387ce0ba1a74565b4a4f6ecc5cd230ea2565"
+      },
+      {
+        "name": "snapshot-source:safeflow/replay.py",
+        "sha256": "5f4e689899f8ab1b373d6903bf716c6cff6cb63a5e4eaf8fd1809612b16f4a91"
+      },
+      {
+        "name": "live-source:safeflow/replay.py",
+        "sha256": "5f4e689899f8ab1b373d6903bf716c6cff6cb63a5e4eaf8fd1809612b16f4a91"
+      },
+      {
+        "name": "snapshot-source:safeflow/report.py",
+        "sha256": "dec8e59bfb92d13fe632f6bbcaf46bafcb137fa8b4d0acac159c4db17acfed92"
+      },
+      {
+        "name": "live-source:safeflow/report.py",
+        "sha256": "dec8e59bfb92d13fe632f6bbcaf46bafcb137fa8b4d0acac159c4db17acfed92"
+      },
+      {
+        "name": "snapshot-source:safeflow/research_selection.py",
+        "sha256": "853609efc1ad06b03cb6989e4774e2272d9dd8b2feae8927b0068d35520172b1"
+      },
+      {
+        "name": "live-source:safeflow/research_selection.py",
+        "sha256": "853609efc1ad06b03cb6989e4774e2272d9dd8b2feae8927b0068d35520172b1"
+      },
+      {
+        "name": "snapshot-source:safeflow/rules.py",
+        "sha256": "a618c92ad6a55da0eb684b71650547d339f62532b1a1be55dfc9623273c15852"
+      },
+      {
+        "name": "live-source:safeflow/rules.py",
+        "sha256": "a618c92ad6a55da0eb684b71650547d339f62532b1a1be55dfc9623273c15852"
+      },
+      {
+        "name": "snapshot-source:safeflow/sequence_features.py",
+        "sha256": "a5fdd78016292393aa2257c4ba6d55d590f6196aca78aa4f397a1890f602b4dd"
+      },
+      {
+        "name": "live-source:safeflow/sequence_features.py",
+        "sha256": "a5fdd78016292393aa2257c4ba6d55d590f6196aca78aa4f397a1890f602b4dd"
+      },
+      {
+        "name": "snapshot-source:safeflow/telemetry.py",
+        "sha256": "cadd462426a13c00b126a9698a42fec1f42cc7d2c445085dc3e8acae45d69f3f"
+      },
+      {
+        "name": "live-source:safeflow/telemetry.py",
+        "sha256": "cadd462426a13c00b126a9698a42fec1f42cc7d2c445085dc3e8acae45d69f3f"
+      },
+      {
+        "name": "snapshot-source:scripts/phase2/access_development.py",
+        "sha256": "de46ced2d7c29dada0256193d6df17d4b784e893e18630cf2089b1f02597baaa"
+      },
+      {
+        "name": "live-source:scripts/phase2/access_development.py",
+        "sha256": "de46ced2d7c29dada0256193d6df17d4b784e893e18630cf2089b1f02597baaa"
+      },
+      {
+        "name": "snapshot-source:scripts/phase2/network_development.py",
+        "sha256": "6d1ae23713d407889445bb7f2ff7150eaf7e7923d1e0ca56f113c7dafdf21e05"
+      },
+      {
+        "name": "live-source:scripts/phase2/network_development.py",
+        "sha256": "6d1ae23713d407889445bb7f2ff7150eaf7e7923d1e0ca56f113c7dafdf21e05"
+      },
+      {
+        "name": "snapshot-source:scripts/phase2/order_datasets.py",
+        "sha256": "0b575f925a4a0eacd81437d48ca143d6c834a18380f03480e162734dd3bcb334"
+      },
+      {
+        "name": "live-source:scripts/phase2/order_datasets.py",
+        "sha256": "0b575f925a4a0eacd81437d48ca143d6c834a18380f03480e162734dd3bcb334"
+      },
+      {
+        "name": "snapshot-source:scripts/phase2/order_development.py",
+        "sha256": "6868e050a89d28efc25dd30217cd32fd8ead351e3a06b1f26703c88dec90b97e"
+      },
+      {
+        "name": "live-source:scripts/phase2/order_development.py",
+        "sha256": "6868e050a89d28efc25dd30217cd32fd8ead351e3a06b1f26703c88dec90b97e"
+      },
+      {
+        "name": "snapshot-source:scripts/phase2/order_training.py",
+        "sha256": "3ba178dbec03de0ab5ceff1c6bf7343ed4fca83a86c4ff32786c27e135adbc4c"
+      },
+      {
+        "name": "live-source:scripts/phase2/order_training.py",
+        "sha256": "3ba178dbec03de0ab5ceff1c6bf7343ed4fca83a86c4ff32786c27e135adbc4c"
+      },
+      {
+        "name": "snapshot-source:scripts/phase4/issue9_supervisor.py",
+        "sha256": "52cce0ba815e2915db3f1edb8a0fe79d3bf1e585d4d35c6c01d582d60175cc9b"
+      },
+      {
+        "name": "live-source:scripts/phase4/issue9_supervisor.py",
+        "sha256": "52cce0ba815e2915db3f1edb8a0fe79d3bf1e585d4d35c6c01d582d60175cc9b"
+      },
+      {
+        "name": "snapshot-source:scripts/phase4/receiver_observation_v1.py",
+        "sha256": "7dbefad86ea23789ddc5755735a7bc433369597fd46a6562964e3b99c56fa8ee"
+      },
+      {
+        "name": "live-source:scripts/phase4/receiver_observation_v1.py",
+        "sha256": "7dbefad86ea23789ddc5755735a7bc433369597fd46a6562964e3b99c56fa8ee"
+      },
+      {
+        "name": "snapshot-source:scripts/phase4/source_bridge_e00.py",
+        "sha256": "9fee8213988190144dfe8a26b35204a3016a4fbd0c6f318432d47a9481b9128a"
+      },
+      {
+        "name": "live-source:scripts/phase4/source_bridge_e00.py",
+        "sha256": "9fee8213988190144dfe8a26b35204a3016a4fbd0c6f318432d47a9481b9128a"
+      },
+      {
+        "name": "snapshot-source:scripts/phase4/test_source_bridge_e00.py",
+        "sha256": "166c86a62466437909552627f48cd7afb78ccd8413505cf6677ddb2e80d11cb7"
+      },
+      {
+        "name": "live-source:scripts/phase4/test_source_bridge_e00.py",
+        "sha256": "166c86a62466437909552627f48cd7afb78ccd8413505cf6677ddb2e80d11cb7"
+      },
+      {
+        "name": "runtime-inventory",
+        "sha256": "593dcffd227e837a5ad7c39b8b73cf92726e72ced07b45be128022f4e5caffcd"
+      }
+    ],
+    "evidence_scope": "Pinned document/schema preview and declared evidence assessment; no live DDL/rows, data adapter or provider certification"
+  },
+  "historical_nr05": {
+    "result": "blocked_negative_control",
+    "null_position_p": 0.001,
+    "frontier": "not_run",
+    "registered_report": "not_run",
+    "fits": 0,
+    "closure_sha256": "b816e6b6ab52143a8d9c8c05cd59893434b23821dd96cfc423a4e18385e255b8",
+    "result_path": "docs/phase4/NR05_SOURCE_STUDY_RESULT.json",
+    "result_sha256": "f57688d7ed6614a2a445b0dcca76c776cda7248cfb1d7e9f83d28c6c120a9ae4",
+    "rerun": false
+  },
+  "scope_limit": "Declared document/contract intake; 14 existing-contract literal examples, zero FCA rows; no source adapter, institutional feed, learner selection, training, quality acceptance or bank activation.",
+  "next_decision": "Prepare a separately registered H03 learner sensitivity proposal on locked v2, independent of FCA access; H01/H02 remain information diagnostics. No automatic new fit."
+}

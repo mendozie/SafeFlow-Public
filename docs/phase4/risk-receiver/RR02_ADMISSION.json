@@ -1,0 +1,40 @@
+{
+  "id": "RR02-R1",
+  "amendment": "RR02-R1-A1",
+  "date": "13-10-2026",
+  "status": "RR02_REGISTRATION_ADMITTED",
+  "method_review_status": "METHOD_READY_PENDING_NATIVE_SOURCE_QUALIFICATION",
+  "root_thread_id": "01a12a4c-b7e0-7b62-a386-598189e7c148",
+  "registration_commit": "e98f39d7bf3162a17cff1d5a3f6b2cf966724392",
+  "registration_sha256": "a9d45dc97a91267524602a572610789dcf336d4e4b1fd2c441cad7a1b6821e5b",
+  "protocol_sha256": "85bbbe46b72363a36fb50aee7b6b47bd06ad0a387e2a1b52de72a9fc36359d84",
+  "common_producer_root_commit": "ab5275afe536afea4bb8255a6607457799e3c4a7",
+  "C3_qualification_sha256": "560e255a7ae3e0cb88a7ca505072d133ea4c047fdc2723c117cb483d256d998c",
+  "development_selection_authorized_only_after": [
+    "exact_current_RR02_source_qualification",
+    "passed_real_native_crypto_money_source_controls",
+    "ordinary_unit_generation_decode_cache_guard",
+    "preserved_failed_attempts_and_provenance",
+    "cumulative_review_findings_resolved"
+  ],
+  "check_authorized": false,
+  "check_requires": [
+    "complete_6_seed_development",
+    "complete_6_seed_selection",
+    "frozen_selection_source_data_config_hashes",
+    "separate_root_check_authorization_before_generation_or_decode"
+  ],
+  "question": "same_base_proof_always_independent_UV_vs_risk_UV",
+  "threat_model": "password_only_ATO_without_base_or_independent_UV_key",
+  "uv_reduction_formula": "(UV_requests_ALWAYS-UV_requests_RISK)/UV_requests_ALWAYS >= 0.30 within common preoutcome cohort; all refresh/retry included",
+  "baseline_zero_status": "UNDEFINED_NOT_PASS",
+  "stolen_base_compromised_signer_loss_disclosure_required": true,
+  "allowed_positive_status": "CONDITIONAL_PASSWORD_ONLY_PASS_WITH_EXPOSED_ASSURANCE_TRADEOFF",
+  "fit": 0,
+  "study_data_inspected_for_admission": false,
+  "native_fraud_goal_achieved": false,
+  "hardware_binding_measured": false,
+  "human_ux_measured": false,
+  "full_legal_compliance_claimed": false,
+  "main_activation_deployment": false
+}

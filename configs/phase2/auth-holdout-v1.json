@@ -1,0 +1,81 @@
+{
+  "protocol_version": "auth-holdout.v1",
+  "declared_on": "16-09-2026",
+  "freeze_requirement": "mechanistic generator definition verified and this configuration hashed before any model fitting; no final data inspected for tuning",
+  "generator": {
+    "generator_version": "generator.v5",
+    "n": 36100,
+    "clients": 300,
+    "duration_days": 30,
+    "active_slots": 2,
+    "ttl_days": 7,
+    "capacity_cases": 24,
+    "reserve_accounts": 128,
+    "lawful_service_ratio": "0.40",
+    "fundraiser_ratio": "0.10",
+    "initial_balance_minor": 10000000000,
+    "start_at": "2026-03-01T00:00:00Z",
+    "timezone_offset_minutes": 180,
+    "warmup_seconds": 86400,
+    "availability": "complete",
+    "label_noise_ratio": "0",
+    "label_missing_ratio": "0",
+    "signal_noise_ratio": "0",
+    "signal_missing_ratio": "0",
+    "session_ttl_seconds": 86400,
+    "owner_password_available_ratio": "0.75",
+    "attacker_resource_budget": 1
+  },
+  "prevalences": [
+    "0.01",
+    "0.05"
+  ],
+  "history_rows": 6000,
+  "minimum_scored_rows_per_world_and_prevalence": 30000,
+  "split": "history only before payment boundary at row6000; score complete cases whose full900second preparation guard starts after boundary; reject if fewer than30000 scored attempts",
+  "worlds": [
+    {
+      "seed": 93001,
+      "name": "new_participants",
+      "overrides": {}
+    },
+    {
+      "seed": 93002,
+      "name": "short_sessions",
+      "overrides": {
+        "clients": 450,
+        "session_ttl_seconds": 21600
+      }
+    },
+    {
+      "seed": 93003,
+      "name": "stronger_attacker_long_sessions",
+      "overrides": {
+        "attacker_resource_budget": 2,
+        "session_ttl_seconds": 259200
+      }
+    },
+    {
+      "seed": 93004,
+      "name": "lawful_recovery_and_concentration",
+      "overrides": {
+        "clients": 600,
+        "owner_password_available_ratio": "0.50",
+        "lawful_service_ratio": "0.60",
+        "fundraiser_ratio": "0.20"
+      }
+    },
+    {
+      "seed": 93005,
+      "name": "narrow_recipient_infrastructure",
+      "overrides": {
+        "clients": 450,
+        "active_slots": 1,
+        "ttl_days": 14,
+        "capacity_cases": 48
+      }
+    }
+  ],
+  "unused_when": "no feasible capability validation candidate; no-flag failure recorded without consuming these worlds",
+  "interpretation": "five new-ID seeds at both prevalences; changed capabilities, sessions and lawful activity; conditional synthetic transfer only"
+}

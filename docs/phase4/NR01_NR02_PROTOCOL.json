@@ -1,0 +1,613 @@
+{
+  "schema": "safeflow.nr01-nr02.v1",
+  "date": "02-10-2026",
+  "fit_budget": 0,
+  "final_allowed": false,
+  "base_commit": "d8522fe1e8ae642197e6d37de9e8c8ef73bfc107",
+  "null_control": {
+    "public_seeds": [
+      101001,
+      101002,
+      101003
+    ],
+    "owners_per_world": 3000,
+    "prevalences": [
+      0.01,
+      0.05
+    ],
+    "private_seeds": {
+      "101001": {
+        "0.01": 201001,
+        "0.05": 201002
+      },
+      "101002": {
+        "0.01": 201003,
+        "0.05": 201004
+      },
+      "101003": {
+        "0.01": 201005,
+        "0.05": 201006
+      }
+    },
+    "randomization_seed": 121001,
+    "draws": 1999,
+    "alpha": 0.01,
+    "panel_contract": {
+      "version": "nr01-fixed-panel.v1",
+      "entries": [
+        {
+          "name": "feature/amount_minor",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/recipient_new",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/recipient_new_missing",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/device_changed",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/device_changed_missing",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/available_minor",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/available_missing",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/amount_to_available",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/attempt_count_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/attempt_amount_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/settled_count_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/settled_amount_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/decline_count_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/outstanding_reserved_minor",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/cash_outflow_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/settled_median_30d",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/amount_to_settled_median",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/cash_inflow_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/history_count_30d",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/bank_credit_inflow_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/own_topup_inflow_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/salary_inflow_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/unknown_inflow_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/credit_released_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/minutes_since_cash_inflow",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/minutes_since_credit_release",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "feature/spend_to_inflow_24h",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "missing/amount_minor",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/recipient_new",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/recipient_new_missing",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/device_changed",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/device_changed_missing",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/available_minor",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/available_missing",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/amount_to_available",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/attempt_count_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/attempt_amount_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/settled_count_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/settled_amount_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/decline_count_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/outstanding_reserved_minor",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/cash_outflow_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/settled_median_30d",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/amount_to_settled_median",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/cash_inflow_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/history_count_30d",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/bank_credit_inflow_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/own_topup_inflow_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/salary_inflow_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/unknown_inflow_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/credit_released_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/minutes_since_cash_inflow",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/minutes_since_credit_release",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "missing/spend_to_inflow_24h",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "position",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "time_days",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "funding",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "account",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "eligible",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "response",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "delay",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/length",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/last_kind",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "sequence/amount_mean",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/age_mean",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/credit_fraction",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/kind_count/0",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/kind_count/1",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/kind_count/2",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/kind_count/3",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/kind_count/4",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/kind_count/5",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/kind_count/6",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/kind_count/7",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/kind_count/8",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/kind_count/9",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "sequence/kind_count/10",
+          "type": "numeric",
+          "statistic": "KS"
+        },
+        {
+          "name": "rule/new_device_unusual/strength/1",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/credit_fast_depletion/strength/1",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/released_credit_unusual/strength/1",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/repeated_declines_velocity/strength/1",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/topup_fast_depletion/strength/1",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/new_recipient_velocity/strength/1",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/any/strength/1",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/new_device_unusual/strength/2",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/credit_fast_depletion/strength/2",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/released_credit_unusual/strength/2",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/repeated_declines_velocity/strength/2",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/topup_fast_depletion/strength/2",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/new_recipient_velocity/strength/2",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/any/strength/2",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/new_device_unusual/strength/3",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/credit_fast_depletion/strength/3",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/released_credit_unusual/strength/3",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/repeated_declines_velocity/strength/3",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/topup_fast_depletion/strength/3",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/new_recipient_velocity/strength/3",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/any/strength/3",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/new_device_unusual/strength/4",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/credit_fast_depletion/strength/4",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/released_credit_unusual/strength/4",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/repeated_declines_velocity/strength/4",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/topup_fast_depletion/strength/4",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/new_recipient_velocity/strength/4",
+          "type": "categorical",
+          "statistic": "TV"
+        },
+        {
+          "name": "rule/any/strength/4",
+          "type": "categorical",
+          "statistic": "TV"
+        }
+      ],
+      "numeric_missing": "exclude nonfinite from KS; separate missingness TV",
+      "scaling": "sqrt(n_positive*n_negative/n_total) times KS or TV",
+      "global_statistic": "maximum scaled statistic across all panel entries and all registered groups",
+      "randomization": "uniform case owners without replacement; uniform 3 of 20 positions per case; independent groups",
+      "p_value": "(1 + number_reference_global_max_ge_observed)/(draws + 1)",
+      "limitation": "finite fixed public panel only; no proof of universal independence"
+    }
+  },
+  "nr02": {
+    "selected": "M3-0",
+    "audit_groups": 30,
+    "reconstruction_stresses": [
+      "primary",
+      "S2"
+    ],
+    "reconstruction_groups": 12,
+    "maximum_case_examples": 60,
+    "archive_hashes": {
+      "registration.json": "d3a3553d17f9dc5cebb86a899d8c5beb798758e7f4220c60ab9c76a819829135",
+      "results.json": "07eeb96f50586976920fb4502743d52ec5f7a5946bb22412fdea95099edbd543",
+      "selection.json": "e4ddfe86127b4df564cf77f4f5d09f123a5cec7290c86f13c072c30796be1e76",
+      "native-deployment/model.ubj": "49985548e9ac6a2cf98efe26316cd586cc7569c38dfe80bdd5625de5598255ae"
+    }
+  },
+  "resources": {
+    "logical_cpu_affinity": 4,
+    "numerical_library_threads": 1,
+    "sampled_total_rss_bytes": 5368709120,
+    "windows_job_commit_bytes": 6442450944,
+    "minimum_free_ram_before_start_bytes": 10737418240,
+    "minimum_free_disk_before_start_bytes": 21474836480,
+    "maximum_new_output_bytes": 2147483648,
+    "sampling_interval_seconds": 1,
+    "per_fit_wall_seconds": 1,
+    "total_wall_seconds": 4200,
+    "max_simultaneous_fit_workers": 1
+  },
+  "stage_seconds": {
+    "nr01": 1800,
+    "nr02": 2400
+  },
+  "interpretation": "scoped diagnostic control; viewed-audit diagnosis; no fresh evaluation, training, selection, activation or final",
+  "versions": {
+    "python": "3.14.7",
+    "numpy": "2.5.3",
+    "xgboost": "3.4.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.0"
+  }
+}

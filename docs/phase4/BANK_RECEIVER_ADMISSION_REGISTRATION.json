@@ -1,0 +1,58 @@
+{
+  "schema_version": "bank-receiver-admission-registration.v1",
+  "registration": "BPF02",
+  "registered_on": "08-10-2026",
+  "status": "registered_before_actual_execution",
+  "producer_commit": "ac5c37030634fe39d857888143a76ce6f8f3156e",
+  "producer_tree": "c1c19b49b6fe8b1ac9fcfd95b19fcd1c20782329",
+  "protocol": "docs/phase4/BANK_RECEIVER_ADMISSION_PROTOCOL.md",
+  "protocol_sha256": "326c2f01d3074ddb49cc6121e48a42122202c571bf7746259a030d555aeb5a71",
+  "shared_source_registration": "docs/phase4/BANK_FEASIBILITY_REGISTRATION.json",
+  "shared_source_registration_sha256": "c824f602f03b95a1848a520b55f50c3fc2466f130d0ac6a58a60e6afed697921",
+  "shared_source_files_verified": 42,
+  "source_sha256": {
+    "scripts/phase4/bank_receiver_snapshot.py": "dc513fe7abb71a8ffafccf942f0a38a34c7ce74cf8feacca2c1d3d19cdc4908e",
+    "bank/test_bank_receiver_admission.py": "9c26a3cee3b511f0fe3244cb33f0b822513ee973e77e0435f57eed3611e9751a"
+  },
+  "runtime": {
+    "python": "3.14.7",
+    "django": "6.1.1",
+    "postgresql": "18.6",
+    "numerical_threads": 1
+  },
+  "private_config": ".local/RECEIVER_ADMISSION_RUN.json",
+  "private_config_sha256": "40e71f1c271135ad9ab869c7a4ffbbd9c259d6d899ad48b11661263fbc5b63b8",
+  "scientific_calls_planned": {
+    "new_population_generation": 0,
+    "fit": 0,
+    "model_predict": 0,
+    "native_api_test_cases": 2,
+    "audit_read": 0
+  },
+  "fixture": {
+    "paired_worlds": 2,
+    "clients_per_world": 5,
+    "pre_candidate_transfer_minor": [
+      100000,
+      150000,
+      80000
+    ],
+    "candidate_minor": 10000,
+    "receiver_lookback_hours": 24,
+    "counterparty_unit": "account",
+    "fraud_labels": false
+  },
+  "command": "SAFEFLOW_RECEIVER_ADMISSION=1; SAFEFLOW_DATABASE=CONFIG.database; SAFEFLOW_TEST_DATABASE=CONFIG.test_database; python -B -m cProfile -o OUTPUT/api.pstats -m django test bank.test_bank_receiver_admission.BankReceiverAdmissionTests --settings=bank.settings --noinput -v 2",
+  "stop_conditions": [
+    "source/protocol/config mismatch",
+    "unsafe or nonfresh test database",
+    "any native API assertion failure retained as failed attempt"
+  ],
+  "limits": [
+    "source admission only, not fraud quality",
+    "PK cutoff proves the serialized fixture, not concurrent commit-order or bitemporal history",
+    "Payment refs use static metadata without separately stored historical versions",
+    "existing history backdated limitation is characterized, not fixed",
+    "legacy12 default route is separate from explicit financial A27 mode and B179 research"
+  ]
+}

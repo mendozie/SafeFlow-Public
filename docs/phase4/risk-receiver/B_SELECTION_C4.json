@@ -1,0 +1,132 @@
+{
+  "date": "13-10-2026",
+  "status": "BOTH_B_FREEZES_RAW_RECONSTRUCTED_AND_INDEPENDENT_REVIEW_PASSED",
+  "effective_registration": {
+    "check_revision_id": "RR01-CHECK-R2",
+    "check_revision_json_sha256": "03a44364d0cc748359daa261f392d24a9f6e6917b2efc77c74f0def6f622e093",
+    "check_revision_md_sha256": "cf20f59bfbffad58981872e18af423776a477e29a139217b614b33c992993cb6",
+    "check_revision_root_commit": "ab5275afe536afea4bb8255a6607457799e3c4a7",
+    "id": "RR01-R1+RR01-L1+RR01-CHECK-R2"
+  },
+  "qualification_sha256": "a38378579611431fb17a7027f83fcfb02e9d7204abf26ad18c3a7ca6e87552a2",
+  "common_source_commit": "c9177ea1cc87b6e7e9d990ef913e1d3d5e85a547",
+  "sender_freeze_sha256_by_profile": {
+    "ordinary_account_confirm": "8f9a1da0e1997e5a609052bdb013b83021b312d35941b62da6f8fe9eb2419eaf",
+    "diagnostic_permanent_decline": "49cc081348c7e4dc60a386ca42b0a738e3783052073399789e634469d2a64792"
+  },
+  "receiver_freeze_sha256_by_profile": {
+    "ordinary_account_confirm": "fe3ba4f60c46f0e18b2105580648244ee7c32d5c7ce1f02af046fd155b1d095f",
+    "diagnostic_permanent_decline": "e2d06c87638da84ce95ece59c931aea97dc1ff97b1b913f4144ddb98370cdf78"
+  },
+  "B_source_hashes": {
+    "scripts/phase4/receiver_information.py": "e84997839e5dae67d5fb0ebaf3fb6dc76de91af7db66551be6726950a11317e7",
+    "scripts/phase4/rr_receiver.py": "fd46c9638816fddde68f648358b6a3057f3c6f2d06aec3cbff1eb20c013cf88e",
+    "scripts/phase4/rr_receiver_metrics.py": "de05ba3e56145a478d3a03fad024652af05b99cc2a3c62ffe805551caf2fbd3a",
+    "scripts/phase4/rr_receiver_study.py": "9ee50ce52b2d16fba3569e232071350a355bd8a7e415eddd36440c7446f465d9"
+  },
+  "own_raw_rows_verified": 639360,
+  "check_inputs_read": false,
+  "old133_raw_read": false,
+  "fit": 0,
+  "root_joint_check_receipt_still_required": true,
+  "profiles": {
+    "ordinary_account_confirm": {
+      "freeze": ".local/phase4/receiver-information-20261013-r1/receiver-selection-functional-C4-r1/B_FREEZE.json",
+      "views": {
+        "sender_receiver": {
+          "status": "B_FROZEN",
+          "selected_thresholds": [
+            0,
+            null
+          ],
+          "selected_index": 0
+        },
+        "sender_receiver_incident": {
+          "status": "B_FROZEN",
+          "selected_thresholds": [
+            0,
+            null
+          ],
+          "selected_index": 0
+        }
+      },
+      "selection_own_raw_rows": 155520,
+      "development_own_raw_rows": 164160
+    },
+    "diagnostic_permanent_decline": {
+      "freeze": ".local/phase4/receiver-information-20261013-r1/receiver-selection-diagnostic-C4-r1/B_FREEZE.json",
+      "views": {
+        "sender_receiver": {
+          "status": "B_FROZEN",
+          "selected_thresholds": [
+            0,
+            null
+          ],
+          "selected_index": 0
+        },
+        "sender_receiver_incident": {
+          "status": "B_FROZEN",
+          "selected_thresholds": [
+            0,
+            6
+          ],
+          "selected_index": 6
+        }
+      },
+      "selection_own_raw_rows": 155520,
+      "development_own_raw_rows": 164160
+    }
+  },
+  "shared_input_sha256": {
+    "development": "7a2e04990eec7ba25ec50becbe98cecd9cea10966779083f491a4c2aaf8a7714",
+    "selection": "aef12a97e312304fdac33656a614a902f1feed4109e14a6a6847158dbf979a73"
+  },
+  "shared_public_sources_selection_sha256": "f8d5235e03fa7c63fbb943cb920a59648be5203909fcfc4481f90d024c2b95f2",
+  "independent_review": {
+    "status": "DEV_SELECTION_NUMERICAL_SOURCE_REVIEW_PASS",
+    "receipt": ".local/phase4/receiver-information-20261013-r1/B_DEV_SELECTION_REVIEW_PASS-C4-r1.json",
+    "receipt_sha256": "e909fce89e8a3240518448901582f4242129ef4a6e56de0c45b743ca2e5b49e9",
+    "scope": {
+      "selector_candidates_per_profile": 9,
+      "common_source_hashes": 38,
+      "B_source_hashes": 4,
+      "selection_summary_hashes": 18,
+      "grids": 36,
+      "aggregate_seed_cell_allocation_scopes": 25920,
+      "selected_clean_raw_rows": 5760,
+      "public_source_samples": 60,
+      "settlement_money_proofs": 636,
+      "feedback_attachments": 25,
+      "current_future_APP_first_exclusions": 6
+    },
+    "actionable_findings": [],
+    "limits": [
+      "conditional_memory money and conditional_source feedback; no bank population evidence",
+      "check134 not run or opened; old133 not opened; no fits or DB execution",
+      "independent review sampled selected raw evidence and did not repeat the full raw verifier",
+      "stolen-key boundary measured by shared A challenge-all, 240/240 ATO settlements per profile; no B-specific stolen-key outcome measured"
+    ]
+  },
+  "audit_evidence": [
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/B_DEVELOPMENT_FUNCTIONAL_AUDIT-C4-r1.json",
+      "sha256": "ce1b6be69e6744592dbb8c7c5e766421d525d038eab381f0d8c92b9bfb98cbf4",
+      "rows": 164160
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/B_SELECTION_FUNCTIONAL_AUDIT-C4-r1.json",
+      "sha256": "817038adeae3aeacf461ffd12c3fb51eea9db6893a9fc9cd4cf0c11f11910e27",
+      "rows": 155520
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/B_DEVELOPMENT_DIAGNOSTIC_AUDIT-C4-r1.json",
+      "sha256": "3c08aeb903ca3f8eb9429598e89deefb62fd49dff5e1af523eb04f3f0c7219cc",
+      "rows": 164160
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/B_SELECTION_DIAGNOSTIC_AUDIT-C4-r1.json",
+      "sha256": "9dbbc45ef22c0e83f0e6aa7183823c7c013f8c2c79550710b9fb5557717cfb6e",
+      "rows": 155520
+    }
+  ]
+}

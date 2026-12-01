@@ -1,0 +1,42 @@
+{
+  "protocol_version": "lab-quality-cycle10.new-train-seeds-same-heads.v1",
+  "declared_on": "27-09-2026",
+  "status": "prefit_frozen_before_generation",
+  "hypothesis": "Two additional independent mechanics seeds per prevalence supply new causal cases to the unchanged public 85-feature head model. The previous five observable overlays supply domain variation but not independent cases. Test whether more independent train cases improve low-FPR ranking on the exact frozen cycle7 development groups.",
+  "adaptivity_disclosure": "Defined after negative cycles7-9 on reused development validation and stresses. The same-seed p=.01/p=.05 arms may share event, case and account UUIDs and are not four fully independent populations. New seeds83004/83005 must be disjoint from old83001-83003 across public event, private case and source account IDs. No new data enters validation, stress threshold choice or final.",
+  "source": {
+    "cycle7_protocol_sha256": "e21e5767b2c0c0ed72b516d5fb986b1edc398effd667ed52e7c2aabd380745a0",
+    "cycle7_preregistration_sha256": "569977c494307bbe672a5cf6765f6d7d4d1f92cbec74499193c897841aaa96df",
+    "cycle7_fit_preregistration_sha256": "cbc28cdf9e5fbdb27beb2ab16c422034956ee02514897310251e1f44af8aa90a",
+    "cycle7_worlds_index_sha256": "7357a64ec49de9a90ee9a16d8cd6adf447d1fdaf9b69d86c37de010119fcfa93",
+    "cycle8_protocol_sha256": "ad239a1c7082bf4845ff06acdb5b629d4741176026aa44ce818e6d78793cbcc7",
+    "cycle8_selection_sha256": "a877c8279fc90219de0523a6a89c7a7ad51c4414030292ceaa50092dd798383b",
+    "paired_cycle8_heads_xgb_manifest_sha256": "8150cc89a10bc833c9c9c894e61e34bd947cf813c4985ce50218496dcfdb1ed4",
+    "paired_cycle8_heads_xgb_resource_sha256": "9a7a0282fd5c9facc9f50004dc75aa893f85a8db7c0ef3fce4d9944359ad723e",
+    "cycle9_selection_sha256": "67fabae8d56d4b8759e8b9da1067d2b6b69884c6f76be1842a077e119ffcfcd2",
+    "old_h3_index_sha256": "c41918c15c2b834da7f6f5c7a0ffa8e356d56cb3ead1b4d6d6023afd67e75c47",
+    "old_h3_config_sha256": "8f2cc7c82a205b24f512ce45d797099d1db9c5332e941590972e8810e0387c7f"
+  },
+  "new_h3_groups": [
+    {"dataset_id": "train-capability-p0.01-seed83004", "prevalence": "0.01", "seed": 83004, "n": 30000},
+    {"dataset_id": "train-capability-p0.01-seed83005", "prevalence": "0.01", "seed": 83005, "n": 30000},
+    {"dataset_id": "train-capability-p0.05-seed83004", "prevalence": "0.05", "seed": 83004, "n": 30000},
+    {"dataset_id": "train-capability-p0.05-seed83005", "prevalence": "0.05", "seed": 83005, "n": 30000}
+  ],
+  "new_split": "All 30000 proposed payments in each new trajectory belong to train, with no exclusions or new validation/test. Entire cases remain together. Causal features use only prior public history per event. Report 120000 dataset row instances and distinct event/case/source IDs separately; same-seed prevalence overlap is allowed and disclosed.",
+  "training_worlds": [
+    "nominal",
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys"
+  ],
+  "world_construction": "For each new H3 group, replay cycle5 materialize_group with exact saved cycle5 nominal/increased-mixed-use/rotation/delayed-reports/stolen-key protocols and actor-blind public executor. Then append cycle7's exact public-only 14 report-density columns from each new world's events/receiver logins/receiver reports; preserve its old 71 columns byte-for-byte. Reject source-target/auth parity, case or truth changes. Hash every source/public stream/matrix. Existing six cycle7 groups and all their validation/stress matrices are immutable.",
+  "train_and_candidate": "Concatenate old six train splits and four entire new train-only groups in the same dataset order within each of five worlds. Require labels, truth, group/event/case identity to align across worlds and each original dataset-event to receive total weight1.0 via five weights0.2. Fit exactly one ConfirmationHeadsClassifier with the same frozen cycle8 heads_85_xgb base XGBoost parameters, public confirmation_verified router and train-only ObservedTrainingColumns. No model parameter, feature, preprocessing, threshold or gate changes.",
+  "selection_and_gates": "Select one threshold on the six original cycle7 nominal validation groups by greatest minimum recall subject to FPR<=0.005, precision>=0.50 and nonzero alerts in every group; ties lower worst FPR then higher threshold. Transfer unchanged to the same original required development stresses including two single-use groups. Candidate passes only with recall>=0.60, FPR<=0.005, precision>=0.50 and nonzero alerts in every original nominal and required stress group. Diagnostic information-removal controls are not universal gates.",
+  "resource_rule": "All four source generations, twenty world projections, audit/freeze stages, one once-only classifier outer fit (two confirmation heads internally) and selection run as serial Windows Jobs under the unchanged cycle5 4CPU/5GiB sampled RSS/6GiB Job commit/8GiB output/3600s total caps. The fit additionally uses the unchanged 900s per-fit cap. If the fit worker exits zero with a complete reload-verified artifact but its Job has unidentified PIDs after exit, no limit or monitor error, and cleanup leaves no PIDs, preserve its incomplete operational status and treat the model as exploratory only. Other incomplete stages stop. No retries or post-score seed, sampling or model tuning.",
+  "maximum_new_outer_fit_attempts": 1,
+  "maximum_new_inner_classifier_fits": 2,
+  "fresh_final_status": "closed_until_cycle10_development_gates_pass",
+  "stopping_rule": "Do not generate or inspect reserved final worlds before development passes. Preserve negative and incomplete attempts and hashes. No bank activation."
+}

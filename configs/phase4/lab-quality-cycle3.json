@@ -1,0 +1,38 @@
+{
+  "protocol_version": "lab-quality-cycle3.v1",
+  "declared_on": "27-09-2026",
+  "scope": "new synthetic financial behavior world over exact H3 public auth/recipient mechanisms; development only until new model and threshold freeze; no bank activation",
+  "financial_seed": 3007,
+  "causal_world": {
+    "description": "An owner has routine obligations, planned purchases and liquidity transfers; an attacker can request the same public payment goals under a different, overlapping goal mix. All roles may choose every goal. An actor-blind ledger processes requested amounts and exogenous dated credits, retaining insufficient-funds attempts. Current payment outcome, private goal, actor and future funding are excluded from X.",
+    "funding": "For each source account, opening balance is 500 times its hidden synthetic typical payment; weekly credits at days 7,14,21,28 are 150 times typical times uniform(0.65,1.35), seeded by account and week; credits debit a finite sponsor account. Source profile and future credit schedule are never model inputs.",
+    "initial_typical_multiplier": 500,
+    "weekly_credit_typical_multiplier": 150,
+    "goal_mixes": {
+      "legitimate": {"routine": 0.65, "planned_major": 0.18, "liquidity": 0.10, "staged": 0.07},
+      "ato": {"routine": 0.28, "planned_major": 0.22, "liquidity": 0.32, "staged": 0.18},
+      "social_engineering": {"routine": 0.30, "planned_major": 0.38, "liquidity": 0.22, "staged": 0.10}
+    },
+    "amounts": "Routine: each 0.25-2.5 typical; staged: each 0.6-1.8 typical; planned major: case total max(4-12 typical, 0.12-0.65 current prebalance); liquidity: case total max(3-8 typical, 0.42-0.92 current prebalance). All case payments receive positive random shares; requests are never clipped to balance.",
+    "status": "scenario assumptions, not measured bank frequencies"
+  },
+  "development": {
+    "source": "six hash-verified archived H3 capability groups, 1% and 5% prevalence x seeds 83001-83003, unchanged auth/recipient/case membership and splits",
+    "selection_groups": "six whole-case validation groups; scored attempts include insufficient-funds declines",
+    "viewed_stress": "ten historical issue9 final groups, explicitly development-only and never fresh final",
+    "variants": {
+      "nominal": {},
+      "lawful_major": {"legitimate": {"routine": 0.30, "planned_major": 0.35, "liquidity": 0.25, "staged": 0.10}},
+      "attacker_low_slow": {"ato": {"routine": 0.65, "planned_major": 0.10, "liquidity": 0.05, "staged": 0.20}, "social_engineering": {"routine": 0.65, "planned_major": 0.10, "liquidity": 0.05, "staged": 0.20}},
+      "same_goal_information_control": {"legitimate": {"routine": 0.65, "planned_major": 0.18, "liquidity": 0.10, "staged": 0.07}, "ato": {"routine": 0.65, "planned_major": 0.18, "liquidity": 0.10, "staged": 0.07}, "social_engineering": {"routine": 0.65, "planned_major": 0.18, "liquidity": 0.10, "staged": 0.07}}
+    }
+  },
+  "prefit_audit": "Before any fit, record goal/truth counts, decline rates by scenario and group, balance conservation, exact single-feature amount/prebalance AP and upper-bound top-k precision/recall, old/new event identity parity, truth-permutation and future-prefix invariants. Do not revise this cycle based on these diagnostics; record failure and start a separately preregistered cycle if mechanism is untenable.",
+  "fit_schedule": ["old_world_61", "new_world_61", "new_world_financial_70"],
+  "model": {"class": "xgboost.XGBClassifier", "version": "3.4.1", "parameters": {"n_estimators": 250, "learning_rate": 0.05, "max_depth": 4, "min_child_weight": 1, "tree_method": "hist", "max_bin": 128, "subsample": 1.0, "colsample_bytree": 1.0, "reg_lambda": 1.0, "reg_alpha": 0.0, "scale_pos_weight": 1.0, "objective": "binary:logistic", "eval_metric": "logloss", "device": "cpu", "n_jobs": 4, "random_state": 42, "verbosity": 0}},
+  "selection": {"max_fpr": 0.005, "min_precision": 0.50, "min_recall": 0.60, "positive_alerts_required_each_group": true, "rank": "maximize minimum validation-group recall subject to FPR and precision, then lower worst FPR, then higher threshold; no threshold is a failure"},
+  "new_final_reserved": {"status": "untouched until candidate and threshold fixed from development and stress", "seeds": [122001, 122002, 122003, 122004, 122005], "prevalences": ["0.01", "0.05"], "minimum_scored_attempts_per_group": 30000, "worlds": ["new_participants", "short_sessions", "stronger_attacker_long_sessions", "lawful_major_shift", "attacker_low_slow_shift"], "source_generator": "generator.v3 H3 auth/recipient mechanism; new finance overlay only"},
+  "resources": {"maximum_completed_new_fits": 3, "logical_cpu_affinity": 4, "numerical_library_threads": 1, "sampled_total_rss_bytes": 5368709120, "windows_job_commit_bytes": 6442450944, "minimum_free_ram_before_start_bytes": 10737418240, "minimum_free_disk_before_start_bytes": 21474836480, "maximum_new_output_bytes": 8589934592, "sampling_interval_seconds": 0.25, "per_fit_wall_seconds": 900, "total_wall_seconds": 3600, "max_simultaneous_fit_workers": 1},
+  "interpretation": "A gain in the new synthetic world is attributable to declared actor goals and availability of prepayment financial history, not to improved performance on original H3 data or real-bank effectiveness. A simple amount/balance discriminator succeeding implies strong world assumptions. Declined attempts remain in the primary denominator and are not prevented fraud value.",
+  "sources": ["https://www.fca.org.uk/publication/finalised-guidance/fg24-6.pdf", "https://www.federalreserve.gov/econres/feds/files/2025017pap.pdf", "https://www.msc-les.org/proceedings/emss/2016/EMSS2016_249.pdf"]
+}

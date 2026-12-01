@@ -1,0 +1,90 @@
+{
+  "protocol_version": "lab-quality-cycle4.v1",
+  "declared_on": "27-09-2026",
+  "hypothesis": "Past settled recipient inflow followed by outward settlement may distinguish repeated mule use from lawful payees beyond the existing 61 public H3 features and nine source-ledger features. First receipts, single-use recipients, delayed cashout and rapid lawful settlement are hard controls. No current payment result or later activity enters its prediction.",
+  "scope": "Research-only paired recipient-flow overlay; no banking detector activation, paid service, or main publication. Synthetic behavior rates below are assumptions, not estimates from FCA findings.",
+  "source": {
+    "h3_index_sha256": "c41918c15c2b834da7f6f5c7a0ffa8e356d56cb3ead1b4d6d6023afd67e75c47",
+    "development": "Exact six archived H3 capability datasets: prevalences 0.01 and 0.05 x seeds 83001, 83002, 83003; same events, observed labels, truth, whole-case train/validation/development-test split as cycle3",
+    "paired_cycle3_protocol_sha256": "2467117e0fe5c9878223206807e3edbafc042e3158818aa04a22e83a4ba6e569",
+    "paired_cycle3_addendum_sha256": "38c7f18dc3609b17205fd2c27f3d1028b02fca90d5201f9e1fe668f3539982bf",
+    "old_and_new_worlds": "Recreate cycle3 old public amounts and cycle3 hypothetical financial_overlay amounts with frozen cycle3 parameters; source auth/recipient events, group identities and splits remain fixed"
+  },
+  "recipient_flow": {
+    "seed": 4007,
+    "observation_rule": "The actor-blind ledger executes only funded incoming payments and scheduled outward payments with due_at strictly before decision_at. It retains insufficient-funds declines and never uses current payment settlement, future events, truth, actor role, operator id, case id, or destination id as model features. Identical timestamps are a batch for feature projection.",
+    "outflow_schedule_rule": "Only actual funded receipts to finite recipient-pool accounts may cause one outward instruction. The due time is receipt_at plus an independently drawn delay of at least 30 minutes. H3 case span is at most 16 seconds, but the schedule must not depend on case end or later attempts. A declined receipt creates no outflow. At due time an outflow executes only with available funds; otherwise it is recorded as declined, never as negative balance.",
+    "network_boundary": "Pool recipient accounts send to fresh sink accounts that never appear as original payment sources and never route funds back. This isolates recipient behavior and keeps the paired source-financial 70-column baseline unchanged. It does not represent a complete real payment network.",
+    "sink_count_per_operator": 3,
+    "policy_by_recipient_kind": {
+      "attacker": {"fast_probability": 0.75, "fast_delay_hours": [0.5, 4], "slow_delay_hours": [8, 48], "outflow_fraction": [0.45, 0.95]},
+      "merchant": {"fast_probability": 0.25, "fast_delay_hours": [0.5, 4], "slow_delay_hours": [8, 72], "outflow_fraction": [0.45, 0.90]},
+      "aggregator": {"fast_probability": 0.50, "fast_delay_hours": [0.5, 4], "slow_delay_hours": [4, 36], "outflow_fraction": [0.50, 0.95]},
+      "fundraiser": {"fast_probability": 0.15, "fast_delay_hours": [0.5, 4], "slow_delay_hours": [24, 120], "outflow_fraction": [0.20, 0.75]}
+    },
+    "controls": {
+      "matched_policy": "All pool recipient kinds follow the merchant policy, keeping the same actual source payments and recipient identities. This is an information-negative diagnostic, not a final group.",
+      "lawful_rapid_attacker_slow": {
+        "attacker": {"fast_probability": 0.25, "fast_delay_hours": [0.5, 4], "slow_delay_hours": [24, 96], "outflow_fraction": [0.20, 0.75]},
+        "merchant": {"fast_probability": 0.75, "fast_delay_hours": [0.5, 4], "slow_delay_hours": [8, 48], "outflow_fraction": [0.50, 0.95]},
+        "aggregator": {"fast_probability": 0.90, "fast_delay_hours": [0.5, 4], "slow_delay_hours": [4, 24], "outflow_fraction": [0.60, 0.98]}
+      }
+    }
+  },
+  "features": [
+    "recipient_settled_in_count_30d",
+    "recipient_settled_in_sum_30d_minor",
+    "recipient_settled_out_count_30d",
+    "recipient_settled_out_sum_30d_minor",
+    "recipient_settled_out_count_6h",
+    "recipient_settled_out_count_24h",
+    "recipient_out_to_in_ratio_30d",
+    "recipient_seconds_since_last_out",
+    "recipient_out_distinct_destinations_30d"
+  ],
+  "model_comparison": {
+    "schedule": ["old_70", "old_79", "new_70", "new_79"],
+    "pipeline": "Train-only ObservedTrainingColumns and fixed 3.4.1 XGBClassifier as in cycle3; missing values remain missing; event/account/operator/case IDs, truth and future excluded",
+    "parameters": {"n_estimators": 250, "learning_rate": 0.05, "max_depth": 4, "min_child_weight": 1, "tree_method": "hist", "max_bin": 128, "subsample": 1.0, "colsample_bytree": 1.0, "reg_lambda": 1.0, "reg_alpha": 0.0, "scale_pos_weight": 1.0, "objective": "binary:logistic", "eval_metric": "logloss", "device": "cpu", "n_jobs": 4, "random_state": 42, "verbosity": 0},
+    "selection": "Old70 and old79 are paired controls only. Final eligibility is restricted to new70 and new79, each trained on the new financial world. One common threshold per candidate is selected from all six NEW-world nominal validation groups; maximize minimum group recall subject to FPR<=0.005, precision>=0.50 and positive alerts in every group, then lower worst FPR, then higher threshold. Eligible candidates must also reach recall>=0.60 in every group. Across eligible candidates choose higher minimum six-group recall, then lower worst FPR, then higher threshold, then fixed schedule order new70 before new79. Null or zero alerts fail. The frozen threshold is transferred to old world and stresses without retuning."
+  },
+  "prefit_audit": "Before fitting, verify source/config hashes, old/new identity and 70-column parity to frozen cycle3 matrices, causal prefix invariance including future-payment deletion, same-timestamp exclusion, role/truth absence from public executor and X, funds conservation and no negative balances, declined receipts causing no outflow, recipient kind counts, prior-flow coverage, first-attempt-of-case and first-ever-recipient counts. Preserve every negative control and error.",
+  "development_stress": "For each candidate and frozen threshold, score matched-policy and lawful-rapid/attacker-slow variants on the same six development validation groups. Also score two independently generated single-use-recipient worlds below without refitting. Report first attempt in each case, first ever receipt by recipient, and no-prior-outflow slices separately. These stresses do not redefine nominal selection or threshold; failed group gates remain visible. New final groups may open only after these reports are frozen; matched-policy is an information-negative control and is not a required pass gate.",
+  "development_generated_stress": {
+    "purpose": "Expose the nearly guaranteed loss of prior receiver cashout information when each receiving account is used for one case; never train or retune on these data.",
+    "base_h3_config_sha256": "8f2cc7c82a205b24f512ce45d797099d1db9c5332e941590972e8810e0387c7f",
+    "groups": [
+      {"name": "single_use_p001", "seed": 123901, "fraud_ratio": "0.01"},
+      {"name": "single_use_p005", "seed": 123902, "fraud_ratio": "0.05"}
+    ],
+    "generator_overrides": {"n": 24000, "reserve_accounts": 1024, "active_slots": 1, "capacity_cases": 1, "ttl_days": 1},
+    "financial_goal_variant": "attacker_low_slow",
+    "recipient_flow_variant": "nominal",
+    "history_prefix_attempts": 3000,
+    "whole_case_guard_attempts": 1000,
+    "minimum_scored_attempts_per_group": 19000,
+    "read_rule": "Use only whole cases with first event_seq above 4000. The first 3000 attempts seed causal features, next 1000 are unscored guard. Preserve 1% and 5% negative outcomes separately."
+  },
+  "fresh_final_reserved": {
+    "status": "No generation until model and threshold freeze after six-group nominal validation and declared stress report; ten groups are fresh and evaluated once without retuning",
+    "prevalences": ["0.01", "0.05"],
+    "minimum_scored_attempts_per_group": 30000,
+    "generated_attempts_per_group": 42000,
+    "history_prefix_attempts": 6000,
+    "whole_case_guard_attempts": 4000,
+    "worlds": [
+      {"name": "new_participants", "seed": 124001, "generator_overrides": {"n": 42000}, "financial_goal_variant": "nominal", "recipient_flow_variant": "nominal"},
+      {"name": "short_sessions", "seed": 124002, "generator_overrides": {"n": 42000, "clients": 450, "session_ttl_seconds": 21600}, "financial_goal_variant": "nominal", "recipient_flow_variant": "nominal"},
+      {"name": "stronger_attacker", "seed": 124003, "generator_overrides": {"n": 42000, "attacker_resource_budget": 2, "session_ttl_seconds": 259200}, "financial_goal_variant": "nominal", "recipient_flow_variant": "nominal"},
+      {"name": "rapid_lawful_slow_attacker", "seed": 124004, "generator_overrides": {"n": 42000, "clients": 600, "lawful_service_ratio": "0.60", "fundraiser_ratio": "0.20"}, "financial_goal_variant": "lawful_major", "recipient_flow_variant": "lawful_rapid_attacker_slow"},
+      {"name": "single_use_recipient", "seed": 124005, "generator_overrides": {"n": 42000, "reserve_accounts": 1024, "active_slots": 1, "capacity_cases": 1, "ttl_days": 1}, "financial_goal_variant": "attacker_low_slow", "recipient_flow_variant": "nominal"}
+    ],
+    "scoring_rule": "Use only whole cases whose first event has event_seq above 10000; first 6000 attempts seed causal history and next 4000 form an unscored case guard. No scored case may have an event in the prefix. Declines remain in denominator. At least 30000 scored attempts per group, else incomplete."
+  },
+  "resources": {"maximum_completed_new_fits": 4, "logical_cpu_affinity": 4, "numerical_library_threads": 1, "sampled_total_rss_bytes": 5368709120, "windows_job_commit_bytes": 6442450944, "minimum_free_ram_before_start_bytes": 10737418240, "minimum_free_disk_before_start_bytes": 21474836480, "maximum_new_output_bytes": 8589934592, "sampling_interval_seconds": 0.25, "per_fit_wall_seconds": 900, "total_wall_seconds": 3600, "max_simultaneous_fit_workers": 1},
+  "stopping_rule": "Complete the four scheduled fits once. If neither new-world candidate at one frozen threshold passes every nominal validation group, do not open fresh final groups; preserve diagnostics and start only a separately registered new hypothesis. If nominal passes, freeze declared development stress reports before deciding on fresh final generation. A final failure does not permit retuning on final groups.",
+  "external_rationale": [
+    "https://www.fca.org.uk/publications/multi-firm-reviews/proceeds-fraud-detecting-preventing-money-mules",
+    "https://www.fca.org.uk/publications/multi-firm-reviews/money-mules-activity-cashing-out-findings"
+  ]
+}

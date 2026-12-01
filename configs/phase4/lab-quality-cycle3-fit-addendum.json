@@ -1,0 +1,30 @@
+{
+  "protocol_version": "lab-quality-cycle3.fit-addendum.v1",
+  "declared_on": "27-09-2026",
+  "reason": "Independent prefit review identified that the original three-arm schedule did not complete the stated 2x2 world-by-detector comparison. The six paired development worlds and original cycle3 protocol/source snapshot remain unchanged. This addendum adds a fourth old-world financial-feature arm before any fit; no fit, stress, or fresh-final data had been viewed when it was declared.",
+  "base_protocol": "configs/phase4/lab-quality-cycle3.json",
+  "fit_schedule": ["old_world_61", "old_world_financial_70", "new_world_61", "new_world_financial_70"],
+  "interpretation": "Four arms provide old/new generator worlds crossed with original 61 vs expanded 70 public features. Same-world old/new feature ablation isolates representation under each world; cross-world scores measure domain shift, not universal gain. The new-world financial behavior itself is a synthetic assumption, not an observed bank result.",
+  "prefit_correction": "The one-feature top-k audit used k=floor(0.005*N_negative). This is a descriptive fixed alert-budget ranking, not an upper bound on recall at FPR 0.005; a threshold can alert on TP plus allowed FP and ties matter. No source matrices or measurements are changed.",
+  "resources": {"maximum_completed_new_fits": 4, "logical_cpu_affinity": 4, "numerical_library_threads": 1, "sampled_total_rss_bytes": 5368709120, "windows_job_commit_bytes": 6442450944, "minimum_free_ram_before_start_bytes": 10737418240, "minimum_free_disk_before_start_bytes": 21474836480, "maximum_new_output_bytes": 8589934592, "sampling_interval_seconds": 0.25, "per_fit_wall_seconds": 900, "total_wall_seconds": 3600, "max_simultaneous_fit_workers": 1},
+  "final_plan": {
+    "status": "reserved; no generation until selected model and threshold are frozen and a separate source/config hash freeze is written",
+    "source_generator_version": "generator.v5",
+    "source_base_config": "hash-verified archived H3 capability seed83001 config, all fields except seed and fraud_ratio; explicit overrides below",
+    "base_config_sha256": "8f2cc7c82a205b24f512ce45d797099d1db9c5332e941590972e8810e0387c7f",
+    "generated_attempts_per_group": 42000,
+    "causal_history_attempts": 6000,
+    "whole_case_guard_attempts": 4000,
+    "scoring_rule": "Use only whole cases whose first event has generator event_seq above 10000; first 6000 attempts seed causal history and the next 4000 are an unscored guard. No scored case may have an event in the prefix. At least 30000 attempts must remain in each group or final generation fails. History/guard may affect causal features but never acceptance denominators.",
+    "prevalences": ["0.01", "0.05"],
+    "minimum_scored_attempts_per_group": 30000,
+    "worlds": [
+      {"name": "new_participants", "seed": 122001, "generator_overrides": {"n": 42000}, "financial_goal_variant": "nominal"},
+      {"name": "short_sessions", "seed": 122002, "generator_overrides": {"n": 42000, "clients": 450, "session_ttl_seconds": 21600}, "financial_goal_variant": "nominal"},
+      {"name": "stronger_attacker_long_sessions", "seed": 122003, "generator_overrides": {"n": 42000, "attacker_resource_budget": 2, "session_ttl_seconds": 259200}, "financial_goal_variant": "nominal"},
+      {"name": "lawful_major_shift", "seed": 122004, "generator_overrides": {"n": 42000, "clients": 600, "owner_password_available_ratio": "0.50", "lawful_service_ratio": "0.60", "fundraiser_ratio": "0.20"}, "financial_goal_variant": "lawful_major"},
+      {"name": "attacker_low_slow_shift", "seed": 122005, "generator_overrides": {"n": 42000, "clients": 450, "active_slots": 1, "ttl_days": 14, "capacity_cases": 48}, "financial_goal_variant": "attacker_low_slow"}
+    ],
+    "final_rule": "All ten groups evaluated once at a single frozen candidate and threshold. No retuning, deletion, or replacement of failed groups. Information-negative same-goal control remains development only and is reported separately."
+  }
+}

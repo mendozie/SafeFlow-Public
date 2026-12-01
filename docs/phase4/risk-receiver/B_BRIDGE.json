@@ -1,0 +1,184 @@
+{
+  "schema": "rr01-b-receiver-bridge.v1",
+  "date": "13-10-2026",
+  "registration": "RR01-R1",
+  "status": "VERIFIED_RECEIVER_BRIDGE_NOT_JOINT_READY",
+  "fit_count": 0,
+  "study_generation_count": 0,
+  "quality_result": null,
+  "check_scores_read": false,
+  "published_base": "51416eafdef1c839c99fcea2aedf69ac08998ac6",
+  "contract": "RR01-B-C2",
+  "source_kinds": [
+    "postgresql",
+    "conditional_memory",
+    "conditional_source"
+  ],
+  "source_hashes": [
+    {
+      "path": "scripts/phase4/receiver_information.py",
+      "bytes": 15271,
+      "sha256": "e84997839e5dae67d5fb0ebaf3fb6dc76de91af7db66551be6726950a11317e7"
+    },
+    {
+      "path": "scripts/phase4/receiver_information_bank.py",
+      "bytes": 6910,
+      "sha256": "044ba9820173cd424cbe00a0096b1c7c2dd617f2b90e2431f4d1937d7de54876"
+    },
+    {
+      "path": "scripts/phase4/receiver_information_settings.py",
+      "bytes": 582,
+      "sha256": "d369e2d7ac9e246b2de3de4bf56e75aceac051a2fc3b00cc7bb3fbcf40d81a63"
+    },
+    {
+      "path": "scripts/phase4/rr_receiver.py",
+      "bytes": 12477,
+      "sha256": "fd46c9638816fddde68f648358b6a3057f3c6f2d06aec3cbff1eb20c013cf88e"
+    },
+    {
+      "path": "scripts/phase4/test_receiver_information_bank.py",
+      "bytes": 11259,
+      "sha256": "1e21469697c6e6e44d421b09dbfe8ece385277f6a4ed502295933185d826ac32"
+    },
+    {
+      "path": "tests/phase4/test_receiver_information.py",
+      "bytes": 11642,
+      "sha256": "bb5dc4816d7af7d029efb44b8cae6702b0260006e540c73e1a9473969d123c5e"
+    },
+    {
+      "path": "tests/phase4/test_rr_receiver.py",
+      "bytes": 12574,
+      "sha256": "80a93d2ea0005dfe8ea5e3f790860270a7650e0cc1f16a5b0da0cf955dda97f0"
+    },
+    {
+      "path": "scripts/phase4/receiver_observation_v1.py",
+      "bytes": 10861,
+      "sha256": "7dbefad86ea23789ddc5755735a7bc433369597fd46a6562964e3b99c56fa8ee"
+    },
+    {
+      "path": "bank/models.py",
+      "bytes": 5620,
+      "sha256": "1d509ac67baee2c856253eca9233ed9eb573576d88865ceb1c7a0d9ef5e936d3"
+    },
+    {
+      "path": "bank/services.py",
+      "bytes": 15009,
+      "sha256": "0b8aeada6d41f46462bde09f71e28e962c981124337e1a558b9ea16b168a402b"
+    },
+    {
+      "path": "bank/analyst.py",
+      "bytes": 17242,
+      "sha256": "0242f654adb2e0720edfa532d7b3dfc03c724dd21dc3e7a9fcabfa60288fc908"
+    },
+    {
+      "path": "bank/financial_events.py",
+      "bytes": 7741,
+      "sha256": "1d3ca24df0a43a474e9ea5f399b0e9252406ca64dd8996e6425082f946cf1a12"
+    },
+    {
+      "path": "bank/migrations/0008_immutable_history.py",
+      "bytes": 1928,
+      "sha256": "cc7598d0c7e22256039aacba87413998b29e060bf76fe7009a49ef0dc435779c"
+    },
+    {
+      "path": "bank/migrations/0019_financial_history.py",
+      "bytes": 466,
+      "sha256": "e595a55297f8cddbfae94793b5df27474043626a6c7bbac4ed778b4b47e4c084"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/PROTOCOL.md",
+      "bytes": 22015,
+      "sha256": "a8dcab57d9cce94b4eaa051e25adfc6957ecd0de6715ffb1b70a87563d2c668c"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/REGISTRATION.json",
+      "bytes": 4253,
+      "sha256": "4d90ab070207d6ab83111e5cfb73e0381478022232a390a6896a28c033cd311e"
+    }
+  ],
+  "raw_manifest": [
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/bank-red.log",
+      "bytes": 1080,
+      "sha256": "327658b4c82a2966ba1fbafb830b25c5cc1aa96c59373ae13b41d03fd3454cf1"
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/bank-settlement-green.log",
+      "bytes": 276,
+      "sha256": "a77b59daf6d39491f1db37e11c62ac100760bd0e6d8cea68e6f661f10e28e7b6"
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/bank-incident-red.log",
+      "bytes": 1373,
+      "sha256": "ab19320394beb24c884f3d6fa492dc2bba6305a74add7e53a409dab7b89e596f"
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/bank-incident-green.log",
+      "bytes": 278,
+      "sha256": "d46419a1bda02e6e80af48bdf17fdb9dd6fcd9c583f5753c4bb0a22a0dd8492d"
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/bank-final-r2.log",
+      "bytes": 283,
+      "sha256": "7dae16e684aa6d385a318d5296fd3c04c4dde541d41e56a376bfcb2c6edde1cf"
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/bank-source-witness-r1.json",
+      "bytes": 4362,
+      "sha256": "f6ae37c65760d1bd77cc0614bca66e87e12e6bf62abe2b2531c89b4c5b1971d3"
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/bank-source-witness-r2.json",
+      "bytes": 4362,
+      "sha256": "990b8dc0cb9d2c5c2d177c69cfe66a96ec3db4efe2471d9c1867c443aaac002c"
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/c2-source-kind-red.log",
+      "bytes": 3351,
+      "sha256": "bec607630cc1ec973dee3eea1800987c262cb734c989fcc0a4936c542f58b3bc"
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/c2-source-kind-green.log",
+      "bytes": 147,
+      "sha256": "b64281ec9838f59589bfd4c169f9ecf8ce3389f66bba7d2d44426a4c0acdbc83"
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/c2-evidence-ref-red.log",
+      "bytes": 779,
+      "sha256": "ecb5ee539f2ffadd2ea64688ad9063214836386aeb917ca70b99cd48b3f7f636"
+    },
+    {
+      "path": ".local/phase4/receiver-information-20261013-r1/c2-evidence-ref-green.log",
+      "bytes": 485,
+      "sha256": "d1c158281104eaa793816d60a96e1cb13a21033cbb09eebd8d809381069c5704"
+    }
+  ],
+  "tests": {
+    "pytest_passed": 75,
+    "subtests_passed": 67,
+    "legacy_opt_in_db_skipped": 2,
+    "dedicated_postgresql_passed": 7,
+    "ruff": "PASS",
+    "git_diff_check": "PASS"
+  },
+  "independent_review": {
+    "standalone_projection": "NO_ACTIONABLE_FINDINGS",
+    "canonical_bank_adapter": "NO_ACTIONABLE_FINDINGS",
+    "common_adapter": "TWO_FINDINGS_FIXED_AND_CORRECTION_REVIEW_CONFIRMED",
+    "corrections": [
+      "distinct_money_and_feedback_source_kinds",
+      "envelope_evidence_matches_attachment"
+    ],
+    "remaining_joint_dependency": "RR-A must align outer receipt clocks/evidence with source attachments before qualification"
+  },
+  "witness_readback": "EXACT_LEDGER_JOURNAL_CASH_AUDIT_REFERENCES_AND_LITERAL_AMOUNT_MATCH",
+  "witness_scope": "dedicated PostgreSQL transactional test fixture; rolled back after assertion",
+  "limitations": [
+    "not_a_study_result",
+    "coverage_and_source_authenticity_need_common_producer_qualification",
+    "owner_report_receipts_are_explicit_research_timeline_inputs",
+    "native_ml_gates_unchanged",
+    "no_main_merge_activation_or_deployment"
+  ],
+  "next": "shared qualified producer pins -> development/selection -> S freeze -> B freeze -> guarded check -> fresh replay"
+}

@@ -1,0 +1,22 @@
+{
+  "protocol_version": "lab-quality-cycle1.v1",
+  "declared_on": "26-09-2026",
+  "scope": "fixed H3 capability data, causal recipient and session features; no bank activation",
+  "historical_inputs": "H3 frozen capability train and validation from issue9 local copy; H3/#9 final scores are viewed development diagnostics only",
+  "features": "61 frozen H3 public columns plus 10 causal research-only columns from saved events, auth logs and access links",
+  "candidates": [
+    {
+      "id": "xgb-context-plain",
+      "parameters": {"n_estimators": 250, "learning_rate": 0.05, "max_depth": 4, "min_child_weight": 1, "tree_method": "hist", "max_bin": 128, "subsample": 1.0, "colsample_bytree": 1.0, "reg_lambda": 1.0, "reg_alpha": 0.0, "scale_pos_weight": 1.0, "objective": "binary:logistic", "eval_metric": "logloss", "device": "cpu", "n_jobs": 4, "random_state": 42, "verbosity": 0}
+    },
+    {
+      "id": "xgb-context-regularized",
+      "parameters": {"n_estimators": 350, "learning_rate": 0.04, "max_depth": 3, "min_child_weight": 5, "tree_method": "hist", "max_bin": 128, "subsample": 0.9, "colsample_bytree": 0.9, "reg_lambda": 5.0, "reg_alpha": 0.5, "scale_pos_weight": 1.0, "objective": "binary:logistic", "eval_metric": "logloss", "device": "cpu", "n_jobs": 4, "random_state": 42, "verbosity": 0}
+    }
+  ],
+  "selection": {"max_fpr": 0.005, "min_precision": 0.5, "rank": "maximise minimum six-group recall, then minimise maximum FPR, then highest threshold, then candidate order", "requires_positive_alerts_in_every_group": true},
+  "nuisance_development": {"purpose": "diagnose generalization before any new final", "worlds": [{"name": "short_sessions", "seed": 119001, "overrides": {"clients": 450, "session_ttl_seconds": 21600}}, {"name": "long_sessions", "seed": 119002, "overrides": {"session_ttl_seconds": 259200}}], "prevalences": ["0.01", "0.05"], "attempts_per_group": 30000},
+  "new_final_reserved": {"status": "untouched_until_model_and_threshold_frozen", "worlds": [{"name": "new_participants", "seed": 120001, "overrides": {}}, {"name": "short_sessions", "seed": 120002, "overrides": {"clients": 450, "session_ttl_seconds": 21600}}, {"name": "stronger_attacker_long_sessions", "seed": 120003, "overrides": {"attacker_resource_budget": 2, "session_ttl_seconds": 259200}}, {"name": "lawful_recovery_and_concentration", "seed": 120004, "overrides": {"clients": 600, "owner_password_available_ratio": "0.50", "lawful_service_ratio": "0.60", "fundraiser_ratio": "0.20"}}, {"name": "narrow_recipient_infrastructure", "seed": 120005, "overrides": {"clients": 450, "active_slots": 1, "ttl_days": 14, "capacity_cases": 48}}], "prevalences": ["0.01", "0.05"], "minimum_scored_attempts_each": 30000},
+  "resources": {"maximum_completed_new_fits": 2, "logical_cpu_affinity": 4, "numerical_library_threads": 1, "sampled_total_rss_bytes": 5368709120, "windows_job_commit_bytes": 6442450944, "minimum_free_ram_before_start_bytes": 10737418240, "minimum_free_disk_before_start_bytes": 21474836480, "maximum_new_output_bytes": 8589934592, "sampling_interval_seconds": 0.25, "per_fit_wall_seconds": 900, "total_wall_seconds": 3600, "max_simultaneous_fit_workers": 1},
+  "stop": "retain all results and errors; no threshold tuning on H3 or issue9 viewed final; do not open reserved final after failed development"
+}

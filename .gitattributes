@@ -1,0 +1,149 @@
+# Synthetic experiment manifests hash the checked-out bytes. Preserve the supplied
+# files across platforms unless a path below declares a canonical line ending.
+* -text whitespace=cr-at-eol
+*.yml text eol=lf
+*.sh text eol=lf
+*.png binary
+*.webp binary
+*.ttf binary
+*.ubj binary
+*.zip binary
+
+# Preserve byte-for-byte copies of the completed #9 experiment JSON on Windows.
+docs/phase4/*.json -text whitespace=cr-at-eol
+docs/phase4/candidates/*.json -text whitespace=cr-at-eol
+docs/phase4/final-scores/*.json -text whitespace=cr-at-eol
+
+# CARD-S1 source-admission artifacts retain the reviewed byte hashes.
+docs/phase4/source-admission/card/*.md -text whitespace=cr-at-eol
+docs/phase4/source-admission/card/*.json -text whitespace=cr-at-eol
+
+# Frozen event-policy sources use byte hashes across Git checkouts.
+bank/credit_engine.py -text whitespace=cr-at-eol
+bank/test_credit_engine.py -text whitespace=cr-at-eol
+scripts/phase4/event_policy*.py -text whitespace=cr-at-eol
+scripts/phase4/test_event_policy*.py -text whitespace=cr-at-eol
+# NR diagnostics are registered and consumed by exact source byte hashes.
+scripts/phase4/nr_*.py -text whitespace=cr-at-eol
+scripts/phase4/test_nr_*.py -text whitespace=cr-at-eol
+# New event-world sources are independently frozen before research generation.
+scripts/phase4/event_*_v2.py -text whitespace=cr-at-eol
+scripts/phase4/test_event_*_v2.py -text whitespace=cr-at-eol
+scripts/phase4/event_v2_*.py -text whitespace=cr-at-eol
+scripts/phase4/test_event_v2_*.py -text whitespace=cr-at-eol
+scripts/phase4/receiver_*.py -text whitespace=cr-at-eol
+scripts/phase4/test_receiver_*.py -text whitespace=cr-at-eol
+
+# Preserve generated scientific figures and their byte-hash descriptors.
+docs/phase4/figures/NR03_EVENT_WORLD_V2_*.svg -text whitespace=-blank-at-eol
+docs/phase4/figures/NR03_EVENT_WORLD_V2_PROVENANCE.json -text whitespace=cr-at-eol
+
+# Native sandbox artifacts and their descriptors retain measured byte hashes.
+artifacts/financial-policy/**/*.ubj binary
+artifacts/financial-policy/**/*.json -text whitespace=cr-at-eol
+# Cloud recipes run under Bash and need LF on Windows checkouts too.
+scripts/cloud/*.sh text eol=lf
+
+# Receiver study source snapshots and declared parameters retain exact bytes.
+scripts/phase4/receiver_study*.py -text whitespace=cr-at-eol
+scripts/phase4/test_receiver_study*.py -text whitespace=cr-at-eol
+docs/phase4/NR05_SOURCE_STUDY_PROTOCOL.* -text whitespace=cr-at-eol
+docs/phase4/NR05_SOURCE_STUDY_MATH.md -text whitespace=cr-at-eol
+docs/phase4/NR05_SOURCE_STUDY_RAM_DECISION.md -text whitespace=cr-at-eol
+docs/phase4/NR05_SOURCE_STUDY_RAM_R2.md -text whitespace=cr-at-eol
+docs/phase4/figures/NR05_SOURCE_STUDY_*.png binary
+docs/phase4/figures/NR05_SOURCE_STUDY_*.json -text whitespace=cr-at-eol
+
+# E00 intake is a separate registered zero-fit package.
+scripts/phase4/source_bridge_e00.py -text whitespace=cr-at-eol
+scripts/phase4/test_source_bridge_e00.py -text whitespace=cr-at-eol
+docs/phase4/SOURCE_TARGET_BRIDGE_E00_PROTOCOL.md -text whitespace=cr-at-eol
+
+# BPF source/protocol byte pins must survive Windows checkouts.
+scripts/phase4/bank_feasibility*.py -text whitespace=cr-at-eol
+scripts/phase4/test_bank_feasibility*.py -text whitespace=cr-at-eol
+scripts/phase4/bank_receiver_snapshot.py -text whitespace=cr-at-eol
+bank/test_bank_feasibility_contract.py -text whitespace=cr-at-eol
+bank/test_bank_receiver_admission.py -text whitespace=cr-at-eol
+docs/phase4/BANK_FEASIBILITY_PROTOCOL.md -text whitespace=cr-at-eol
+docs/phase4/BANK_RECEIVER_ADMISSION_PROTOCOL.md -text whitespace=cr-at-eol
+scripts/phase4/bank_probe_runner.py -text whitespace=cr-at-eol
+scripts/phase4/test_bank_probe_runner.py -text whitespace=cr-at-eol
+
+# RR01 producer byte pins use LF consistently in every checkout.
+.gitattributes text eol=lf
+scripts/phase4/rr_*.py text eol=lf
+tests/phase4/test_rr_*.py text eol=lf
+bank/rr_*.py text eol=lf
+bank/test_rr_policy.py text eol=lf
+bank/services.py text eol=lf
+bank/authorization.py text eol=lf
+safeflow/rules.py text eol=lf
+safeflow/features.py text eol=lf
+safeflow/contracts.py text eol=lf
+docs/phase4/risk-receiver/PROTOCOL.md text eol=lf
+docs/phase4/risk-receiver/REGISTRATION.json text eol=lf
+docs/phase4/risk-receiver/CORE_CONTRACT.md text eol=lf
+docs/phase4/risk-receiver/PRODUCER.json text eol=lf
+docs/phase4/risk-receiver/CHECK_REVISION_R2.md text eol=lf
+docs/phase4/risk-receiver/CHECK_REVISION_R2.json text eol=lf
+docs/phase4/risk-receiver/PRODUCER_C3.json text eol=lf
+docs/phase4/risk-receiver/TECHNICAL_QUALIFICATION_C3.json text eol=lf
+docs/phase4/risk-receiver/PRODUCER_C4.json text eol=lf
+docs/phase4/risk-receiver/TECHNICAL_QUALIFICATION_C4.json text eol=lf
+docs/phase4/risk-receiver/LEGAL_PROFILE.md text eol=lf
+docs/phase4/risk-receiver/LEGAL_PROFILE.json text eol=lf
+bank/models.py text eol=lf
+bank/authorization_models.py text eol=lf
+bank/authorization_demo_urls.py text eol=lf
+bank/financial_events.py text eol=lf
+bank/financial_models.py text eol=lf
+bank/login_context.py text eol=lf
+bank/login_context_models.py text eol=lf
+bank/authentication.py text eol=lf
+bank/urls.py text eol=lf
+bank/settings.py text eol=lf
+scripts/phase4/receiver_observation_v1.py text eol=lf
+docs/phase4/BANK_PROBE_SAFETY_PROTOCOL.md -text whitespace=cr-at-eol
+
+# New bounded CTG/PIC sources keep LF bytes across Windows checkouts.
+ctg01/**/*.py text eol=lf
+scripts/phase4/ctg01*.py text eol=lf
+tests/phase4/test_ctg01*.py text eol=lf
+docs/phase4/ctg-01/** text eol=lf
+safeflow/instruction_check*.py text eol=lf
+bank/pic01*.py text eol=lf
+bank/test_pic01.py text eol=lf
+scripts/phase4/pic01*.py text eol=lf
+tests/phase4/test_pic01*.py text eol=lf
+docs/phase4/pic-01/** text eol=lf
+
+# B179 native deployment binds the bytes of these producers, including their
+# original line endings. Other pinned producers already have explicit rules.
+bank/financial_prefix.py text eol=lf
+bank/credit_policy.py text eol=crlf
+bank/financial_deployment.py text eol=crlf
+bank/financial_payments.py text eol=crlf
+bank/credit_service.py text eol=crlf
+bank/credit_models.py text eol=crlf
+bank/analyst.py text eol=crlf
+
+# LI01 registration hashes these source and protocol bytes.
+scripts/phase4/aml_prefix.py text eol=lf
+scripts/phase4/aml_receiver_experiment.py text eol=lf
+tests/phase4/test_aml_prefix.py text eol=lf
+tests/phase4/test_aml_receiver_experiment.py text eol=lf
+docs/phase4/AML_RECEIVER_PREFIX_PROTOCOL.md text eol=lf
+scripts/phase4/aml_sender_flow_experiment.py text eol=lf
+tests/phase4/test_aml_sender_flow_experiment.py text eol=lf
+scripts/phase4/aml_sender_flow.py text eol=lf
+tests/phase4/test_aml_sender_flow.py text eol=lf
+scripts/phase4/aml_li_local_experiment.py text eol=lf
+tests/phase4/test_aml_li_local_experiment.py text eol=lf
+docs/phase4/AML_LI_LOCAL_PROTOCOL.md text eol=lf
+docs/phase4/AML_LI_CAPACITY_PROTOCOL.md text eol=lf
+
+# Preserve the published figure emitted by Matplotlib, including its path data.
+docs/phase4/portfolio/figures/AUTH04_operating_points.svg text eol=crlf whitespace=-blank-at-eol
+docs/phase4/portfolio/figures/AUTH04_operating_points.json text eol=crlf
+scripts/phase4/portfolio_authentication_figure.py text eol=lf

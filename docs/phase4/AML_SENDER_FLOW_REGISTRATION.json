@@ -1,0 +1,314 @@
+{
+  "schema": "safeflow.aml-sender-flow-registration.v1",
+  "status": "REGISTERED",
+  "registered_date": "10-10-2026",
+  "producer_commit": "f831dd232069cbb53c4d08a93a5611cb9d8255c3",
+  "git_source_provenance": {
+    "scripts/phase4/aml_prefix.py": {
+      "blob_oid": "b6877d3229b051251ab25031b3bc32c580047214",
+      "blob_sha256": "7a1985ba2bcb8ad8bbb121fc1684b2f404a2c13448eaa1162f2c6f00e8ca7be5",
+      "executed_sha256": "7a1985ba2bcb8ad8bbb121fc1684b2f404a2c13448eaa1162f2c6f00e8ca7be5",
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/aml_receiver_experiment.py": {
+      "blob_oid": "637073a5945126b4c30e6615d72172a0080e41bd",
+      "blob_sha256": "ecced75e270a07b3f9709d05d3606973e7947cf41042a0b66779459a4b2dda95",
+      "executed_sha256": "ecced75e270a07b3f9709d05d3606973e7947cf41042a0b66779459a4b2dda95",
+      "byte_transform": "identity"
+    },
+    "tests/phase4/test_aml_prefix.py": {
+      "blob_oid": "54ab4745ab08a17ab8caed3c8be24a4ea765b9a5",
+      "blob_sha256": "c831246ab296e11b3fa1e061c2377c9039e153a77764fcb5fa1e995f937a7ac2",
+      "executed_sha256": "c831246ab296e11b3fa1e061c2377c9039e153a77764fcb5fa1e995f937a7ac2",
+      "byte_transform": "identity"
+    },
+    "tests/phase4/test_aml_receiver_experiment.py": {
+      "blob_oid": "81c4ef5a990de305b25b49f2d257f0d5f723128d",
+      "blob_sha256": "51a1edebd85b2c817b871a3d3c55bafe613d66542176bf58ea9fb678c47772ce",
+      "executed_sha256": "51a1edebd85b2c817b871a3d3c55bafe613d66542176bf58ea9fb678c47772ce",
+      "byte_transform": "identity"
+    },
+    "docs/phase4/AML_RECEIVER_PREFIX_PROTOCOL.md": {
+      "blob_oid": "450d11cfa960c13b2775199376a04dbd2824233a",
+      "blob_sha256": "dc57e02eec61206a1ccfd0e82a21a60336cbf8bd32ae559aa0be8d0e6482d705",
+      "executed_sha256": "dc57e02eec61206a1ccfd0e82a21a60336cbf8bd32ae559aa0be8d0e6482d705",
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/aml_sender_flow.py": {
+      "blob_oid": "2db387eeeef9ed323718a77b24290e558cdb1d16",
+      "blob_sha256": "6e147a46a9979792e5531c8f474f435a8cb962173245eea025a8b5dfd9b8caf5",
+      "executed_sha256": "6e147a46a9979792e5531c8f474f435a8cb962173245eea025a8b5dfd9b8caf5",
+      "byte_transform": "identity"
+    },
+    "tests/phase4/test_aml_sender_flow.py": {
+      "blob_oid": "aea0e76455b82c8babaa3f8838b6aba8b3d5e005",
+      "blob_sha256": "dd45dbba58261c70d3475a0cb0ebfc9e7bf48bc47bbe6b4718cc781d8c8aa569",
+      "executed_sha256": "dd45dbba58261c70d3475a0cb0ebfc9e7bf48bc47bbe6b4718cc781d8c8aa569",
+      "byte_transform": "identity"
+    },
+    "docs/phase4/AML_SENDER_FLOW_PROTOCOL.md": {
+      "blob_oid": "adfd6d25b49b64275e57088474e15ca4a359c585",
+      "blob_sha256": "5715e685efa8bbdec8510f052c8222ba897b2b0be552b343aeece98fe4174b27",
+      "executed_sha256": "5715e685efa8bbdec8510f052c8222ba897b2b0be552b343aeece98fe4174b27",
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/aml_sender_flow_experiment.py": {
+      "blob_oid": "d512b2ba8135f69e9c899813db0944a3b693b713",
+      "blob_sha256": "85d343ccb53cc927a1776771419a6c553c7e18a256104d1ada99bff911be2d49",
+      "executed_sha256": "85d343ccb53cc927a1776771419a6c553c7e18a256104d1ada99bff911be2d49",
+      "byte_transform": "identity"
+    },
+    "tests/phase4/test_aml_sender_flow_experiment.py": {
+      "blob_oid": "027ecfc4fc7d91a1195870ef3727e6e75e21a7f5",
+      "blob_sha256": "91c2a1bd995004c07baf24dc8634f53fd02d7672c5400af43481a6c0a7e4db5f",
+      "executed_sha256": "91c2a1bd995004c07baf24dc8634f53fd02d7672c5400af43481a6c0a7e4db5f",
+      "byte_transform": "identity"
+    },
+    "docs/phase4/AML_RECEIVER_PREFIX_RESULT.json": {
+      "blob_oid": "289c190462d2b9386fc8996b6feba15c000f7e80",
+      "blob_sha256": "ec26c3ba699d13f2dda7048edafbbbe06d8e83fc88d1b05f51111ca04b424695",
+      "executed_sha256": "ec26c3ba699d13f2dda7048edafbbbe06d8e83fc88d1b05f51111ca04b424695",
+      "byte_transform": "identity"
+    },
+    "docs/phase4/AML_RECEIVER_PREFIX_REGISTRATION.json": {
+      "blob_oid": "58f8ef104be7a0e618ee5be1864301769741e085",
+      "blob_sha256": "af27676c89731379992f76b29b7b971fa81e399c5add0b71a96ac19dda6eded2",
+      "executed_sha256": "af27676c89731379992f76b29b7b971fa81e399c5add0b71a96ac19dda6eded2",
+      "byte_transform": "identity"
+    },
+    "docs/phase4/AML_CURRENCY_ABLATION_REGISTRATION.json": {
+      "blob_oid": "8f848f5e27bbca4cdd778f4862fbc89313bb511f",
+      "blob_sha256": "33a9ca3923621d270c0dde87418c6eac23170178c164ef8b1eb6417e0e3433ad",
+      "executed_sha256": "33a9ca3923621d270c0dde87418c6eac23170178c164ef8b1eb6417e0e3433ad",
+      "byte_transform": "identity"
+    }
+  },
+  "source_pins": {
+    "scripts/phase4/aml_prefix.py": "7a1985ba2bcb8ad8bbb121fc1684b2f404a2c13448eaa1162f2c6f00e8ca7be5",
+    "scripts/phase4/aml_receiver_experiment.py": "ecced75e270a07b3f9709d05d3606973e7947cf41042a0b66779459a4b2dda95",
+    "tests/phase4/test_aml_prefix.py": "c831246ab296e11b3fa1e061c2377c9039e153a77764fcb5fa1e995f937a7ac2",
+    "tests/phase4/test_aml_receiver_experiment.py": "51a1edebd85b2c817b871a3d3c55bafe613d66542176bf58ea9fb678c47772ce",
+    "docs/phase4/AML_RECEIVER_PREFIX_PROTOCOL.md": "dc57e02eec61206a1ccfd0e82a21a60336cbf8bd32ae559aa0be8d0e6482d705",
+    "scripts/phase4/aml_sender_flow.py": "6e147a46a9979792e5531c8f474f435a8cb962173245eea025a8b5dfd9b8caf5",
+    "tests/phase4/test_aml_sender_flow.py": "dd45dbba58261c70d3475a0cb0ebfc9e7bf48bc47bbe6b4718cc781d8c8aa569",
+    "docs/phase4/AML_SENDER_FLOW_PROTOCOL.md": "5715e685efa8bbdec8510f052c8222ba897b2b0be552b343aeece98fe4174b27",
+    "scripts/phase4/aml_sender_flow_experiment.py": "85d343ccb53cc927a1776771419a6c553c7e18a256104d1ada99bff911be2d49",
+    "tests/phase4/test_aml_sender_flow_experiment.py": "91c2a1bd995004c07baf24dc8634f53fd02d7672c5400af43481a6c0a7e4db5f",
+    "docs/phase4/AML_RECEIVER_PREFIX_RESULT.json": "ec26c3ba699d13f2dda7048edafbbbe06d8e83fc88d1b05f51111ca04b424695",
+    "docs/phase4/AML_RECEIVER_PREFIX_REGISTRATION.json": "af27676c89731379992f76b29b7b971fa81e399c5add0b71a96ac19dda6eded2",
+    "docs/phase4/AML_CURRENCY_ABLATION_REGISTRATION.json": "33a9ca3923621d270c0dde87418c6eac23170178c164ef8b1eb6417e0e3433ad"
+  },
+  "source": {
+    "version": 8,
+    "file": "HI-Small_Trans.csv",
+    "bytes": 475664283,
+    "sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040"
+  },
+  "inputs": {
+    "original_registration": {
+      "file": "AML_RECEIVER_PREFIX_REGISTRATION.json",
+      "bytes": 5019,
+      "sha256": "af27676c89731379992f76b29b7b971fa81e399c5add0b71a96ac19dda6eded2"
+    },
+    "original_result": {
+      "file": "RESULT.json",
+      "bytes": 118887,
+      "sha256": "ec26c3ba699d13f2dda7048edafbbbe06d8e83fc88d1b05f51111ca04b424695"
+    },
+    "original_freeze": {
+      "file": "VALIDATION_FREEZE.json",
+      "bytes": 40736,
+      "sha256": "9a276d069beaf8bf2aaac80874e985c2069a72949d26ef37570b262d9c32c3f9"
+    },
+    "feature_cache": {
+      "file": "features-bank_local.joblib",
+      "bytes": 48589141,
+      "sha256": "2ed7c124e83fb88c03abb3a03bef1672e68110d02bb26106d61ab0801f520d32"
+    },
+    "row_mapping": {
+      "file": "row-mapping.npz",
+      "bytes": 1401430,
+      "sha256": "dc17edd66caf40ba3c29cdf6846fbfb19d17669f0d4801ae47c76d48bcbf3b3c"
+    },
+    "baseline_model": {
+      "file": "hgb-sender.joblib",
+      "bytes": 304910,
+      "sha256": "606f5519b8423bc08f2bd0190b2775ef7fbd1298d21c79496a29f8e97fb5f510"
+    },
+    "baseline_validation_scores": {
+      "file": "hgb-sender-validation.npz",
+      "bytes": 1138231,
+      "sha256": "08a91bb735183d78ce2f559d7d79a1d38648b73096b69fbb106c4a0aa821c60b"
+    },
+    "baseline_test_scores": {
+      "file": "hgb-sender-development-test.npz",
+      "bytes": 1637181,
+      "sha256": "e28879801a9a24bb91ba4872e10b59a61683d3a381c81a37e9940fcb65423629"
+    },
+    "baseline_raw_sample": {
+      "file": "hgb-sender-reload-raw.json",
+      "bytes": 15444,
+      "sha256": "72225c2546a1ddcb86d0c32f56154aa37808bf7fb1a4dc2143762ae5a6ac7194"
+    }
+  },
+  "baseline": {
+    "key": "hgb-sender",
+    "family": "hgb",
+    "view": "sender",
+    "features": [
+      "amount_paid_log1p",
+      "payment_currency",
+      "payment_format",
+      "hour_sin",
+      "hour_cos",
+      "same_bank",
+      "self_payment",
+      "sender_out_count_log1p",
+      "sender_unique_receivers_log1p",
+      "sender_last_out_minutes_log1p",
+      "sender_history_missing",
+      "sender_receiver_count_log1p",
+      "sender_mean_paid_log1p",
+      "amount_to_sender_mean_log1p",
+      "sender_currency_history_missing",
+      "sender_mean_zero"
+    ],
+    "model_sha256": "606f5519b8423bc08f2bd0190b2775ef7fbd1298d21c79496a29f8e97fb5f510",
+    "selectors": {
+      "fpr_001": {
+        "threshold": 0.9420381426011787,
+        "tp": 429,
+        "fp": 121
+      },
+      "strict": {
+        "threshold": 0.9017106654523552,
+        "tp": 488,
+        "fp": 400
+      }
+    },
+    "model_load_policy": "HASH_ONLY_NEVER_DESERIALIZE"
+  },
+  "runtime": {
+    "python": "3.14.7",
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.0",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python_launcher_sha256": "9b7bffc26240463c965a2a2a5fada1d8e741c21c25cd2e977728c339b82d9977",
+    "base_python_sha256": "4942b86a6597e5aee0128daa00050ed79bc21f6e709a78eb19cbfeb0c2f39ac9",
+    "selected_distribution_files": 5259,
+    "selected_distribution_manifest_sha256": "9f3f777e8b08c7b8ca715f2205248ac6eacfbde09f8c85e06c6e0fc75a1f9ef7"
+  },
+  "runtime_manifest_pin": {
+    "file": "RUNTIME_MANIFEST.json",
+    "bytes": 951944,
+    "sha256": "a407e12e67a19712e6fed651eeb62c79d068756939cdefb5bb202d16c06e8355"
+  },
+  "snapshot_manifest_pin": {
+    "file": "SNAPSHOT_MANIFEST.json",
+    "bytes": 3253,
+    "sha256": "ebed7b0c9cbf7631bc765cf330ed70b4dc099a843bc8e21a4596bc32a5e0987c"
+  },
+  "target": "synthetic laundering among primary ACH/Wire",
+  "recipe": {
+    "learning_rate": 0.08,
+    "max_iter": 160,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 100,
+    "l2_regularization": 1.0,
+    "class_weight": "balanced",
+    "early_stopping": false,
+    "random_state": 91009
+  },
+  "selectors": {
+    "fpr_001": {
+      "fpr_max": 0.001,
+      "precision_min": 0.0
+    },
+    "strict": {
+      "fpr_max": 0.005,
+      "precision_min": 0.5
+    }
+  },
+  "split_support": {
+    "train": [
+      392128,
+      1639
+    ],
+    "validation": [
+      153163,
+      890
+    ],
+    "development-test": [
+      226253,
+      1299
+    ]
+  },
+  "feature_names": {
+    "amount": [
+      "amount_paid_log1p",
+      "payment_currency",
+      "payment_format",
+      "hour_sin",
+      "hour_cos",
+      "same_bank",
+      "self_payment",
+      "sender_out_count_log1p",
+      "sender_unique_receivers_log1p",
+      "sender_last_out_minutes_log1p",
+      "sender_history_missing",
+      "sender_receiver_count_log1p",
+      "sender_mean_paid_log1p",
+      "amount_to_sender_mean_log1p",
+      "sender_currency_history_missing",
+      "sender_mean_zero",
+      "sender_received_sum_1440_log1p",
+      "amount_to_sender_received_sum_1440_log1p",
+      "sender_received_currency_history_missing",
+      "sender_received_sum_zero"
+    ],
+    "temporal": [
+      "amount_paid_log1p",
+      "payment_currency",
+      "payment_format",
+      "hour_sin",
+      "hour_cos",
+      "same_bank",
+      "self_payment",
+      "sender_out_count_log1p",
+      "sender_unique_receivers_log1p",
+      "sender_last_out_minutes_log1p",
+      "sender_history_missing",
+      "sender_receiver_count_log1p",
+      "sender_mean_paid_log1p",
+      "amount_to_sender_mean_log1p",
+      "sender_currency_history_missing",
+      "sender_mean_zero",
+      "sender_received_sum_1440_log1p",
+      "amount_to_sender_received_sum_1440_log1p",
+      "sender_received_currency_history_missing",
+      "sender_received_sum_zero",
+      "sender_in_count_60_log1p",
+      "sender_in_count_1440_log1p",
+      "sender_in_unique_sources_60_log1p",
+      "sender_in_unique_sources_1440_log1p",
+      "sender_last_in_minutes_1440_log1p",
+      "sender_in_history_missing",
+      "sender_in_window_60_complete",
+      "sender_in_window_1440_complete"
+    ]
+  },
+  "candidates": {
+    "amount": "hgb-sender-flow-amount",
+    "temporal": "hgb-sender-flow-temporal"
+  },
+  "thread_cap": 4,
+  "initial_model_fit_count": 2,
+  "test_scope": "HI previously viewed development diagnostic; no protected final or LI evaluation",
+  "native_payment_compatible": false,
+  "primary_contrast": "temporal minus amount, fpr_001; pooled >=5pp; daily >=0; both daily FPR<=0.001"
+}

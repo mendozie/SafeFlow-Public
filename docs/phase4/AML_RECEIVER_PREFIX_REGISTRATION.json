@@ -1,0 +1,167 @@
+{
+  "schema": "safeflow.aml-receiver-registration.v1",
+  "registered_date": "09-10-2026",
+  "producer_commit": "27b6af101e0145a9a609292ce52c0e0f1e07e667",
+  "target": "synthetic laundering among primary ACH/Wire",
+  "source": {
+    "version": 8,
+    "file": "HI-Small_Trans.csv",
+    "bytes": 475664283,
+    "sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040"
+  },
+  "source_pins": {
+    "scripts/phase4/aml_prefix.py": "7a1985ba2bcb8ad8bbb121fc1684b2f404a2c13448eaa1162f2c6f00e8ca7be5",
+    "scripts/phase4/aml_receiver_experiment.py": "ecced75e270a07b3f9709d05d3606973e7947cf41042a0b66779459a4b2dda95",
+    "tests/phase4/test_aml_prefix.py": "c831246ab296e11b3fa1e061c2377c9039e153a77764fcb5fa1e995f937a7ac2",
+    "tests/phase4/test_aml_receiver_experiment.py": "51a1edebd85b2c817b871a3d3c55bafe613d66542176bf58ea9fb678c47772ce",
+    "docs/phase4/AML_RECEIVER_PREFIX_PROTOCOL.md": "dc57e02eec61206a1ccfd0e82a21a60336cbf8bd32ae559aa0be8d0e6482d705"
+  },
+  "runtime": {
+    "python": "3.14.7",
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.0",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python_launcher_sha256": "9b7bffc26240463c965a2a2a5fada1d8e741c21c25cd2e977728c339b82d9977",
+    "base_python_sha256": "4942b86a6597e5aee0128daa00050ed79bc21f6e709a78eb19cbfeb0c2f39ac9",
+    "selected_distribution_files": 5259,
+    "selected_distribution_manifest_sha256": "9f3f777e8b08c7b8ca715f2205248ac6eacfbde09f8c85e06c6e0fc75a1f9ef7"
+  },
+  "feature_names": {
+    "payment": [
+      "amount_paid_log1p",
+      "payment_currency",
+      "payment_format",
+      "hour_sin",
+      "hour_cos",
+      "same_bank",
+      "self_payment"
+    ],
+    "sender": [
+      "amount_paid_log1p",
+      "payment_currency",
+      "payment_format",
+      "hour_sin",
+      "hour_cos",
+      "same_bank",
+      "self_payment",
+      "sender_out_count_log1p",
+      "sender_unique_receivers_log1p",
+      "sender_last_out_minutes_log1p",
+      "sender_history_missing",
+      "sender_receiver_count_log1p",
+      "sender_mean_paid_log1p",
+      "amount_to_sender_mean_log1p",
+      "sender_currency_history_missing",
+      "sender_mean_zero"
+    ],
+    "bank_local": [
+      "amount_paid_log1p",
+      "payment_currency",
+      "payment_format",
+      "hour_sin",
+      "hour_cos",
+      "same_bank",
+      "self_payment",
+      "sender_out_count_log1p",
+      "sender_unique_receivers_log1p",
+      "sender_last_out_minutes_log1p",
+      "sender_history_missing",
+      "sender_receiver_count_log1p",
+      "sender_mean_paid_log1p",
+      "amount_to_sender_mean_log1p",
+      "sender_currency_history_missing",
+      "sender_mean_zero",
+      "receiver_in_count_log1p",
+      "receiver_unique_senders_log1p",
+      "receiver_last_in_minutes_log1p",
+      "receiver_in_history_missing",
+      "recipient_out_known",
+      "receiver_out_count_log1p",
+      "receiver_unique_receivers_log1p",
+      "receiver_mean_paid_log1p",
+      "amount_to_receiver_mean_log1p",
+      "receiver_currency_history_missing",
+      "receiver_mean_zero"
+    ],
+    "global": [
+      "amount_paid_log1p",
+      "payment_currency",
+      "payment_format",
+      "hour_sin",
+      "hour_cos",
+      "same_bank",
+      "self_payment",
+      "sender_out_count_log1p",
+      "sender_unique_receivers_log1p",
+      "sender_last_out_minutes_log1p",
+      "sender_history_missing",
+      "sender_receiver_count_log1p",
+      "sender_mean_paid_log1p",
+      "amount_to_sender_mean_log1p",
+      "sender_currency_history_missing",
+      "sender_mean_zero",
+      "receiver_in_count_log1p",
+      "receiver_unique_senders_log1p",
+      "receiver_last_in_minutes_log1p",
+      "receiver_in_history_missing",
+      "recipient_out_known",
+      "receiver_out_count_log1p",
+      "receiver_unique_receivers_log1p",
+      "receiver_mean_paid_log1p",
+      "amount_to_receiver_mean_log1p",
+      "receiver_currency_history_missing",
+      "receiver_mean_zero"
+    ]
+  },
+  "recipes": {
+    "logistic": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "max_iter": 2000,
+      "random_state": 91009
+    },
+    "hgb": {
+      "learning_rate": 0.08,
+      "max_iter": 160,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 100,
+      "l2_regularization": 1.0,
+      "class_weight": "balanced",
+      "early_stopping": false,
+      "random_state": 91009
+    }
+  },
+  "split_support": {
+    "train": [
+      392128,
+      1639
+    ],
+    "validation": [
+      153163,
+      890
+    ],
+    "development-test": [
+      226253,
+      1299
+    ]
+  },
+  "thread_cap": 4,
+  "selectors": {
+    "fpr_001": {
+      "fpr_max": 0.001,
+      "precision_min": 0.0
+    },
+    "strict": {
+      "fpr_max": 0.005,
+      "precision_min": 0.5
+    }
+  },
+  "family_selection": "validation bank_local AP; tie hgb before logistic; no test tuning",
+  "primary_receiver_contrast": "bank_local minus sender, same family, fpr_001",
+  "payment_gate_closed_by_this_result": false
+}

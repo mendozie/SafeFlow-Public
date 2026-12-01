@@ -1,0 +1,38 @@
+{
+  "sealed_at_utc": "2026-10-15T17:10:58.351508+00:00",
+  "stage": "A3_BEFORE_STUDY_GENERATION",
+  "artifacts": [
+    {
+      "path": "docs/phase4/synthetic/card-c1/AMENDMENT_A1.json",
+      "sha256": "dd2917cc2038b407c5af7ae674b6532d7f9a3da2cecf04e0b95bb804ebfb19a0"
+    },
+    {
+      "path": "docs/phase4/synthetic/card-c1/AMENDMENT_A1.md",
+      "sha256": "41e03ed33a81b7f97f33c16640f44561f64dcfab5140860b79eefe4908ae8327"
+    },
+    {
+      "path": "docs/phase4/synthetic/card-c1/AMENDMENT_A2.json",
+      "sha256": "182241cc12c540ae1c6c8d601ea86fb6384cee4735a9542c468ed55afbad93d2"
+    },
+    {
+      "path": "docs/phase4/synthetic/card-c1/AMENDMENT_A2.md",
+      "sha256": "055ac6918275c722f3bebd379ddb78bbc3c9971c14cfff12b8bc6d7178c3f682"
+    },
+    {
+      "path": "docs/phase4/synthetic/card-c1/AMENDMENT_A3.json",
+      "sha256": "09365d9b91f75da38f1827848555ead9c66966b902a7f2561a839b6dc5acac6c"
+    },
+    {
+      "path": "docs/phase4/synthetic/card-c1/AMENDMENT_A3.md",
+      "sha256": "84648bb15524ff4be24d431e28fb6de8e484978eb6ed981dc10dcfcd9a5e4a57"
+    },
+    {
+      "path": "docs/phase4/synthetic/card-c1/REGISTRATION.json",
+      "sha256": "33b875cf972fc4e9851192abba0d18f99baa07220df755cb48ac04683017dcf0"
+    },
+    {
+      "path": "docs/phase4/synthetic/card-c1/REGISTRATION.md",
+      "sha256": "9deaec1e92eac5de1c28fe6c7ddd6e1d1e9a49f513e2b13baac08a787b5b5610"
+    }
+  ]
+}

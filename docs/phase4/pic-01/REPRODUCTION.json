@@ -1,0 +1,46 @@
+{
+  "schema": "pic-final-reproduction-v1",
+  "date": "20.10.2026",
+  "decision": "EXACT_REPRODUCTION",
+  "scope": "One deterministic fresh-process reproduction of the same frozen final; not a second independent confirmation.",
+  "python_version": "3.14.7",
+  "git_head": "d5694e920303a3393c98e35e173aa5b3e153d980",
+  "registration_sha256": "deba104aa4848cfdd6e9809400f47cb6dc18347fd6792befa9248b2c67bb1620",
+  "corpus_sha256": "f61a740ec6ed2118a32ec0a15682929815ffd15cd87c3f0aba1f28d90def49c2",
+  "material_review_sha256": "574d89736034c413c7ca8514cb95dd8b12f91b2466b8a5d74a8a379a0d58c5da",
+  "admission_sha256": "870fbccf58bb8a8199a9dc00506634b943aa70c43db259ccd442584bd5dacee5",
+  "original_result_sha256": "b73f8a17074fd7da26adb43a497898e31ab27918955a724519910da42d6d8b39",
+  "reproduction_result_sha256": "5fb0bcd5aae2d83201bbd2bcb44c5cdd4276ff386f0c32aa8fe5e8b10364f3fa",
+  "ignored_fields": [
+    "results[].elapsed_seconds"
+  ],
+  "all_other_result_fields_equal": true,
+  "predictions": [
+    {
+      "path": "evidence/final-v1/templates-predictions.json",
+      "original_sha256": "efd10ee1d637203ff35e12b318284e1b4221af84f7365c61e3963430f76f50aa",
+      "reproduced_sha256": "efd10ee1d637203ff35e12b318284e1b4221af84f7365c61e3963430f76f50aa",
+      "byte_identical": true
+    },
+    {
+      "path": "evidence/final-v1/composition-predictions.json",
+      "original_sha256": "221e6bbc40da6f0c4cdc50b3881cc27e94cc67d747cd65fb0de0ced98e9b374c",
+      "reproduced_sha256": "221e6bbc40da6f0c4cdc50b3881cc27e94cc67d747cd65fb0de0ced98e9b374c",
+      "byte_identical": true
+    }
+  ],
+  "baseline_candidate_prediction_bytes_equal": false,
+  "verdict": "FAIL_FINITE_SUITE",
+  "timing_seconds": {
+    "original": {
+      "templates": 0.024279099998238962,
+      "composition": 0.023838699999032542
+    },
+    "reproduction": {
+      "templates": 0.023722099998849444,
+      "composition": 0.024046700000326382
+    }
+  },
+  "private_reproduction_artifacts_retained": true,
+  "no_method_data_or_criteria_changes": true
+}

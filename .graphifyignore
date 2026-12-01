@@ -1,0 +1,11 @@
+# Include source and test roots only. Generated runs, attachments and local environments stay outside the graph.
+/*
+!/safeflow/
+!/bank/
+!/tests/
+!/scripts/
+!/probes/
+!/design/
+**/node_modules/
+**/dist/
+**/__pycache__/

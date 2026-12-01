@@ -1,0 +1,48 @@
+{
+  "protocol_version": "lab-quality-cycle7.public-report-density.v1",
+  "declared_on": "27-09-2026",
+  "status": "prefit_frozen_before_fit",
+  "hypothesis": "Age-matched public report density may rank recipient abuse better than raw complaint counts while preserving genuine dual-use receiver overlap. It cannot distinguish lawful and APP payments with identical observable histories.",
+  "adaptivity_disclosure": "Cycle7 was defined after negative cycle5 and cycle6 development results. The same nominal and stress groups are reused for a paired feature-only comparison; domain-seen validation is not an untouched new-world claim. The reserved ten final groups remain unopened until every development gate passes.",
+  "source": {
+    "cycle5_protocol_sha256": "cbc7c2f1b457e2ef33187487f2f363bdc919268ca0fbd40a803baa8716c537e3",
+    "cycle5_primary_index_sha256": "52f9ba3a2182cbeb4741d90885089e16c4c5e7fc6bebbf926c80f3a57d886cd2",
+    "cycle5_stress_index_sha256": "b45a8ee466a48306a2330872c38fb20cc625e2d83ea6f01649d723eb5568d08a",
+    "cycle6_selection_sha256": "de81e95d795fa412fdb2504e9a0f5504ca2079e19118c3fb8ee923a2f80ef8c3",
+    "cycle6_baseline_manifest_sha256": {
+      "augmented_71_xgb": "7ec1b07ed928132d8556ed0c4ab145b83c30835452e8c5c1ade09d25911a26aa",
+      "augmented_71_catboost": "95abe6eb5486ea64f11b2fe7ffdb0fa39872e5dc1155523eeed989040a5ecdbb"
+    },
+    "report_density_source_sha256": "0b3e88cd3ab831ad4e3362f238733f1ebbc304a6ef308297c9ddcbd8bd63f1cb"
+  },
+  "feature_projection": "Append exactly 14 public report-density features from project_report_density(events, verified receiver logins, available complaint reports), preserving all 71 cycle5 columns rowwise. Reconstruct overlay-specific login/report streams with frozen cycle5 source and assert the existing six receiver columns match each saved stress matrix before appending. Receiver feature inputs use only public events/logins/reports and strict predecision availability; no private truth, case, operator or raw identity enters numeric X.",
+  "report_opportunity_window": "[payment-30d, payment-24h) prior public attempted incoming payments; complaint source_case_last_at must lie in the same window and report available_at < decision. Also count public attempts in [payment-1d, payment). Direct target and direct public device-linked accounts are projected separately. Count unique report IDs, deduplicate linked accounts, validate positive RUB public amounts and preserve empty exposure flags. Rates per attempted payment and per million RUB are synthetic features, not settled-flow or case ratios.",
+  "worlds": [
+    "nominal",
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys",
+    "single_use_recipients",
+    "pure_h3_role_exclusive",
+    "all_receiver_devices_fresh",
+    "all_reports_unavailable"
+  ],
+  "training_worlds": [
+    "nominal",
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys"
+  ],
+  "training_rule": "Same five train-only worlds and per-original-event weight0.2 as cycle6, exactly aligned by group, event, case, truth and observed label. Append density columns, fit feature availability only on augmented train; validation and stress partitions never enter fit.",
+  "candidates": [
+    {"name": "density_85_xgb", "paired_cycle6_baseline": "augmented_71_xgb"},
+    {"name": "density_85_catboost", "paired_cycle6_baseline": "augmented_71_catboost"}
+  ],
+  "model_rule": "Use cycle6 XGB and CatBoost families with exactly the frozen cycle5 parameters and cycle6 fitting procedure. Only the 14 appended public columns change. Maximum two new once-only fits, serial under the same Windows Job resource limits.",
+  "selection_and_gates": "One threshold per candidate selected on six nominal validation groups by greatest minimum recall while FPR<=0.005, precision>=0.50 and nonzero alerts hold in every group. Transfer unchanged to all required development stresses: increased mixed use, quarter manager device rotation, delayed noisy reports, more stolen keys, two single-use groups. A candidate needs recall>=0.60, FPR<=0.005, precision>=0.50 and nonzero alerts in every nominal and required stress group. Rank passing candidates by nominal minimum recall, lower nominal worst FPR, fixed order. Diagnostic information-removal controls do not become universal gates.",
+  "maximum_new_fit_attempts": 2,
+  "fresh_final_status": "closed_until_cycle7_development_gates_pass",
+  "stopping_rule": "No tuning after quality results. Preserve dual-use overlap, reporting assumptions, training worlds, model parameters, thresholds and gate values. If both candidates fail, save null selection and keep final closed."
+}

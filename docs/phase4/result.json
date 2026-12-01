@@ -1,0 +1,115 @@
+{
+  "accepted_bank_main_sha": "1d5e5032183f9af938bee76669fbba3128df1f07",
+  "candidate_quality_gates": {
+    "capability-fullauth-catboost": false,
+    "capability-fullauth-hgb": false,
+    "capability-fullauth-rf": false,
+    "capability-fullauth-xgboost": false,
+    "capability-networkonly-catboost": false,
+    "capability-networkonly-hgb": false,
+    "capability-networkonly-rf": false,
+    "capability-networkonly-xgboost": false
+  },
+  "control_refits": 0,
+  "final_groups": 10,
+  "group_reports": {
+    "final-capability-p0.01-seed104001": {
+      "rows": 30086,
+      "sha256": "d975af54ca77f1af689ab4903ca3674de485a2896c19a92dde034cd2ab2db9b0"
+    },
+    "final-capability-p0.01-seed104002": {
+      "rows": 30085,
+      "sha256": "8913016620c8966ad1097f8ceae3daa818a405794d134bf441c35aa22091ad17"
+    },
+    "final-capability-p0.01-seed104003": {
+      "rows": 30086,
+      "sha256": "fba7b9d8a09fade82986f5e78090477065a7d533eabdab2c5ed9fc25bf961ea5"
+    },
+    "final-capability-p0.01-seed104004": {
+      "rows": 30087,
+      "sha256": "0b97055371e203643761797196e9ba4ce39d8c6b85f1df31e11fdfb464fa6bfc"
+    },
+    "final-capability-p0.01-seed104005": {
+      "rows": 30087,
+      "sha256": "926f432204e6e810d31e5dfdd14484061adaa09410ab7fbebcc6cffda2163f62"
+    },
+    "final-capability-p0.05-seed104001": {
+      "rows": 30086,
+      "sha256": "e24b97738690a3962726ac84041266112f0f00c195d103fdc73cca6ea3f582e2"
+    },
+    "final-capability-p0.05-seed104002": {
+      "rows": 30085,
+      "sha256": "589a6fc8c8ecda904414c6b3a2e5180dd5b5aafee9b9e07dfec9a7f7e09e6738"
+    },
+    "final-capability-p0.05-seed104003": {
+      "rows": 30086,
+      "sha256": "c32b1621358c92bd355b8cfba7a72d5fe1fe74bdb18e7e30ac1c701a2c3f4f38"
+    },
+    "final-capability-p0.05-seed104004": {
+      "rows": 30087,
+      "sha256": "15882c471aa5177beebdeb86d56c10449f27eb91c0c46690bbc9a06c6e69818d"
+    },
+    "final-capability-p0.05-seed104005": {
+      "rows": 30087,
+      "sha256": "08509e688ada517131135b1dbf39904180ba1b01433e89e91ac26f1cc563f801"
+    }
+  },
+  "input_inventory_sha256": "523687c37a4141a808524241ecdef77b88d88645fe2ede635caa20a75db0b49e",
+  "new_fits": 8,
+  "new_reload": [
+    {
+      "candidate_id": "capability-fullauth-catboost",
+      "max_abs_error": 0.0,
+      "rows": 35918,
+      "verified": true
+    },
+    {
+      "candidate_id": "capability-fullauth-xgboost",
+      "max_abs_error": 0.0,
+      "rows": 35918,
+      "verified": true
+    },
+    {
+      "candidate_id": "capability-networkonly-catboost",
+      "max_abs_error": 0.0,
+      "rows": 35918,
+      "verified": true
+    },
+    {
+      "candidate_id": "capability-networkonly-xgboost",
+      "max_abs_error": 0.0,
+      "rows": 35918,
+      "verified": true
+    },
+    {
+      "candidate_id": "access_overlap-fullauth-catboost",
+      "max_abs_error": 0.0,
+      "rows": 35918,
+      "verified": true
+    },
+    {
+      "candidate_id": "access_overlap-fullauth-xgboost",
+      "max_abs_error": 0.0,
+      "rows": 35918,
+      "verified": true
+    },
+    {
+      "candidate_id": "access_overlap-networkonly-catboost",
+      "max_abs_error": 0.0,
+      "rows": 35918,
+      "verified": true
+    },
+    {
+      "candidate_id": "access_overlap-networkonly-xgboost",
+      "max_abs_error": 0.0,
+      "rows": 35918,
+      "verified": true
+    }
+  ],
+  "role": "synthetic research comparison only; no banking activation",
+  "selected_candidate_quality_gate": false,
+  "selected_capability_candidate": "capability-fullauth-xgboost",
+  "selection_sha256": "fbf387af44ce7d72a6976e4eb19dffa42d7f3442a06a8cd4100a63c836d3eba2",
+  "status": "completed",
+  "synthetic_population_limitation": "new generator seeds do not prove real-bank effectiveness"
+}

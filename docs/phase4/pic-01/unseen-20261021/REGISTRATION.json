@@ -1,0 +1,84 @@
+{
+  "schema": "pic-unseen-registration-v1",
+  "experiment": "PIC-UNSEEN-20261021",
+  "date": "21.10.2026",
+  "created_at": "2026-10-21T10:57:16.654011+00:00",
+  "status": "REGISTERED_BEFORE_PREDICTIONS",
+  "question": "Does the unchanged diagnostic v2 retain useful semantic extraction on fresh natural wording unseen during its fixes?",
+  "construction": {
+    "cases": 60,
+    "unique_texts": 36,
+    "paired_texts": 24,
+    "paired_cases": 48,
+    "guard_texts": 12,
+    "state_paired_texts": 12,
+    "ownership_paired_texts": 6,
+    "action_paired_texts": 6,
+    "all_nine_states": true,
+    "author_blind_to_implementation_and_previous_cases": true,
+    "gold_review_before_execution": true,
+    "not_random_population_sample": true
+  },
+  "profiles": [
+    "frozen/templates",
+    "frozen/composition",
+    "diagnostic_v2/templates",
+    "diagnostic_v2/composition"
+  ],
+  "source_sha256": {
+    "safeflow/instruction_check.py": "51d595311a13ee6231823cb77e9a3fdb98786997973a4e3578f016bfd774fd43",
+    "safeflow/instruction_check_diagnostic_v2.py": "4c07803129e0bf63956a44894c545f36101231015dda478d34d873d40d5e2982",
+    "scripts/phase4/pic01_metrics.py": "2a924bd77ab014c633c672c84991b2c2cc4625c8ad543bb34f1db6f3b4d5e9aa"
+  },
+  "admission": {
+    "separate_admission_receipt_before_execution": true,
+    "pins": [
+      "CASES.json",
+      "REGISTRATION.json",
+      "runner",
+      "runner_tests"
+    ],
+    "exact_normalized_old_text_matches_allowed": 0,
+    "normalization": "NFKC, casefold, ё to е, whitespace collapse",
+    "near_duplicate_audit": "Flag token similarity >=0.85 for contextual novelty review before execution. No exclusions based on predictions.",
+    "gold_changes": "Only pre-execution correction of objectively ambiguous gold or construction violations; retain drafts and reason. No post-execution gold/case/extractor edits."
+  },
+  "measurement": {
+    "primary_unit": "unique semantic keys per case: kind, expected, object_ref, time; verdict scored separately",
+    "warning": "any predicted contradiction in a case with no gold contradiction",
+    "eligible_claim": "gold supported or contradicted",
+    "correct_definite_coverage": "eligible gold claims matched at the same semantic key and verdict / eligible gold claims",
+    "extraction_miss": "missing gold semantic key, separately from a matching unknown answer",
+    "extras": "retain all extra predicted semantic keys and verdict errors",
+    "undefined_denominator": "invalid support, never automatic pass",
+    "case_dependence": "paired facts share a text; all 60 cases are not independent language samples",
+    "reproduction": "fresh process, byte-identical predictions, no code change"
+  },
+  "diagnostic_gate": {
+    "profile": "diagnostic_v2/composition",
+    "minimum_contradiction_recall": 0.9,
+    "minimum_semantic_precision": 0.95,
+    "minimum_supported_precision": 0.95,
+    "minimum_correct_definite_coverage": 0.9,
+    "maximum_false_warning_cases": 0,
+    "maximum_unsupported_definite_guard_claims": 0,
+    "maximum_technical_errors": 0
+  },
+  "binder_gate": {
+    "comparison": "diagnostic_v2/composition versus diagnostic_v2/templates",
+    "minimum_contradiction_recall_gain": 0.1,
+    "maximum_false_warning_case_increase": 0,
+    "interpretation": "Only observed incremental contribution on this constructed set; no general binder efficacy claim."
+  },
+  "decision": {
+    "pass": "Candidate for a narrowly defined VKR workflow discussion; practical benefit, novelty and bank efficacy remain unestablished.",
+    "fail": "Do not take current unrestricted-text PIC as the VKR core. Preserve the negative result; no automatic parser repair or new loop."
+  },
+  "boundaries": [
+    "One small constructed wording check, not a replacement final or population validation.",
+    "Extractor, verifier, frozen metrics, previous data/gold/results unchanged.",
+    "No Android, API, DB, activation, model training, external inference or financial-effect claim.",
+    "No PR, merge, main publication or deployment; task branch artifacts only.",
+    "No post-result tuning; preserve every attempted output and technical failure."
+  ]
+}

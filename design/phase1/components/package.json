@@ -1,0 +1,48 @@
+{
+  "name": "safeflow-workspace",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{ts,tsx}\"",
+    "typecheck": "tsc -b --pretty false",
+    "preview": "vite preview",
+    "test": "node --test ../../../scripts/phase1/cash-flow.test.mjs ../../../scripts/phase1/transfer-direct.test.mjs ../../../scripts/phase1/receipt-pdf.test.mjs ../../../scripts/phase1/client-presentation.test.mjs ../../../scripts/phase1/transfer-state.test.mjs ../../../scripts/phase1/client-session.test.mjs ../../../scripts/phase1/analyst-state.test.mjs ../../../scripts/phase1/lab-state.test.mjs ../../../scripts/phase1/workspace-lab-comparison.test.mjs ../../../scripts/phase3/client-api.test.mjs ../../../scripts/phase3/case-revision.test.mjs ../../../scripts/phase3/analyst-browser.test.mjs ../../../scripts/phase3/lab-api.test.mjs ../../../scripts/phase3/smooth-scroll.test.mjs ../../../scripts/phase4/generation-command.test.mjs ../../../scripts/phase4/lab-analysis-query.test.mjs ../../../scripts/phase4/series-analysis.test.mjs ../../../scripts/phase4/sandbox-command.test.mjs ../../../scripts/phase4/latest-request.test.mjs ../../../scripts/phase4/lab-report.test.mjs ../../../scripts/phase4/generation-config.test.mjs ../../../scripts/phase4/lab-history.test.mjs ../../../scripts/phase4/credit-controller.test.mjs ../../../scripts/phase4/financial-sandbox-controller.test.mjs ../../../scripts/phase4/credit-case-controller.test.mjs ../../../scripts/phase4/assessment-presentation.test.mjs ../../../scripts/phase4/auth-form.test.mjs ../../../scripts/phase4/release-capabilities.test.mjs ../../../scripts/phase4/assessment-reasons.test.mjs ../../../scripts/phase4/lab-section-navigation.test.mjs ../../../scripts/phase4/lab-workflow.test.mjs"
+  },
+  "dependencies": {
+    "@base-ui/react": "1.8.0",
+    "@pdf-lib/fontkit": "1.1.1",
+    "@tailwindcss/vite": "4.3.3",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.2.6",
+    "lucide-react": "1.45.0",
+    "pdf-lib": "1.17.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "tw-animate-css": "1.4.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.13.4",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "eslint": "10.16.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-react-refresh": "0.5.6",
+    "globals": "17.12.0",
+    "prettier": "3.9.6",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0",
+    "vite": "8.4.0"
+  },
+  "packageManager": "npm@11.19.1",
+  "engines": {
+    "node": "26.8.2"
+  }
+}

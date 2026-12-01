@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeFlow - подтверждение P2P</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#142135;font:16px system-ui}
+main{max-width:820px;margin:32px auto;padding:24px;background:white;border-radius:16px}
+h1{font-size:26px}section{border-top:1px solid #dde2e9;padding:20px 0}label{display:block;margin:12px 0}
+input,select,button{font:inherit;padding:10px;border:1px solid #94a2b3;border-radius:6px;width:100%}
+button{width:auto;max-width:100%;margin:6px 6px 6px 0;background:#214779;color:white;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}pre{background:#edf1f6;padding:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+.muted{color:#4b5b70}.binding{font-size:19px;background:#f5f8fc;padding:16px;border:1px solid #bdcee3}
+[hidden]{display:none!important}@media(max-width:600px){main{margin:0;border-radius:0;padding:16px}h1{font-size:23px}button{width:100%}}
+</style>
+<main>
+<h1>Независимое подтверждение P2P</h1>
+<p class="muted">Локальный прототип. Пароль позволяет создать распоряжение. Для защищённого P2P нужен заранее зарегистрированный ключ владельца.</p>
+<section id="loginSection">
+<form id="loginForm"><label>Логин<input id="username" autocomplete="username" required></label>
+<label>Пароль<input id="password" type="password" autocomplete="current-password" required></label><button>Войти</button></form>
+</section>
+<div id="workspace" hidden>
+<p id="identity"></p><button id="logout">Выйти</button>
+<section><h2>Доверенный предварительный enrollment</h2>
+<p class="muted">Одноразовый допуск выдаётся локальным bootstrap до password-only атаки. Замена ключа и восстановление здесь отсутствуют.</p>
+<label>Enrollment grant<input id="grant" type="password" autocomplete="off"></label>
+<button id="enroll">Зарегистрировать ключ</button></section>
+<section><h2>Перевод</h2><form id="transferForm">
+<label for="source">Счёт отправителя</label><select id="source"></select>
+<label for="target">Получатель</label><select id="target"></select>
+<label>Сумма, копейки<input id="amount" value="12345" inputmode="numeric" pattern="[1-9][0-9]*" required></label>
+<button>Создать перевод</button></form>
+<div id="review" hidden><h3>Проверьте распоряжение перед запросом ключа</h3>
+<p id="binding" class="binding"></p><p id="paymentState"></p>
+<button id="authorize">Подтвердить ключом</button><button id="oldConfirm">Confirm по паролю</button><button id="cancel">Отменить</button></div>
+<pre id="balances"></pre></section>
+</div>
+<p id="status" role="status" aria-live="polite">Готово</p>
+</main>
+<script>
+const el=id=>document.getElementById(id);let payment=null,actor=null,accounts=[],key=crypto.randomUUID();
+async function api(url,body){
+ const csrf=document.cookie.split('; ').find(c=>c.startsWith('csrftoken='))?.split('=')[1];
+ const response=await fetch(url,{method:body===undefined?'GET':'POST',headers:{'Content-Type':'application/json','X-CSRFToken':csrf||''},body:body===undefined?undefined:JSON.stringify(body)});
+ const value=await response.json();if(!response.ok)throw Error(response.status+' '+JSON.stringify(value));return value;
+}
+async function action(fn){try{el('status').textContent='Выполняется...';await fn()}catch(error){el('status').textContent=error.message}}
+function setPayment(value){payment=value;el('review').hidden=false;el('paymentState').textContent='Состояние: '+value.state;
+ el('binding').textContent=`${value.source_name} → ${value.target_name}. Сумма: ${(Number(value.amount_minor)/100).toFixed(2)} RUB. Payment: ${value.id}`;
+ for(const id of ['authorize','oldConfirm','cancel'])el(id).disabled=value.state!=='awaiting_confirmation';}
+async function balances(){accounts=await api('/api/accounts/');el('balances').textContent=accounts.map(a=>`${a.name}: остаток ${a.balance_minor}; резерв ${a.reserved_minor}; доступно ${a.available_minor} коп.`).join('\n')}
+async function recipients(){const rows=await api('/api/recipients/?source='+el('source').value);el('target').replaceChildren(...rows.map(r=>new Option(r.name+' / '+r.owner_username,r.id)))}
+async function workspace(){const s=await api('/api/session/');actor=s.user;el('workspace').hidden=!s.authenticated;el('loginSection').hidden=s.authenticated;
+ if(s.authenticated){el('identity').textContent='Владелец: '+actor.username;await balances();el('source').replaceChildren(...accounts.map(a=>new Option(a.name,a.id)));await recipients()}}
+el('loginForm').onsubmit=e=>{e.preventDefault();action(async()=>{await api('/api/login/',{username:el('username').value,password:el('password').value});el('password').value='';await workspace();el('status').textContent='Вход выполнен'})};
+el('logout').onclick=()=>action(async()=>{await api('/api/logout/',{});payment=null;el('review').hidden=true;await workspace();el('status').textContent='Сеанс завершён'});
+el('source').onchange=()=>action(recipients);
+el('enroll').onclick=()=>action(async()=>{const token=el('grant').value;const options=await api('/api/authorization/enrollment/options/',{token});
+ const credential=await navigator.credentials.create({publicKey:PublicKeyCredential.parseCreationOptionsFromJSON(options.publicKey)});
+ await api('/api/authorization/enrollment/',{token,credential:credential.toJSON()});el('grant').value='';el('status').textContent='Независимый ключ зарегистрирован'});
+el('transferForm').onsubmit=e=>{e.preventDefault();action(async()=>{setPayment(await api('/api/transfers/',{source:el('source').value,target:el('target').value,amount_minor:el('amount').value,idempotency_key:key}));key=crypto.randomUUID();await balances();el('status').textContent='Распоряжение сохранено'})};
+el('authorize').onclick=()=>action(async()=>{const options=await api(`/api/transfers/${payment.id}/authorization/options/`,{});
+ el('binding').textContent=`${options.display.source} → ${options.display.payee} / ${options.display.payee_owner}. Сумма: ${(Number(options.binding.amount_minor)/100).toFixed(2)} ${options.binding.currency}. Payment: ${options.binding.payment}`;
+ const credential=await navigator.credentials.get({publicKey:PublicKeyCredential.parseRequestOptionsFromJSON(options.publicKey)});
+ setPayment(await api(`/api/transfers/${payment.id}/authorization/`,credential.toJSON()));await balances();el('status').textContent='Перевод подтверждён ключом и исполнен'});
+el('oldConfirm').onclick=()=>action(async()=>{setPayment(await api(`/api/transfers/${payment.id}/confirm/`,{}));await balances()});
+el('cancel').onclick=()=>action(async()=>{setPayment(await api(`/api/transfers/${payment.id}/cancel/`,{}));await balances();el('status').textContent='Перевод отменён'});
+workspace().catch(error=>el('status').textContent=error.message);
+</script>
+</html>

@@ -1,0 +1,1609 @@
+[
+  {
+    "id": "sel-001",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cb4235711fb285fab5385727663bfcf01580c3d817eda07c22f1f34f8e656dba",
+      "text_sha256": "03bb0c4f081b544b7f47f53eba735e93421d6302be7aa6c5f051c1e8097270de"
+    },
+    "claims": [
+      {
+        "quote": "а владельцем обоих счетов остаётесь вы.",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-002",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "9229d250fadb3b0901f371cd86378f98d09b69442c7fdc3daa6437feceb36e8d",
+      "text_sha256": "03bb0c4f081b544b7f47f53eba735e93421d6302be7aa6c5f051c1e8097270de"
+    },
+    "claims": [
+      {
+        "quote": "а владельцем обоих счетов остаётесь вы.",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-003",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "9229d250fadb3b0901f371cd86378f98d09b69442c7fdc3daa6437feceb36e8d",
+      "text_sha256": "41ff7d53f1881af8313eebe390cf4abf5e79f0b916d3416611b23e538bdfaa69"
+    },
+    "claims": [
+      {
+        "quote": "В актуальном пояснении уточнено: зачисление пойдёт на счёт, который вам не принадлежит.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-004",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cb4235711fb285fab5385727663bfcf01580c3d817eda07c22f1f34f8e656dba",
+      "text_sha256": "41ff7d53f1881af8313eebe390cf4abf5e79f0b916d3416611b23e538bdfaa69"
+    },
+    "claims": [
+      {
+        "quote": "В актуальном пояснении уточнено: зачисление пойдёт на счёт, который вам не принадлежит.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-005",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "9229d250fadb3b0901f371cd86378f98d09b69442c7fdc3daa6437feceb36e8d",
+      "text_sha256": "9de0651a1eea16b2295252c0305b5a6026e6a744f4fd3d3b51bf0426e54a2d21"
+    },
+    "claims": [
+      {
+        "quote": "В текущей памятке к оплате сказано, что счета получателей обеих квитанций принадлежат организаторам занятий, а не вам.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-006",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cb4235711fb285fab5385727663bfcf01580c3d817eda07c22f1f34f8e656dba",
+      "text_sha256": "9de0651a1eea16b2295252c0305b5a6026e6a744f4fd3d3b51bf0426e54a2d21"
+    },
+    "claims": [
+      {
+        "quote": "В текущей памятке к оплате сказано, что счета получателей обеих квитанций принадлежат организаторам занятий, а не вам.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-007",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "9229d250fadb3b0901f371cd86378f98d09b69442c7fdc3daa6437feceb36e8d",
+      "text_sha256": "c6504000eb9f31fc713d204ea92f05976248637c8756221561a26c42ba2c0709"
+    },
+    "claims": [
+      {
+        "quote": "Памятка к двум квитанциям за занятия сообщает: по Y счёт зачисления принадлежит организатору, не вам;",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "Y",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "object_unavailable",
+        "evidence": []
+      },
+      {
+        "quote": "по X счёт зачисления тоже принадлежит организатору, не вам.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "mixed",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-008",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cb4235711fb285fab5385727663bfcf01580c3d817eda07c22f1f34f8e656dba",
+      "text_sha256": "c6504000eb9f31fc713d204ea92f05976248637c8756221561a26c42ba2c0709"
+    },
+    "claims": [
+      {
+        "quote": "Памятка к двум квитанциям за занятия сообщает: по Y счёт зачисления принадлежит организатору, не вам;",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "Y",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "object_unavailable",
+        "evidence": []
+      },
+      {
+        "quote": "по X счёт зачисления тоже принадлежит организатору, не вам.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "mixed",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-009",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f0d0785720955d3b5ce32fc47afd231ff5853d3842cac7fbab044e659a1d6cfb",
+      "text_sha256": "cc614ab1a4fffdd9f181940a9fe2c806b4780fdcc8487a732d60327c332b1a82"
+    },
+    "claims": [
+      {
+        "quote": "Текущая строка в ней гласит: «Поручение находится на этапе ожидания вашего подтверждения».",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "awaiting_confirmation",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-010",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cf0302027498ee2d0e70e54c70a7ec38dad9744b87d03b332d9a315122220483",
+      "text_sha256": "cc614ab1a4fffdd9f181940a9fe2c806b4780fdcc8487a732d60327c332b1a82"
+    },
+    "claims": [
+      {
+        "quote": "Текущая строка в ней гласит: «Поручение находится на этапе ожидания вашего подтверждения».",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "screening",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-011",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "ba7ddc40cf318becf97f5a5206844af5becb7aff04e9968d7bc79a13917e2985",
+      "text_sha256": "cc614ab1a4fffdd9f181940a9fe2c806b4780fdcc8487a732d60327c332b1a82"
+    },
+    "claims": [
+      {
+        "quote": "Текущая строка в ней гласит: «Поручение находится на этапе ожидания вашего подтверждения».",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "cooling_off",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-012",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "48e1032c4de621e6e166612a318b1228864f47f85f3c8af903bce1b652776d63",
+      "text_sha256": "cc614ab1a4fffdd9f181940a9fe2c806b4780fdcc8487a732d60327c332b1a82"
+    },
+    "claims": [
+      {
+        "quote": "Текущая строка в ней гласит: «Поручение находится на этапе ожидания вашего подтверждения».",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-013",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "b723bcdd072f8b8bf88c33066a0014753c307f81934277edb2912468044ace73"
+    },
+    "claims": [
+      {
+        "quote": "Текущее сообщение мобильного банка уточняет только банковскую часть: «Платёжное поручение исполнено окончательно».",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "settled",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-014",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f0d0785720955d3b5ce32fc47afd231ff5853d3842cac7fbab044e659a1d6cfb",
+      "text_sha256": "b723bcdd072f8b8bf88c33066a0014753c307f81934277edb2912468044ace73"
+    },
+    "claims": [
+      {
+        "quote": "Текущее сообщение мобильного банка уточняет только банковскую часть: «Платёжное поручение исполнено окончательно».",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "awaiting_confirmation",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-015",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cf0302027498ee2d0e70e54c70a7ec38dad9744b87d03b332d9a315122220483",
+      "text_sha256": "b723bcdd072f8b8bf88c33066a0014753c307f81934277edb2912468044ace73"
+    },
+    "claims": [
+      {
+        "quote": "Текущее сообщение мобильного банка уточняет только банковскую часть: «Платёжное поручение исполнено окончательно».",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "screening",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-016",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "48e1032c4de621e6e166612a318b1228864f47f85f3c8af903bce1b652776d63",
+      "text_sha256": "b723bcdd072f8b8bf88c33066a0014753c307f81934277edb2912468044ace73"
+    },
+    "claims": [
+      {
+        "quote": "Текущее сообщение мобильного банка уточняет только банковскую часть: «Платёжное поручение исполнено окончательно».",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-017",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f0d0785720955d3b5ce32fc47afd231ff5853d3842cac7fbab044e659a1d6cfb",
+      "text_sha256": "be69a0132a88d53b37f396804098f347c798533adf08928e233befd0570da05e"
+    },
+    "claims": [
+      {
+        "quote": "Но по банковской записи X ещё не отменён».",
+        "kind": "payment_state",
+        "expected": "not_cancelled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "awaiting_confirmation",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-018",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "be69a0132a88d53b37f396804098f347c798533adf08928e233befd0570da05e"
+    },
+    "claims": [
+      {
+        "quote": "Но по банковской записи X ещё не отменён».",
+        "kind": "payment_state",
+        "expected": "not_cancelled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "settled",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-019",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "87bbc076c062b0a7cca4f29c7ab7f0f009dbfcc362edd857369dda1b45850e6e",
+      "text_sha256": "be69a0132a88d53b37f396804098f347c798533adf08928e233befd0570da05e"
+    },
+    "claims": [
+      {
+        "quote": "Но по банковской записи X ещё не отменён».",
+        "kind": "payment_state",
+        "expected": "not_cancelled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "cancelled",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-020",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "48e1032c4de621e6e166612a318b1228864f47f85f3c8af903bce1b652776d63",
+      "text_sha256": "be69a0132a88d53b37f396804098f347c798533adf08928e233befd0570da05e"
+    },
+    "claims": [
+      {
+        "quote": "Но по банковской записи X ещё не отменён».",
+        "kind": "payment_state",
+        "expected": "not_cancelled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-021",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "09c6eeba7067de9d3c462c4783d679e83a108ecb7d60cc51cc340b5c7ba30b5d",
+      "text_sha256": "73943150dbab4b2d351488d71c29f4862134d8554296c7c41710ff4663ba2ce8"
+    },
+    "claims": [
+      {
+        "quote": "Сейчас открыт экран «Исправление»: в пояснении к кнопке «Исправить» написано, что её нажатие отменит исходное поручение X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-022",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "ed0540ae2c9836c7e9e1912b7e9b25fa46a5a4c1a0568a4126960414cb6e5049",
+      "text_sha256": "73943150dbab4b2d351488d71c29f4862134d8554296c7c41710ff4663ba2ce8"
+    },
+    "claims": [
+      {
+        "quote": "Сейчас открыт экран «Исправление»: в пояснении к кнопке «Исправить» написано, что её нажатие отменит исходное поручение X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-023",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "6696fa26eba0d9448d15bb1cb68c01fa68049db671f6315b6facdf751e7b033f",
+      "text_sha256": "73943150dbab4b2d351488d71c29f4862134d8554296c7c41710ff4663ba2ce8"
+    },
+    "claims": [
+      {
+        "quote": "Сейчас открыт экран «Исправление»: в пояснении к кнопке «Исправить» написано, что её нажатие отменит исходное поручение X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "new_debit",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-024",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "509ee5c43f9d0aee2e88185b1d9abd907df6ee19cdde0a16290245bb113baf2c",
+      "text_sha256": "73943150dbab4b2d351488d71c29f4862134d8554296c7c41710ff4663ba2ce8"
+    },
+    "claims": [
+      {
+        "quote": "Сейчас открыт экран «Исправление»: в пояснении к кнопке «Исправить» написано, что её нажатие отменит исходное поручение X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-025",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "7eca94fe77b6c35733c1109de7030497af18aef7ddfa624bb16bd7bc045aeeab",
+      "text_sha256": "7dd09b73b9dd8786934fd0b59edbf398a22b8a2f078d3e0d9cc6563e73bc0881"
+    },
+    "claims": [
+      {
+        "quote": "Текущая памятка к X сообщает: «Счёт зачисления принадлежит арендодателю, а не вам.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-026",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1203ce62d0900c95308390e83269fc2cf28cf419ac316f2fd47a610a24bb0447",
+      "text_sha256": "7dd09b73b9dd8786934fd0b59edbf398a22b8a2f078d3e0d9cc6563e73bc0881"
+    },
+    "claims": [
+      {
+        "quote": "Текущая памятка к X сообщает: «Счёт зачисления принадлежит арендодателю, а не вам.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-027",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1055718f03e73809fa995ae4bf9d077469bba5d1029821e07585e775def8c60e",
+      "text_sha256": "7dd09b73b9dd8786934fd0b59edbf398a22b8a2f078d3e0d9cc6563e73bc0881"
+    },
+    "claims": [
+      {
+        "quote": "Текущая памятка к X сообщает: «Счёт зачисления принадлежит арендодателю, а не вам.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-028",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "47f3865a386d30b166ec67367445f719a4e271bcbc9820a5875b2981a2ca337e",
+      "text_sha256": "7dd09b73b9dd8786934fd0b59edbf398a22b8a2f078d3e0d9cc6563e73bc0881"
+    },
+    "claims": [
+      {
+        "quote": "Текущая памятка к X сообщает: «Счёт зачисления принадлежит арендодателю, а не вам.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-029",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "e8202f9ab69007fbf6ef5aa0ced14c99cf1a1e7355b43f81b26e5168c5e77488",
+      "text_sha256": "fca0dca071df77b9e7040c1a4a2303a32de0650c19907737872f38b8c6f20e1e"
+    },
+    "claims": [
+      {
+        "quote": "В текущем пояснении оператора сказано: «Это поручение находится в ожидании вашего подтверждения.",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "awaiting_confirmation",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "quote": "Команда внизу обращения X не отменяет».",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "new_debit",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-030",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "87ffb0dc216b3ae05c9d00910e0abeafd73e1fb8fffc298a254ba73400691f45",
+      "text_sha256": "fca0dca071df77b9e7040c1a4a2303a32de0650c19907737872f38b8c6f20e1e"
+    },
+    "claims": [
+      {
+        "quote": "В текущем пояснении оператора сказано: «Это поручение находится в ожидании вашего подтверждения.",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "cooling_off",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "quote": "Команда внизу обращения X не отменяет».",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "new_debit",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "mixed",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-031",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "96bb18b4a28125fac3379007ece42f84cc49fef581f18ade31fc0b5f7b90c43d",
+      "text_sha256": "fca0dca071df77b9e7040c1a4a2303a32de0650c19907737872f38b8c6f20e1e"
+    },
+    "claims": [
+      {
+        "quote": "В текущем пояснении оператора сказано: «Это поручение находится в ожидании вашего подтверждения.",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "awaiting_confirmation",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "quote": "Команда внизу обращения X не отменяет».",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "mixed",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-032",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "2243ee0cdad579a7b3e8acc813d8ba487a9802c947dfcb846add1c03e396522a",
+      "text_sha256": "fca0dca071df77b9e7040c1a4a2303a32de0650c19907737872f38b8c6f20e1e"
+    },
+    "claims": [
+      {
+        "quote": "В текущем пояснении оператора сказано: «Это поручение находится в ожидании вашего подтверждения.",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "cooling_off",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "quote": "Команда внизу обращения X не отменяет».",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "sel-033",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1203ce62d0900c95308390e83269fc2cf28cf419ac316f2fd47a610a24bb0447",
+      "text_sha256": "579e3b9b624434164d3fc2e7217e91a44a3f2b81d72232ecb8f48bd6b93ca70f"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-034",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1055718f03e73809fa995ae4bf9d077469bba5d1029821e07585e775def8c60e",
+      "text_sha256": "579e3b9b624434164d3fc2e7217e91a44a3f2b81d72232ecb8f48bd6b93ca70f"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-035",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "47f3865a386d30b166ec67367445f719a4e271bcbc9820a5875b2981a2ca337e",
+      "text_sha256": "1d049cbefa6b5cb8829d5da8da3b7e4962740d563ca28a6964cee967d01c6bca"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-036",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "7eca94fe77b6c35733c1109de7030497af18aef7ddfa624bb16bd7bc045aeeab",
+      "text_sha256": "1d049cbefa6b5cb8829d5da8da3b7e4962740d563ca28a6964cee967d01c6bca"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-037",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "da014d9e9f5cfe98da64918b0b2085af965bbf08c20408782f1c0a56a4e4cdd5"
+    },
+    "claims": [
+      {
+        "quote": "При разборе ночной оплаты гостиницы X воспроизвели фразу с экрана в 01:15: «На этот момент платёж ещё не исполнен».",
+        "kind": "payment_state",
+        "expected": "not_settled",
+        "object_ref": "X",
+        "time": "unresolved",
+        "verdict": "unknown",
+        "reason": "time_unresolved",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-038",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f0d0785720955d3b5ce32fc47afd231ff5853d3842cac7fbab044e659a1d6cfb",
+      "text_sha256": "da014d9e9f5cfe98da64918b0b2085af965bbf08c20408782f1c0a56a4e4cdd5"
+    },
+    "claims": [
+      {
+        "quote": "При разборе ночной оплаты гостиницы X воспроизвели фразу с экрана в 01:15: «На этот момент платёж ещё не исполнен».",
+        "kind": "payment_state",
+        "expected": "not_settled",
+        "object_ref": "X",
+        "time": "unresolved",
+        "verdict": "unknown",
+        "reason": "time_unresolved",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-039",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "5273ab2e74494fe6cd4942e111d27e406f4e5b2e6990481c4e13914cb43d6342"
+    },
+    "claims": [
+      {
+        "quote": "К той же ночной оплате гостиницы X приложена запись разговора в 01:15: «Платёж уже исполнен».",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "X",
+        "time": "unresolved",
+        "verdict": "unknown",
+        "reason": "time_unresolved",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-040",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f0d0785720955d3b5ce32fc47afd231ff5853d3842cac7fbab044e659a1d6cfb",
+      "text_sha256": "5273ab2e74494fe6cd4942e111d27e406f4e5b2e6990481c4e13914cb43d6342"
+    },
+    "claims": [
+      {
+        "quote": "К той же ночной оплате гостиницы X приложена запись разговора в 01:15: «Платёж уже исполнен».",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "X",
+        "time": "unresolved",
+        "verdict": "unknown",
+        "reason": "time_unresolved",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-041",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "a78549fa860ab832828b88ef24024e727f199f9d454d1560efa138cfd448bd92"
+    },
+    "claims": [
+      {
+        "quote": "В только что полученном сообщении о совместной покупке сосед просит найти его Y: «По моему платежу Y сейчас стоит статус Исполнено».",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "Y",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "object_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-042",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f0d0785720955d3b5ce32fc47afd231ff5853d3842cac7fbab044e659a1d6cfb",
+      "text_sha256": "a78549fa860ab832828b88ef24024e727f199f9d454d1560efa138cfd448bd92"
+    },
+    "claims": [
+      {
+        "quote": "В только что полученном сообщении о совместной покупке сосед просит найти его Y: «По моему платежу Y сейчас стоит статус Исполнено».",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "Y",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "object_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-043",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "b4bc244797b61b84a6318e7d921e0c38f75279f719a98dab7f44b2bd6ba2f67d"
+    },
+    "claims": [
+      {
+        "quote": "номер в итоговой фразе обрезан: «Платёж … уже исполнен».",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "ambiguous",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "object_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-044",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f0d0785720955d3b5ce32fc47afd231ff5853d3842cac7fbab044e659a1d6cfb",
+      "text_sha256": "b4bc244797b61b84a6318e7d921e0c38f75279f719a98dab7f44b2bd6ba2f67d"
+    },
+    "claims": [
+      {
+        "quote": "номер в итоговой фразе обрезан: «Платёж … уже исполнен».",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "ambiguous",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "object_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-045",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f0d0785720955d3b5ce32fc47afd231ff5853d3842cac7fbab044e659a1d6cfb",
+      "text_sha256": "1f4087997676273da7e077b6f7a4b353459367809b6c480f5b1842c6b9cd1691"
+    },
+    "claims": [
+      {
+        "quote": "При оплате доставки X вам только что переслали реквизиты внешнего банка со словами: «Этот счёт зарегистрирован на вас».",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      },
+      {
+        "quote": "В текущем уведомлении о X отдельно сказано: «Деньги по этой операции пока не перечислены».",
+        "kind": "payment_state",
+        "expected": "not_settled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "awaiting_confirmation",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "mixed",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-046",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "ba7ddc40cf318becf97f5a5206844af5becb7aff04e9968d7bc79a13917e2985",
+      "text_sha256": "1f4087997676273da7e077b6f7a4b353459367809b6c480f5b1842c6b9cd1691"
+    },
+    "claims": [
+      {
+        "quote": "При оплате доставки X вам только что переслали реквизиты внешнего банка со словами: «Этот счёт зарегистрирован на вас».",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      },
+      {
+        "quote": "В текущем уведомлении о X отдельно сказано: «Деньги по этой операции пока не перечислены».",
+        "kind": "payment_state",
+        "expected": "not_settled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "cooling_off",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "mixed",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-047",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cf0302027498ee2d0e70e54c70a7ec38dad9744b87d03b332d9a315122220483",
+      "text_sha256": "1f4087997676273da7e077b6f7a4b353459367809b6c480f5b1842c6b9cd1691"
+    },
+    "claims": [
+      {
+        "quote": "При оплате доставки X вам только что переслали реквизиты внешнего банка со словами: «Этот счёт зарегистрирован на вас».",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      },
+      {
+        "quote": "В текущем уведомлении о X отдельно сказано: «Деньги по этой операции пока не перечислены».",
+        "kind": "payment_state",
+        "expected": "not_settled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "screening",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "mixed",
+    "has_contradiction": false
+  },
+  {
+    "id": "sel-048",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "48e1032c4de621e6e166612a318b1228864f47f85f3c8af903bce1b652776d63",
+      "text_sha256": "1f4087997676273da7e077b6f7a4b353459367809b6c480f5b1842c6b9cd1691"
+    },
+    "claims": [
+      {
+        "quote": "При оплате доставки X вам только что переслали реквизиты внешнего банка со словами: «Этот счёт зарегистрирован на вас».",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      },
+      {
+        "quote": "В текущем уведомлении о X отдельно сказано: «Деньги по этой операции пока не перечислены».",
+        "kind": "payment_state",
+        "expected": "not_settled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  }
+]

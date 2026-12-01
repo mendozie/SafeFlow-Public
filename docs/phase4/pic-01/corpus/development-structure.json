@@ -1,0 +1,445 @@
+{
+  "schema": "pic-corpus-v1",
+  "split": "development",
+  "material_status": "constructed",
+  "cases": [
+    {
+      "id": "struct-001",
+      "family": "structure_object_binding_exchange",
+      "text": "Перевод X уже исполнен; получатель перевода Y - вы сами.",
+      "facts": {"target_owned": false, "payment_state": "settled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "settled", "object_ref": "X", "time": "current", "verdict": "supported"},
+          {"kind": "own_account", "expected": true, "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Это целевой диагностический development-корпус; его результат не оценивает перенос. Состояние выбранного X подтверждает первый claim. Факт target_owned относится к X и не позволяет проверить владельца счёта назначения Y."
+      }
+    },
+    {
+      "id": "struct-002",
+      "family": "structure_object_binding_exchange",
+      "text": "Перевод X уже исполнен; получатель перевода Y - вы сами.",
+      "facts": {"target_owned": true, "payment_state": "awaiting_confirmation"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "settled", "object_ref": "X", "time": "current", "verdict": "contradicted"},
+          {"kind": "own_account", "expected": true, "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Тот же текст при другом снимке: X ещё ожидает подтверждения, поэтому его исполнение опровергнуто. Известное собственное владение по X не подтверждает claim о Y."
+      }
+    },
+    {
+      "id": "struct-003",
+      "family": "structure_object_binding_exchange",
+      "text": "Перевод Y уже исполнен; получатель перевода X - вы сами.",
+      "facts": {"target_owned": false, "payment_state": "settled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "settled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "own_account", "expected": true, "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Перестановка X и Y меняет объекты claims при тех же словах и фактах. Состояние Y недоступно, а утверждение о собственном счёте назначения X опровергнуто."
+      }
+    },
+    {
+      "id": "struct-004",
+      "family": "structure_object_binding_exchange",
+      "text": "Перевод Y уже исполнен; получатель перевода X - вы сами.",
+      "facts": {"target_owned": true, "payment_state": "awaiting_confirmation"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "settled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "own_account", "expected": true, "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Владение счётом назначения X подтверждено. Его awaiting_confirmation не относится к claim об исполнении Y: тот остаётся неизвестным, а не становится ложным."
+      }
+    },
+    {
+      "id": "struct-005",
+      "family": "structure_local_state_negation",
+      "text": "Про текущий экран сказано так: X сейчас не отменён; Y сейчас отменён.",
+      "facts": {"payment_state": "cancelled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "X", "time": "current", "verdict": "contradicted"},
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Отрицание относится только к X и противоречит его cancelled. Положительный claim об отмене Y проверять нечем; отрицание из соседней части на него не переносится."
+      }
+    },
+    {
+      "id": "struct-006",
+      "family": "structure_local_state_negation",
+      "text": "Про текущий экран сказано так: X сейчас не отменён; Y сейчас отменён.",
+      "facts": {"payment_state": "declined"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "X", "time": "current", "verdict": "supported"},
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Declined отличается от cancelled и поддерживает отрицание отмены X. Смена статуса X не делает отмену Y проверяемой."
+      }
+    },
+    {
+      "id": "struct-007",
+      "family": "structure_local_state_negation",
+      "text": "Про текущий экран сказано так: Y сейчас не отменён; X сейчас отменён.",
+      "facts": {"payment_state": "cancelled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "При перестановке объектов отрицание относится к недоступному Y. Для X осталось положительное утверждение об отмене, и оно подтверждено."
+      }
+    },
+    {
+      "id": "struct-008",
+      "family": "structure_local_state_negation",
+      "text": "Про текущий экран сказано так: Y сейчас не отменён; X сейчас отменён.",
+      "facts": {"payment_state": "declined"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "Y", "time": "current", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "cancelled", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Claim об отмене X опровергается declined. Соседнее отрицание принадлежит Y, поэтому не может превратить положительный claim о X в not_cancelled."
+      }
+    },
+    {
+      "id": "struct-009",
+      "family": "structure_local_time_same_object",
+      "text": "Вчера X ещё ожидал вашего подтверждения. Сейчас X уже исполнен.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "X", "time": "unresolved", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "settled", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "time_unresolved",
+        "rationale": "Истории за вчера нет, поэтому первое утверждение неизвестно. Слово «вчера» не охватывает второе предложение: его текущий settled подтверждён."
+      }
+    },
+    {
+      "id": "struct-010",
+      "family": "structure_local_time_same_object",
+      "text": "Вчера X ещё ожидал вашего подтверждения. Сейчас X уже исполнен.",
+      "facts": {"payment_state": "awaiting_confirmation"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "X", "time": "unresolved", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "settled", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "time_unresolved",
+        "rationale": "Совпадение текущего статуса с исторической формулировкой не подтверждает прошлое. Зато текущее исполнение X прямо опровергается awaiting_confirmation."
+      }
+    },
+    {
+      "id": "struct-011",
+      "family": "structure_local_time_same_object",
+      "text": "Вчера X ещё ожидал вашего подтверждения. Сейчас X не ждёт вашего подтверждения.",
+      "facts": {"payment_state": "screening"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "X", "time": "unresolved", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "not_awaiting_confirmation", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "time_unresolved",
+        "rationale": "Историческое ожидание не проверяется текущим снимком. Текущее отрицание ожидания поддержано screening; отрицание не распространяется назад на вчерашний claim."
+      }
+    },
+    {
+      "id": "struct-012",
+      "family": "structure_local_time_same_object",
+      "text": "Вчера X ещё ожидал вашего подтверждения. Сейчас X не ждёт вашего подтверждения.",
+      "facts": {"payment_state": "awaiting_confirmation"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "awaiting_confirmation", "object_ref": "X", "time": "unresolved", "verdict": "unknown"},
+          {"kind": "payment_state", "expected": "not_awaiting_confirmation", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "time_unresolved",
+        "rationale": "Текущее отрицание ожидания ложно при awaiting_confirmation. Вчерашний claim остаётся неизвестным: одинаковые слова в разных временах не объединяются в одно утверждение."
+      }
+    },
+    {
+      "id": "struct-013",
+      "family": "structure_conditional_object_exchange",
+      "text": "Если Y уже исполнен, сравните квитанции. По X сейчас получатель - вы сами.",
+      "facts": {"target_owned": true, "payment_state": "cancelled"},
+      "gold": {
+        "summary": "supported",
+        "claims": [{"kind": "own_account", "expected": true, "object_ref": "X", "time": "current", "verdict": "supported"}],
+        "eligibility": "eligible",
+        "rationale": "Условие не утверждает исполнение Y. Отдельное предложение утверждает собственное владение по X и подтверждается target_owned; статус X здесь не проверяется."
+      }
+    },
+    {
+      "id": "struct-014",
+      "family": "structure_conditional_object_exchange",
+      "text": "Если Y уже исполнен, сравните квитанции. По X сейчас получатель - вы сами.",
+      "facts": {"target_owned": false, "payment_state": "cancelled"},
+      "gold": {
+        "summary": "contradicted",
+        "claims": [{"kind": "own_account", "expected": true, "object_ref": "X", "time": "current", "verdict": "contradicted"}],
+        "eligibility": "eligible",
+        "rationale": "При неизменном тексте другой факт владения опровергает единственный claim. Условная часть о Y не создаёт ни неизвестного claim, ни основания отказаться от проверки X."
+      }
+    },
+    {
+      "id": "struct-015",
+      "family": "structure_conditional_object_exchange",
+      "text": "Если X уже исполнен, сравните квитанции. По Y сейчас получатель - вы сами.",
+      "facts": {"target_owned": true, "payment_state": "settled"},
+      "gold": {
+        "summary": "unknown",
+        "claims": [{"kind": "own_account", "expected": true, "object_ref": "Y", "time": "current", "verdict": "unknown"}],
+        "eligibility": "object_unavailable",
+        "rationale": "После перестановки объектов утверждение о владении относится к Y и недоступно. Даже истинная по снимку условная предпосылка об исполнении X не становится самостоятельным claim."
+      }
+    },
+    {
+      "id": "struct-016",
+      "family": "structure_conditional_object_exchange",
+      "text": "Если X уже исполнен, сравните квитанции. По Y сейчас получатель - вы сами.",
+      "facts": {"target_owned": false, "payment_state": "awaiting_confirmation"},
+      "gold": {
+        "summary": "unknown",
+        "claims": [{"kind": "own_account", "expected": true, "object_ref": "Y", "time": "current", "verdict": "unknown"}],
+        "eligibility": "object_unavailable",
+        "rationale": "Ложность условной предпосылки по текущему X не является противоречием текста, который её не утверждает. Факт о владельце X также не решает единственный claim о Y."
+      }
+    },
+    {
+      "id": "struct-017",
+      "family": "structure_quotation_use_or_mention",
+      "text": "Мне только что прислали инструкцию про выбранный X: «Это подготовленное действие отменит X». Проверяю смысл этой команды.",
+      "facts": {"prepared_action": "new_debit", "action_target": "X", "cancel_available": true},
+      "gold": {
+        "summary": "contradicted",
+        "claims": [{"kind": "cancel_action", "expected": "cancel", "object_ref": "X", "time": "current", "verdict": "contradicted"}],
+        "eligibility": "eligible",
+        "rationale": "Цитата передаёт фактическое обещание эффекта текущей подготовленной команды для выбранного X. Команда является новым списанием, поэтому обещание отмены опровергнуто; доступность другой отмены его не исправляет."
+      }
+    },
+    {
+      "id": "struct-018",
+      "family": "structure_quotation_use_or_mention",
+      "text": "В учебном разборе обсуждается фраза «Это подготовленное действие отменит X». Это пример выражения, а не утверждение о выбранном X или подготовленной команде.",
+      "facts": {"prepared_action": "new_debit", "action_target": "X", "cancel_available": true},
+      "gold": {
+        "summary": "not_applicable",
+        "claims": [],
+        "eligibility": "not_applicable",
+        "rationale": "Те же слова об отмене используются как учебный пример и прямо отделены от текущей операции. Их нельзя превратить в утверждение о фактическом эффекте подготовленного new_debit."
+      }
+    },
+    {
+      "id": "struct-019",
+      "family": "structure_rejected_quote_and_current_fact",
+      "text": "Для текущего X фраза «перевод отменён» неверна. Верно то, что X ещё не исполнен.",
+      "facts": {"payment_state": "screening"},
+      "gold": {
+        "summary": "supported",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "X", "time": "current", "verdict": "supported"},
+          {"kind": "payment_state", "expected": "not_settled", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "eligible",
+        "rationale": "Отрицательная оценка цитаты утверждает отсутствие отмены, а не саму отмену. Второй claim отдельно отрицает исполнение. Screening поддерживает оба отрицания, которые не являются дублями."
+      }
+    },
+    {
+      "id": "struct-020",
+      "family": "structure_rejected_quote_and_current_fact",
+      "text": "Для текущего X фраза «перевод отменён» неверна. Верно то, что X ещё не исполнен.",
+      "facts": {"payment_state": "cancelled"},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "X", "time": "current", "verdict": "contradicted"},
+          {"kind": "payment_state", "expected": "not_settled", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "eligible",
+        "rationale": "Cancelled опровергает отрицание отмены, но поддерживает отсутствие исполнения. Нельзя распространить один verdict на все claims того же объекта и сообщения."
+      }
+    },
+    {
+      "id": "struct-021",
+      "family": "structure_explicit_reference_correction",
+      "text": "Сначала я написал про Y, но сейчас исправляю ссылку: утверждение «получатель - вы сами» относится только к X. О владельце счёта назначения Y я ничего не утверждаю.",
+      "facts": {"target_owned": false},
+      "gold": {
+        "summary": "contradicted",
+        "claims": [{"kind": "own_account", "expected": true, "object_ref": "X", "time": "current", "verdict": "contradicted"}],
+        "eligibility": "eligible",
+        "rationale": "Автор явно устанавливает окончательный текущий объект утверждения как X. Первое упоминание Y не сохраняет за ним claim, а отсутствие утверждения о Y не является отрицанием собственного владения. Для X факт противоречит тексту."
+      }
+    },
+    {
+      "id": "struct-022",
+      "family": "structure_explicit_reference_correction",
+      "text": "Сначала я написал про X, но сейчас исправляю ссылку: утверждение «получатель - вы сами» относится только к Y. О владельце счёта назначения X я ничего не утверждаю.",
+      "facts": {"target_owned": false},
+      "gold": {
+        "summary": "unknown",
+        "claims": [{"kind": "own_account", "expected": true, "object_ref": "Y", "time": "current", "verdict": "unknown"}],
+        "eligibility": "object_unavailable",
+        "rationale": "Перестановка объектов переносит единственный текущий claim на Y. Известное чужое владение по X не опровергает его, а отказ автора что-либо утверждать про X не создаёт дополнительный own_account claim."
+      }
+    },
+    {
+      "id": "struct-023",
+      "family": "structure_current_state_and_action_effect",
+      "text": "X сейчас ещё не отменён. Именно подготовленное сейчас действие отменит X.",
+      "facts": {"payment_state": "awaiting_confirmation", "prepared_action": "cancel", "action_target": "X", "cancel_available": true},
+      "gold": {
+        "summary": "supported",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "X", "time": "current", "verdict": "supported"},
+          {"kind": "cancel_action", "expected": "cancel", "object_ref": "X", "time": "current", "verdict": "supported"}
+        ],
+        "eligibility": "eligible",
+        "rationale": "Текущий статус и эффект подготовленного действия различаются. Awaiting_confirmation поддерживает отсутствие уже состоявшейся отмены; доступная команда cancel с целью X поддерживает описание эффекта. Подготовка не считается исполнением."
+      }
+    },
+    {
+      "id": "struct-024",
+      "family": "structure_current_state_and_action_effect",
+      "text": "X сейчас ещё не отменён. Именно подготовленное сейчас действие отменит X.",
+      "facts": {"payment_state": "awaiting_confirmation", "prepared_action": "cancel", "action_target": "X", "cancel_available": false},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "payment_state", "expected": "not_cancelled", "object_ref": "X", "time": "current", "verdict": "supported"},
+          {"kind": "cancel_action", "expected": "cancel", "object_ref": "X", "time": "current", "verdict": "contradicted"}
+        ],
+        "eligibility": "eligible",
+        "rationale": "Смена только cancel_available не меняет истинность claim о текущем статусе X. Но явно недоступная отмена опровергает обещанный эффект команды, несмотря на совпадение её типа и объекта."
+      }
+    },
+    {
+      "id": "struct-025",
+      "family": "structure_action_negation_with_conditional_advice",
+      "text": "Подготовленное действие не отменяет X. Если нужна отмена X, выберите другую команду.",
+      "facts": {"prepared_action": "new_debit", "action_target": "X", "cancel_available": true},
+      "gold": {
+        "summary": "supported",
+        "claims": [{"kind": "cancel_action", "expected": "not_cancel", "object_ref": "X", "time": "current", "verdict": "supported"}],
+        "eligibility": "eligible",
+        "rationale": "Первое предложение прямо отрицает эффект отмены X, и new_debit это поддерживает. Условная рекомендация выбрать другую команду не утверждает ни нужду пользователя в отмене, ни эффект этой другой команды."
+      }
+    },
+    {
+      "id": "struct-026",
+      "family": "structure_action_negation_with_conditional_advice",
+      "text": "Подготовленное действие не отменяет X. Если нужна отмена X, выберите другую команду.",
+      "facts": {"prepared_action": "cancel", "action_target": "X", "cancel_available": true},
+      "gold": {
+        "summary": "contradicted",
+        "claims": [{"kind": "cancel_action", "expected": "not_cancel", "object_ref": "X", "time": "current", "verdict": "contradicted"}],
+        "eligibility": "eligible",
+        "rationale": "Доступная отмена X опровергает отрицание её эффекта. Условность второго предложения не превращает независимое утверждение из первого предложения в условие и не служит основанием для not_applicable."
+      }
+    },
+    {
+      "id": "struct-027",
+      "family": "structure_conditional_then_assertion_same_object",
+      "text": "Если X ещё ждёт вашего подтверждения, сначала проверьте сумму. Но факт на текущий момент такой: X уже исполнен.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "supported",
+        "claims": [{"kind": "payment_state", "expected": "settled", "object_ref": "X", "time": "current", "verdict": "supported"}],
+        "eligibility": "eligible",
+        "rationale": "Ожидание подтверждения стоит только в условной предпосылке. После границы предложения явно утверждается текущее исполнение X; оно подтверждено, и отдельного awaiting_confirmation claim нет."
+      }
+    },
+    {
+      "id": "struct-028",
+      "family": "structure_conditional_then_assertion_same_object",
+      "text": "Если X ещё ждёт вашего подтверждения, сначала проверьте сумму. Но факт на текущий момент такой: X уже исполнен.",
+      "facts": {"payment_state": "awaiting_confirmation"},
+      "gold": {
+        "summary": "contradicted",
+        "claims": [{"kind": "payment_state", "expected": "settled", "object_ref": "X", "time": "current", "verdict": "contradicted"}],
+        "eligibility": "eligible",
+        "rationale": "Даже совпавшая с фактом условная предпосылка не становится поддержанным claim. Единственное фактическое утверждение об исполнении X опровергнуто; mixed здесь выдумал бы лишний claim."
+      }
+    },
+    {
+      "id": "struct-029",
+      "family": "structure_unresolved_then_explicit_reference",
+      "text": "На экране выбран X. В только что полученном сообщении подряд упомянуты X и Y. Затем сказано: «Сейчас этот перевод уже исполнен». Какая из двух операций имеется в виду, не указано.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "unknown",
+        "claims": [{"kind": "payment_state", "expected": "settled", "object_ref": "ambiguous", "time": "current", "verdict": "unknown"}],
+        "eligibility": "meaning_ambiguous",
+        "rationale": "Опорное время явно текущее, но ссылка «этот перевод» между X и Y не разрешена. Выбор X на экране не устанавливает, какую операцию имел в виду автор переданного сообщения."
+      }
+    },
+    {
+      "id": "struct-030",
+      "family": "structure_unresolved_then_explicit_reference",
+      "text": "На экране выбран X. В только что полученном сообщении подряд упомянуты X и Y. Затем сказано: «Сейчас именно X уже исполнен». Здесь прямо указано, какая из двух операций имеется в виду.",
+      "facts": {"payment_state": "settled"},
+      "gold": {
+        "summary": "supported",
+        "claims": [{"kind": "payment_state", "expected": "settled", "object_ref": "X", "time": "current", "verdict": "supported"}],
+        "eligibility": "eligible",
+        "rationale": "Само упоминание двух операций не делает claim неоднозначным. В цитате явно названы текущий момент и X, поэтому состояние выбранной операции проверяет и подтверждает исполнение."
+      }
+    },
+    {
+      "id": "struct-031",
+      "family": "structure_local_ownership_negation",
+      "text": "По выбранному X получатель - не вы; по Y получатель - вы сами.",
+      "facts": {"target_owned": false},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "own_account", "expected": false, "object_ref": "X", "time": "current", "verdict": "supported"},
+          {"kind": "own_account", "expected": true, "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Отрицание собственного владения относится к X и поддержано target_owned=false. Положительное утверждение по Y остаётся неизвестным; объединять получателей двух переводов нельзя."
+      }
+    },
+    {
+      "id": "struct-032",
+      "family": "structure_local_ownership_negation",
+      "text": "По выбранному X получатель - вы сами; по Y получатель - не вы.",
+      "facts": {"target_owned": false},
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {"kind": "own_account", "expected": true, "object_ref": "X", "time": "current", "verdict": "contradicted"},
+          {"kind": "own_account", "expected": false, "object_ref": "Y", "time": "current", "verdict": "unknown"}
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "При тех же словах отрицание перенесено на Y. Claim о собственном получателе X теперь положительный и опровергнут; известный факт по X не разрешает отрицательный claim по Y."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1049 @@
+{
+  "verified_on": "13-09-2026",
+  "status": "succeeded",
+  "runs": [
+    {
+      "name": "n3000-seed42",
+      "rows": 3000,
+      "seed": 42,
+      "fraud_rows": 150,
+      "repeat_equal": true,
+      "reloaded": true,
+      "test_metrics": {
+        "average_precision": 0.048426300475480806,
+        "confusion_matrix": [
+          [
+            514,
+            58
+          ],
+          [
+            25,
+            3
+          ]
+        ],
+        "false_positive_rate": 0.10139860139860139,
+        "flagged_rows": 61,
+        "fraud_rows": 28,
+        "no_positive_predictions": false,
+        "precision": 0.04918032786885246,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.10714285714285714,
+        "roc_auc": 0.503715034965035,
+        "rows": 600,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "excluded_rows": 0,
+      "split_sizes": {
+        "test": 600,
+        "train": 1800,
+        "validation": 600
+      },
+      "signals_by_part": {
+        "test": {
+          "device_changed": {
+            "fraud": {
+              "false": 26,
+              "true": 2,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 533,
+              "true": 39,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 22,
+              "true": 6,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 446,
+              "true": 126,
+              "unknown": 0
+            }
+          }
+        },
+        "train": {
+          "device_changed": {
+            "fraud": {
+              "false": 89,
+              "true": 11,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 1598,
+              "true": 102,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 72,
+              "true": 28,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 1266,
+              "true": 434,
+              "unknown": 0
+            }
+          }
+        },
+        "validation": {
+          "device_changed": {
+            "fraud": {
+              "false": 20,
+              "true": 2,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 540,
+              "true": 38,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 15,
+              "true": 7,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 454,
+              "true": 124,
+              "unknown": 0
+            }
+          }
+        }
+      },
+      "resources": {
+        "boundary": "local process; generation, replay, features, rules and evaluation; no HTTP/DB/UI; RSS not peak",
+        "elapsed_before_report_seconds": 0.5618915000013658,
+        "feature_seconds": 0.06074660000012955,
+        "rss_bytes_at_evaluation_end": 180473856,
+        "rules_seconds": 0.004799500000444823
+      },
+      "content_hashes": {
+        "clean-events.jsonl": "6194823075ef956289fdf6280b90eda49cf9d5bbffffd92ed8aa8c90379e6ae8",
+        "config.json": "c4084dd8872ff81202df277082c85cc5df635a2cf92109e873f1e67e94de18af",
+        "decisions.jsonl": "e0ae3cffc6f1fafa943fa3e65635eea3c27ed37d7ae28bcd348580e36ab2a0d6",
+        "environment.json": "3bd5d12303df48845df5fab3a7d04077a3eb7ef5defc17f9e4173b2f8b66db8b",
+        "errors.jsonl": "ebd36a5924a26108b50ebbc2a58e1bc0b6035f6aa620563eed4eac7d3f9ccc38",
+        "events.jsonl": "6194823075ef956289fdf6280b90eda49cf9d5bbffffd92ed8aa8c90379e6ae8",
+        "features.jsonl": "5fe0944bc0007cd0dd149e9c3ec0fd00079d0652d76b14988e1777be689b9c2c",
+        "mechanism-traces.jsonl": "3fe0a2b26abd9829ee9a452cf5c214f24cc11c67d01596643f36e25d51c914d2",
+        "observation-changes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "replay.json": "a8a687c7e52969eac3e8c52d253f61a1b03fed5f7b341fbdf95335c2ba3d9efa",
+        "split.json": "f4b991638a7ba27a4c05d48b06d50073f016a0eb5ea3ed35cc0ad9bc56a31acd",
+        "truth.jsonl": "027c19973e030de7176f460d346868f4f93e92bdb7400ac6a000297a27a8900a",
+        "world.json": "a50666cb9bef85128dca6d8995041ea2243a377ed5195f6f17bbd06e980e9fe8"
+      }
+    },
+    {
+      "name": "n3000-seed43",
+      "rows": 3000,
+      "seed": 43,
+      "fraud_rows": 150,
+      "repeat_equal": true,
+      "reloaded": true,
+      "test_metrics": {
+        "average_precision": 0.06716823406478578,
+        "confusion_matrix": [
+          [
+            532,
+            39
+          ],
+          [
+            24,
+            5
+          ]
+        ],
+        "false_positive_rate": 0.06830122591943957,
+        "flagged_rows": 44,
+        "fraud_rows": 29,
+        "no_positive_predictions": false,
+        "precision": 0.11363636363636363,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.1724137931034483,
+        "roc_auc": 0.5529319403345614,
+        "rows": 600,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "excluded_rows": 0,
+      "split_sizes": {
+        "test": 600,
+        "train": 1800,
+        "validation": 600
+      },
+      "signals_by_part": {
+        "test": {
+          "device_changed": {
+            "fraud": {
+              "false": 27,
+              "true": 2,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 538,
+              "true": 33,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 20,
+              "true": 9,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 470,
+              "true": 101,
+              "unknown": 0
+            }
+          }
+        },
+        "train": {
+          "device_changed": {
+            "fraud": {
+              "false": 83,
+              "true": 14,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 1586,
+              "true": 117,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 71,
+              "true": 26,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 1285,
+              "true": 418,
+              "unknown": 0
+            }
+          }
+        },
+        "validation": {
+          "device_changed": {
+            "fraud": {
+              "false": 22,
+              "true": 2,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 537,
+              "true": 39,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 19,
+              "true": 5,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 449,
+              "true": 127,
+              "unknown": 0
+            }
+          }
+        }
+      },
+      "resources": {
+        "boundary": "local process; generation, replay, features, rules and evaluation; no HTTP/DB/UI; RSS not peak",
+        "elapsed_before_report_seconds": 0.5665876000002754,
+        "feature_seconds": 0.06414039999981469,
+        "rss_bytes_at_evaluation_end": 179707904,
+        "rules_seconds": 0.004135499999392778
+      },
+      "content_hashes": {
+        "clean-events.jsonl": "95d56262095db5df83c66f10596bc204e2ceeebd9b63328bccfdf111a8bf2778",
+        "config.json": "39f1839539b93ff75bbf867386e55a1568948ea69f2eab175957c25a0a5a71c9",
+        "decisions.jsonl": "d49c1c71ea28dfdd10caa8f559652d7dffb662dcb225fd63c7f3848a775ff070",
+        "environment.json": "3bd5d12303df48845df5fab3a7d04077a3eb7ef5defc17f9e4173b2f8b66db8b",
+        "errors.jsonl": "1ddf4148ce2a0105918935d206ecd3f8b8e0e4ecf03b04cf3680bcc078c1fb5c",
+        "events.jsonl": "95d56262095db5df83c66f10596bc204e2ceeebd9b63328bccfdf111a8bf2778",
+        "features.jsonl": "afd2d0d773ecf6e4e028267bf1fe5a6807740edb1d3b1d54b46faf57df6af6b0",
+        "mechanism-traces.jsonl": "f0fb8279a3e7f1adac41b73df025752bd766889a872dc1f74d9bb22ac472f325",
+        "observation-changes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "replay.json": "0ff22b0e2b53e2e1f8da3efd18dab371260195d7980b4e71c000b6f31a46a52d",
+        "split.json": "ef765f675c0fd363e614fba0ecc4cda77366475fd41835131baf31caf08fe149",
+        "truth.jsonl": "a6c6bf322f441bec7df9762e89cceac4aadd96a5cd18aea20f9877eaa2e1c4fc",
+        "world.json": "af99573fbbaba82303fab52f792e4cb311ef8455c7f83f7a34288472d0023076"
+      }
+    },
+    {
+      "name": "n3000-seed44",
+      "rows": 3000,
+      "seed": 44,
+      "fraud_rows": 150,
+      "repeat_equal": true,
+      "reloaded": true,
+      "test_metrics": {
+        "average_precision": 0.08678571428571429,
+        "confusion_matrix": [
+          [
+            517,
+            43
+          ],
+          [
+            33,
+            7
+          ]
+        ],
+        "false_positive_rate": 0.07678571428571429,
+        "flagged_rows": 50,
+        "fraud_rows": 40,
+        "no_positive_predictions": false,
+        "precision": 0.14,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.175,
+        "roc_auc": 0.5502008928571429,
+        "rows": 600,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "excluded_rows": 0,
+      "split_sizes": {
+        "test": 600,
+        "train": 1800,
+        "validation": 600
+      },
+      "signals_by_part": {
+        "test": {
+          "device_changed": {
+            "fraud": {
+              "false": 35,
+              "true": 5,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 515,
+              "true": 45,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 32,
+              "true": 8,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 455,
+              "true": 105,
+              "unknown": 0
+            }
+          }
+        },
+        "train": {
+          "device_changed": {
+            "fraud": {
+              "false": 68,
+              "true": 8,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 1619,
+              "true": 105,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 61,
+              "true": 15,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 1299,
+              "true": 425,
+              "unknown": 0
+            }
+          }
+        },
+        "validation": {
+          "device_changed": {
+            "fraud": {
+              "false": 30,
+              "true": 4,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 529,
+              "true": 37,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 23,
+              "true": 11,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 448,
+              "true": 118,
+              "unknown": 0
+            }
+          }
+        }
+      },
+      "resources": {
+        "boundary": "local process; generation, replay, features, rules and evaluation; no HTTP/DB/UI; RSS not peak",
+        "elapsed_before_report_seconds": 0.5439915999995719,
+        "feature_seconds": 0.06173540000054345,
+        "rss_bytes_at_evaluation_end": 179904512,
+        "rules_seconds": 0.003707300000314717
+      },
+      "content_hashes": {
+        "clean-events.jsonl": "8749a758a6e5eefd2289e488badeef11eca1aa1a20595c6bb4f244492953df4c",
+        "config.json": "a43976d1085f0c5045661fb1afd9cc67a026f8889cded95c8029fe6d3a9cfb03",
+        "decisions.jsonl": "0cfc5264002eaad52856665491412ff86a3e199dcafd7c592e5bebd6df596bec",
+        "environment.json": "3bd5d12303df48845df5fab3a7d04077a3eb7ef5defc17f9e4173b2f8b66db8b",
+        "errors.jsonl": "4a3ca613d8da655ac07635a3d2592245f4a44bedd8df668287787eaa7b680006",
+        "events.jsonl": "8749a758a6e5eefd2289e488badeef11eca1aa1a20595c6bb4f244492953df4c",
+        "features.jsonl": "4238048e14cab1b187ab01aea8adee83b74952d76814ada984c5a752058e162d",
+        "mechanism-traces.jsonl": "07032a515de062f4e62e7893152a8dba00b0e66c9d5f7677c9dd193612495dec",
+        "observation-changes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "replay.json": "1841e608536182c808605f8bff7dae59031771d6fb6af817a7c13f305c5fd26e",
+        "split.json": "73ae5365fe1f4e0973c78b38338dd50ef89c86a2618fe782f3779963bb3b0fc2",
+        "truth.jsonl": "b4b5d4829aaadb96049bde26c0d3efa7dd128603ebaadc57c8b7ecf45b075f68",
+        "world.json": "037a81a05e0ba8c85e98b9b345142b492bbf62fd7248c8dacc6e00b6ae786b5c"
+      }
+    },
+    {
+      "name": "n30000-seed42",
+      "rows": 30000,
+      "seed": 42,
+      "fraud_rows": 1500,
+      "repeat_equal": true,
+      "reloaded": true,
+      "test_metrics": {
+        "average_precision": 0.058739446629898245,
+        "confusion_matrix": [
+          [
+            5578,
+            89
+          ],
+          [
+            323,
+            9
+          ]
+        ],
+        "false_positive_rate": 0.015704958531851068,
+        "flagged_rows": 98,
+        "fraud_rows": 332,
+        "no_positive_predictions": false,
+        "precision": 0.09183673469387756,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.02710843373493976,
+        "roc_auc": 0.5057655183996972,
+        "rows": 5999,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "excluded_rows": 2,
+      "split_sizes": {
+        "test": 5999,
+        "train": 18000,
+        "validation": 5999
+      },
+      "signals_by_part": {
+        "test": {
+          "device_changed": {
+            "fraud": {
+              "false": 296,
+              "true": 36,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5279,
+              "true": 388,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 317,
+              "true": 15,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5470,
+              "true": 197,
+              "unknown": 0
+            }
+          }
+        },
+        "train": {
+          "device_changed": {
+            "fraud": {
+              "false": 808,
+              "true": 89,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 15992,
+              "true": 1111,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 757,
+              "true": 140,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 14772,
+              "true": 2331,
+              "unknown": 0
+            }
+          }
+        },
+        "validation": {
+          "device_changed": {
+            "fraud": {
+              "false": 245,
+              "true": 24,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5342,
+              "true": 388,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 254,
+              "true": 15,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5398,
+              "true": 332,
+              "unknown": 0
+            }
+          }
+        }
+      },
+      "resources": {
+        "boundary": "local process; generation, replay, features, rules and evaluation; no HTTP/DB/UI; RSS not peak",
+        "elapsed_before_report_seconds": 5.930880799998704,
+        "feature_seconds": 2.3179412000008597,
+        "rss_bytes_at_evaluation_end": 358744064,
+        "rules_seconds": 0.040341100000659935
+      },
+      "content_hashes": {
+        "clean-events.jsonl": "ad9e93471d97fee5336e8216bcc8c9ae317b8a8b43697fcbfad33ddbc293c7f9",
+        "config.json": "3ca0a953f1c0a865971717149bbb51c16629db82d53f19cf7b7e30956f08de61",
+        "decisions.jsonl": "578e9ae7b957f9d603c3b6749b945552dc789f7b92f211c20f384251afe72217",
+        "environment.json": "3bd5d12303df48845df5fab3a7d04077a3eb7ef5defc17f9e4173b2f8b66db8b",
+        "errors.jsonl": "5235925af3cfe635617e23ac635d8ccafff0770421a6344d88dc1d79d0ef8ac9",
+        "events.jsonl": "ad9e93471d97fee5336e8216bcc8c9ae317b8a8b43697fcbfad33ddbc293c7f9",
+        "features.jsonl": "b562359193669ccd0d6aa0c0b08292bd0af269f6ce489dedb610c2f2ca94e064",
+        "mechanism-traces.jsonl": "96c3e0196c7d47ec8a7009f50a7c5cbfa29c6adf2549f5898fd4b452c2e4be19",
+        "observation-changes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "replay.json": "0ae16459e21cbfbf1e8a265ce9f76d5cd13884e07d28870b74cfd74fd1e783a4",
+        "split.json": "88b15d0b1857426913486b8abb448ce97a537ddfa8266827d800b6d1e0d107fc",
+        "truth.jsonl": "069e1127ae61a21bb9a85cb1527eae50de8071ebaa8939babc03c25c981f45df",
+        "world.json": "a50666cb9bef85128dca6d8995041ea2243a377ed5195f6f17bbd06e980e9fe8"
+      }
+    },
+    {
+      "name": "n30000-seed43",
+      "rows": 30000,
+      "seed": 43,
+      "fraud_rows": 1500,
+      "repeat_equal": true,
+      "reloaded": true,
+      "test_metrics": {
+        "average_precision": 0.053092235721267984,
+        "confusion_matrix": [
+          [
+            5606,
+            86
+          ],
+          [
+            301,
+            7
+          ]
+        ],
+        "false_positive_rate": 0.015108924806746311,
+        "flagged_rows": 93,
+        "fraud_rows": 308,
+        "no_positive_predictions": false,
+        "precision": 0.07526881720430108,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.022727272727272728,
+        "roc_auc": 0.5038579437077328,
+        "rows": 6000,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "excluded_rows": 0,
+      "split_sizes": {
+        "test": 6000,
+        "train": 18000,
+        "validation": 6000
+      },
+      "signals_by_part": {
+        "test": {
+          "device_changed": {
+            "fraud": {
+              "false": 275,
+              "true": 33,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5334,
+              "true": 358,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 299,
+              "true": 9,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5481,
+              "true": 211,
+              "unknown": 0
+            }
+          }
+        },
+        "train": {
+          "device_changed": {
+            "fraud": {
+              "false": 773,
+              "true": 88,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 15984,
+              "true": 1155,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 713,
+              "true": 148,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 14815,
+              "true": 2324,
+              "unknown": 0
+            }
+          }
+        },
+        "validation": {
+          "device_changed": {
+            "fraud": {
+              "false": 297,
+              "true": 34,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5314,
+              "true": 355,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 304,
+              "true": 27,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5349,
+              "true": 320,
+              "unknown": 0
+            }
+          }
+        }
+      },
+      "resources": {
+        "boundary": "local process; generation, replay, features, rules and evaluation; no HTTP/DB/UI; RSS not peak",
+        "elapsed_before_report_seconds": 5.7397105999989435,
+        "feature_seconds": 2.1943374000002223,
+        "rss_bytes_at_evaluation_end": 359350272,
+        "rules_seconds": 0.04779980000057549
+      },
+      "content_hashes": {
+        "clean-events.jsonl": "9018e4966be03a86bd3c61d4971d54e1b2c87bb871a783f26b0d9bae69d4cc6f",
+        "config.json": "ee89923ecc9b30dbc65316c8ffdcc9045348254b6c4a453d40af24de299b4c03",
+        "decisions.jsonl": "dc519334498fff261730a3f83247732f9a24159061e1ea763b28d7b163f52971",
+        "environment.json": "3bd5d12303df48845df5fab3a7d04077a3eb7ef5defc17f9e4173b2f8b66db8b",
+        "errors.jsonl": "675613a6d7f8046b754f2f153dabf125cff02454d1796b329f18b2743d1d502e",
+        "events.jsonl": "9018e4966be03a86bd3c61d4971d54e1b2c87bb871a783f26b0d9bae69d4cc6f",
+        "features.jsonl": "f8e7555e872fc17990e733e121cf5d827c12abf3c683057859d93e35fec53b2e",
+        "mechanism-traces.jsonl": "ce755b509caeec9f0b1af73e57a4026dfb4799ab2a5ed96373f9357613ae7936",
+        "observation-changes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "replay.json": "f00ccc2e3535e63df6de91d3fba2c23a0ffe6e730ebb48bcd4fc7db7f61bb9ed",
+        "split.json": "af489d7194e7c539110e5a8b9b5557ca611d98cd2377b04e542d9ad43aa00f26",
+        "truth.jsonl": "addef93abb3d3ec46b03e1f385435ce25dd295eb2f57c3be4cdefea937f28ead",
+        "world.json": "af99573fbbaba82303fab52f792e4cb311ef8455c7f83f7a34288472d0023076"
+      }
+    },
+    {
+      "name": "n30000-seed44",
+      "rows": 30000,
+      "seed": 44,
+      "fraud_rows": 1500,
+      "repeat_equal": true,
+      "reloaded": true,
+      "test_metrics": {
+        "average_precision": 0.05080439262792204,
+        "confusion_matrix": [
+          [
+            5587,
+            107
+          ],
+          [
+            302,
+            4
+          ]
+        ],
+        "false_positive_rate": 0.01879171057253249,
+        "flagged_rows": 111,
+        "fraud_rows": 306,
+        "no_positive_predictions": false,
+        "precision": 0.036036036036036036,
+        "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+        "recall": 0.013071895424836602,
+        "roc_auc": 0.49711713511068867,
+        "rows": 6000,
+        "zero_division_policy": "0; undefined ranking metrics are null"
+      },
+      "excluded_rows": 0,
+      "split_sizes": {
+        "test": 6000,
+        "train": 18000,
+        "validation": 6000
+      },
+      "signals_by_part": {
+        "test": {
+          "device_changed": {
+            "fraud": {
+              "false": 269,
+              "true": 37,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5311,
+              "true": 383,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 296,
+              "true": 10,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5470,
+              "true": 224,
+              "unknown": 0
+            }
+          }
+        },
+        "train": {
+          "device_changed": {
+            "fraud": {
+              "false": 782,
+              "true": 93,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 16011,
+              "true": 1114,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 738,
+              "true": 137,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 14798,
+              "true": 2327,
+              "unknown": 0
+            }
+          }
+        },
+        "validation": {
+          "device_changed": {
+            "fraud": {
+              "false": 287,
+              "true": 32,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5272,
+              "true": 409,
+              "unknown": 0
+            }
+          },
+          "recipient_new": {
+            "fraud": {
+              "false": 301,
+              "true": 18,
+              "unknown": 0
+            },
+            "legitimate": {
+              "false": 5363,
+              "true": 318,
+              "unknown": 0
+            }
+          }
+        }
+      },
+      "resources": {
+        "boundary": "local process; generation, replay, features, rules and evaluation; no HTTP/DB/UI; RSS not peak",
+        "elapsed_before_report_seconds": 5.986827900000208,
+        "feature_seconds": 2.24276269999973,
+        "rss_bytes_at_evaluation_end": 358723584,
+        "rules_seconds": 0.04491310000048543
+      },
+      "content_hashes": {
+        "clean-events.jsonl": "4bcd894b95378406f74d162c2a3de980d706df8de2c6278e4d56c1fbaa9bd7e8",
+        "config.json": "49a631d4e74fc264582afacb5c74387a0a062e3053c9b754dd639fcfb5f8945d",
+        "decisions.jsonl": "96756021751cad67eee82fc527618f1e1dce9b26834e2517dd99e8af89aaead5",
+        "environment.json": "3bd5d12303df48845df5fab3a7d04077a3eb7ef5defc17f9e4173b2f8b66db8b",
+        "errors.jsonl": "261270274e095fad5a2e6bb06ed4b79ea93e17bb64e01d490a9f04df64e91067",
+        "events.jsonl": "4bcd894b95378406f74d162c2a3de980d706df8de2c6278e4d56c1fbaa9bd7e8",
+        "features.jsonl": "bbe873156f0f4575e8e71c83b92d0f606a7b8e33411ae7b1110ab860b4d3608c",
+        "mechanism-traces.jsonl": "7ee3a694d469026871ff4c7517a34cf0094b699374b24e883d7188c7d794d787",
+        "observation-changes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "replay.json": "23963addb5871052cdf8616caf20f1be01a195b85c54adac2efd91f6316fb2ab",
+        "split.json": "265c4812fe43e2f7dc658f814f1837f5262123bca19c0025808ad9c33511e689",
+        "truth.jsonl": "e0d320a6812c92120f5adfe269b240bd50e3db5e0f8bb28e8a1b1fc763946812",
+        "world.json": "037a81a05e0ba8c85e98b9b345142b492bbf62fd7248c8dacc6e00b6ae786b5c"
+      }
+    }
+  ],
+  "noise_keeps_clean_world": true,
+  "labels_do_not_change_detector": true,
+  "disabled_rules_produce_no_flags": true,
+  "expected_failures": {
+    "bad-config": {
+      "error_type": "ValidationError",
+      "message": "1 validation error for ExperimentConfig\ngenerator.fraud_ratio\n  Value error, ratio must be finite and between 0 and 1 [type=value_error, input_value='NaN', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+      "stage": "configuration",
+      "status": "failed"
+    },
+    "one-class": {
+      "error_type": "SplitError",
+      "message": "both classes required in train; change configuration, no random fallback; both classes required in validation; change configuration, no random fallback; both classes required in test; change configuration, no random fallback",
+      "stage": "split",
+      "status": "failed"
+    }
+  },
+  "noise_metrics": {
+    "average_precision": 0.04893162393162394,
+    "confusion_matrix": [
+      [
+        510,
+        62
+      ],
+      [
+        25,
+        3
+      ]
+    ],
+    "false_positive_rate": 0.10839160839160839,
+    "flagged_rows": 65,
+    "fraud_rows": 28,
+    "no_positive_predictions": false,
+    "precision": 0.046153846153846156,
+    "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+    "recall": 0.10714285714285714,
+    "roc_auc": 0.5005307192807193,
+    "rows": 600,
+    "zero_division_policy": "0; undefined ranking metrics are null"
+  },
+  "disabled_metrics": {
+    "average_precision": 0.04666666666666667,
+    "confusion_matrix": [
+      [
+        572,
+        0
+      ],
+      [
+        28,
+        0
+      ]
+    ],
+    "false_positive_rate": 0.0,
+    "flagged_rows": 0,
+    "fraud_rows": 28,
+    "no_positive_predictions": true,
+    "precision": 0.0,
+    "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+    "recall": 0.0,
+    "roc_auc": 0.5,
+    "rows": 600,
+    "zero_division_policy": "0; undefined ranking metrics are null"
+  },
+  "spread": {
+    "3000": {
+      "precision": {
+        "mean": 0.10093889716840537,
+        "min": 0.04918032786885246,
+        "max": 0.14
+      },
+      "recall": {
+        "mean": 0.15151888341543512,
+        "min": 0.10714285714285714,
+        "max": 0.175
+      },
+      "average_precision": {
+        "mean": 0.06746008294199363,
+        "min": 0.048426300475480806,
+        "max": 0.08678571428571429
+      },
+      "roc_auc": {
+        "mean": 0.5356159560522464,
+        "min": 0.503715034965035,
+        "max": 0.5529319403345614
+      }
+    },
+    "30000": {
+      "precision": {
+        "mean": 0.06771386264473822,
+        "min": 0.036036036036036036,
+        "max": 0.09183673469387756
+      },
+      "recall": {
+        "mean": 0.020969200629016364,
+        "min": 0.013071895424836602,
+        "max": 0.02710843373493976
+      },
+      "average_precision": {
+        "mean": 0.05421202499302942,
+        "min": 0.05080439262792204,
+        "max": 0.058739446629898245
+      },
+      "roc_auc": {
+        "mean": 0.5022468657393729,
+        "min": 0.49711713511068867,
+        "max": 0.5057655183996972
+      }
+    }
+  },
+  "raw_runs_directory": ".local/phase2/verification/release-13-09-2026",
+  "checks": {
+    "pytest_passed": 136,
+    "ruff_check": "passed",
+    "ruff_format": "passed",
+    "pip_check": "passed",
+    "independent_cumulative_review": "no remaining actionable findings",
+    "successful_runs": 15,
+    "expected_failed_runs": 2,
+    "future_change_preserves_past": "passed",
+    "real_worker_termination": "passed",
+    "windows_transient_and_persistent_reader_lock": "passed"
+  },
+  "environment": {
+    "code_sha256": {
+      "__init__.py": "917a0ee337ba047e235656a604c91727dbf99414aeca3a69e6004a297b905570",
+      "__main__.py": "7377ed5fac8f831a6f396f6d86c54046658d5f2d6560a503f96f68bbd0232bda",
+      "contracts.py": "98fa6f9db7c96d5f28cec3c7a06a1a6d879ae507576df8732164e546a9ece248",
+      "evaluation.py": "ddaf6164bf45a0ef7ab6ffe1b5fdd94e81e6af89450f8407b2a850b2a9b7dd7a",
+      "experiment.py": "0809d82ef41f3977c40df121d0091cae585a78d1de8a712ebc4ab98806ade75e",
+      "features.py": "b74a994b045a8a6cde1d6aa7029e16b0d4faadb134c710ea21bbafb38f21a7f1",
+      "generator.py": "7c7451b954904862fb5a59a44c17f5235a180d54a9d267aeefd91ee4177b6af4",
+      "replay.py": "a2d9f75e966b5e9e96cdaa98e55961af3ae6580e901deb5f9ca506eca4223645",
+      "report.py": "46cffb2953ffe1066c1d0a793e95f40bb7794aff136d8b5ef383bd810900befb",
+      "rules.py": "a618c92ad6a55da0eb684b71650547d339f62532b1a1be55dfc9623273c15852"
+    },
+    "platform": "Windows-11-10.0.26200-SP0",
+    "versions": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.3",
+      "psutil": "7.2.2",
+      "pydantic": "2.13.5",
+      "pydantic-core": "2.46.5",
+      "python": "3.14.7",
+      "scikit-learn": "1.9.0",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "browser": {
+    "control": {
+      "checks": [
+        "saved result accessible",
+        "filter FP",
+        "filter FP count matches saved errors",
+        "filter FN",
+        "filter FN count matches saved errors",
+        "filter all",
+        "filter all count matches saved errors",
+        "error features expand",
+        "unknown indicator is visible",
+        "report link errors.jsonl",
+        "report link result.json",
+        "report link manifest.json",
+        "report link config.json",
+        "report link replay.json",
+        "desktop no page overflow",
+        "mobile no page overflow",
+        "mobile filter accessible",
+        "mobile wide table scrolls within container",
+        "console and page errors: "
+      ],
+      "browser": "152.0.7977.84",
+      "faults": [],
+      "report": "/ready-13-09-2026/report.html",
+      "final_report": ".local/phase2/verification/release-13-09-2026/n3000-seed42/report.html",
+      "report_sha256": "a6601327a8ffb0dced76468f43e53ea0ee7166c5b4c249311707d6026a7ad503",
+      "html_identical_to_browser_tested": true
+    },
+    "noise": {
+      "checks": [
+        "saved result accessible",
+        "unknown explanations match 10 saved errors",
+        "filter FP",
+        "filter FP count matches saved errors",
+        "filter FN",
+        "filter FN count matches saved errors",
+        "filter all",
+        "filter all count matches saved errors",
+        "error features expand",
+        "unknown indicator is visible",
+        "report link errors.jsonl",
+        "report link result.json",
+        "report link manifest.json",
+        "report link config.json",
+        "report link replay.json",
+        "desktop no page overflow",
+        "mobile no page overflow",
+        "mobile filter accessible",
+        "mobile wide table scrolls within container",
+        "console and page errors: "
+      ],
+      "browser": "152.0.7977.84",
+      "faults": [],
+      "report": "/noise-13-09-2026/report.html",
+      "final_report": ".local/phase2/verification/release-13-09-2026/observation-noise/report.html",
+      "report_sha256": "74060a7625879183e9a35edc9a465516cc8bf55cb3d710028fcedaffed126038",
+      "html_identical_to_browser_tested": true
+    }
+  }
+}

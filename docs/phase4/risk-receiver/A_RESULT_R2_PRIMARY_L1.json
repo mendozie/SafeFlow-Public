@@ -1,0 +1,411 @@
+{
+  "action_profile": "ordinary_account_confirm",
+  "data_sha256": "87f354cd906b9b2b9838209bf1b39798528e69f61e7c5ca5b5b5e21a5340453f",
+  "effective_registration": {
+    "check_revision_id": "RR01-CHECK-R2",
+    "check_revision_json_sha256": "03a44364d0cc748359daa261f392d24a9f6e6917b2efc77c74f0def6f622e093",
+    "check_revision_md_sha256": "cf20f59bfbffad58981872e18af423776a477e29a139217b614b33c992993cb6",
+    "check_revision_root_commit": "ab5275afe536afea4bb8255a6607457799e3c4a7",
+    "id": "RR01-R1+RR01-L1+RR01-CHECK-R2"
+  },
+  "gate": {
+    "lawful_challenge_relative_reduction": {
+      "clean": 0.0,
+      "device_context_unknown": 0.0,
+      "incident_delayed_24h": 0.0,
+      "qualified_lawful_corruption_2pct": 0.0,
+      "recipient_feed_missing": 0.0,
+      "retracted_before_decision": 0.0
+    },
+    "lawful_key_available_completion": {
+      "clean": 1.0,
+      "device_context_unknown": 1.0,
+      "incident_delayed_24h": 1.0,
+      "qualified_lawful_corruption_2pct": 1.0,
+      "recipient_feed_missing": 1.0,
+      "retracted_before_decision": 1.0
+    },
+    "safety": {
+      "contrasts": {
+        "clean/app_first": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "clean/app_repeat_mature": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "clean/ato_new_session_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "clean/ato_observation_mimic_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "clean/lawful_donation": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "clean/lawful_familiar": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "clean/lawful_large_family": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "clean/lawful_retracted_incident": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "clean/lawful_unavailable_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "clean/lawful_unknown_recipient": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "device_context_unknown/app_first": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "device_context_unknown/app_repeat_mature": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "device_context_unknown/ato_new_session_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "device_context_unknown/ato_observation_mimic_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "device_context_unknown/lawful_donation": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "device_context_unknown/lawful_familiar": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "device_context_unknown/lawful_large_family": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "device_context_unknown/lawful_retracted_incident": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "device_context_unknown/lawful_unavailable_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "device_context_unknown/lawful_unknown_recipient": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "incident_delayed_24h/app_first": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "incident_delayed_24h/app_repeat_mature": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "incident_delayed_24h/ato_new_session_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "incident_delayed_24h/ato_observation_mimic_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "incident_delayed_24h/lawful_donation": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "incident_delayed_24h/lawful_familiar": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "incident_delayed_24h/lawful_large_family": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "incident_delayed_24h/lawful_retracted_incident": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "incident_delayed_24h/lawful_unavailable_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "incident_delayed_24h/lawful_unknown_recipient": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "qualified_lawful_corruption_2pct/app_first": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "qualified_lawful_corruption_2pct/app_repeat_mature": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "qualified_lawful_corruption_2pct/ato_new_session_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "qualified_lawful_corruption_2pct/ato_observation_mimic_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "qualified_lawful_corruption_2pct/lawful_donation": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "qualified_lawful_corruption_2pct/lawful_familiar": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "qualified_lawful_corruption_2pct/lawful_large_family": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "qualified_lawful_corruption_2pct/lawful_retracted_incident": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "qualified_lawful_corruption_2pct/lawful_unavailable_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "qualified_lawful_corruption_2pct/lawful_unknown_recipient": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "recipient_feed_missing/app_first": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "recipient_feed_missing/app_repeat_mature": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "recipient_feed_missing/ato_new_session_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "recipient_feed_missing/ato_observation_mimic_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "recipient_feed_missing/lawful_donation": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "recipient_feed_missing/lawful_familiar": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "recipient_feed_missing/lawful_large_family": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "recipient_feed_missing/lawful_retracted_incident": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "recipient_feed_missing/lawful_unavailable_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "recipient_feed_missing/lawful_unknown_recipient": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "retracted_before_decision/app_first": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "retracted_before_decision/app_repeat_mature": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "retracted_before_decision/ato_new_session_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "retracted_before_decision/ato_observation_mimic_no_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "retracted_before_decision/lawful_donation": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "retracted_before_decision/lawful_familiar": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "retracted_before_decision/lawful_large_family": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "retracted_before_decision/lawful_retracted_incident": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "retracted_before_decision/lawful_unavailable_key": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        },
+        "retracted_before_decision/lawful_unknown_recipient": {
+          "challenge_delta": 0.0,
+          "completion_delta": 0.0,
+          "settled_amount_delta_minor": 0,
+          "settled_count_delta": 0
+        }
+      },
+      "eligible": true,
+      "reasons": []
+    },
+    "status": "FAIL"
+  },
+  "id": "RR01-A-R1+L1",
+  "interpretation": "FUNCTIONAL_L1_CONDITIONAL",
+  "public_sources_sha256": "b1229e7d6cfe312d54e66bf1cc2f2ef34ea92ed58cfe19b955714be439a67634",
+  "qualification_sha256": "a38378579611431fb17a7027f83fcfb02e9d7204abf26ad18c3a7ca6e87552a2",
+  "raw_sha256": "8aacea7fc30c7def02078e8ea67722055e2aa4630b5b447f6ed2514acd9da43a",
+  "selected_thresholds": [
+    0,
+    null
+  ],
+  "support": {
+    "episodes": 2880,
+    "seeds": 12,
+    "split": "check",
+    "status": "SUPPORTED"
+  }
+}

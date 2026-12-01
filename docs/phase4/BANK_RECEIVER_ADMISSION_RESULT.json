@@ -1,0 +1,104 @@
+{
+  "schema_version": "bank-receiver-admission-result.v1",
+  "packet": "BPF02",
+  "completed_on": "08-10-2026",
+  "status": "source_admitted_not_fraud_quality",
+  "producer_commit": "ac5c37030634fe39d857888143a76ce6f8f3156e",
+  "registration_commit": "eb99b31e51149e87a0059b82cdbc3f2030a3dc53",
+  "registration_sha256": "b38876186aa346eb5c7b40977576856e7fa404638be8dbc3bedabbe164496ee7",
+  "protocol_sha256": "326c2f01d3074ddb49cc6121e48a42122202c571bf7746259a030d555aeb5a71",
+  "source_sha256": {
+    "scripts/phase4/bank_receiver_snapshot.py": "dc513fe7abb71a8ffafccf942f0a38a34c7ce74cf8feacca2c1d3d19cdc4908e",
+    "bank/test_bank_receiver_admission.py": "9c26a3cee3b511f0fe3244cb33f0b822513ee973e77e0435f57eed3611e9751a"
+  },
+  "native_api": {
+    "tests": 2,
+    "passed": true,
+    "skipped": 0,
+    "elapsed_seconds_with_migrations_and_profile": 7.661329499998828,
+    "fresh_dedicated_database": true,
+    "database_destroyed_by_django": true,
+    "actual_attempts": 1
+  },
+  "literal_tests": {
+    "passed": 11,
+    "db_cases_skipped_in_literal_only_run": 2,
+    "scope": "separate source contract checks"
+  },
+  "profile_measured_calls": {
+    "fit": 0,
+    "inplace_predict": 0,
+    "load_model": 0,
+    "predict": 0,
+    "predict_proba": 0,
+    "train": 0,
+    "update": 0
+  },
+  "profile_counter_scope": "xgboost/sklearn fit/train/update/predict/predict_proba/inplace_predict/load_model",
+  "paired_world_result": {
+    "fit_calls": 0,
+    "legacy_history_includes_late_backdated": true,
+    "predict_calls": 0,
+    "receiver_snapshot": {
+      "coverage": "observed_rows_only",
+      "cutoff_mode": "event_time_and_strict_ingestion_pk",
+      "incoming": {
+        "distinct_counterparties_lower_bound": 2,
+        "distinct_counterparties_observed": 2,
+        "linked_transfer_count": 2,
+        "linked_transfer_minor": 250000,
+        "observed_count": 2,
+        "observed_minor": 250000,
+        "unresolved_count": 0
+      },
+      "outgoing": {
+        "distinct_counterparties_lower_bound": 1,
+        "distinct_counterparties_observed": 1,
+        "linked_transfer_count": 1,
+        "linked_transfer_minor": 80000,
+        "observed_count": 1,
+        "observed_minor": 80000,
+        "unresolved_count": 0
+      },
+      "schema_version": "bank-receiver-source-snapshot.v1"
+    },
+    "scope": "source_admission_only_no_fraud_claim",
+    "sender_a27_identical": true,
+    "snapshot_excludes_late_backdated": true
+  },
+  "default_world_result": {
+    "feature_count": 12,
+    "features_version": "features.v2",
+    "fit_calls": 0,
+    "model_status": "not_active",
+    "predict_calls": 0,
+    "scope": "isolated_default_world_only"
+  },
+  "checks": {
+    "unchanged_source_hashes": true,
+    "idempotency_no_extra_settlement": true,
+    "candidate_ledger_deltas": [
+      -10000,
+      10000
+    ],
+    "source_balance_minor": 990000,
+    "receiver_balance_minor": 1180000,
+    "cancelled_no_inflow": true,
+    "declined_no_inflow": true
+  },
+  "private_receipt_sha256": {
+    "preflight.json": "b392ede5ea687cbf55ab7958a5246094ef1f36d60bae73d9ffa569cb3d801087",
+    "api-execution.json": "edbdfcdc07fc2abaa9dac45d5309aacfd3a4eb9a026d689b2da62e27f926fef8",
+    "api-console.log": "c99a078e0730d87b1bc31b67e65c33fa9e95c3dfc7368e862dcac505030cbc8b",
+    "api.pstats": "a22b9839be14b6803ec1345f311a6554223bf3c165f1f4c31c9241a6f1204cec",
+    "runtime-readback.json": "360c92686e6b5da8402da5da9f5470253729301e388824e09888fd01c7b63fe8"
+  },
+  "limits": [
+    "counterparty counts are accounts, not independent owners generally",
+    "serialized PK boundary is not a universal observed_at or concurrent commit-order guarantee",
+    "static Payment metadata has no separately versioned as-of record",
+    "existing history() backdated limitation reproduced and left unchanged",
+    "no fraud labels, training, quality final, activation, UI or full integration"
+  ],
+  "decision": "The native API supplies a different receiver view at equal sender A27. A new shared-participant data context needs agreement before a fraud-quality study."
+}

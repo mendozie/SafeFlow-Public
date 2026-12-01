@@ -1,0 +1,209 @@
+{
+  "audit_source_sha256": "3553a9c8cc1e9f20d3c65787c0eed3f21d9fec410b2da8fbc3cbb7e0c8cec00f",
+  "date": "13-10-2026",
+  "execution": "fresh_non_unit_explicit_role_saved_input_audit",
+  "generated_or_rescored": false,
+  "overlaps": {
+    "component_ids": 0,
+    "episode_ids": 0,
+    "seeds": 0,
+    "world_ids": 0
+  },
+  "splits": {
+    "development": {
+      "data_sha256": "e515e6fbc24421b9f3ccf6814d3e9ff92551f5b77f0c72d772925637513f5ee9",
+      "population": {
+        "cell_counts": {
+          "app_first": 120,
+          "app_repeat_mature": 120,
+          "ato_new_session_no_key": 120,
+          "ato_observation_mimic_no_key": 120,
+          "lawful_donation": 180,
+          "lawful_familiar": 180,
+          "lawful_large_family": 180,
+          "lawful_retracted_incident": 60,
+          "lawful_unavailable_key": 180,
+          "lawful_unknown_recipient": 180
+        },
+        "component_ids_sha256": "1ae0b48d2b1036f860b5b0949de63f26e7f051808f2f0369fb06c31bd1da8974",
+        "episode_ids_sha256": "8046c88e93f72a5b594a2ad70db3477fe13b7a85366248192da8b71f99113bd2",
+        "episodes": 1440,
+        "per_seed_cell_counts": {
+          "141001": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          },
+          "141002": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          },
+          "141003": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          },
+          "141004": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          },
+          "141005": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          },
+          "141006": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          }
+        },
+        "unique_components": 12000,
+        "unique_worlds": 1440,
+        "world_ids_sha256": "a7aef6577922fe8dc7c1af2daa0895ca0457cfff2d202d872607893224aa837d"
+      }
+    },
+    "selection": {
+      "data_sha256": "fb90b3926044a6b061e4dd646826c4d687ad28f0853b1f90154c692015cca794",
+      "population": {
+        "cell_counts": {
+          "app_first": 120,
+          "app_repeat_mature": 120,
+          "ato_new_session_no_key": 120,
+          "ato_observation_mimic_no_key": 120,
+          "lawful_donation": 180,
+          "lawful_familiar": 180,
+          "lawful_large_family": 180,
+          "lawful_retracted_incident": 60,
+          "lawful_unavailable_key": 180,
+          "lawful_unknown_recipient": 180
+        },
+        "component_ids_sha256": "fbeb8a756ed7b160d463aafb5bcd9d35727ed6da67e7a7f9ccd7132c2cea7193",
+        "episode_ids_sha256": "89b17493ebba34fadadc183cc3f7ab6b5bb7ffc5f7645c93dd2bac9fb12f2cec",
+        "episodes": 1440,
+        "per_seed_cell_counts": {
+          "142001": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          },
+          "142002": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          },
+          "142003": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          },
+          "142004": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          },
+          "142005": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          },
+          "142006": {
+            "app_first": 20,
+            "app_repeat_mature": 20,
+            "ato_new_session_no_key": 20,
+            "ato_observation_mimic_no_key": 20,
+            "lawful_donation": 30,
+            "lawful_familiar": 30,
+            "lawful_large_family": 30,
+            "lawful_retracted_incident": 10,
+            "lawful_unavailable_key": 30,
+            "lawful_unknown_recipient": 30
+          }
+        },
+        "unique_components": 12000,
+        "unique_worlds": 1440,
+        "world_ids_sha256": "c6cb561cecd45c3d37ecf2beafbd0090d0838461c31c7e6f9e28735b4223e783"
+      }
+    }
+  },
+  "status": "PASS"
+}

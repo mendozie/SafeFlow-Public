@@ -1,0 +1,32 @@
+{
+  "actual_model_parity": "must still be measured after mainfits, not claimed by fixture qualification",
+  "approved": true,
+  "correction_review": "six runner/evaluator findings closed; actual gates and26fixtures checked; no residual blockers",
+  "fixtures_passed": 26,
+  "independent_registration_world_runner_review": true,
+  "model_fits": 0,
+  "registration_hash": "70645f1e6145692e4b4a66e60b08a2f830bdf707037199655e8a8da2478d1a9e",
+  "runtime": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.3",
+    "psutil": "7.2.2",
+    "python": "3.14.7",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.1"
+  },
+  "source_hashes": {
+    "scripts/phase4/cred_d1_metrics.py": "c5417e722fbba1274d0f66aef0a2b9b3b09c2fa4c25dc55f470c6dc04081b59e",
+    "scripts/phase4/cred_d1_projector.py": "efbbb23ad355131f029fec89debd4cbf8d6c1f1061fd7db0f7b891e901f14d5a",
+    "scripts/phase4/cred_d1_run.py": "87a94f35f88cb88a252ed88b9a250d39fdd3fc80aa8f7a1b23607f6cf87dfdc3",
+    "scripts/phase4/cred_d1_world.py": "c66e9b61c44dfae8039c5f484198689de0e4d52fbc5b2fe6091cea793aa5a349",
+    "scripts/phase4/event_policy_projector.py": "c99364e7c7605fe22d8ff4eb792b24dd6953635ff5d3c768c3474fafe1e64894"
+  },
+  "stage": "before any study generation or model fit",
+  "study_generations": 0,
+  "test_hashes": {
+    "tests/phase4/test_cred_d1_metrics.py": "ae2dd23acf11e45fdf6130d2cb86b8d97192aaa7bb64bfe81151cbdb5dd2fb8a",
+    "tests/phase4/test_cred_d1_projector.py": "ca3de3328193dfdf73f51ee6f6f742d0adaec265bcde6cc3fbf2c874f43ec821",
+    "tests/phase4/test_cred_d1_run.py": "f5eb7bf8e10214d884aa97e012e9b98fa6e3b7345e6dc52ddfd42ce8c7456db5",
+    "tests/phase4/test_cred_d1_world.py": "cafb45b703dedaccdf93272004fb7761e3f78380b306af11e6dc18113ae73f13"
+  }
+}

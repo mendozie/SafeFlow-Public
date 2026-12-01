@@ -1,0 +1,12 @@
+{
+  "ephemeral_crypto_hashes_equal_required": false,
+  "exact_semantic_money_source_metrics_parity": true,
+  "exact_semantic_rows": 86400,
+  "fresh_process": true,
+  "new_independent_sample": false,
+  "original_outcomes_sha256": "97f489e82b2b914e34e726064df238a24f4e2a49ddef2d3dc4f1db17a6be1208",
+  "original_summary_sha256": "b03a432365e836a474748789de3bc3dc7e80a85d1d9ec7d4bb3781ca074f23b1",
+  "reproduced_outcomes_sha256": "97f489e82b2b914e34e726064df238a24f4e2a49ddef2d3dc4f1db17a6be1208",
+  "saved_crypto_verifications": 125541,
+  "status": "PASS"
+}

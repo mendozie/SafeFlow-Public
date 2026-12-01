@@ -1,0 +1,10 @@
+{
+  "schema": "pic-admission-v1",
+  "decision": "ADMIT_FINAL",
+  "date": "20.10.2026",
+  "registration_sha256": "deba104aa4848cfdd6e9809400f47cb6dc18347fd6792befa9248b2c67bb1620",
+  "code_config_commit": "bcc240a5c5a72818d2591ab45f10faf3659abd30",
+  "issuer": "project orchestrator",
+  "decision_source": "Direct orchestrator decision received and recorded before any final material creation; original coordinating receipt retained privately.",
+  "scope": "One frozen120-case/30-family constructed component stress final, independent author and reviewer, one run and deterministic reproduction; no tuning after final, bank NI/ROI claims, Android, activation, main merge or deployment."
+}

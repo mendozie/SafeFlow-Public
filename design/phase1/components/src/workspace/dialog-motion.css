@@ -1,0 +1,28 @@
+:root {
+  --motion-ease: cubic-bezier(.4, 0, .2, 1);
+  --motion-state: 420ms;
+  --motion-panel: 480ms;
+}
+.sf-dialog-backdrop {
+  opacity: 1;
+  background-color: rgb(20 49 39 / 24%);
+  backdrop-filter: blur(9px);
+  transition: opacity var(--motion-panel) var(--motion-ease), backdrop-filter var(--motion-panel) var(--motion-ease);
+}
+.sf-dialog-backdrop[data-starting-style], .sf-dialog-backdrop[data-ending-style] {
+  opacity: 0;
+  backdrop-filter: blur(0);
+}
+.sf-dialog-popup {
+  opacity: 1;
+  scale: 1;
+  transition: opacity var(--motion-panel) var(--motion-ease), scale var(--motion-panel) var(--motion-ease);
+}
+.sf-dialog-popup[data-starting-style], .sf-dialog-popup[data-ending-style] { opacity: 0; scale: .965; }
+
+@media (prefers-reduced-motion: reduce) {
+:root:not([data-motion="full"]) {
+.sf-dialog-popup[data-starting-style], .sf-dialog-popup[data-ending-style] { scale: 1; }
+
+}
+}

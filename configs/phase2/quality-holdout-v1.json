@@ -1,0 +1,56 @@
+{
+  "status": "sealed_not_executed",
+  "accepted_on": "13-09-2026",
+  "source": "SafeFlow generator.v2; changes require a separately justified and versioned protocol, not replacement of this control",
+  "criteria": {
+    "recall_min": 0.6,
+    "false_positive_rate_max": 0.005,
+    "precision_min": 0.5
+  },
+  "fraud_ratios": [
+    "0.01",
+    "0.05"
+  ],
+  "worlds": [
+    {
+      "name": "new_population_control",
+      "seed": 71011,
+      "n": 60000,
+      "clients": 30,
+      "duration_days": 30
+    },
+    {
+      "name": "more_clients",
+      "seed": 71012,
+      "n": 60000,
+      "clients": 120,
+      "duration_days": 30
+    },
+    {
+      "name": "higher_frequency",
+      "seed": 71013,
+      "n": 60000,
+      "clients": 60,
+      "duration_days": 14
+    },
+    {
+      "name": "sparse_history",
+      "seed": 71014,
+      "n": 60000,
+      "clients": 300,
+      "duration_days": 90
+    },
+    {
+      "name": "missing_noisy_signals",
+      "seed": 71015,
+      "n": 60000,
+      "clients": 60,
+      "duration_days": 30,
+      "signal_missing_ratio": "0.1",
+      "signal_noise_ratio": "0.05"
+    }
+  ],
+  "training": "one candidate and threshold frozen using development worlds only; none of these worlds may fit model or threshold",
+  "evaluation": "last temporal20percent after unlabelled earlier observed history; episode crossing boundaries excluded, same timestamp grouped; all world clients unseen by training",
+  "gate": "execute only after development evidence supports all criteria; after opening save every outcome and retire from future tuning"
+}

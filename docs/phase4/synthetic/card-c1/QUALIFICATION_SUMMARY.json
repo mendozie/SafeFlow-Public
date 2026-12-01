@@ -1,0 +1,42 @@
+{
+  "result": "PASS",
+  "source_pins": {
+    "scripts/phase4/card_c1_metrics.py": "064f3dc62b265e289044a4159af0cd2c62b071df183ee4d0c46f950d60d6cfa7",
+    "scripts/phase4/card_c1_run.py": "f437691fd9bc0a7e14af5d7c3365f701db029d62f0bda5035b488540fcb03750",
+    "scripts/phase4/card_c1_world.py": "902d5620b04f31444f095714d8ed9e4795440b8edb88d7b9b4acab0ddfbb66ce",
+    "tests/phase4/test_card_c1_metrics.py": "ba53e4fda7e9aa902636dbeb095148d57689b18e73b8d01d552942ded52c868b",
+    "tests/phase4/test_card_c1_run.py": "fcb8178d941ba559dbb6ad59e5be0d837660b460746a67b0a3ae927298e94c04",
+    "tests/phase4/test_card_c1_world.py": "5d06ac8e133fa3d9ac783cb6691e8d443780518559462a372a16f581472e5e80",
+    "docs/phase4/synthetic/card-c1/REGISTRATION.json": "33b875cf972fc4e9851192abba0d18f99baa07220df755cb48ac04683017dcf0",
+    "docs/phase4/synthetic/card-c1/REGISTRATION.md": "9deaec1e92eac5de1c28fe6c7ddd6e1d1e9a49f513e2b13baac08a787b5b5610",
+    "docs/phase4/synthetic/card-c1/AMENDMENT_A1.json": "dd2917cc2038b407c5af7ae674b6532d7f9a3da2cecf04e0b95bb804ebfb19a0",
+    "docs/phase4/synthetic/card-c1/AMENDMENT_A1.md": "41e03ed33a81b7f97f33c16640f44561f64dcfab5140860b79eefe4908ae8327",
+    "docs/phase4/synthetic/card-c1/AMENDMENT_A2.json": "182241cc12c540ae1c6c8d601ea86fb6384cee4735a9542c468ed55afbad93d2",
+    "docs/phase4/synthetic/card-c1/AMENDMENT_A2.md": "055ac6918275c722f3bebd379ddb78bbc3c9971c14cfff12b8bc6d7178c3f682",
+    "docs/phase4/synthetic/card-c1/AMENDMENT_A3.json": "09365d9b91f75da38f1827848555ead9c66966b902a7f2561a839b6dc5acac6c",
+    "docs/phase4/synthetic/card-c1/AMENDMENT_A3.md": "84648bb15524ff4be24d431e28fb6de8e484978eb6ed981dc10dcfcd9a5e4a57"
+  },
+  "environment": {
+    "python": "3.14.7",
+    "executable": "<StudyPython>: verified existing compatible virtual-environment Python",
+    "packages": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.0",
+      "pandas": "3.0.5",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.6.0",
+      "psutil": "7.2.2",
+      "pytest": "9.1.1"
+    },
+    "worker_count": 1,
+    "numeric_threads": 1
+  },
+  "registration_seal_sha256": "cac053af3721d87529725a4e030e66815d1a1ab89a9da5b3642c863ea64337b7",
+  "independent_review_sha256": "cc1e54d330eb243dd3d8b54ea5952a4de181ef193a4c9d9c633070d76964ada5",
+  "pytest_returncode": 0,
+  "study_generation": 0,
+  "fits": 0,
+  "publication_copy": true,
+  "private_receipt_sha256": "8e7846ae4886f13b3b825833275f9353e0ad886c892bbca2a5eade825b0efd66"
+}

@@ -1,0 +1,36 @@
+{
+  "protocol_version": "lab-quality-cycle2.v1",
+  "declared_on": "26-09-2026",
+  "scope": "hypothetical prepayment name check and delayed recipient reports over fixed H3 events; no bank activation",
+  "baseline": "frozen 61-column H3 public matrix, newly fit only for paired 2x2 comparison; H3 and issue9 saved artifacts remain historical controls",
+  "new_observations": {
+    "cop": "payer enters a registered, related alias, or unrelated name; payee service returns match/close/no_match/unavailable before payment; behavior by recipient interaction kind, not current truth",
+    "reports": "case outcome may be reported at least 24h after final payment to an external recipient service; report availability strictly precedes evaluated payment; false reports and incomplete coverage are modeled",
+    "name_entry_assumptions": {"peer": [0.84, 0.10, 0.06], "merchant": [0.70, 0.20, 0.10], "aggregator": [0.58, 0.25, 0.17], "fundraiser": [0.62, 0.23, 0.15], "attacker": [0.72, 0.13, 0.15]},
+    "cop_coverage": 0.80,
+    "report_coverage": 0.80,
+    "fraud_report_probability": 0.60,
+    "lawful_report_probability": 0.003,
+    "minimum_report_delay_hours": 24,
+    "maximum_report_delay_hours": 168,
+    "overlay_seed": 2077,
+    "status": "scenario assumptions, not measured bank rates"
+  },
+  "model": {"class": "xgboost.XGBClassifier", "version": "3.4.1", "parameters": {"n_estimators": 250, "learning_rate": 0.05, "max_depth": 4, "min_child_weight": 1, "tree_method": "hist", "max_bin": 128, "subsample": 1.0, "colsample_bytree": 1.0, "reg_lambda": 1.0, "reg_alpha": 0.0, "scale_pos_weight": 1.0, "objective": "binary:logistic", "eval_metric": "logloss", "device": "cpu", "n_jobs": 4, "random_state": 42, "verbosity": 0}},
+  "fit_schedule": ["baseline", "cop", "reports", "cop_reports"],
+  "selection": {"groups": "six frozen H3 capability validation groups, prevalence x seed", "max_fpr": 0.005, "min_precision": 0.5, "rank": "maximum minimum recall, minimum maximum FPR, highest threshold, fixed schedule", "positive_alerts_required_each_group": true},
+  "viewed_stress": {
+    "input": "ten already viewed issue9 final groups, reused only as development stress; never a new final",
+    "variants": {
+      "normal": {},
+      "severe_overlap": {"cop_coverage": 0.5, "report_coverage": 0.5, "fraud_report_probability": 0.3, "lawful_report_probability": 0.01, "minimum_report_delay_hours": 72, "maximum_report_delay_hours": 336, "name_entry_assumptions": {"peer": [0.65, 0.20, 0.15], "merchant": [0.55, 0.25, 0.20], "aggregator": [0.50, 0.27, 0.23], "fundraiser": [0.52, 0.25, 0.23], "attacker": [0.90, 0.08, 0.02]}},
+      "zero_report_cold_start": {"report_coverage": 0.0},
+      "cop_unavailable": {"cop_coverage": 0.0},
+      "old_observability": {"cop_coverage": 0.0, "report_coverage": 0.0}
+    }
+  },
+  "new_final_reserved": {"status": "do not generate until selected model and threshold frozen and viewed stress has been reported", "worlds": [{"name": "new_participants", "seed": 121001, "overrides": {}}, {"name": "short_sessions", "seed": 121002, "overrides": {"clients": 450, "session_ttl_seconds": 21600}}, {"name": "stronger_attacker_long_sessions", "seed": 121003, "overrides": {"attacker_resource_budget": 2, "session_ttl_seconds": 259200}}, {"name": "lawful_recovery_and_concentration", "seed": 121004, "overrides": {"clients": 600, "owner_password_available_ratio": "0.50", "lawful_service_ratio": "0.60", "fundraiser_ratio": "0.20"}}, {"name": "narrow_recipient_infrastructure", "seed": 121005, "overrides": {"clients": 450, "active_slots": 1, "ttl_days": 14, "capacity_cases": 48}}], "prevalences": ["0.01", "0.05"], "minimum_scored_rows_per_group": 30000},
+  "resources": {"maximum_completed_new_fits": 4, "logical_cpu_affinity": 4, "numerical_library_threads": 1, "sampled_total_rss_bytes": 5368709120, "windows_job_commit_bytes": 6442450944, "minimum_free_ram_before_start_bytes": 10737418240, "minimum_free_disk_before_start_bytes": 21474836480, "maximum_new_output_bytes": 8589934592, "sampling_interval_seconds": 0.25, "per_fit_wall_seconds": 900, "total_wall_seconds": 3600, "max_simultaneous_fit_workers": 1},
+  "interpretation": "2x2 gains from a new hypothetical observation domain are not fixed-data algorithm improvements; no measured real-bank effectiveness; failed or zero-alert choice is failure",
+  "sources": ["https://www.wearepay.uk/what-we-do/overlay-services/confirmation-of-payee/faqs/", "https://www.psr.org.uk/media/ktonkca3/psr-rp21-1-confirmation-of-payee-response-paper-oct-2021.pdf", "https://www.fca.org.uk/firms/financial-crime/fraud"]
+}

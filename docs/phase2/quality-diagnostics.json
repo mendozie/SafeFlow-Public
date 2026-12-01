@@ -1,0 +1,1213 @@
+{
+  "status": "development_diagnostics_only_not_acceptance",
+  "recorded_on": "13-09-2026",
+  "generator_audit": {
+    "scope": "Development-only analytical generator audit; no classifier or threshold fitted; no holdout worlds opened",
+    "assumptions": [
+      "idealized nonterminal block distribution and independent random draws",
+      "privileged true client profile and initial block device novelty",
+      "legitimate large peer component weight .2*.82; ATO/social engineering equal mixture"
+    ],
+    "population": {
+      "max_likelihood_ratio": 27.82012195121951,
+      "tpr_bound_at_fpr_005": 0.13910060975609756,
+      "top_cell_fpr": 0.005046153846153847,
+      "top_cell_tpr": 0.14038461538461539
+    },
+    "development_worlds": [
+      {
+        "seed": 91001,
+        "fraud_ratio": "0.01",
+        "n": 30000,
+        "groups": {
+          "legitimate_intent:burst": {
+            "rows": 5968,
+            "peer": 4892,
+            "device_changed": 153,
+            "block_initial_new_device": 538,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:new_recipient": {
+            "rows": 5906,
+            "peer": 4980,
+            "device_changed": 133,
+            "block_initial_new_device": 453,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:large_transfer": {
+            "rows": 5918,
+            "peer": 4868,
+            "device_changed": 148,
+            "block_initial_new_device": 489,
+            "above_five_profile_units": 2319,
+            "fixed_oracle_cell": 168
+          },
+          "legitimate_intent:changed_phone": {
+            "rows": 5978,
+            "peer": 4831,
+            "device_changed": 1433,
+            "block_initial_new_device": 5047,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:routine": {
+            "rows": 5930,
+            "peer": 4859,
+            "device_changed": 155,
+            "block_initial_new_device": 571,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "social_engineering": {
+            "rows": 152,
+            "peer": 152,
+            "device_changed": 5,
+            "block_initial_new_device": 17,
+            "above_five_profile_units": 58,
+            "fixed_oracle_cell": 5
+          },
+          "ato": {
+            "rows": 148,
+            "peer": 148,
+            "device_changed": 27,
+            "block_initial_new_device": 95,
+            "above_five_profile_units": 58,
+            "fixed_oracle_cell": 35
+          }
+        },
+        "fixed_oracle_cell": {
+          "TP": 40,
+          "FP": 168,
+          "recall": 0.13333333333333333,
+          "fpr": 0.0056565656565656566,
+          "precision": 0.19230769230769232
+        }
+      },
+      {
+        "seed": 91002,
+        "fraud_ratio": "0.01",
+        "n": 30000,
+        "groups": {
+          "legitimate_intent:burst": {
+            "rows": 5888,
+            "peer": 4814,
+            "device_changed": 136,
+            "block_initial_new_device": 476,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:large_transfer": {
+            "rows": 5961,
+            "peer": 4942,
+            "device_changed": 136,
+            "block_initial_new_device": 500,
+            "above_five_profile_units": 2260,
+            "fixed_oracle_cell": 154
+          },
+          "legitimate_intent:changed_phone": {
+            "rows": 6008,
+            "peer": 4971,
+            "device_changed": 1417,
+            "block_initial_new_device": 5057,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:new_recipient": {
+            "rows": 5912,
+            "peer": 4758,
+            "device_changed": 150,
+            "block_initial_new_device": 522,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:routine": {
+            "rows": 5931,
+            "peer": 4882,
+            "device_changed": 146,
+            "block_initial_new_device": 506,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "ato": {
+            "rows": 143,
+            "peer": 143,
+            "device_changed": 22,
+            "block_initial_new_device": 77,
+            "above_five_profile_units": 60,
+            "fixed_oracle_cell": 33
+          },
+          "social_engineering": {
+            "rows": 157,
+            "peer": 157,
+            "device_changed": 4,
+            "block_initial_new_device": 17,
+            "above_five_profile_units": 61,
+            "fixed_oracle_cell": 7
+          }
+        },
+        "fixed_oracle_cell": {
+          "TP": 40,
+          "FP": 154,
+          "recall": 0.13333333333333333,
+          "fpr": 0.005185185185185185,
+          "precision": 0.20618556701030927
+        }
+      },
+      {
+        "seed": 91001,
+        "fraud_ratio": "0.05",
+        "n": 30000,
+        "groups": {
+          "legitimate_intent:large_transfer": {
+            "rows": 5734,
+            "peer": 4690,
+            "device_changed": 126,
+            "block_initial_new_device": 446,
+            "above_five_profile_units": 2213,
+            "fixed_oracle_cell": 129
+          },
+          "legitimate_intent:changed_phone": {
+            "rows": 5666,
+            "peer": 4644,
+            "device_changed": 1379,
+            "block_initial_new_device": 4779,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:new_recipient": {
+            "rows": 5665,
+            "peer": 4751,
+            "device_changed": 135,
+            "block_initial_new_device": 475,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:routine": {
+            "rows": 5738,
+            "peer": 4721,
+            "device_changed": 147,
+            "block_initial_new_device": 526,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:burst": {
+            "rows": 5697,
+            "peer": 4736,
+            "device_changed": 118,
+            "block_initial_new_device": 417,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "social_engineering": {
+            "rows": 752,
+            "peer": 752,
+            "device_changed": 22,
+            "block_initial_new_device": 85,
+            "above_five_profile_units": 279,
+            "fixed_oracle_cell": 35
+          },
+          "ato": {
+            "rows": 748,
+            "peer": 748,
+            "device_changed": 149,
+            "block_initial_new_device": 513,
+            "above_five_profile_units": 305,
+            "fixed_oracle_cell": 215
+          }
+        },
+        "fixed_oracle_cell": {
+          "TP": 250,
+          "FP": 129,
+          "recall": 0.16666666666666666,
+          "fpr": 0.004526315789473684,
+          "precision": 0.6596306068601583
+        }
+      },
+      {
+        "seed": 91002,
+        "fraud_ratio": "0.05",
+        "n": 30000,
+        "groups": {
+          "legitimate_intent:burst": {
+            "rows": 5688,
+            "peer": 4727,
+            "device_changed": 145,
+            "block_initial_new_device": 510,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:new_recipient": {
+            "rows": 5734,
+            "peer": 4694,
+            "device_changed": 123,
+            "block_initial_new_device": 433,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:changed_phone": {
+            "rows": 5666,
+            "peer": 4626,
+            "device_changed": 1357,
+            "block_initial_new_device": 4731,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "legitimate_intent:large_transfer": {
+            "rows": 5654,
+            "peer": 4627,
+            "device_changed": 148,
+            "block_initial_new_device": 525,
+            "above_five_profile_units": 2154,
+            "fixed_oracle_cell": 157
+          },
+          "legitimate_intent:routine": {
+            "rows": 5758,
+            "peer": 4748,
+            "device_changed": 156,
+            "block_initial_new_device": 546,
+            "above_five_profile_units": 0,
+            "fixed_oracle_cell": 0
+          },
+          "social_engineering": {
+            "rows": 758,
+            "peer": 758,
+            "device_changed": 13,
+            "block_initial_new_device": 45,
+            "above_five_profile_units": 282,
+            "fixed_oracle_cell": 19
+          },
+          "ato": {
+            "rows": 742,
+            "peer": 742,
+            "device_changed": 125,
+            "block_initial_new_device": 439,
+            "above_five_profile_units": 286,
+            "fixed_oracle_cell": 174
+          }
+        },
+        "fixed_oracle_cell": {
+          "TP": 193,
+          "FP": 157,
+          "recall": 0.12866666666666668,
+          "fpr": 0.005508771929824561,
+          "precision": 0.5514285714285714
+        }
+      }
+    ],
+    "source_sha256": {
+      "safeflow\\generator.py": "7c7451b954904862fb5a59a44c17f5235a180d54a9d267aeefd91ee4177b6af4",
+      "safeflow\\features.py": "b74a994b045a8a6cde1d6aa7029e16b0d4faadb134c710ea21bbafb38f21a7f1"
+    },
+    "fixed_oracle_cell_definition": "clean transfer_kind=peer AND amount_minor/true_profile_typical_amount_minor>5 AND initial device_changed of current block; block starts at first event or global prior gap>8.001seconds; no learned threshold",
+    "analytic_caveat": "The 13.91% bound applies to the idealized local conditional distribution with equal mechanism mixtures, independent draws and nonterminal blocks. It is not a proof bounding every classifier over finite fixed-quota streams or seed-dependent histories. The dev probe is descriptive, not an acceptance evaluation.",
+    "sources": [
+      {
+        "title": "FCA APP synthetic data",
+        "url": "https://www.fca.org.uk/firms/digital-sandbox/authorised-push-payment-synthetic-data"
+      },
+      {
+        "title": "FCA anti-fraud controls and complaint handling",
+        "url": "https://www.fca.org.uk/publications/multi-firm-reviews/anti-fraud-controls-complaint-handling-firms-focus-app-fraud"
+      },
+      {
+        "title": "FCA detecting and preventing money mules",
+        "url": "https://www.fca.org.uk/publications/multi-firm-reviews/proceeds-fraud-detecting-preventing-money-mules"
+      },
+      {
+        "title": "BIS Project Hertha",
+        "url": "https://www.bis.org/project/hertha"
+      },
+      {
+        "title": "Realistic Synthetic Financial Transactions for Anti-Money Laundering Models",
+        "url": "https://arxiv.org/abs/2306.16424"
+      }
+    ]
+  },
+  "development_probes": {
+    "development-v2.json": {
+      "status": "succeeded",
+      "purpose": "development only; all datasets exposed before this research; no final criterion assessment",
+      "environment": {
+        "versions": {
+          "python": "3.14.7",
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "scikit-learn": "1.9.0",
+          "pydantic": "2.13.5",
+          "pydantic-core": "2.46.5",
+          "psutil": "7.2.2",
+          "joblib": "1.6.0",
+          "threadpoolctl": "3.6.0"
+        },
+        "platform": "Windows-11-10.0.26200-SP0",
+        "code_sha256": {
+          "__init__.py": "917a0ee337ba047e235656a604c91727dbf99414aeca3a69e6004a297b905570",
+          "__main__.py": "7377ed5fac8f831a6f396f6d86c54046658d5f2d6560a503f96f68bbd0232bda",
+          "context_features.py": "8949f060c2510b3e55715702b14e3ed798fce0ff783fd166cf352ba13eb45160",
+          "contracts.py": "98fa6f9db7c96d5f28cec3c7a06a1a6d879ae507576df8732164e546a9ece248",
+          "evaluation.py": "ddaf6164bf45a0ef7ab6ffe1b5fdd94e81e6af89450f8407b2a850b2a9b7dd7a",
+          "experiment.py": "0809d82ef41f3977c40df121d0091cae585a78d1de8a712ebc4ab98806ade75e",
+          "features.py": "b74a994b045a8a6cde1d6aa7029e16b0d4faadb134c710ea21bbafb38f21a7f1",
+          "generator.py": "7c7451b954904862fb5a59a44c17f5235a180d54a9d267aeefd91ee4177b6af4",
+          "ml_experiment.py": "045eb5842dc388314993284e04ea3c58181199bad7a29e43c8998f06ce25931d",
+          "model_report.py": "3d10f893b1f8c87235eca0770f00915e1499d2ff92450f242d5bee802381f1b2",
+          "modeling.py": "faef1ca57429af7f12e1bc8e907075fa6878fc0080e4534fe2ee8879e997a143",
+          "replay.py": "a2d9f75e966b5e9e96cdaa98e55961af3ae6580e901deb5f9ca506eca4223645",
+          "report.py": "46cffb2953ffe1066c1d0a793e95f40bb7794aff136d8b5ef383bd810900befb",
+          "rules.py": "a618c92ad6a55da0eb684b71650547d339f62532b1a1be55dfc9623273c15852"
+        }
+      },
+      "models": [
+        {
+          "algorithm": "HistGradientBoostingClassifier",
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "class_weight": null,
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 1,
+            "learning_rate": 0.05,
+            "loss": "log_loss",
+            "max_bins": 255,
+            "max_depth": null,
+            "max_features": 1.0,
+            "max_iter": 250,
+            "max_leaf_nodes": 15,
+            "min_samples_leaf": 20,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "random_state": 42,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "validation": {
+            "threshold": 0.27688487667261363,
+            "rows": 17999,
+            "fraud_rows": 919,
+            "flagged_rows": 115,
+            "confusion_matrix": [
+              [
+                16998,
+                82
+              ],
+              [
+                886,
+                33
+              ]
+            ],
+            "precision": 0.28695652173913044,
+            "recall": 0.035908596300326445,
+            "false_positive_rate": 0.004800936768149883,
+            "average_precision": 0.161751638605345,
+            "roc_auc": 0.7474519192789231,
+            "no_positive_predictions": false,
+            "zero_division_policy": "0; undefined ranking metrics are null",
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here"
+          },
+          "development_test": {
+            "recall": 0.0412262156448203,
+            "fpr": 0.005043100920659122,
+            "precision": 0.312,
+            "ap": 0.15909582694631186
+          },
+          "seconds": 2.3230848999992304
+        },
+        {
+          "algorithm": "HistGradientBoostingClassifier",
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "class_weight": null,
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 1,
+            "learning_rate": 0.05,
+            "loss": "log_loss",
+            "max_bins": 255,
+            "max_depth": null,
+            "max_features": 1.0,
+            "max_iter": 250,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 20,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "random_state": 42,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "validation": {
+            "threshold": 0.32004528864181025,
+            "rows": 17999,
+            "fraud_rows": 919,
+            "flagged_rows": 122,
+            "confusion_matrix": [
+              [
+                16995,
+                85
+              ],
+              [
+                882,
+                37
+              ]
+            ],
+            "precision": 0.30327868852459017,
+            "recall": 0.04026115342763874,
+            "false_positive_rate": 0.004976580796252928,
+            "average_precision": 0.15975515554160724,
+            "roc_auc": 0.7458779398236042,
+            "no_positive_predictions": false,
+            "zero_division_policy": "0; undefined ranking metrics are null",
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here"
+          },
+          "development_test": {
+            "recall": 0.03699788583509514,
+            "fpr": 0.004163490294962763,
+            "precision": 0.330188679245283,
+            "ap": 0.15174851444310627
+          },
+          "seconds": 2.6366725000007136
+        },
+        {
+          "algorithm": "HistGradientBoostingClassifier",
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "class_weight": null,
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 1,
+            "learning_rate": 0.05,
+            "loss": "log_loss",
+            "max_bins": 255,
+            "max_depth": null,
+            "max_features": 1.0,
+            "max_iter": 250,
+            "max_leaf_nodes": 63,
+            "min_samples_leaf": 20,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "random_state": 42,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "validation": {
+            "threshold": 0.353071867177921,
+            "rows": 17999,
+            "fraud_rows": 919,
+            "flagged_rows": 121,
+            "confusion_matrix": [
+              [
+                16995,
+                85
+              ],
+              [
+                883,
+                36
+              ]
+            ],
+            "precision": 0.2975206611570248,
+            "recall": 0.03917301414581066,
+            "false_positive_rate": 0.004976580796252928,
+            "average_precision": 0.15856533276980198,
+            "roc_auc": 0.7386442663724188,
+            "no_positive_predictions": false,
+            "zero_division_policy": "0; undefined ranking metrics are null",
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here"
+          },
+          "development_test": {
+            "recall": 0.03699788583509514,
+            "fpr": 0.0042807717117222775,
+            "precision": 0.32407407407407407,
+            "ap": 0.1470616991699954
+          },
+          "seconds": 3.3413519999994605
+        },
+        {
+          "algorithm": "HistGradientBoostingClassifier",
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "class_weight": null,
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 10,
+            "learning_rate": 0.05,
+            "loss": "log_loss",
+            "max_bins": 255,
+            "max_depth": null,
+            "max_features": 1.0,
+            "max_iter": 250,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 20,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "random_state": 42,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "validation": {
+            "threshold": 0.28531252050465644,
+            "rows": 17999,
+            "fraud_rows": 919,
+            "flagged_rows": 121,
+            "confusion_matrix": [
+              [
+                16997,
+                83
+              ],
+              [
+                881,
+                38
+              ]
+            ],
+            "precision": 0.3140495867768595,
+            "recall": 0.041349292709466814,
+            "false_positive_rate": 0.004859484777517564,
+            "average_precision": 0.1665028591805878,
+            "roc_auc": 0.7486539373058488,
+            "no_positive_predictions": false,
+            "zero_division_policy": "0; undefined ranking metrics are null",
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here"
+          },
+          "development_test": {
+            "recall": 0.046511627906976744,
+            "fpr": 0.005746789421216208,
+            "precision": 0.30985915492957744,
+            "ap": 0.15885672664211142
+          },
+          "seconds": 3.0760861999988265
+        },
+        {
+          "algorithm": "HistGradientBoostingClassifier",
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "class_weight": "balanced",
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 1,
+            "learning_rate": 0.05,
+            "loss": "log_loss",
+            "max_bins": 255,
+            "max_depth": null,
+            "max_features": 1.0,
+            "max_iter": 250,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 20,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "random_state": 42,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "validation": {
+            "threshold": 0.8441390357708674,
+            "rows": 17999,
+            "fraud_rows": 919,
+            "flagged_rows": 120,
+            "confusion_matrix": [
+              [
+                16999,
+                81
+              ],
+              [
+                880,
+                39
+              ]
+            ],
+            "precision": 0.325,
+            "recall": 0.042437431991294884,
+            "false_positive_rate": 0.004742388758782201,
+            "average_precision": 0.1704509746047627,
+            "roc_auc": 0.7341401469879948,
+            "no_positive_predictions": false,
+            "zero_division_policy": "0; undefined ranking metrics are null",
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here"
+          },
+          "development_test": {
+            "recall": 0.046511627906976744,
+            "fpr": 0.005277663754178151,
+            "precision": 0.3283582089552239,
+            "ap": 0.15279454946357615
+          },
+          "seconds": 3.3245100999993156
+        }
+      ]
+    },
+    "development-context-v3.json": {
+      "status": "succeeded",
+      "purpose": "development only; all datasets exposed before this research; no final criterion assessment",
+      "environment": {
+        "versions": {
+          "python": "3.14.7",
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "scikit-learn": "1.9.0",
+          "pydantic": "2.13.5",
+          "pydantic-core": "2.46.5",
+          "psutil": "7.2.2",
+          "joblib": "1.6.0",
+          "threadpoolctl": "3.6.0"
+        },
+        "platform": "Windows-11-10.0.26200-SP0",
+        "code_sha256": {
+          "__init__.py": "917a0ee337ba047e235656a604c91727dbf99414aeca3a69e6004a297b905570",
+          "__main__.py": "7377ed5fac8f831a6f396f6d86c54046658d5f2d6560a503f96f68bbd0232bda",
+          "context_features.py": "38a06844eeeb9256781cfec8b82ccece42e88fa37f7124b46821bdaff5971bef",
+          "contracts.py": "98fa6f9db7c96d5f28cec3c7a06a1a6d879ae507576df8732164e546a9ece248",
+          "evaluation.py": "ddaf6164bf45a0ef7ab6ffe1b5fdd94e81e6af89450f8407b2a850b2a9b7dd7a",
+          "experiment.py": "0809d82ef41f3977c40df121d0091cae585a78d1de8a712ebc4ab98806ade75e",
+          "features.py": "b74a994b045a8a6cde1d6aa7029e16b0d4faadb134c710ea21bbafb38f21a7f1",
+          "generator.py": "7c7451b954904862fb5a59a44c17f5235a180d54a9d267aeefd91ee4177b6af4",
+          "ml_experiment.py": "045eb5842dc388314993284e04ea3c58181199bad7a29e43c8998f06ce25931d",
+          "model_report.py": "3d10f893b1f8c87235eca0770f00915e1499d2ff92450f242d5bee802381f1b2",
+          "modeling.py": "faef1ca57429af7f12e1bc8e907075fa6878fc0080e4534fe2ee8879e997a143",
+          "replay.py": "a2d9f75e966b5e9e96cdaa98e55961af3ae6580e901deb5f9ca506eca4223645",
+          "report.py": "46cffb2953ffe1066c1d0a793e95f40bb7794aff136d8b5ef383bd810900befb",
+          "rules.py": "a618c92ad6a55da0eb684b71650547d339f62532b1a1be55dfc9623273c15852"
+        }
+      },
+      "models": [
+        {
+          "algorithm": "HistGradientBoostingClassifier",
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "class_weight": null,
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 1,
+            "learning_rate": 0.05,
+            "loss": "log_loss",
+            "max_bins": 255,
+            "max_depth": null,
+            "max_features": 1.0,
+            "max_iter": 250,
+            "max_leaf_nodes": 15,
+            "min_samples_leaf": 20,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "random_state": 42,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "validation": {
+            "threshold": 0.4113084661442788,
+            "rows": 17999,
+            "fraud_rows": 919,
+            "flagged_rows": 146,
+            "confusion_matrix": [
+              [
+                16995,
+                85
+              ],
+              [
+                858,
+                61
+              ]
+            ],
+            "precision": 0.4178082191780822,
+            "recall": 0.06637649619151251,
+            "false_positive_rate": 0.004976580796252928,
+            "average_precision": 0.17548979222335992,
+            "roc_auc": 0.7463386470376874,
+            "no_positive_predictions": false,
+            "zero_division_policy": "0; undefined ranking metrics are null",
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here"
+          },
+          "development_test": {
+            "recall": 0.07293868921775898,
+            "fpr": 0.00803377704802674,
+            "precision": 0.33495145631067963,
+            "ap": 0.17403148043057742
+          },
+          "seconds": 3.2770506000015303
+        },
+        {
+          "algorithm": "HistGradientBoostingClassifier",
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "class_weight": null,
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 1,
+            "learning_rate": 0.05,
+            "loss": "log_loss",
+            "max_bins": 255,
+            "max_depth": null,
+            "max_features": 1.0,
+            "max_iter": 250,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 20,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "random_state": 42,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "validation": {
+            "threshold": 0.4305842644909901,
+            "rows": 17999,
+            "fraud_rows": 919,
+            "flagged_rows": 126,
+            "confusion_matrix": [
+              [
+                16995,
+                85
+              ],
+              [
+                878,
+                41
+              ]
+            ],
+            "precision": 0.3253968253968254,
+            "recall": 0.04461371055495103,
+            "false_positive_rate": 0.004976580796252928,
+            "average_precision": 0.15450220171544396,
+            "roc_auc": 0.7345313164956309,
+            "no_positive_predictions": false,
+            "zero_division_policy": "0; undefined ranking metrics are null",
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here"
+          },
+          "development_test": {
+            "recall": 0.05391120507399577,
+            "fpr": 0.005805430129595965,
+            "precision": 0.34,
+            "ap": 0.1719007878913543
+          },
+          "seconds": 4.015821699998924
+        },
+        {
+          "algorithm": "HistGradientBoostingClassifier",
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "class_weight": null,
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 1,
+            "learning_rate": 0.05,
+            "loss": "log_loss",
+            "max_bins": 255,
+            "max_depth": null,
+            "max_features": 1.0,
+            "max_iter": 250,
+            "max_leaf_nodes": 63,
+            "min_samples_leaf": 20,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "random_state": 42,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "validation": {
+            "threshold": 0.3960639073304762,
+            "rows": 17999,
+            "fraud_rows": 919,
+            "flagged_rows": 107,
+            "confusion_matrix": [
+              [
+                17009,
+                71
+              ],
+              [
+                883,
+                36
+              ]
+            ],
+            "precision": 0.3364485981308411,
+            "recall": 0.03917301414581066,
+            "false_positive_rate": 0.0041569086651053865,
+            "average_precision": 0.15671647879393089,
+            "roc_auc": 0.7351437770919923,
+            "no_positive_predictions": false,
+            "zero_division_policy": "0; undefined ranking metrics are null",
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here"
+          },
+          "development_test": {
+            "recall": 0.03699788583509514,
+            "fpr": 0.0026974725854688325,
+            "precision": 0.43209876543209874,
+            "ap": 0.1750409163704104
+          },
+          "seconds": 6.086015599998063
+        },
+        {
+          "algorithm": "HistGradientBoostingClassifier",
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "class_weight": null,
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 10,
+            "learning_rate": 0.05,
+            "loss": "log_loss",
+            "max_bins": 255,
+            "max_depth": null,
+            "max_features": 1.0,
+            "max_iter": 250,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 20,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "random_state": 42,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "validation": {
+            "threshold": 0.40616203337434115,
+            "rows": 17999,
+            "fraud_rows": 919,
+            "flagged_rows": 131,
+            "confusion_matrix": [
+              [
+                16997,
+                83
+              ],
+              [
+                871,
+                48
+              ]
+            ],
+            "precision": 0.366412213740458,
+            "recall": 0.05223068552774755,
+            "false_positive_rate": 0.004859484777517564,
+            "average_precision": 0.1760155586052458,
+            "roc_auc": 0.7501953299202625,
+            "no_positive_predictions": false,
+            "zero_division_policy": "0; undefined ranking metrics are null",
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here"
+          },
+          "development_test": {
+            "recall": 0.05919661733615222,
+            "fpr": 0.0049258195038996075,
+            "precision": 0.4,
+            "ap": 0.1953386478416548
+          },
+          "seconds": 4.792840400001296
+        },
+        {
+          "algorithm": "HistGradientBoostingClassifier",
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "class_weight": "balanced",
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 1,
+            "learning_rate": 0.05,
+            "loss": "log_loss",
+            "max_bins": 255,
+            "max_depth": null,
+            "max_features": 1.0,
+            "max_iter": 250,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 20,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "random_state": 42,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "validation": {
+            "threshold": 0.8525547295004231,
+            "rows": 17999,
+            "fraud_rows": 919,
+            "flagged_rows": 118,
+            "confusion_matrix": [
+              [
+                17003,
+                77
+              ],
+              [
+                878,
+                41
+              ]
+            ],
+            "precision": 0.3474576271186441,
+            "recall": 0.04461371055495103,
+            "false_positive_rate": 0.004508196721311476,
+            "average_precision": 0.1591520618980403,
+            "roc_auc": 0.7266063433168626,
+            "no_positive_predictions": false,
+            "zero_division_policy": "0; undefined ranking metrics are null",
+            "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here"
+          },
+          "development_test": {
+            "recall": 0.04439746300211417,
+            "fpr": 0.003342520377646162,
+            "precision": 0.42424242424242425,
+            "ap": 0.16896663550566302
+          },
+          "seconds": 7.237462500001129
+        }
+      ]
+    }
+  },
+  "synsepa": {
+    "provenance": {
+      "dataset": "EpiphanyTech/SynSEPA",
+      "revision": "bf1496693743159874b53e051c657b3e5dd20393",
+      "license": "CC-BY-4.0 per pinned README metadata and License section",
+      "creator": "Gaurav Bajaj per creator card",
+      "downloaded_utc": "2026-09-13T19:12:08Z",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "url": "https://huggingface.co/datasets/EpiphanyTech/SynSEPA/resolve/bf1496693743159874b53e051c657b3e5dd20393/.gitattributes",
+          "bytes": 2569,
+          "sha256": "3b0e109c2fe36d63edbf395825d7fbf3e0dbcce43868618372ab278f237e45db",
+          "upstream_lfs_sha256": null
+        },
+        {
+          "path": "README.md",
+          "url": "https://huggingface.co/datasets/EpiphanyTech/SynSEPA/resolve/bf1496693743159874b53e051c657b3e5dd20393/README.md",
+          "bytes": 17210,
+          "sha256": "d614ad95f49c03c4e8dd737cd689143626b2c76e6cb859cd8312504a8aa5b144",
+          "upstream_lfs_sha256": null
+        },
+        {
+          "path": "data/accounts.csv",
+          "url": "https://huggingface.co/datasets/EpiphanyTech/SynSEPA/resolve/bf1496693743159874b53e051c657b3e5dd20393/data/accounts.csv",
+          "bytes": 4077207,
+          "sha256": "b646082086f2a10f7371e87e8c94215d88bc180318b1999691c6454e1bbbca0d",
+          "upstream_lfs_sha256": null
+        },
+        {
+          "path": "data/synsep_full_dataset.csv",
+          "url": "https://huggingface.co/datasets/EpiphanyTech/SynSEPA/resolve/bf1496693743159874b53e051c657b3e5dd20393/data/synsep_full_dataset.csv",
+          "bytes": 312511786,
+          "sha256": "ebf1a76e105ec869da276708fef916cc50080c7f956be191ba782dfd93cd5ff5",
+          "upstream_lfs_sha256": "ebf1a76e105ec869da276708fef916cc50080c7f956be191ba782dfd93cd5ff5"
+        }
+      ]
+    },
+    "audit": {
+      "purpose": "Schema/leakage audit only; no training, no threshold optimization",
+      "rows_by_label": {
+        "0": 1832448,
+        "1": 7112
+      },
+      "accounts": 10000,
+      "transaction_columns": [
+        "transaction_id",
+        "account_id",
+        "persona",
+        "timestamp",
+        "sender_iban",
+        "beneficiary_iban",
+        "beneficiary_country",
+        "country_type",
+        "amount",
+        "remittance_category",
+        "remittance_text",
+        "hour_of_day",
+        "day_of_week",
+        "is_weekend",
+        "time_since_last_txn",
+        "is_new_beneficiary",
+        "is_fraud",
+        "fraud_type"
+      ],
+      "timestamp_range": [
+        "2024-01-01 08:00:19",
+        "2024-12-31 23:58:34"
+      ],
+      "duplicate_transaction_ids": 0,
+      "id_prefix_labels": {
+        "TXN": {
+          "0": 1832448
+        },
+        "FRD": {
+          "1": 7112
+        }
+      },
+      "by_fraud_type": {
+        "none": {
+          "rows": 1832448,
+          "new_beneficiary_one": 365892,
+          "crossborder": 203107,
+          "friday": 291363,
+          "december": 152738
+        },
+        "impersonation": {
+          "rows": 1440,
+          "new_beneficiary_one": 1440,
+          "crossborder": 1302,
+          "friday": 156,
+          "december": 1440
+        },
+        "ceo": {
+          "rows": 540,
+          "new_beneficiary_one": 540,
+          "crossborder": 537,
+          "friday": 540,
+          "december": 540
+        },
+        "invoice": {
+          "rows": 900,
+          "new_beneficiary_one": 900,
+          "crossborder": 814,
+          "friday": 0,
+          "december": 900
+        },
+        "romance": {
+          "rows": 4232,
+          "new_beneficiary_one": 4232,
+          "crossborder": 4202,
+          "friday": 618,
+          "december": 0
+        }
+      },
+      "month_by_type": {
+        "2024-01": {
+          "none": 152449,
+          "romance": 190
+        },
+        "2024-02": {
+          "none": 152524,
+          "romance": 411
+        },
+        "2024-03": {
+          "none": 152656,
+          "romance": 473
+        },
+        "2024-04": {
+          "none": 153043,
+          "romance": 480
+        },
+        "2024-05": {
+          "none": 152597,
+          "romance": 482
+        },
+        "2024-06": {
+          "none": 152768,
+          "romance": 440
+        },
+        "2024-07": {
+          "none": 152928,
+          "romance": 482
+        },
+        "2024-08": {
+          "none": 152563,
+          "romance": 445
+        },
+        "2024-09": {
+          "none": 152795,
+          "romance": 484
+        },
+        "2024-10": {
+          "none": 152914,
+          "romance": 291
+        },
+        "2024-11": {
+          "none": 152473,
+          "romance": 54
+        },
+        "2024-12": {
+          "none": 152738,
+          "impersonation": 1440,
+          "ceo": 540,
+          "invoice": 900
+        }
+      },
+      "five_hashed_account_groups": {
+        "0": {
+          "none": 363917,
+          "romance": 881,
+          "invoice": 182,
+          "impersonation": 305,
+          "ceo": 99
+        },
+        "2": {
+          "none": 373412,
+          "invoice": 190,
+          "impersonation": 261,
+          "romance": 787,
+          "ceo": 119
+        },
+        "1": {
+          "none": 375641,
+          "impersonation": 275,
+          "romance": 881,
+          "invoice": 187,
+          "ceo": 108
+        },
+        "4": {
+          "none": 355021,
+          "ceo": 97,
+          "invoice": 165,
+          "impersonation": 300,
+          "romance": 836
+        },
+        "3": {
+          "none": 364457,
+          "impersonation": 299,
+          "invoice": 176,
+          "romance": 847,
+          "ceo": 117
+        }
+      },
+      "engineered_feature_mismatches_vs_prior_history_plus_fixture": {
+        "none": {
+          "new_beneficiary": 0,
+          "time_delta": 0,
+          "out_of_order": 0
+        },
+        "impersonation": {
+          "new_beneficiary": 0,
+          "time_delta": 0,
+          "out_of_order": 0
+        },
+        "ceo": {
+          "new_beneficiary": 0,
+          "time_delta": 0,
+          "out_of_order": 0
+        },
+        "invoice": {
+          "new_beneficiary": 0,
+          "time_delta": 0,
+          "out_of_order": 0
+        },
+        "romance": {
+          "new_beneficiary": 3512,
+          "time_delta": 0,
+          "out_of_order": 0
+        }
+      },
+      "fraud_rows_whose_exact_remittance_text_never_occurs_in_normal": 7112,
+      "fraud_rows_with_shared_exact_remittance_text": 0
+    }
+  },
+  "limitations": [
+    "The initial two HGB probes constrained validation FPR only, not precision; all ten outcomes retained, no final winner claimed.",
+    "Analytical local-mixture bound is conditional on stated assumptions, not a universal theorem for all finite-history classifiers.",
+    "No frozen acceptance world was generated or inspected.",
+    "External source CSVs and original downloads remain local and unchanged."
+  ]
+}

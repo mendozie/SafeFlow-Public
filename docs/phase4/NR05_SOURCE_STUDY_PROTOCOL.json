@@ -1,0 +1,500 @@
+{
+  "version": "receiver-source-study.v1",
+  "authored_date": "03-10-2026",
+  "fit_budget": 0,
+  "final_allowed": false,
+  "activation_allowed": false,
+  "stages": [
+    "development",
+    "sources",
+    "controls",
+    "frontier",
+    "report"
+  ],
+  "stage_dependencies": {
+    "development": [],
+    "sources": [
+      "development"
+    ],
+    "controls": [
+      "sources"
+    ],
+    "frontier": [
+      "controls"
+    ],
+    "report": [
+      "frontier"
+    ]
+  },
+  "resources": {
+    "logical_cpu_affinity": 4,
+    "numerical_library_threads": 1,
+    "sampled_total_rss_bytes": 5368709120,
+    "windows_job_commit_bytes": 6442450944,
+    "minimum_free_ram_before_start_bytes": 2147483648,
+    "minimum_free_disk_before_start_bytes": 21474836480,
+    "maximum_new_output_bytes": 536870912,
+    "sampling_interval_seconds": 0.25,
+    "per_fit_wall_seconds": 1800,
+    "total_wall_seconds": 1800,
+    "max_simultaneous_fit_workers": 1
+  },
+  "world": {
+    "roots": [
+      26051001,
+      26051002,
+      26051003
+    ],
+    "families": [
+      "ordinary",
+      "merchant",
+      "collections",
+      "family_remittance",
+      "lawful_rapid",
+      "reused_fast",
+      "reused_slow",
+      "quiet"
+    ],
+    "components_per_family": 24,
+    "probes_per_component": 20,
+    "history_days": 31,
+    "settlement_cap": 512,
+    "base_at": "2026-11-01T12:00:00+00:00",
+    "probe_step_seconds": 60,
+    "settlement_delay_seconds": 1,
+    "amount_minor_min": 8000,
+    "amount_minor_max": 12000,
+    "opening_sender_minor": 1000000000,
+    "cadence_jitter_seconds": 20,
+    "profiles": [
+      {
+        "name": "ordinary",
+        "receipt_offsets_seconds": [
+          -1296000,
+          -432000
+        ],
+        "counterparties": 2,
+        "onward_fraction_per_mille": 0,
+        "onward_offset_seconds": -600
+      },
+      {
+        "name": "merchant",
+        "receipt_offsets_seconds": [
+          -2505600,
+          -2484696,
+          -2463792,
+          -2442888,
+          -2421984,
+          -2401079,
+          -2380175,
+          -2359271,
+          -2338367,
+          -2317463,
+          -2296558,
+          -2275654,
+          -2254750,
+          -2233846,
+          -2212942,
+          -2192037,
+          -2171133,
+          -2150229,
+          -2129325,
+          -2108421,
+          -2087516,
+          -2066612,
+          -2045708,
+          -2024804,
+          -2003900,
+          -1982995,
+          -1962091,
+          -1941187,
+          -1920283,
+          -1899379,
+          -1878474,
+          -1857570,
+          -1836666,
+          -1815762,
+          -1794858,
+          -1773953,
+          -1753049,
+          -1732145,
+          -1711241,
+          -1690337,
+          -1669432,
+          -1648528,
+          -1627624,
+          -1606720,
+          -1585816,
+          -1564911,
+          -1544007,
+          -1523103,
+          -1502199,
+          -1481295,
+          -1460390,
+          -1439486,
+          -1418582,
+          -1397678,
+          -1376774,
+          -1355869,
+          -1334965,
+          -1314061,
+          -1293157,
+          -1272253,
+          -1251348,
+          -1230444,
+          -1209540,
+          -1188636,
+          -1167732,
+          -1146827,
+          -1125923,
+          -1105019,
+          -1084115,
+          -1063211,
+          -1042306,
+          -1021402,
+          -1000498,
+          -979594,
+          -958690,
+          -937785,
+          -916881,
+          -895977,
+          -875073,
+          -854169,
+          -833264,
+          -812360,
+          -791456,
+          -770552,
+          -749648,
+          -728743,
+          -707839,
+          -686935,
+          -666031,
+          -645127,
+          -624222,
+          -603318,
+          -582414,
+          -561510,
+          -540606,
+          -519701,
+          -498797,
+          -477893,
+          -456989,
+          -436085,
+          -415180,
+          -394276,
+          -373372,
+          -352468,
+          -331564,
+          -310659,
+          -289755,
+          -268851,
+          -247947,
+          -227043,
+          -206138,
+          -185234,
+          -164330,
+          -143426,
+          -122522,
+          -101617,
+          -80713,
+          -59809,
+          -38905,
+          -18000
+        ],
+        "counterparties": 32,
+        "onward_fraction_per_mille": 900,
+        "onward_offset_seconds": -1800
+      },
+      {
+        "name": "collections",
+        "receipt_offsets_seconds": [
+          -72000,
+          -68922,
+          -65844,
+          -62766,
+          -59687,
+          -56609,
+          -53531,
+          -50453,
+          -47374,
+          -44296,
+          -41218,
+          -38140,
+          -35061,
+          -31983,
+          -28905,
+          -25827,
+          -22748,
+          -19670,
+          -16592,
+          -13514,
+          -10435,
+          -7357,
+          -4279,
+          -1200
+        ],
+        "counterparties": 12,
+        "onward_fraction_per_mille": 900,
+        "onward_offset_seconds": -600
+      },
+      {
+        "name": "family_remittance",
+        "receipt_offsets_seconds": [
+          -86400,
+          -14400,
+          -7200,
+          -900
+        ],
+        "counterparties": 2,
+        "onward_fraction_per_mille": 900,
+        "onward_offset_seconds": -300
+      },
+      {
+        "name": "lawful_rapid",
+        "receipt_offsets_seconds": [
+          -3300,
+          -3000,
+          -2700,
+          -2400,
+          -2100,
+          -1800,
+          -1500,
+          -1200
+        ],
+        "counterparties": 8,
+        "onward_fraction_per_mille": 900,
+        "onward_offset_seconds": -600
+      },
+      {
+        "name": "reused_fast",
+        "receipt_offsets_seconds": [
+          -3300,
+          -3000,
+          -2700,
+          -2400,
+          -2100,
+          -1800,
+          -1500,
+          -1200
+        ],
+        "counterparties": 8,
+        "onward_fraction_per_mille": 900,
+        "onward_offset_seconds": -600
+      },
+      {
+        "name": "reused_slow",
+        "receipt_offsets_seconds": [
+          -72000,
+          -62743,
+          -53486,
+          -44229,
+          -34972,
+          -25715,
+          -16458,
+          -7200
+        ],
+        "counterparties": 8,
+        "onward_fraction_per_mille": 900,
+        "onward_offset_seconds": -3600
+      },
+      {
+        "name": "quiet",
+        "receipt_offsets_seconds": [],
+        "counterparties": 0,
+        "onward_fraction_per_mille": 0,
+        "onward_offset_seconds": -600
+      }
+    ]
+  },
+  "regimes": [
+    {
+      "name": "absent",
+      "scope": "none",
+      "coverage": 1.0,
+      "lag_seconds": 0,
+      "loss": 0.0,
+      "unknown": 0.0,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "local",
+      "scope": "local",
+      "coverage": 1.0,
+      "lag_seconds": 0,
+      "loss": 0.0,
+      "unknown": 0.0,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "bank",
+      "scope": "bank",
+      "coverage": 1.0,
+      "lag_seconds": 0,
+      "loss": 0.0,
+      "unknown": 0.0,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "shared_full",
+      "scope": "shared",
+      "coverage": 1.0,
+      "lag_seconds": 0,
+      "loss": 0.0,
+      "unknown": 0.0,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "coverage25",
+      "scope": "shared",
+      "coverage": 0.25,
+      "lag_seconds": 0,
+      "loss": 0.0,
+      "unknown": 0.0,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "coverage50",
+      "scope": "shared",
+      "coverage": 0.5,
+      "lag_seconds": 0,
+      "loss": 0.0,
+      "unknown": 0.0,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "lag5m",
+      "scope": "shared",
+      "coverage": 1.0,
+      "lag_seconds": 300,
+      "loss": 0.0,
+      "unknown": 0.0,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "lag6h",
+      "scope": "shared",
+      "coverage": 1.0,
+      "lag_seconds": 21600,
+      "loss": 0.0,
+      "unknown": 0.0,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "lag24h",
+      "scope": "shared",
+      "coverage": 1.0,
+      "lag_seconds": 86400,
+      "loss": 0.0,
+      "unknown": 0.0,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "lag5m_loss",
+      "scope": "shared",
+      "coverage": 1.0,
+      "lag_seconds": 300,
+      "loss": 0.05,
+      "unknown": 0.0,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "lag5m_unknown",
+      "scope": "shared",
+      "coverage": 1.0,
+      "lag_seconds": 300,
+      "loss": 0.0,
+      "unknown": 0.1,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "combined",
+      "scope": "shared",
+      "coverage": 0.5,
+      "lag_seconds": 300,
+      "loss": 0.05,
+      "unknown": 0.1,
+      "stale_seconds": 0,
+      "history_days": 31
+    },
+    {
+      "name": "stale",
+      "scope": "shared",
+      "coverage": 1.0,
+      "lag_seconds": 0,
+      "loss": 0.0,
+      "unknown": 0.0,
+      "stale_seconds": 1800,
+      "history_days": 1
+    },
+    {
+      "name": "late",
+      "scope": "late",
+      "coverage": 1.0,
+      "lag_seconds": 0,
+      "loss": 0.0,
+      "unknown": 0.0,
+      "stale_seconds": 0,
+      "history_days": 31
+    }
+  ],
+  "controls": {
+    "draws": 999,
+    "alpha": 0.01,
+    "seed": 26051901,
+    "positive_seed": 26051911,
+    "batch_size": 16,
+    "tie_relative_tolerance": 1e-12
+  },
+  "frontier": {
+    "information": "receiver57_first_probe",
+    "prevalences": [
+      0.01,
+      0.05
+    ],
+    "app_fractions": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "ato_fractions": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "lawful_fractions": [
+      0.005,
+      0.05,
+      0.2
+    ],
+    "owner_exposures": [
+      "concentrated",
+      "dispersed"
+    ],
+    "max_cuts_per_cell": 64,
+    "max_lp_calls": 4096,
+    "soft_wall_seconds": 720,
+    "solver_tolerance": 1e-09,
+    "targets": {
+      "recall": 0.6,
+      "APP": 0.5,
+      "ATO": 0.5,
+      "FP": 0.01,
+      "hard": 0.001,
+      "owners": 0.05
+    }
+  },
+  "next_protocol_condition": "valid controls and actual shared information recovery; conditional first57 frontier does not license final or imply combined-model feasibility",
+  "labels": "three counterfactual references per identical public prefix; never additional independent rows",
+  "interpretation": "synthetic source sensitivity and conditional representation bound; no observed fraud frequencies or real bank claims"
+}

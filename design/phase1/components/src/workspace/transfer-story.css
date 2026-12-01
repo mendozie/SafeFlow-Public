@@ -1,0 +1,204 @@
+.transfer-story {
+  overflow: hidden;
+  background: linear-gradient(145deg, #fcfefb, #eef6ef);
+}
+.transfer-story-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  justify-content: space-between;
+}
+.transfer-story-heading > span {
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+}
+.transfer-story > [data-slot="card-header"] {
+  padding-bottom: 0.5rem;
+}
+.transfer-story > [data-slot="card-content"] {
+  display: grid;
+  gap: 0.9rem;
+}
+.transfer-story-scene {
+  position: relative;
+  height: 195px;
+  isolation: isolate;
+}
+.transfer-story-art-stack {
+  position: absolute;
+  inset: 0 0 24px;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+.transfer-story .transfer-story-art {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: translateX(14px) scale(0.96);
+  background-size: contain;
+  background-repeat: no-repeat;
+  mix-blend-mode: multiply;
+  background-position: center 48%;
+  transition:
+    opacity 560ms var(--motion-ease, ease),
+    transform 620ms var(--motion-ease, ease);
+}
+.transfer-story-art[data-side="before"] {
+  transform: translateX(-14px) scale(0.96);
+}
+.transfer-story-art[data-active="true"] {
+  opacity: 1;
+  transform: translateX(0) scale(1);
+}
+.transfer-story-status-stack {
+  position: absolute;
+  inset: 12px 10px auto;
+  height: 34px;
+}
+.transfer-story-status {
+  position: absolute;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid #ffffffc0;
+  background: #fafff9d9;
+  color: #22513c;
+  box-shadow: 0 3px 15px #1b513c13;
+  font-size: 0.75rem;
+  backdrop-filter: blur(12px);
+  opacity: 0;
+  transform: translateY(7px);
+  transition:
+    opacity 360ms ease,
+    transform 460ms var(--motion-ease, ease);
+}
+.transfer-story-status svg {
+  width: 15px;
+  height: 15px;
+}
+.transfer-story-status[data-active="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+.transfer-story-route {
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: 66px;
+  overflow: visible;
+}
+.story-route-track {
+  stroke: #d3e5d8;
+  stroke-width: 2;
+}
+.story-route-progress {
+  stroke: #3e9e70;
+  stroke-width: 2;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 620ms var(--motion-ease, ease);
+}
+.story-route-progress[data-complete="true"] {
+  stroke-dashoffset: 0;
+}
+.story-route-node circle {
+  fill: #fcfefb;
+  stroke: #bed7c6;
+  stroke-width: 1;
+  transition:
+    fill 460ms ease,
+    stroke 460ms ease;
+}
+.story-route-node[data-complete="true"] circle {
+  fill: #e1f1e5;
+  stroke: #94c5a4;
+}
+.story-route-node[data-active="true"] circle {
+  fill: #1e6b4e;
+  stroke: #1e6b4e;
+}
+.story-route-node text {
+  font-size: 14px;
+  font-weight: 600;
+  fill: #286247;
+  transition: fill 360ms ease;
+}
+.story-route-node[data-active="true"] text {
+  fill: white;
+}
+.story-route-marker {
+  transition: transform 700ms var(--motion-ease, ease);
+}
+.story-route-marker > circle:first-child {
+  stroke: #7ebc96;
+  stroke-width: 1;
+}
+.story-route-spark {
+  fill: #2b9160;
+}
+.transfer-story-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.25rem;
+}
+.transfer-story-steps [data-slot="button"] {
+  padding: 0.4rem 0.25rem;
+  font-size: 0.8125rem;
+  min-height: 40px;
+  border-radius: 999px;
+}
+.transfer-story-steps [aria-pressed="true"] {
+  background: #dfeee3;
+  color: #174d36;
+}
+.transfer-story-copy {
+  min-height: 7.4rem;
+}
+.transfer-story-copy h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+.transfer-story-copy p {
+  color: var(--muted-foreground);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin: 0;
+}
+.transfer-story-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.transfer-story-controls > [data-slot="button"] {
+  font-size: 0.8125rem;
+  padding-inline: 0.85rem;
+}
+.transfer-story-arrows {
+  display: flex;
+  gap: 0.5rem;
+}
+.transfer-story-arrows [data-slot="button"] {
+  border-radius: 50%;
+}
+@media (max-width: 560px) {
+  .transfer-story-scene {
+    height: 175px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="full"]) .transfer-story * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+:root[data-motion="minimal"] .transfer-story * {
+  animation: none !important;
+  transition: none !important;
+}

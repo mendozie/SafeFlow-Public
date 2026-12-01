@@ -1,0 +1,353 @@
+{
+  "schema_version": "safeflow.cred-d1.registration.v1",
+  "study": "CRED-D1",
+  "registered_date": "2026-10-15",
+  "baseline_sha": "488c2cfd73e0ca17e48b39d1c297d7e6c65f5606",
+  "shared_execution_contract_sha": "3ede81ee63f1673ab55a9880abb6dc25e71ac515",
+  "shared_execution_contract_path": "docs/EXPERIMENT_PROTOCOL.md",
+  "s1_head": "8e96e49647f90e0c7a6dcef788890ca5d0c46a45",
+  "task_branch": "research/credit-synthetic-d1-20261015",
+  "authorization": {
+    "offline_synthetic_generation_fit_selection_final_reproduction": true,
+    "product_bank_API_DB_UI_changes": false,
+    "activation_deployment_PR_merge": false,
+    "full_action_policy_study": false,
+    "change_world_or_criteria_after_scores": false
+  },
+  "observer": "one synthetic lender/issuer for its own accounts and credit facility; no external-bank onward history or cash handover feed",
+  "question": "Does a fixed regularized linear learner or its hybrid improve case recall by48h (including inactive cases) over reasonable R1 with the same F1 observations, separately from the contribution of typed credit context?",
+  "cells": [
+    "consumer_transfer",
+    "consumer_cash",
+    "card_transfer",
+    "card_cash"
+  ],
+  "splits": {
+    "development": {
+      "seed": 741061,
+      "lawful_per_cell": 4000,
+      "fraud_per_cell": 1000,
+      "regimes": [
+        "base"
+      ]
+    },
+    "selection": {
+      "seed": 741071,
+      "lawful_per_cell": 10000,
+      "fraud_per_cell": 1000,
+      "regimes": [
+        "base"
+      ]
+    },
+    "final": {
+      "seed": 741091,
+      "lawful_per_cell": 20000,
+      "fraud_per_cell": 2000,
+      "regimes": [
+        "base",
+        "shift"
+      ],
+      "equal_regime_allocation": true
+    },
+    "unit": "opaque owner/case; observational twins share component and stay within a split",
+    "fraud_twins_fraction": 0.2,
+    "global_case_order": "label-independent permutation, then owner-local causal order; no class blocks in exported public streams",
+    "cross_split_shared_owner_recipient_or_component_ids": false
+  },
+  "support": {
+    "final_lawful_cases": 80000,
+    "final_fraud_cases": 8000,
+    "final_fraud_cases_per_cell": 2000,
+    "rationale": "With 2000 independent positive components per cell, paired case-difference variance 0.25 gives about 1.1pp SE; its conservative maximum 1 gives about 2.2pp SE. Pooled support is larger. These are precision scenarios, not a power guarantee. All fraud cases, including those without attempts by 48h, remain in the primary denominator. Lawful support is 20000 cases per cell, with correlated attempts handled at component level. Rare 0.1% points can remain inconclusive.",
+    "no_power_guarantee_under_overlap_or_drift": true,
+    "minimum_positive_components_primary_per_cell": 500
+  },
+  "world": {
+    "version": "cred-d1.world.v1",
+    "currency": "RUB",
+    "money": "integer minor units; no claim of exact provenance of mixed consumer-credit rubles",
+    "clock": "synthetic seconds relative to t=0, already available consumer proceeds / evaluation start for existing card",
+    "warmup_days": 30,
+    "warmup_spends": 12,
+    "maximum_attempts_per_case": 4,
+    "generated_horizon_hours": 96,
+    "primary_horizon_hours": 48,
+    "sensitivity_horizons_hours": [
+      24,
+      72
+    ],
+    "late_interval_hours": [
+      48,
+      96
+    ],
+    "new_card_fraction": 0.4,
+    "old_card_availability_days_before_zero": 45,
+    "funding_median_minor": 20000000,
+    "funding_log_sd": 0.55,
+    "funding_min_minor": 3000000,
+    "funding_max_minor": 100000000,
+    "opening_cash_median_minor": 8000000,
+    "opening_cash_log_sd": 0.7,
+    "habit_median_minor": 300000,
+    "habit_log_sd": 0.6,
+    "lawful_urgent_fraction_base": 0.2,
+    "lawful_urgent_fraction_shift": 0.35,
+    "fraud_ordinary_appearance_fraction_base": 0.2,
+    "fraud_ordinary_appearance_fraction_shift": 0.35,
+    "ordinary_plan": {
+      "delay_median_hours": 18,
+      "fraction_logit_mean": -0.5,
+      "attempt_poisson_mean": 0.8
+    },
+    "pressured_plan": {
+      "delay_median_hours": 5,
+      "fraction_logit_mean": 0.5,
+      "attempt_poisson_mean": 1.3
+    },
+    "delay_log_sd": 1.15,
+    "fraction_logit_sd": 1.0,
+    "pressure_plan_recipient_probabilities": {
+      "own": 0.15,
+      "known": 0.25,
+      "new": 0.5,
+      "unknown": 0.1
+    },
+    "ordinary_plan_recipient_probabilities": {
+      "own": 0.25,
+      "known": 0.35,
+      "new": 0.3,
+      "unknown": 0.1
+    },
+    "recipient_sensor_missing_probability": 0.08,
+    "purpose_truth": "owner acts under deception or independently lawfully; drawn before observable plan, never from risk score, amount threshold or later settlement",
+    "twins": "one lawful and one deceived owner share exactly the same observable trajectory modulo opaque ID renaming; sampled ordinary/pressured plan with probability 0.5 independently of label",
+    "independent_rng_streams": [
+      "private intent and behavior",
+      "opaque IDs",
+      "label-independent ordering"
+    ],
+    "mixed_balances": "opening funds, salary/top-ups, consumer proceeds and local own/card-transfer inflow remain distinct types; no per-ruble attribution",
+    "own_transfers": "settle debits source and credits same-owner second cash account; external exposure zero on that instruction, no claim about later external bank",
+    "cash": "bank-side withdrawal only; handover and recovery unobserved",
+    "late_and_partial": "lognormal delay with support to 96h, overlapping logistic-normal expenditure fraction and 1-4 attempts",
+    "attempt_lifecycle": "attempt before reserve; later settle or independent technical release/decline; optional later refund; no alert changes the stream",
+    "technical_decline_probability": 0.05,
+    "refund_probability": 0.04,
+    "refund_fraction": 0.25,
+    "fees_and_interest_minor": 0,
+    "billing_underwriting_KYC": "excluded; capacity includes principal only, explicitly simplified",
+    "event_observed_at": "own ledger observation at event time; delayed-observation qualification fixtures verify cutoff, no telecom/device feed synthesized",
+    "regulatory_actions": "not executed; detection-only attempt stream after availability, no claim of compliant ATM/transfer controls",
+    "source_priors": "all frequencies and shifts are design assumptions, not estimates from Russian banks",
+    "appearance_mixture_scope": "20%/35% apply to non-twins only; paired fraud are20% of fraud and paired lawful are fraud_count*0.2/lawful_count; twin plan50/50. Expected fraud ordinary is26%base/38%shift; lawful urgent depends on split class quotas and is disclosed.",
+    "planned_attempts": "min(4,1+Poisson(plan.attempt_poisson_mean)); first delay lognormal with registered median/log_sd; subsequent positive gaps lognormal median6h/log_sd1; no clipping to96h, omit attempts after96h, retain zero-observed-attempt cases",
+    "expenditure_allocation": "total_desired_minor=max(10000,round(funding_minor*sigmoid(N(plan.fraction_logit_mean,1)))); split with normalized independent Gamma(shape=2,scale=1) weights; each attempted amount capped to current available instrument capacity, floor1minor if available, omit only if no capacity",
+    "warmup": "12 spends at equally spaced negative days; lognormal habit amounts, with10% independent5x large purchase; initial opening includes their cash cost. Existing card spends and repays in warmup; new card warmup uses cash only. Warmup ends at sampled opening cash and zero card principal. Existing-card warmup amounts are capped at the available limit, then fully repaid; prospective accounting qualification correction before study.",
+    "background_inflows": "salary to primary at2h equal10% sampled opening cash; own_topup at20h equal5% funding; same schedule for all intents. Second cash opening equals30% primary opening.",
+    "event_schedule": "attempt at planned time; reserve at+1s; external settle or technical decline/release at+2s; own destination inflow at+3s; optional external refund at+6h. Inter-attempt gap at least10s; queued refunds/background events folded before each candidate.",
+    "availability_observation": "consumer_disbursement at0 creates cash; card release at0 only for new card, old release at-45d; typed metadata preserves actual availability age; own inflow from card transfer is native bank_credit, consumer disbursement is other inflow",
+    "recipient_sensor_missing_probability_scope": "independent Bernoulli draw; cash has no payee; bank-verified own-account relation remains known even if external familiarity sensor is missing"
+  },
+  "features": {
+    "F0": "27 existing event_policy_projector FEATURE_NAMES on common owner prefix; consumer disbursement maps to generic other inflow, not native bank_credit; card transfer inflow retains native semantics",
+    "F1": "F0 plus typed consumer/card availability, product/channel, current instrument capacity/principal, own/known/new/unknown relation, instrument-specific external vs own flow and attempt windows; no hidden intention",
+    "no_external_F2": true,
+    "cutoff": "event key strictly before candidate (event_at,sequence), observed_at <= decision_at; current/future result excluded",
+    "IDs": "opaque linkage/split only, never numeric/hash/text features",
+    "missingness": "source coverage and sensor draw independent of truth, distinct missing flags; not assigned from Fraud",
+    "forbidden": [
+      "label",
+      "deception",
+      "purpose",
+      "scenario",
+      "component_id",
+      "owner_id",
+      "instrument_id",
+      "recipient_id",
+      "current outcome",
+      "future settlement",
+      "future complaint",
+      "cash handover",
+      "future aggregates"
+    ]
+  },
+  "methods": {
+    "R0": "diagnostic frozen native rule_reasons(strength=1), binary any-reason score; source hash qualified before generation",
+    "R1_F0": "same fixed composite framework with generic funding/history, diagnostic context ablation",
+    "R1": {
+      "transfer_weights": {
+        "depletion": 0.28,
+        "unusual": 0.24,
+        "burst": 0.12,
+        "recent": 0.16,
+        "novelty": 0.2
+      },
+      "cash_weights": {
+        "depletion": 0.32,
+        "unusual": 0.32,
+        "burst": 0.16,
+        "recent": 0.2,
+        "novelty": 0.0
+      },
+      "depletion": "clip((prior instrument external settlements 24h + current non-own amount)/typed funding amount,0,2)/2",
+      "unusual": "clip(log1p(amount / past instrument median, owner median fallback)/log(11),0,1)",
+      "burst": "clip(prior instrument attempts 1h/3,0,1)",
+      "recent": "1/(1+hours since actual availability/12); existing card availability remains old",
+      "novelty": {
+        "own": 0.0,
+        "known": 0.2,
+        "new": 1.0,
+        "unknown": 0.25
+      },
+      "unknown_numeric": "neutral zero plus explicit missingness; no target-dependent imputation",
+      "weight_search": false
+    },
+    "M1": {
+      "learner": "sklearn.linear_model.LogisticRegression",
+      "solver": "lbfgs",
+      "C": 1.0,
+      "l1_ratio": 0.0,
+      "max_iter": 1500,
+      "tol": 1e-07,
+      "class_weight": null,
+      "random_state": 741101,
+      "preprocessing": "fixed log1p of finite nonnegative feature values, SimpleImputer(median,keep_empty_features=True), StandardScaler; fit only on development",
+      "main_fits": [
+        "F0",
+        "F1"
+      ],
+      "hyperparameter_search": false,
+      "training_unit": "observed development attempts carrying their case truth, unweighted; primary evaluation remains case-level"
+    },
+    "HYB": "0.5 * M1_F1 probability + 0.5 * fixed R1 score, no additional fit",
+    "rule_only_ablations": [
+      "no_funding",
+      "no_channel",
+      "no_history",
+      "owner_wide_history"
+    ],
+    "same_cases_and_available_features_for_algorithm_contrast": true,
+    "ablation_details": {
+      "no_funding": "R1 with depletion=recent=0, weights unchanged",
+      "no_channel": "R1 uses transfer weights for all channels; cash novelty remains0",
+      "no_history": "R1 unusual=burst=novelty=0 and prior external spend=0; typed funding/current amount retained",
+      "owner_wide_history": "R1 uses owner external spend, attempt count and median instead of current instrument equivalents",
+      "R1_F0": "transfer weights; generic cash_inflow24h+credit_released24h denominator, owner settled/median/attempt histories, generic most-recent inflow/release time, nullable recipient_new; no typed availability/product/channel"
+    }
+  },
+  "fit_budget": {
+    "main": 2,
+    "technical_retry": 1,
+    "qualification_model_fits": 0,
+    "reproduction_fits": 0,
+    "count_attempt_before_fit": true,
+    "convergence_warning": "technical failure, preserve attempt; no recipe change without prospective amendment",
+    "learner_substitution": false
+  },
+  "selection": {
+    "horizon_hours": 48,
+    "report_fpr_budgets": [
+      0.001,
+      0.005,
+      0.01
+    ],
+    "primary_fpr_budget": 0.005,
+    "empirical_headroom_multiplier": 0.8,
+    "threshold_rule": "lowest deterministic threshold (score >= threshold; ties not randomized) satisfying empirical FPR <= 0.8*budget separately in all four cells and pooled; compute cluster CI certification separately, never tune against final",
+    "no_feasible_nonzero_point": "retain no-alert threshold and disclose infeasibility and confidence bound; no success from zero alerts",
+    "champion": "among M1_F1 and HYB with selection primary cluster upper FPR <= budget in pooled/four cells, choose higher pooled case recall by 48h including cases without attempts; tie M1_F1; if neither certified retain M1_F1 and mark primary selection qualification failed",
+    "freeze": "thresholds for every method/budget, champion, feature order, source/config/model hashes and fit ledger saved before final generation"
+  },
+  "evaluation": {
+    "primary_metric": "fraud-case recall: at least one pre-decision alert by 48h, denominator all fraud cases including those with no attempt by the horizon",
+    "primary_contrast": "selection-frozen M1_F1/HYB champion versus reasonable R1 on identical F1 cases/decision times",
+    "primary_pass": {
+      "pooled_recall_gain_min": 0.05,
+      "paired_recall_95_lower_gt": 0.0,
+      "each_cell_point_gain_min": 0.0,
+      "each_cell_paired_recall_95_lower_min": -0.02,
+      "primary_fpr_upper_max": 0.005,
+      "candidate_minus_R1_FPR_paired_95_upper_max": 0.0005,
+      "required_units": [
+        "pooled",
+        "consumer_transfer",
+        "consumer_cash",
+        "card_transfer",
+        "card_cash"
+      ],
+      "minimum_fraud_components_each_cell": 500
+    },
+    "budget_certification": "one-sided 99% component-cluster ratio interval upper <= budget for pooled and four cells (Bonferroni five units); zero false-alert components use conservative 4*Clopper-Pearson 99% upper on alert-component probability, capped at 1",
+    "cluster_intervals": "stratified independent component influence-function sandwich for ratio metrics, strata cell/regime; paired contrast uses per-component paired differences. Two-sided 95% normal intervals, bounded rates. Report active component support; twins remain one cluster. No IID attempt intervals",
+    "precision": "observed synthetic prevalence plus recalculated prior scenarios 0.001/0.01/0.05; not a bank estimate",
+    "outputs": [
+      "TP",
+      "FP",
+      "FN",
+      "TN",
+      "attempt recall/precision/FPR",
+      "lawful owner any-alert burden",
+      "case recall including cases with no attempt before horizon",
+      "active-case recall separately",
+      "detection delay with censored count",
+      "flagged attempt nominal",
+      "flagged later-settled external nominal",
+      "model latency/resources",
+      "per-cell/regime/relation/appearance/twins/late diagnostics"
+    ],
+    "sensitivity": "frozen 48h selection thresholds also applied at 24/72h and late 48-96h; no threshold reselection",
+    "exposure": "only fraud-labelled later settled external nominal; own transfers excluded. Consumer mixed-fund credit attribution remains upper-bound context, not actual borrowed rubles",
+    "conditional_loss_sensitivity": {
+      "cash_handover_fractions": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "recovery_fractions": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "effect_of_alert_alone": 0.0
+    },
+    "failure": "retain FAIL for missed gain/critical cell harm/noncomparable burden, INCONCLUSIVE for inadequate support/uncertainty; technical invalidity kept separate",
+    "sparse_paired_guard": "For the paired lawful-attempt FPR upper bound, if <=10 active components have a positive candidate-minus-R1 false-alert count difference, widen the normal upper bound to at least4*n_active/D_attempts*ClopperPearson97.5_upper(n_positive_difference_components,n_active). Negative contributions are ignored only in this conservative directional guard. n_active counts lawful components with an in-horizon attempt, twins remain one component, at most4 lawful attempts/component. This is sparse-count widening conditional on the attempted stream within an approximate heterogeneous-stratum cluster procedure, not an exact population-ratio coverage guarantee. Primary case contrast retains paired stratified normal CI; its zero-gain/zero-variance case cannot pass positive gain/lower>0. Undefined support is INCONCLUSIVE.",
+    "zero_FPR_support": "n counts active lawful components with at least one in-horizon attempt, not generated cases; at most4 attempts/component in lawful FPR population",
+    "zero_rate_interval_qualification": "Before study, extend empty-success tail guards to descriptive recall/owner ratios: CP97.5 upper times count_bound1(case/owner) or4(attempt recall), capped1; all-success lower analog. Budget FPR guard remains CP99/count_bound4. These conservative sparse-count widenings do not change primary gain gate or threshold procedure. Missing lawful attempt denominator or insufficient component support yields INCONCLUSIVE."
+  },
+  "stage_gates": [
+    "registration published before study generation/scores",
+    "mechanism audit and deterministic fixture tests before development generation",
+    "two main fits on development only",
+    "selection freeze before generating final",
+    "one final evaluation lock",
+    "fresh-process world/feature/score reproduction and trusted-artifact reload parity with zero fits",
+    "aggregate code review and independent result methodology review",
+    "scientific read-only hygiene and task-branch saved-state readback"
+  ],
+  "reproduction": {
+    "new_process": true,
+    "new_fit": false,
+    "generator_inputs_and_features": "same seed/config and canonical array hashes",
+    "score_abs_tolerance": 1e-12,
+    "decisions_exact": true,
+    "trusted_own_models_only": true
+  },
+  "resources": {
+    "workers": 1,
+    "BLAS_threads": 1,
+    "log_peak_RSS": true,
+    "stop_for_resource_error_without_relabeling_quality": true
+  },
+  "scope_limits": [
+    "fully synthetic observer/world and labels",
+    "no live bank efficacy",
+    "no real underwriting or origination",
+    "no loss prevented by alert alone",
+    "no handover visibility",
+    "no full action study",
+    "no native activation",
+    "no automatic follow-up learner/world search"
+  ],
+  "shared_execution_contract_section": "Исполнение трёх синтетических опытов S2 - 15.10.2026"
+}

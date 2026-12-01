@@ -1,0 +1,56 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "event_id": {
+      "format": "uuid",
+      "title": "Event Id",
+      "type": "string"
+    },
+    "is_fraud": {
+      "title": "Is Fraud",
+      "type": "boolean"
+    },
+    "scenario": {
+      "enum": [
+        "legitimate",
+        "ato",
+        "smurfing",
+        "night"
+      ],
+      "title": "Scenario",
+      "type": "string"
+    },
+    "episode_id": {
+      "anyOf": [
+        {
+          "format": "uuid",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Episode Id"
+    },
+    "observed_label": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Observed Label"
+    }
+  },
+  "required": [
+    "event_id",
+    "is_fraud",
+    "scenario"
+  ],
+  "title": "Truth",
+  "type": "object"
+}

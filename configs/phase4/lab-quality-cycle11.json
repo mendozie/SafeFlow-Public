@@ -1,0 +1,63 @@
+{
+  "protocol_version": "lab-quality-cycle11.global-public-report-context.v1",
+  "declared_on": "27-09-2026",
+  "status": "prefit_frozen_before_projection",
+  "hypothesis": "The 85 public features contain receiver-local complaint density but omit the same-time global complaint and payment exposure. A global reference may help the unchanged confirmation-head XGB rank local risk at the fixed low-FPR operating point across prevalence and report shifts.",
+  "adaptivity_disclosure": "Defined after inspecting negative cycles7-10 and a no-fit global-rate diagnostic. Existing development groups are reused; this is a bounded feature hypothesis, not independent generalization. The diagnostic showed a fourfold global rate shift, but direct normalization alone worsened one lawful tail. No improvement is presumed.",
+  "source": {
+    "cycle7_protocol_sha256": "e21e5767b2c0c0ed72b516d5fb986b1edc398effd667ed52e7c2aabd380745a0",
+    "cycle7_preregistration_sha256": "569977c494307bbe672a5cf6765f6d7d4d1f92cbec74499193c897841aaa96df",
+    "cycle7_fit_preregistration_sha256": "cbc28cdf9e5fbdb27beb2ab16c422034956ee02514897310251e1f44af8aa90a",
+    "cycle7_worlds_index_sha256": "7357a64ec49de9a90ee9a16d8cd6adf447d1fdaf9b69d86c37de010119fcfa93",
+    "cycle8_selection_sha256": "a877c8279fc90219de0523a6a89c7a7ad51c4414030292ceaa50092dd798383b",
+    "paired_cycle8_heads_xgb_manifest_sha256": "8150cc89a10bc833c9c9c894e61e34bd947cf813c4985ce50218496dcfdb1ed4",
+    "paired_cycle8_heads_xgb_resource_sha256": "9a7a0282fd5c9facc9f50004dc75aa893f85a8db7c0ef3fce4d9944359ad723e",
+    "cycle10_selection_sha256": "0720984e8962d084ba7417cd6c22286727968a8a3d790343feda5abb6a254385",
+    "global_context_source_sha256": "7bf24ac5c7fc774354ef660d3413a12a7c4d64a09dd58a78c5885485c30d42eb"
+  },
+  "input": "Exact frozen cycle7-v2 nine public worlds, 85-column matrices, and original six train portions. No generation, target change, label change, new data or removed case. The old 85 columns and dataset/event/case/part identities must match byte-for-byte after projection.",
+  "public_feature_rule": "At each decision t, global complaint count G_R uses unique public report IDs with available_at<t and source_case_last_at in [t-30d,t-24h). Global exposure G_N uses unique prior public incoming payment-attempt IDs in the same lag-matched window, with amount G_A in positive canonical RUB minor units. Append G_R, G_N, G_A, G_R/G_N or zero, G_R*100000000/G_A or zero, empty-exposure and zero-global-rate flags. For direct and linked levels separately append local_report_per_attempt/(G_R/G_N) when the global rate is positive, otherwise zero, and (local_report_count-local_attempt_count*global_rate)/sqrt(local_attempt_count*global_rate+1). Complaint ratios are not fraud probabilities and standardized excess is not a p-value. Use only public payment attempts, receiver reports and the exact previous public 14 density columns. No private case, label, role, operator, future or settlement signal enters the extractor.",
+  "feature_width": 96,
+  "new_feature_names": [
+    "global_report_count_30d_lag",
+    "global_incoming_attempt_count_30d_lag",
+    "global_incoming_attempt_amount_minor_30d_lag",
+    "global_reports_per_incoming_attempt_30d_lag",
+    "global_reports_per_million_rub_attempted_30d_lag",
+    "global_empty_exposure_30d_lag",
+    "global_zero_report_rate_30d_lag",
+    "receiver_direct_density_relative_to_global_30d_lag",
+    "receiver_linked_density_relative_to_global_30d_lag",
+    "receiver_direct_report_excess_vs_global_30d_lag",
+    "receiver_linked_report_excess_vs_global_30d_lag"
+  ],
+  "worlds": [
+    "nominal",
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys",
+    "single_use_recipients",
+    "pure_h3_role_exclusive",
+    "all_receiver_devices_fresh",
+    "all_reports_unavailable"
+  ],
+  "training_worlds": [
+    "nominal",
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys"
+  ],
+  "candidate": {
+    "name": "global_context_96_heads_xgb",
+    "paired_baseline": "heads_85_xgb",
+    "construction": "Same two public confirmation-status heads routed solely by original column61, each fitted on observed train labels through own train-only ObservedTrainingColumns, with the exact cycle8 heads_85_xgb XGBoost base parameters. Both heads see all 96 public columns. Five aligned training worlds carry 0.2 weight per copy of each original dataset-event, total original-event weight1. One outer fit contains two classifier fits.",
+    "maximum_outer_fit_attempts": 1,
+    "maximum_inner_classifier_fits": 2
+  },
+  "selection_and_gates": "Choose one common threshold on the six nominal validation groups only, greatest minimum recall subject to FPR<=0.005, precision>=0.50 and nonzero alerts per group; ties lower worst FPR then higher threshold. Transfer unchanged to the four six-group required stresses and two single-use groups. Candidate passes only if recall>=0.60, FPR<=0.005, precision>=0.50 and nonzero alerts in all 32 groups. Information-removal controls remain diagnostics. Null or zero-alert fails.",
+  "resource_rule": "Serial Windows Jobs under the unchanged cycle5 4CPU/5GiB sampled RSS/6GiB Job commit/8GiB output/3600s total, plus 900s per fit. Nine once-only world preparations, preparation freeze, fit freeze, one fit and selection each receive a resource report. Incomplete resource reports stop execution with saved evidence; no automatic retry or status relabel. Historical supervisor code is unchanged.",
+  "fresh_final_status": "closed_until_all_cycle11_development_gates_pass",
+  "stopping_rule": "No feature, model, threshold, source, world or gate revision after fit. On a negative or incomplete result, save null selection and continue research with an explicitly separate hypothesis. No bank activation."
+}

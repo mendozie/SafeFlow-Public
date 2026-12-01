@@ -1,0 +1,51 @@
+{
+  "completed_stages": [
+    "environment",
+    "copy",
+    "prefit",
+    "fit-capability-fullauth-catboost",
+    "fit-capability-fullauth-xgboost",
+    "fit-capability-networkonly-catboost",
+    "fit-capability-networkonly-xgboost",
+    "fit-access_overlap-fullauth-catboost",
+    "fit-access_overlap-fullauth-xgboost",
+    "fit-access_overlap-networkonly-catboost",
+    "fit-access_overlap-networkonly-xgboost",
+    "selection",
+    "final_generation",
+    "final_score-final-capability-p0_01-seed104001",
+    "final_score-final-capability-p0_05-seed104001",
+    "final_score-final-capability-p0_01-seed104002",
+    "final_score-final-capability-p0_05-seed104002",
+    "final_score-final-capability-p0_01-seed104003",
+    "final_score-final-capability-p0_05-seed104003",
+    "final_score-final-capability-p0_01-seed104004",
+    "final_score-final-capability-p0_05-seed104004",
+    "final_score-final-capability-p0_01-seed104005",
+    "final_score-final-capability-p0_05-seed104005",
+    "report"
+  ],
+  "elapsed_seconds": 797.544078699997,
+  "fit_attempts": [
+    "capability-fullauth-catboost",
+    "capability-fullauth-xgboost",
+    "capability-networkonly-catboost",
+    "capability-networkonly-xgboost",
+    "access_overlap-fullauth-catboost",
+    "access_overlap-fullauth-xgboost",
+    "access_overlap-networkonly-catboost",
+    "access_overlap-networkonly-xgboost"
+  ],
+  "fit_completed": [
+    "capability-fullauth-catboost",
+    "capability-fullauth-xgboost",
+    "capability-networkonly-catboost",
+    "capability-networkonly-xgboost",
+    "access_overlap-fullauth-catboost",
+    "access_overlap-fullauth-xgboost",
+    "access_overlap-networkonly-catboost",
+    "access_overlap-networkonly-xgboost"
+  ],
+  "started_utc": "2026-09-22T22:23:16.934973+00:00",
+  "status": "completed"
+}

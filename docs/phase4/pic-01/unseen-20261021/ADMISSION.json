@@ -1,0 +1,31 @@
+{
+  "schema": "pic-unseen-admission-v1",
+  "created_at": "2026-10-21T11:22:02.852211+00:00",
+  "decision": "ADMIT_UNSEEN_CHECK",
+  "sha256": {
+    "registration": "c98546f02cea30a7c2440a011041ac77cf2bd29d8267b37fb97fc1bd6f26374b",
+    "cases": "36d4b3fc90edbfbd06dedc6e05d815db7f1421bc815443370bdc4ac0748f7011",
+    "freeze": "b6858cfc0206c06298fdb46f7ea04807fbafbe001ca72121e36bf8b41884bb8e",
+    "novelty": "a411f9f016f23924969bcb0f2c63c01b31bc82b49b72873e19ca73a7787a4531",
+    "gold_review": "955d30c11f0c642c76cf93b1a4737efd2c7e7afea4072ab4dadcc9a59e3cf0d0",
+    "runner": "bb1c5f8ea1320a146db7762a50292099732a4797ee5ce8195e0ae28e7a4fd347",
+    "runner_tests": "c267cf4fb437b832ec7591b566dd5d5e047941ec61bbfd0ff2c47d05e91d782f"
+  },
+  "similarity_review": "NO_REMAINING_FLAGS",
+  "gold_review": "All60initialgoldaccepted; onlyU10wordingreplacedbeforeexecution and independentlyacceptedwithsamegold.",
+  "method_outputs_seen": false,
+  "runner_reviewed_sha256": "bb1c5f8ea1320a146db7762a50292099732a4797ee5ce8195e0ae28e7a4fd347",
+  "tests_reviewed_sha256": "c267cf4fb437b832ec7591b566dd5d5e047941ec61bbfd0ff2c47d05e91d782f",
+  "scope": "One60case check and identical fresh-process reproduction; no model/extractor changes after outcomes.",
+  "private_freeze_location": "Exact local locator retained in .local/SOURCES.md; portable source hashes are in REGISTRATION.json and the saved novelty receipts.",
+  "supersedes_preparation_admission_sha256": "1d8b9d2bc287580a3ee7dc89bc0101a42670a3c4374fecf82d8f046a74d748aa",
+  "pre_execution_measurement_correction": {
+    "reason": "New gold has no legacy eligibility field. Validator accepts its absence and a separate compatibility copy supplies it to the unchanged secondary counter.",
+    "changed_gold": false,
+    "changed_facts": false,
+    "changed_extractor": false,
+    "predictions_seen": false,
+    "toy_tests_passed": 17,
+    "independent_focused_correction_review": "ELIGIBILITY_INTEGRATION resolved; no new consequential findings."
+  }
+}

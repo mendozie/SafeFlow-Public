@@ -1,0 +1,20 @@
+{
+  "schema": "pic-unseen-pre-execution-amendment-v1",
+  "created_at": "2026-10-21T11:10:17.078266+00:00",
+  "cases_before_sha256": "002c8fbe11d2b08983fdad133bc665f1a82fd7252afa7c382b494e74a1431534",
+  "cases_after_sha256": "36d4b3fc90edbfbd06dedc6e05d815db7f1421bc815443370bdc4ac0748f7011",
+  "changed_case_ids": [
+    "U10.match",
+    "U10.contrary"
+  ],
+  "reason": "Initial wording differed from development by the word сейчас only; replace it before predictions to satisfy new-wording intent.",
+  "text_before": "Операция X сейчас не находится на автоматической проверке.",
+  "text_after": "Автоматическая система сейчас не проверяет операцию X.",
+  "gold_changed": false,
+  "facts_changed": false,
+  "code_changed": false,
+  "predictions_seen": false,
+  "initial_cases_file": "CASES_INITIAL.json",
+  "initial_novelty_receipt": "NOVELTY_PRE_ADMISSION.json",
+  "initial_gold_review": "GOLD_REVIEW_INITIAL.json"
+}

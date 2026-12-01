@@ -1,0 +1,86 @@
+{
+  "protocol_version": "lab-quality-cycle8.capacity-and-confirmation-heads.v1",
+  "declared_on": "27-09-2026",
+  "status": "prefit_frozen_before_fit",
+  "hypothesis": "The 85 public features have useful signal, especially for first-use APP, but the current single shallow classifiers may not rank mixed-use and confirmation-status subpopulations well enough. Compare two larger regularized models and two models with heads routed only by public confirmation_verified. Capacity and regularization change together; the experiment does not isolate either effect.",
+  "adaptivity_disclosure": "Defined after reading negative cycle7 development results. The same development worlds are reused for a bounded algorithm comparison, not claimed as independent final generalization. The reserved ten final groups remain closed until all development gates pass.",
+  "source": {
+    "cycle7_protocol_sha256": "e21e5767b2c0c0ed72b516d5fb986b1edc398effd667ed52e7c2aabd380745a0",
+    "cycle7_preregistration_sha256": "569977c494307bbe672a5cf6765f6d7d4d1f92cbec74499193c897841aaa96df",
+    "cycle7_fit_preregistration_sha256": "cbc28cdf9e5fbdb27beb2ab16c422034956ee02514897310251e1f44af8aa90a",
+    "cycle7_worlds_index_sha256": "7357a64ec49de9a90ee9a16d8cd6adf447d1fdaf9b69d86c37de010119fcfa93",
+    "cycle7_selection_sha256": "9159535b4134998dcdf75ea62a7bf94cf5978ab35bf0bf93618569663e5177aa",
+    "cycle7_baseline_manifests_sha256": {
+      "density_85_xgb": "5c08fe213049c217930fcdb716e4deb75555329bd4b44d596fcd458798eedfee",
+      "density_85_catboost": "6517953a278265416ca1bbfe879cfb1ed89af06eefc6f31382e2f48532bd4765"
+    },
+    "cycle7_resource_reports_sha256": {
+      "density_85_xgb": "365877ec1a4856c92e399c1534840ce100ac3c5338d79aeea5deb8352d650bc5",
+      "density_85_catboost": "f295eabd0641f75673787c303d2e0e70ed5a36a78db99eb6edc86ea03c22b8db"
+    },
+    "cycle7_xgb_operational_status": "incomplete_exploratory_due_to_unidentified_job_pid_after_worker_exit",
+    "cycle7_catboost_operational_status": "succeeded"
+  },
+  "input": "Reuse exact cycle7-v2 85-column public matrices, five aligned weighted train worlds, six nominal validation groups, required development stresses and diagnostic controls. No generator, feature or label changes.",
+  "training_worlds": [
+    "nominal",
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys"
+  ],
+  "candidates": [
+    {
+      "name": "capacity_85_xgb",
+      "family": "xgb",
+      "construction": "single_regularized_capacity",
+      "paired_cycle7_baseline": "density_85_xgb",
+      "parameters_override": {
+        "n_estimators": 600,
+        "max_depth": 6,
+        "min_child_weight": 3,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 3.0,
+        "reg_alpha": 0.1
+      },
+      "inner_classifier_fits": 1
+    },
+    {
+      "name": "capacity_85_catboost",
+      "family": "catboost",
+      "construction": "single_regularized_capacity",
+      "paired_cycle7_baseline": "density_85_catboost",
+      "parameters_override": {
+        "iterations": 900,
+        "depth": 8,
+        "learning_rate": 0.04,
+        "l2_leaf_reg": 7.0
+      },
+      "inner_classifier_fits": 1
+    },
+    {
+      "name": "heads_85_xgb",
+      "family": "xgb",
+      "construction": "public_confirmation_heads",
+      "paired_cycle7_baseline": "density_85_xgb",
+      "parameters_override": {},
+      "inner_classifier_fits": 2
+    },
+    {
+      "name": "heads_85_catboost",
+      "family": "catboost",
+      "construction": "public_confirmation_heads",
+      "paired_cycle7_baseline": "density_85_catboost",
+      "parameters_override": {},
+      "inner_classifier_fits": 2
+    }
+  ],
+  "head_rule": "The only router is verified transaction confirmation at public feature index 61. Both heads train on observed labels within their own rows, with per-original-event training weights and train-only feature availability. Every scored row receives exactly one positive-class score; select one threshold shared by both heads and every group. Neither private scenario nor truth routes or enters a model.",
+  "selection_and_gates": "Select one threshold per candidate on all six nominal validation groups by greatest minimum recall while FPR<=0.005, precision>=0.50 and nonzero alerts hold in every group; ties lower worst FPR then higher threshold. Transfer unchanged to all required development stresses: increased mixed use, quarter manager device rotation, delayed noisy reports, more stolen keys and two single-use groups. A candidate requires recall>=0.60, FPR<=0.005, precision>=0.50 and nonzero alerts in every nominal and required stress group. Among globally eligible AND operationally succeeded candidates rank by minimum nominal recall, lower worst nominal FPR, then fixed schedule order. Threshold values of different models are not compared. Diagnostic information-removal controls do not become gates.",
+  "resource_rule": "Four once-only outer fit attempts are serial, with six total inner classifier fits. Use the exact cycle5 Windows Job caps. If a worker exits zero and leaves a reload-verified artifact but the supervisor marks its Job incomplete, preserve the resource status, treat that candidate as exploratory and operationally ineligible. Continue to the next registered attempt only when cleanup has no remaining Job PIDs, return code is zero and there is no resource breach or monitor error. Never retry a candidate. Other incomplete outcomes stop the series with evidence preserved.",
+  "maximum_new_outer_fit_attempts": 4,
+  "maximum_new_inner_classifier_fits": 6,
+  "fresh_final_status": "closed_until_cycle8_development_gates_pass",
+  "stopping_rule": "No post-result tuning of data, worlds, parameters, thresholds, gates or candidate ranking. A globally and operationally eligible candidate may open the one-time reserved final evaluation; otherwise save null selection, keep final closed and diagnose without hiding negative outcomes. No bank activation."
+}

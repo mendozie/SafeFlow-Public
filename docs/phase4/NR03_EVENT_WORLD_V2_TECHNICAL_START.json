@@ -1,0 +1,39 @@
+{
+  "date": "03-10-2026",
+  "status": "technical_incomplete_before_data",
+  "published_source_commit": "21877c6b43f6c868add9530640505489ffdf2c52",
+  "registration_sha256": "5bc9bb893b156de13af12a46d774767e32139e4497b4847475d892083d78860e",
+  "checkpoint_sha256": "3e863531ca5e9c70837eed32776e93491905c0fa5ab64a05a20f89505d5f54eb",
+  "stage": "development",
+  "stage_status": "incomplete",
+  "worker_returncode": 1,
+  "error": "registered_supervisor_parent_required",
+  "generated_study_worlds": 0,
+  "generated_study_rows": 0,
+  "research_fit_attempts": 0,
+  "stage_payload_files": 0,
+  "stage_manifest_sha256": "62b405d88881f963e77d8b9452f6bd6de13151d866f980edd90e394f0ababe27",
+  "elapsed_seconds": 3.177798300050199,
+  "peak_sampled_rss_bytes": 324231168,
+  "resource_limit_exceeded": null,
+  "descendants_after_cleanup": false,
+  "evidence_files": {
+    "resources-development.json": "1782204235b4c58d27cdd116bae64314cbcd061fd2fa1ee602fd35f0d0190026",
+    "worker-development.log": "64c60b1fe1f517f89a9288a8837032802108d2cc2b2accb2020e63155ac3b6cc"
+  },
+  "closure_sha256": "71d2b0d49426001e912cc7aa4f97cd6fac0f66be06f462a58607facaca497111",
+  "original_snapshot_sources": 277,
+  "original_snapshot_and_terminal_evidence_valid": true,
+  "repair": {
+    "native_reproducer_red": true,
+    "native_reproducer_green": true,
+    "positive_venv_ancestry_and_negative_pid_creation_time_checked": true,
+    "combined_tests": 114,
+    "ruff": "passed",
+    "targeted_independent_review": "no findings"
+  },
+  "next_protocol": "NR03_EVENT_WORLD_V2_PROTOCOL_R1.json",
+  "scientific_quality_result": null,
+  "final_allowed": false,
+  "activation_allowed": false
+}

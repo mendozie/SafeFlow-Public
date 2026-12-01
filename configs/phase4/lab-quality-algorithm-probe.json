@@ -1,0 +1,274 @@
+{
+  "archive_lineage": {
+    "cycle3_paired_index_sha256": "715f9435b9ad035a916eaec64ee2125d6887b031f5c78000be09070c5c2de213",
+    "cycle3_preregistration_sha256": "b914b3acc741b7cc031f437768e87fb4fc2fb7b5b67a4c743f7b456e0458ba85",
+    "cycle4_fit_addendum_sha256": "73e57ff87d293073c9270bec5ebf50545d14ae17fe83349eb25c1c87c414aaab",
+    "cycle4_fit_runner_snapshot_sha256": "ee86a9d2c90742bbe09968c6c0a4f30270bf67b56afc675c6a4a5b7fa80a6a90",
+    "cycle4_protocol_sha256": "e666e67d9c7c72ba06999013c6c3ace840690ac50ef9985b84d16263004a54c7",
+    "cycle4_source_sha256": {
+      "safeflow/research_selection.py": "853609efc1ad06b03cb6989e4774e2272d9dd8b2feae8927b0068d35520172b1",
+      "scripts/phase2/access_development.py": "de46ced2d7c29dada0256193d6df17d4b784e893e18630cf2089b1f02597baaa",
+      "scripts/phase4/lab_quality_cycle3.py": "ca0a932fee13c4150cf1e7053cb3ac4bc0a815c3e6d774032073e5ab40deb84b",
+      "scripts/phase4/lab_quality_cycle4.py": "206369e5dcf283357a7ffbe54258b1e6b17a97331410e5aedd342764e38f00ef",
+      "scripts/phase4/lab_quality_financial_world.py": "ae71d6bd2b5d9ceef4ec4436e157dc1ee6da1205fe857498a287216475ace15d",
+      "scripts/phase4/lab_quality_recipient_flow.py": "6188ec9b7dd1e94326b8552561924c9a0380970f9fe2a3a4e74e81b7188def7c"
+    },
+    "cycle4_stress_preregistration_sha256": "6d478d635b6ab4b9e544fec01a6b1db4c336569e3df58499197025c73621f878",
+    "cycle4_stress_source_sha256": {
+      "safeflow/access_generator.py": "d2b8354e5c032b750c3514f289f14a9aacc5ff2215f56ca1765f59e383e4825e",
+      "safeflow/auth_features.py": "3e7d13d662796e009e3643d69d4e242a2d0bd603754d63e807a7f3e400681b27",
+      "safeflow/auth_generator.py": "ef6de4a6ab693a74fd35c57a362ca73537876dd37420f45c36a4854e25d5cb87",
+      "safeflow/generator.py": "967fc99b12643764086f9cb3f6378ed68b33b6281bd3881bf653701229eaa9f6",
+      "safeflow/observation_projection.py": "38a8bf7cbb311ef6fd3e67c77f05bb1b5505d5fe738677dfcbba2fd15ee70cdd",
+      "safeflow/recipient_generator.py": "00cf30e75c9af7894a233df6b103a9ffade755d0dba88ce5a8515695913131ea",
+      "scripts/phase2/auth_datasets.py": "20c22052aa3e0edd0bc2a3c40aabe87320f62a1e326cfef612e93e9a2e7f44ec",
+      "scripts/phase4/lab_quality_cycle4.py": "206369e5dcf283357a7ffbe54258b1e6b17a97331410e5aedd342764e38f00ef",
+      "scripts/phase4/lab_quality_cycle4_stress.py": "04422699a5e3f3afdc041c71cc21b4f471f3d82b8531dcb6084b70241cae8073",
+      "scripts/phase4/lab_quality_financial_world.py": "ae71d6bd2b5d9ceef4ec4436e157dc1ee6da1205fe857498a287216475ace15d",
+      "scripts/phase4/lab_quality_recipient_flow.py": "6188ec9b7dd1e94326b8552561924c9a0380970f9fe2a3a4e74e81b7188def7c"
+    },
+    "h3_datasets_sha256": "c41918c15c2b834da7f6f5c7a0ffa8e356d56cb3ead1b4d6d6023afd67e75c47",
+    "matrices": {
+      "dev-capability-p0.01-seed83001": {
+        "matrix": "matrices/dev-capability-p0.01-seed83001.npz",
+        "prevalence": "0.01",
+        "seed": 83001,
+        "sha256": "91be3232b8b85da661783519f9c33732e5a4dea848df45c0b1fbec779e782bfb"
+      },
+      "dev-capability-p0.01-seed83002": {
+        "matrix": "matrices/dev-capability-p0.01-seed83002.npz",
+        "prevalence": "0.01",
+        "seed": 83002,
+        "sha256": "02d7dfaef8b87cd2bac4e9561d63d90060fc550b9dd0ab2bb2ed1d5b3f73c99f"
+      },
+      "dev-capability-p0.01-seed83003": {
+        "matrix": "matrices/dev-capability-p0.01-seed83003.npz",
+        "prevalence": "0.01",
+        "seed": 83003,
+        "sha256": "8146601fc986c16ae9a32ed51b6165e8abbe11eaca31cf52e3e1c9ee09767881"
+      },
+      "dev-capability-p0.05-seed83001": {
+        "matrix": "matrices/dev-capability-p0.05-seed83001.npz",
+        "prevalence": "0.05",
+        "seed": 83001,
+        "sha256": "4e8df8eefabe5d57ac4f67ca8d85916f84055220fc04b4a2db10f923e001cf39"
+      },
+      "dev-capability-p0.05-seed83002": {
+        "matrix": "matrices/dev-capability-p0.05-seed83002.npz",
+        "prevalence": "0.05",
+        "seed": 83002,
+        "sha256": "f741907af265bbc9f4bea2edf7c7028d62a0730ac5b5111d12d12debcdccaaa3"
+      },
+      "dev-capability-p0.05-seed83003": {
+        "matrix": "matrices/dev-capability-p0.05-seed83003.npz",
+        "prevalence": "0.05",
+        "seed": 83003,
+        "sha256": "a5ea9c581bd595e1504e5c2ccb3d581d3320187514e3e0a0b6a32f8fbfe413c0"
+      }
+    },
+    "paired_index_sha256": "231a2f70ec518f8628abd7b25542170fada2ba79aaeee44e3c62fcd4c9c66901",
+    "stress_index_sha256": "a13df646d79c0635af0675bb3218fa2c85f67c6a45083822dd90b83e63307ce6",
+    "stress_matrices": {
+      "single_use_p001": {
+        "matrix": "stress-matrices/single_use_p001.npz",
+        "sha256": "241ddcaec86c91b23831112572793b8e40917c6c298c20e090d59268b8f64949"
+      },
+      "single_use_p005": {
+        "matrix": "stress-matrices/single_use_p005.npz",
+        "sha256": "6908e969d93d1d50f2f8702173d4d9301c58666aae52f0921f25a6b63ff70452"
+      }
+    }
+  },
+  "archive_root": ".local/phase4/lab-quality/cycle4-20260927",
+  "baseline": {
+    "candidate_id": "new_79",
+    "check": "Hash-verify local trusted model, reload in new process and reproduce exact saved scores and row identity on all listed archived arrays.",
+    "controls_sha256": "c49ad74635db550f6ada93c01567ed48437baf0af08b51b0d38118a91b748ba1",
+    "frozen_threshold": 0.7552903294563293,
+    "manifest_sha256": "7958bad817750a0567d46b783e15b89ad659c5076f95c07119ab30ebd18a0c9d",
+    "pipeline_sha256": "9706723f3914b5fb8812b570aec7399f7787b4a39633bf4c16784b25a9f9052d",
+    "score_conditions": [
+      "new_nominal",
+      "new_matched_policy",
+      "new_lawful_rapid_attacker_slow",
+      "single_use"
+    ]
+  },
+  "candidate_schedule": [
+    {
+      "algorithm": "XGBClassifier",
+      "id": "xgb_weight25",
+      "parameters": {
+        "colsample_bytree": 1.0,
+        "device": "cpu",
+        "eval_metric": "logloss",
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "max_depth": 4,
+        "min_child_weight": 1,
+        "n_estimators": 250,
+        "n_jobs": 4,
+        "objective": "binary:logistic",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "scale_pos_weight": 25.0,
+        "subsample": 1.0,
+        "tree_method": "hist",
+        "verbosity": 0
+      }
+    },
+    {
+      "algorithm": "XGBClassifier",
+      "id": "xgb_regularized_weight25",
+      "parameters": {
+        "colsample_bytree": 0.8,
+        "device": "cpu",
+        "eval_metric": "logloss",
+        "learning_rate": 0.035,
+        "max_bin": 128,
+        "max_depth": 3,
+        "min_child_weight": 5,
+        "n_estimators": 500,
+        "n_jobs": 4,
+        "objective": "binary:logistic",
+        "random_state": 42,
+        "reg_alpha": 0.5,
+        "reg_lambda": 5.0,
+        "scale_pos_weight": 25.0,
+        "subsample": 0.8,
+        "tree_method": "hist",
+        "verbosity": 0
+      }
+    },
+    {
+      "algorithm": "CatBoostClassifier",
+      "id": "catboost_unweighted",
+      "parameters": {
+        "allow_writing_files": false,
+        "boosting_type": "Plain",
+        "bootstrap_type": "Bernoulli",
+        "border_count": 128,
+        "depth": 5,
+        "iterations": 500,
+        "l2_leaf_reg": 5,
+        "learning_rate": 0.05,
+        "loss_function": "Logloss",
+        "nan_mode": "Min",
+        "random_seed": 42,
+        "random_strength": 1,
+        "subsample": 0.8,
+        "task_type": "CPU",
+        "thread_count": 4,
+        "verbose": false
+      }
+    },
+    {
+      "algorithm": "CatBoostClassifier",
+      "id": "catboost_weight25",
+      "parameters": {
+        "allow_writing_files": false,
+        "boosting_type": "Plain",
+        "bootstrap_type": "Bernoulli",
+        "border_count": 128,
+        "class_weights": [
+          1.0,
+          25.0
+        ],
+        "depth": 5,
+        "iterations": 500,
+        "l2_leaf_reg": 5,
+        "learning_rate": 0.05,
+        "loss_function": "Logloss",
+        "nan_mode": "Min",
+        "random_seed": 42,
+        "random_strength": 1,
+        "subsample": 0.8,
+        "task_type": "CPU",
+        "thread_count": 4,
+        "verbose": false
+      }
+    }
+  ],
+  "data_contract": {
+    "diagnostic_condition": "new_matched_policy",
+    "feature_columns": 79,
+    "forbidden_inputs": "truth, private actor/role/case/IDs, future events, old-world data, development-test and final data",
+    "missing_values": "preserve NaN; train-only ObservedTrainingColumns after selecting all 79 public fields",
+    "stress_conditions": [
+      "new_lawful_rapid_attacker_slow",
+      "single_use"
+    ],
+    "test_part": "Never selected for training, threshold tuning, scoring or candidate selection. Source NPZ files contain all splits; only train/validation masks are materialized for this probe.",
+    "train_group_ids": [
+      "dev-capability-p0.01-seed83001",
+      "dev-capability-p0.01-seed83002",
+      "dev-capability-p0.01-seed83003",
+      "dev-capability-p0.05-seed83001",
+      "dev-capability-p0.05-seed83002",
+      "dev-capability-p0.05-seed83003"
+    ],
+    "train_neg": 104727,
+    "train_part": "train",
+    "train_pos": 3267,
+    "train_target": "observed_labels",
+    "validation_group_ids": [
+      "0.01:83001",
+      "0.01:83002",
+      "0.01:83003",
+      "0.05:83001",
+      "0.05:83002",
+      "0.05:83003"
+    ],
+    "validation_part": "validation"
+  },
+  "declared_on": "27-09-2026",
+  "historical_import_format_exception": {
+    "cycle4_fit_current_sha256": "e3f56103d5d23d9290d7d72d4102a0fd195a00de5ee5c1dff842a408382c55f2",
+    "cycle4_fit_frozen_sha256": "ee86a9d2c90742bbe09968c6c0a4f30270bf67b56afc675c6a4a5b7fa80a6a90",
+    "cycle4_stress_current_sha256": "0b89d3ba1c138132cc1423948d1515b1db01c09bbee61c2b28b3590bab9a3c81",
+    "cycle4_stress_frozen_sha256": "04422699a5e3f3afdc041c71cc21b4f471f3d82b8531dcb6084b70241cae8073",
+    "rule": "Only import formatting differs, as recorded in docs/phase4/LAB_RESEARCH_ARCHIVE.md. The new probe checks frozen snapshot hashes and current-vs-snapshot AST after merging adjacent same-module imports. It does not modify or invoke the historical verifier."
+  },
+  "hypothesis": "Class weighting and a different numeric tree induction bias may rank rare fraud above lawful analogues better at the required low FPR; stronger XGBoost regularization may improve transfer. This is a diagnostic, not a claim of likely success.",
+  "protocol_version": "lab-quality-algorithm-probe.v1",
+  "purpose": "Bounded algorithm-only development check on exact archived cycle4 NEW 79-column public matrices; no data, label, split, feature, generator or final-set change.",
+  "resources": {
+    "logical_cpu_affinity": 4,
+    "max_simultaneous_fit_workers": 1,
+    "maximum_completed_new_fits": 4,
+    "maximum_new_fit_attempts": 4,
+    "maximum_new_output_bytes": 8589934592,
+    "minimum_free_disk_before_start_bytes": 21474836480,
+    "minimum_free_ram_before_start_bytes": 10737418240,
+    "numerical_library_threads": 1,
+    "per_fit_wall_seconds": 900,
+    "sampled_total_rss_bytes": 5368709120,
+    "sampling_interval_seconds": 0.25,
+    "technical_retry_attempts": 0,
+    "total_wall_seconds": 3600,
+    "windows_job_commit_bytes": 6442450944
+  },
+  "selection": {
+    "bank_activation_allowed": false,
+    "fresh_final_gate_open": false,
+    "gates": {
+      "maximum_fpr": 0.005,
+      "minimum_precision": 0.5,
+      "minimum_recall": 0.6,
+      "positive_alerts_each_group": true
+    },
+    "ranking": "Among candidates that pass every nominal group and all eight required stress groups (six rapid/slow plus two single-use) at their frozen threshold: max minimum nominal recall, min worst nominal FPR, higher threshold, then fixed candidate_schedule order. Keep all negative outcomes.",
+    "stress_rule": "Score six new_lawful_rapid_attacker_slow groups and both single_use groups at frozen nominal threshold; no retuning. Matched policy is information-negative diagnostic and not a required pass gate.",
+    "threshold": "One common threshold per candidate, chosen only from all six new_nominal validation groups with tied scores entering together; use existing choose_grouped_operating_point."
+  },
+  "status": "registered_before_any_algorithm_probe_fit",
+  "stop_rule": "Stop after four new fit attempts or earlier on resource breach, schema/hash/provenance failure, nonfinite score, reload mismatch or worker failure. Never change schedule based on quality. Preserve partial outcomes.",
+  "versions": {
+    "catboost": "1.2.10",
+    "numpy": "2.5.3",
+    "python": "3.14.7",
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.4.1"
+  }
+}

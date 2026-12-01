@@ -1,0 +1,32 @@
+{
+  "schema": "card-c1-amendment.v1",
+  "id": "A2",
+  "time_utc": "2026-10-15T17:03:10.930445+00:00",
+  "before_study_generation": true,
+  "reason": "causal timeline repair: 120-day adjudication delay must precede the next evaluated period and threshold deployment",
+  "overrides": {
+    "selection_start": "2026-06-01",
+    "final_start": "2026-12-01"
+  },
+  "earliest_evaluation": {
+    "development": "2026-01-29",
+    "selection": "2026-06-29",
+    "final": "2026-12-29"
+  },
+  "conservative_label_completion": {
+    "development": "2026-06-04",
+    "selection": "2026-11-02"
+  },
+  "calendar": "entirely synthetic virtual dates; future virtual dates are not a claim of future real data or elapsed real time",
+  "unchanged": [
+    "seeds",
+    "counts",
+    "behavior distributions",
+    "feature windows",
+    "methods",
+    "criteria",
+    "primary budget",
+    "fit budget",
+    "no policy/product"
+  ]
+}

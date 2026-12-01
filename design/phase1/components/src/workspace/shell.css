@@ -1,0 +1,160 @@
+.sf-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem var(--page-pad);
+  background: var(--glass-surface);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+.sf-header .brand {
+  letter-spacing: -0.045em;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.sf-roles {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-self: center;
+  padding: 0.3rem;
+  border: 1px solid var(--glass-border);
+  border-radius: 999px;
+  background: var(--glass-well);
+  box-shadow: var(--glass-shadow);
+}
+.sf-roles a,
+.client-nav a {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.7rem 1rem;
+  min-height: 48px;
+  border-radius: 0.7rem;
+  color: var(--muted-foreground);
+  text-decoration: none;
+  font-weight: 500;
+  transition:
+    background 180ms,
+    color 180ms;
+}
+.sf-roles a {
+  border-radius: 999px;
+}
+.sf-roles a[aria-current] {
+  box-shadow:
+    inset 0 1px 1px white,
+    0 2px 7px #183f3010;
+  background: linear-gradient(145deg, #fff, var(--secondary));
+}
+.sf-roles a[aria-current],
+.client-nav a[aria-current] {
+  background: var(--secondary);
+  color: var(--primary);
+}
+.sf-roles a:hover,
+.client-nav a:hover {
+  background: var(--muted);
+  color: var(--foreground);
+}
+.sf-demo {
+  justify-self: end;
+  justify-content: flex-end;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  flex-wrap: wrap;
+}
+.sf-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border);
+  padding: 1rem var(--page-pad);
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+}
+.safeflow-app main {
+  min-width: 0;
+  min-height: calc(100vh - 170px);
+  width: 100%;
+  padding: 1.5rem var(--page-pad) 2.5rem;
+}
+.safeflow-app main:focus:not(:focus-visible) {
+  outline: none;
+}
+.safeflow-app [data-slot="card"] {
+  min-width: 0;
+}
+.safeflow-app button svg,
+.safeflow-app a svg {
+  flex-shrink: 0;
+}
+@media (max-width: 1100px) {
+  .sf-header {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.8rem;
+  }
+  .sf-roles {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    margin: 0;
+    gap: 0.25rem;
+  }
+  .sf-demo {
+    margin-left: auto;
+  }
+  .sf-demo > span:last-child {
+    display: none;
+  }
+  .sf-roles a {
+    flex: 1;
+    justify-content: center;
+    padding: 0.65rem 0.5rem;
+  }
+  .safeflow-app main {
+    padding-top: 1rem;
+  }
+}
+@media (max-width: 380px) {
+  .sf-roles a {
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.875rem;
+  }
+  .sf-header .brand {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .sf-roles a {
+    flex: 1 1 0;
+    min-width: 0;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+  }
+}
+
+.brand-mark {
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  background: center / contain no-repeat;
+  pointer-events: none;
+  user-select: none;
+}
+.safeflow-app img {
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}

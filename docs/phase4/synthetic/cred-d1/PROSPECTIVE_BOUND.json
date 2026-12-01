@@ -1,0 +1,27 @@
+{
+  "timing": "prospective before any study generation/score/fit",
+  "assumption": "public renderer conditional on ordinary/pressured plan and cell is independent of intent; missingness, outcomes, IDs and warmup do not add private intent",
+  "formula": "P_fraud(case alert)<=L*P_lawful(case alert)<=L*E_lawful[N_attempts48]*population_attempt_FPR; E[N48]<=E[Nplanned]",
+  "regimes": [
+    {
+      "regime": "base",
+      "fraud_pressure": 0.7400000000000001,
+      "lawful_pressure": 0.20600000000000002,
+      "max_case_likelihood_ratio": 3.592233009708738,
+      "lawful_expected_planned_attempts": 1.8828731025978886,
+      "case_recall_upper_if_population_attempt_FPR_0_005": 0.03381859456122421
+    },
+    {
+      "regime": "shift",
+      "fraud_pressure": 0.62,
+      "lawful_pressure": 0.353,
+      "max_case_likelihood_ratio": 1.756373937677054,
+      "lawful_expected_planned_attempts": 1.9496450739087088,
+      "case_recall_upper_if_population_attempt_FPR_0_005": 0.01712152897766855
+    }
+  ],
+  "safe_pooled_upper": 0.034418245759889346,
+  "minimum_required_gain": 0.05,
+  "interpretation": "population +5pp gain above nonnegative R1 is structurally unavailable under these assumptions at0.5%attemptFPR; finite-sample observations and approximate CI still measured, no learner failure inferred",
+  "world_or_gate_changed": false
+}

@@ -1,0 +1,319 @@
+{
+  "protocol_version": "lab-quality-cycle14.robust-training.v1",
+  "declared_on": "29-09-2026",
+  "status": "prefit_frozen_before_projection",
+  "instruction_world": {
+    "seed": 28130,
+    "service_coverage": 0.8,
+    "verification_error": 0.05,
+    "concealment": 0.5,
+    "response_delay_seconds": 2,
+    "impersonation_fraction": 0.7,
+    "credential_compromise": 0.15,
+    "lawful_unverifiable": 0.1,
+    "no_signal": false
+  },
+  "worlds": [
+    "nominal",
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys",
+    "single_use_recipients",
+    "pure_h3_role_exclusive",
+    "all_receiver_devices_fresh",
+    "all_reports_unavailable"
+  ],
+  "training_worlds": [
+    "nominal",
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys"
+  ],
+  "required_worlds": [
+    "nominal",
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys",
+    "single_use_recipients"
+  ],
+  "profile_seed": 29140,
+  "training_profiles": [
+    {
+      "name": "nominal",
+      "overrides": {}
+    },
+    {
+      "name": "low_quality",
+      "overrides": {
+        "service_coverage": 0.5,
+        "verification_error": 0.1,
+        "concealment": 0.75
+      }
+    },
+    {
+      "name": "genuine_looking",
+      "overrides": {
+        "impersonation_fraction": 0.3
+      }
+    },
+    {
+      "name": "compromised",
+      "overrides": {
+        "credential_compromise": 0.5
+      }
+    },
+    {
+      "name": "joint_adverse",
+      "overrides": {
+        "impersonation_fraction": 0.3,
+        "credential_compromise": 0.5,
+        "service_coverage": 0.5,
+        "verification_error": 0.1,
+        "concealment": 0.75
+      }
+    }
+  ],
+  "pilot_fraction": 0.8,
+  "minimum_group_class_count": 20,
+  "sequence_minimum_known_fraction": 0.1,
+  "recipes": {
+    "xgb": {
+      "colsample_bytree": 1.0,
+      "device": "cpu",
+      "eval_metric": "logloss",
+      "learning_rate": 0.05,
+      "max_bin": 128,
+      "max_depth": 4,
+      "min_child_weight": 1,
+      "n_estimators": 250,
+      "n_jobs": 4,
+      "objective": "binary:logistic",
+      "random_state": 42,
+      "reg_alpha": 0.0,
+      "reg_lambda": 1.0,
+      "scale_pos_weight": 1.0,
+      "subsample": 1.0,
+      "tree_method": "hist",
+      "verbosity": 0
+    },
+    "linear": {
+      "alpha": 0.005,
+      "l2": 0.01,
+      "steps": 200,
+      "learning_rate": 0.03
+    }
+  },
+  "candidates": {
+    "observation_mixture_xgb": {
+      "hypothesis": "H14-A",
+      "role": "candidate"
+    },
+    "weighting_pilot_xgb": {
+      "hypothesis": "H14-B",
+      "role": "pilot"
+    },
+    "robust_weights_xgb": {
+      "hypothesis": "H14-B",
+      "role": "candidate"
+    },
+    "sequence_xgb": {
+      "hypothesis": "H14-C",
+      "role": "candidate"
+    },
+    "linear_logistic": {
+      "hypothesis": "H14-D",
+      "role": "control"
+    },
+    "linear_pauc": {
+      "hypothesis": "H14-D",
+      "role": "candidate"
+    }
+  },
+  "candidate_order": [
+    "observation_mixture_xgb",
+    "weighting_pilot_xgb",
+    "robust_weights_xgb",
+    "sequence_xgb",
+    "linear_logistic",
+    "linear_pauc"
+  ],
+  "selection_order": [
+    "observation_mixture_xgb",
+    "robust_weights_xgb",
+    "sequence_xgb",
+    "linear_pauc"
+  ],
+  "maximum_outer_fit_attempts": 6,
+  "maximum_inner_classifier_fits": 10,
+  "sensitivity_cells": [
+    {
+      "name": "coverage0.5_error0.02_conceal0.25",
+      "role": "working",
+      "overrides": {
+        "service_coverage": 0.5,
+        "verification_error": 0.02,
+        "concealment": 0.25
+      }
+    },
+    {
+      "name": "coverage0.5_error0.02_conceal0.75",
+      "role": "working",
+      "overrides": {
+        "service_coverage": 0.5,
+        "verification_error": 0.02,
+        "concealment": 0.75
+      }
+    },
+    {
+      "name": "coverage0.5_error0.1_conceal0.25",
+      "role": "working",
+      "overrides": {
+        "service_coverage": 0.5,
+        "verification_error": 0.1,
+        "concealment": 0.25
+      }
+    },
+    {
+      "name": "coverage0.5_error0.1_conceal0.75",
+      "role": "working",
+      "overrides": {
+        "service_coverage": 0.5,
+        "verification_error": 0.1,
+        "concealment": 0.75
+      }
+    },
+    {
+      "name": "coverage0.9_error0.02_conceal0.25",
+      "role": "working",
+      "overrides": {
+        "service_coverage": 0.9,
+        "verification_error": 0.02,
+        "concealment": 0.25
+      }
+    },
+    {
+      "name": "coverage0.9_error0.02_conceal0.75",
+      "role": "working",
+      "overrides": {
+        "service_coverage": 0.9,
+        "verification_error": 0.02,
+        "concealment": 0.75
+      }
+    },
+    {
+      "name": "coverage0.9_error0.1_conceal0.25",
+      "role": "working",
+      "overrides": {
+        "service_coverage": 0.9,
+        "verification_error": 0.1,
+        "concealment": 0.25
+      }
+    },
+    {
+      "name": "coverage0.9_error0.1_conceal0.75",
+      "role": "working",
+      "overrides": {
+        "service_coverage": 0.9,
+        "verification_error": 0.1,
+        "concealment": 0.75
+      }
+    },
+    {
+      "name": "genuine_looking_senders",
+      "role": "working",
+      "overrides": {
+        "impersonation_fraction": 0.3
+      }
+    },
+    {
+      "name": "compromised_credentials",
+      "role": "working",
+      "overrides": {
+        "credential_compromise": 0.5
+      }
+    },
+    {
+      "name": "joint_sender_and_credential_shift",
+      "role": "working",
+      "overrides": {
+        "impersonation_fraction": 0.3,
+        "credential_compromise": 0.5
+      }
+    },
+    {
+      "name": "joint_adverse_observations",
+      "role": "working",
+      "overrides": {
+        "impersonation_fraction": 0.3,
+        "credential_compromise": 0.5,
+        "service_coverage": 0.5,
+        "verification_error": 0.1,
+        "concealment": 0.75
+      }
+    },
+    {
+      "name": "no_intent_signal",
+      "role": "negative_control",
+      "overrides": {
+        "no_signal": true
+      }
+    },
+    {
+      "name": "no_verification_service",
+      "role": "channel_ablation",
+      "overrides": {
+        "service_coverage": 0
+      }
+    },
+    {
+      "name": "answers_after_all_payments",
+      "role": "negative_control",
+      "overrides": {
+        "response_delay_seconds": 315360000
+      }
+    }
+  ],
+  "selection_and_gates": "One common threshold chosen on six nominal validation groups only: greatest minimum recall subject to FPR<=0.005, precision>=0.50 and nonzero alerts in each group; ties by lower worst FPR then higher threshold. Transfer unchanged to 24 required stress and two single-use groups. Pass only if recall>=0.60, FPR<=0.005, precision>=0.50 and nonzero alerts in all 32 groups. Information-removal controls are diagnostics. Null or zero-alert fails.",
+  "paired_bootstrap": {
+    "replicates": 1000,
+    "seed": 29141,
+    "unit": "fraud-containing case within required group",
+    "scope": "descriptive development comparisons at own frozen thresholds"
+  },
+  "resources": {
+    "maximum_completed_new_fits": 6,
+    "logical_cpu_affinity": 4,
+    "numerical_library_threads": 1,
+    "sampled_total_rss_bytes": 5368709120,
+    "windows_job_commit_bytes": 6442450944,
+    "minimum_free_ram_before_start_bytes": 10737418240,
+    "minimum_free_disk_before_start_bytes": 21474836480,
+    "maximum_new_output_bytes": 8589934592,
+    "sampling_interval_seconds": 0.25,
+    "per_fit_wall_seconds": 300,
+    "total_wall_seconds": 7200,
+    "max_simultaneous_fit_workers": 1,
+    "fit_count_unit": "six outer attempts including pilot and logistic control; at most ten classifiers"
+  },
+  "timing_decision": "User relaxed the overall 90-120 minute advisory schedule on 29-09-2026. Supervised computation retains a 7200 second cap; preparation engineering is outside that runtime cap. No automatic retries.",
+  "H14-E": {
+    "status": "not_applicable",
+    "no_fit": true,
+    "independent_pre_payment_obligation_source_found": false,
+    "checked_scope": [
+      "bank Python payment contracts",
+      "safeflow Python event and feature contracts"
+    ],
+    "reason": "Current payment instructions and receipts do not independently attest to an underlying obligation before payment. No purpose_valid oracle or invented obligation signal is introduced. Finding is limited to current repository contracts."
+  },
+  "adaptivity_disclosure": "Designed after cycle13 development inspection; no existing development set becomes final. Observation quality profiles are synthetic assumptions. All hypotheses, controls, failures and negative outcomes retained.",
+  "final_generation_authorized": false,
+  "bank_activation_allowed": false,
+  "stopping_rule": "Execute only the six registered attempts. No hyperparameter search or retries. Full acceptance requires all 32 required groups and every working sensitivity cell. Independent fresh final remains outside this block.",
+  "baseline_manifest_sha256": "1ef04ffa1d27373c0de24ef333a6e7b0af1e9c95d6c03ae0ffd26e98e109661e",
+  "linear_score_transform": "fixed arctan(raw_margin)/pi + 0.5 for both objectives; not a calibrated probability; reject numerical rank collisions",
+  "frozen_at_utc": "2026-09-29T11:10:11.965945+00:00"
+}

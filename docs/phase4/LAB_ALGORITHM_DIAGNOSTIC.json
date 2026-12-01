@@ -1,0 +1,406 @@
+{
+  "catboost_unweighted_frozen_threshold_mechanism_errors": {
+    "new_lawful_rapid_attacker_slow": {
+      "app_social_engineering": {
+        "alerts": 3,
+        "fraud_rows": 471,
+        "missed": 468
+      },
+      "ato": {
+        "alerts": 44,
+        "fraud_rows": 492,
+        "missed": 448
+      },
+      "lawful_false_positive_kinds": {
+        "existing_session": 43,
+        "fresh_login": 54,
+        "new_device": 63,
+        "recovery": 79
+      }
+    },
+    "new_nominal": {
+      "app_social_engineering": {
+        "alerts": 149,
+        "fraud_rows": 471,
+        "missed": 322
+      },
+      "ato": {
+        "alerts": 240,
+        "fraud_rows": 492,
+        "missed": 252
+      },
+      "lawful_false_positive_kinds": {
+        "existing_session": 23,
+        "fresh_login": 14,
+        "new_device": 15,
+        "recovery": 22
+      }
+    },
+    "single_use": {
+      "app_social_engineering": {
+        "alerts": 1,
+        "fraud_rows": 606,
+        "missed": 605
+      },
+      "ato": {
+        "alerts": 43,
+        "fraud_rows": 627,
+        "missed": 584
+      },
+      "lawful_false_positive_kinds": {
+        "fresh_login": 4,
+        "new_device": 8,
+        "recovery": 5
+      }
+    }
+  },
+  "date": "27-09-2026",
+  "finding": "For baseline and every registered algorithm probe candidate, only 1/6 nominal groups and 0/6 rapid/slow plus 0/2 single-use groups admit even a truth-aware per-group threshold satisfying all gates. A common threshold alone is not the limiting factor.",
+  "gates": {
+    "fpr_at_most": 0.005,
+    "positive_alerts": true,
+    "precision_at_least": 0.5,
+    "recall_at_least": 0.6
+  },
+  "hashes": {
+    "baseline_controls_sha256": "c49ad74635db550f6ada93c01567ed48437baf0af08b51b0d38118a91b748ba1",
+    "baseline_manifest_sha256": "7958bad817750a0567d46b783e15b89ad659c5076f95c07119ab30ebd18a0c9d",
+    "baseline_pipeline_sha256": "9706723f3914b5fb8812b570aec7399f7787b4a39633bf4c16784b25a9f9052d",
+    "candidate_controls_sha256": {
+      "catboost_unweighted": "5d1b1053ef7d27a3b67bab274bc4c33fea40f0181cc40a1614b47377ad0117fa",
+      "catboost_weight25": "29d41618b3d9e27106ee61bbbbf3137213d64d197796e29925f2dec6de166570",
+      "xgb_regularized_weight25": "5f0035986113b998085b748b1f5f62795bb6f15221660998ad63a479395cca88",
+      "xgb_weight25": "31899ead2a27af5a32f3f7c399be6bc650c94ebaf5c897547a85691406491f08"
+    },
+    "candidate_manifest_sha256": {
+      "catboost_unweighted": "5274ec6e15d531b50cf1c44ae7d5d0318d7c32b858333e46efeec334f416158e",
+      "catboost_weight25": "2227f5a7908e268a2c719bc7f00a223e32f79cd6aac9faecdf9d9e7fb7d7656d",
+      "xgb_regularized_weight25": "cee13d183a73597db298ed3acc430a5f37e1f6c4a4a00b3a955baf82ed4d007d",
+      "xgb_weight25": "5a7b67c448d13544de2f8f03d576fa55da3d78b49d5d3bc28baa4abf1894aeab"
+    },
+    "candidate_pipeline_sha256": {
+      "catboost_unweighted": "c274b3be00042ecc3d2faffeedc02430cc1874f609a9b7c0afd254f9931c98de",
+      "catboost_weight25": "f14f5310dc62b0a756e48b17be252eca6b8b07677133507d13389fb2e2e3d15d",
+      "xgb_regularized_weight25": "d531cffd0a85506a9523ebae124f598e6e0399d7d8f09ac73845a8cda90f7597",
+      "xgb_weight25": "a8a76f19f761873107a49fce9e9e5301905d897eb63675d903c72252bc2fbc01"
+    },
+    "cycle3_paired_index_sha256": "715f9435b9ad035a916eaec64ee2125d6887b031f5c78000be09070c5c2de213",
+    "cycle4_paired_index": {
+      "path": ".local/phase4/lab-quality/cycle4-20260927/paired-datasets.json",
+      "sha256": "231a2f70ec518f8628abd7b25542170fada2ba79aaeee44e3c62fcd4c9c66901"
+    },
+    "cycle4_parent_preregistration": {
+      "path": ".local/phase4/lab-quality/cycle4-20260927/preregistration.json",
+      "sha256": "ec4b19bd90045fe8f2e94d3b0dfa08394dd9723ca85874cd08d5fca98db44a25"
+    },
+    "cycle4_stress_index": {
+      "path": ".local/phase4/lab-quality/cycle4-20260927/development-generated-stress/stress-datasets.json",
+      "sha256": "a13df646d79c0635af0675bb3218fa2c85f67c6a45083822dd90b83e63307ce6"
+    },
+    "development_matrix_sha256": {
+      "dev-capability-p0.01-seed83001": "91be3232b8b85da661783519f9c33732e5a4dea848df45c0b1fbec779e782bfb",
+      "dev-capability-p0.01-seed83002": "02d7dfaef8b87cd2bac4e9561d63d90060fc550b9dd0ab2bb2ed1d5b3f73c99f",
+      "dev-capability-p0.01-seed83003": "8146601fc986c16ae9a32ed51b6165e8abbe11eaca31cf52e3e1c9ee09767881",
+      "dev-capability-p0.05-seed83001": "4e8df8eefabe5d57ac4f67ca8d85916f84055220fc04b4a2db10f923e001cf39",
+      "dev-capability-p0.05-seed83002": "f741907af265bbc9f4bea2edf7c7028d62a0730ac5b5111d12d12debcdccaaa3",
+      "dev-capability-p0.05-seed83003": "a5ea9c581bd595e1504e5c2ccb3d581d3320187514e3e0a0b6a32f8fbfe413c0"
+    },
+    "development_truth_sha256": {
+      "dev-capability-p0.01-seed83001": "734c8b4e09ded47eb064541b916b2dfbb7596066cc7e190d11e372f2dddfe8ab",
+      "dev-capability-p0.01-seed83002": "ff372df9a43a1db1edfb9ffe31eb876e743b60ffecb4ff487b65bbd92a442262",
+      "dev-capability-p0.01-seed83003": "0cd17da7cd4ceea1b55c576f86fddcafc89dbf33a9104f027a3820beb31a983e",
+      "dev-capability-p0.05-seed83001": "86a23a106f62d4c33cb89cd1113d83e494d3f3d690e4d8a33e8ede974b2d47e9",
+      "dev-capability-p0.05-seed83002": "bf283551dbc3c7c8a9224984e74ec718cbaaa5e8694be20f09a12a44ef03bac0",
+      "dev-capability-p0.05-seed83003": "972644c738ecb4481ede7dba9a6ce394d4d51158c158d556ca780d2fd68c4dfa"
+    },
+    "h3_datasets_sha256": "c41918c15c2b834da7f6f5c7a0ffa8e356d56cb3ead1b4d6d6023afd67e75c47",
+    "historical_import_format_exception": {
+      "cycle4_fit_current_sha256": "e3f56103d5d23d9290d7d72d4102a0fd195a00de5ee5c1dff842a408382c55f2",
+      "cycle4_fit_frozen_sha256": "ee86a9d2c90742bbe09968c6c0a4f30270bf67b56afc675c6a4a5b7fa80a6a90",
+      "cycle4_stress_current_sha256": "0b89d3ba1c138132cc1423948d1515b1db01c09bbee61c2b28b3590bab9a3c81",
+      "cycle4_stress_frozen_sha256": "04422699a5e3f3afdc041c71cc21b4f471f3d82b8531dcb6084b70241cae8073",
+      "rule": "Only import formatting differs, as recorded in docs/phase4/LAB_RESEARCH_ARCHIVE.md. The new probe checks frozen snapshot hashes and current-vs-snapshot AST after merging adjacent same-module imports. It does not modify or invoke the historical verifier."
+    },
+    "local_diagnostic_detail": {
+      "path": ".local/phase4/lab-quality/algorithm-probe-20260927/diagnostic-analysis-details.json",
+      "sha256": "c3b4336bddf22b70520dd50cb0ad26e35deee1a07e34b067684512680f6fe5cb"
+    },
+    "prefit_audit": {
+      "path": ".local/phase4/lab-quality/algorithm-probe-20260927/prefit-audit.json",
+      "sha256": "fd00c3d4371c963556ee52d1da210aa99df803283654c6f548b46905f2b6d801"
+    },
+    "probe_preregistration": {
+      "path": ".local/phase4/lab-quality/algorithm-probe-20260927/preregistration.json",
+      "sha256": "f775bb96564163b5b616681b90c9bdc5e0864028a431a3b9c1366c526ef5a706"
+    },
+    "probe_selection": {
+      "path": ".local/phase4/lab-quality/algorithm-probe-20260927/selection.json",
+      "sha256": "959015e98df58334fcaa65f2015d8d58fc95b2b8535e83f56ee465273036961b"
+    },
+    "protocol": {
+      "path": "configs/phase4/lab-quality-algorithm-probe.json",
+      "sha256": "c63ec67a791c28d07e55dc8c854f4d15be9427b4788de33a1cb41f774aa8c31a"
+    },
+    "runner": {
+      "path": "scripts/phase4/lab_quality_algorithm_probe.py",
+      "sha256": "d28c60063cb81a089f20744a5f4ffe02c9dc6137fb11b18a478aafa9bfa5c666"
+    },
+    "single_use_matrix_sha256": {
+      "single_use_p001": "241ddcaec86c91b23831112572793b8e40917c6c298c20e090d59268b8f64949",
+      "single_use_p005": "6908e969d93d1d50f2f8702173d4d9301c58666aae52f0921f25a6b63ff70452"
+    },
+    "single_use_truth_sha256": {
+      "single_use_p001": "6e4d689cfc786e3fd4c7ac7f34a609ce800949dac0404f3a86d8fe3978c83d68",
+      "single_use_p005": "37ba0a43a8d74e2d45c6423a0bc4a7b45543e2b3334b6d0f3a426b38b59d8044"
+    }
+  },
+  "nonoperational_boundary": {
+    "bank_activation_allowed": false,
+    "fresh_final_generated": false,
+    "frozen_policy_unchanged": true,
+    "new_fit_performed_by_this_diagnostic": false,
+    "truth_oracle": "Per-group thresholds were selected using private true labels only to estimate an in-sample score-ranking upper bound; they are not a deployable operating policy."
+  },
+  "paths_relative_to_repository": true,
+  "per_group_truth_oracle": {
+    "baseline_new79": {
+      "new_lawful_rapid_attacker_slow": {
+        "group_recall_with_both_constraints": {
+          "0.01:83001": 0.0,
+          "0.01:83002": 0.0,
+          "0.01:83003": 0.05,
+          "0.05:83001": 0.0,
+          "0.05:83002": 0.10728,
+          "0.05:83003": 0.003704
+        },
+        "max_group_recall_with_both_constraints": 0.10727969348659004,
+        "passing_groups": 0,
+        "total_groups": 6
+      },
+      "new_nominal": {
+        "group_recall_with_both_constraints": {
+          "0.01:83001": 0.54386,
+          "0.01:83002": 0.444444,
+          "0.01:83003": 0.566667,
+          "0.05:83001": 0.321429,
+          "0.05:83002": 0.636015,
+          "0.05:83003": 0.507407
+        },
+        "max_group_recall_with_both_constraints": 0.6360153256704981,
+        "passing_groups": 1,
+        "total_groups": 6
+      },
+      "single_use": {
+        "group_recall_with_both_constraints": {
+          "single_use_p001": 0.102941,
+          "single_use_p005": 0.105928
+        },
+        "max_group_recall_with_both_constraints": 0.10592808551992225,
+        "passing_groups": 0,
+        "total_groups": 2
+      }
+    },
+    "catboost_unweighted": {
+      "new_lawful_rapid_attacker_slow": {
+        "group_recall_with_both_constraints": {
+          "0.01:83001": 0.0,
+          "0.01:83002": 0.0,
+          "0.01:83003": 0.05,
+          "0.05:83001": 0.0,
+          "0.05:83002": 0.049808,
+          "0.05:83003": 0.0
+        },
+        "max_group_recall_with_both_constraints": 0.05,
+        "passing_groups": 0,
+        "total_groups": 6
+      },
+      "new_nominal": {
+        "group_recall_with_both_constraints": {
+          "0.01:83001": 0.45614,
+          "0.01:83002": 0.31746,
+          "0.01:83003": 0.483333,
+          "0.05:83001": 0.31746,
+          "0.05:83002": 0.655172,
+          "0.05:83003": 0.525926
+        },
+        "max_group_recall_with_both_constraints": 0.6551724137931034,
+        "passing_groups": 1,
+        "total_groups": 6
+      },
+      "single_use": {
+        "group_recall_with_both_constraints": {
+          "single_use_p001": 0.044118,
+          "single_use_p005": 0.098154
+        },
+        "max_group_recall_with_both_constraints": 0.09815354713313897,
+        "passing_groups": 0,
+        "total_groups": 2
+      }
+    },
+    "catboost_weight25": {
+      "new_lawful_rapid_attacker_slow": {
+        "group_recall_with_both_constraints": {
+          "0.01:83001": 0.0,
+          "0.01:83002": 0.0,
+          "0.01:83003": 0.0,
+          "0.05:83001": 0.0,
+          "0.05:83002": 0.0,
+          "0.05:83003": 0.0
+        },
+        "max_group_recall_with_both_constraints": 0.0,
+        "passing_groups": 0,
+        "total_groups": 6
+      },
+      "new_nominal": {
+        "group_recall_with_both_constraints": {
+          "0.01:83001": 0.561404,
+          "0.01:83002": 0.492063,
+          "0.01:83003": 0.583333,
+          "0.05:83001": 0.333333,
+          "0.05:83002": 0.659004,
+          "0.05:83003": 0.551852
+        },
+        "max_group_recall_with_both_constraints": 0.6590038314176245,
+        "passing_groups": 1,
+        "total_groups": 6
+      },
+      "single_use": {
+        "group_recall_with_both_constraints": {
+          "single_use_p001": 0.02451,
+          "single_use_p005": 0.034014
+        },
+        "max_group_recall_with_both_constraints": 0.034013605442176874,
+        "passing_groups": 0,
+        "total_groups": 2
+      }
+    },
+    "xgb_regularized_weight25": {
+      "new_lawful_rapid_attacker_slow": {
+        "group_recall_with_both_constraints": {
+          "0.01:83001": 0.0,
+          "0.01:83002": 0.0,
+          "0.01:83003": 0.0,
+          "0.05:83001": 0.0,
+          "0.05:83002": 0.057471,
+          "0.05:83003": 0.0
+        },
+        "max_group_recall_with_both_constraints": 0.05747126436781609,
+        "passing_groups": 0,
+        "total_groups": 6
+      },
+      "new_nominal": {
+        "group_recall_with_both_constraints": {
+          "0.01:83001": 0.45614,
+          "0.01:83002": 0.095238,
+          "0.01:83003": 0.483333,
+          "0.05:83001": 0.301587,
+          "0.05:83002": 0.643678,
+          "0.05:83003": 0.462963
+        },
+        "max_group_recall_with_both_constraints": 0.6436781609195402,
+        "passing_groups": 1,
+        "total_groups": 6
+      },
+      "single_use": {
+        "group_recall_with_both_constraints": {
+          "single_use_p001": 0.102941,
+          "single_use_p005": 0.101069
+        },
+        "max_group_recall_with_both_constraints": 0.10294117647058823,
+        "passing_groups": 0,
+        "total_groups": 2
+      }
+    },
+    "xgb_weight25": {
+      "new_lawful_rapid_attacker_slow": {
+        "group_recall_with_both_constraints": {
+          "0.01:83001": 0.0,
+          "0.01:83002": 0.0,
+          "0.01:83003": 0.0,
+          "0.05:83001": 0.0,
+          "0.05:83002": 0.057471,
+          "0.05:83003": 0.0
+        },
+        "max_group_recall_with_both_constraints": 0.05747126436781609,
+        "passing_groups": 0,
+        "total_groups": 6
+      },
+      "new_nominal": {
+        "group_recall_with_both_constraints": {
+          "0.01:83001": 0.368421,
+          "0.01:83002": 0.142857,
+          "0.01:83003": 0.533333,
+          "0.05:83001": 0.289683,
+          "0.05:83002": 0.64751,
+          "0.05:83003": 0.488889
+        },
+        "max_group_recall_with_both_constraints": 0.6475095785440613,
+        "passing_groups": 1,
+        "total_groups": 6
+      },
+      "single_use": {
+        "group_recall_with_both_constraints": {
+          "single_use_p001": 0.102941,
+          "single_use_p005": 0.101069
+        },
+        "max_group_recall_with_both_constraints": 0.10294117647058823,
+        "passing_groups": 0,
+        "total_groups": 2
+      }
+    }
+  },
+  "single_use_public_signal_profiles": {
+    "recipient_out_distinct_destinations_30d": {
+      "ato": {
+        "median": 0.0,
+        "missing_fraction": 0.0,
+        "nonzero_fraction_given_present": 0.0
+      },
+      "legitimate": {
+        "median": 0.0,
+        "missing_fraction": 0.0,
+        "nonzero_fraction_given_present": 0.4941698483128676
+      },
+      "social_engineering": {
+        "median": 0.0,
+        "missing_fraction": 0.0,
+        "nonzero_fraction_given_present": 0.0
+      }
+    },
+    "recipient_seconds_since_last_out": {
+      "ato": {
+        "median": null,
+        "missing_fraction": 1.0,
+        "nonzero_fraction_given_present": null
+      },
+      "legitimate": {
+        "median": 128635.230636,
+        "missing_fraction": 0.5058301516871324,
+        "nonzero_fraction_given_present": 1.0
+      },
+      "social_engineering": {
+        "median": null,
+        "missing_fraction": 1.0,
+        "nonzero_fraction_given_present": null
+      }
+    },
+    "recipient_settled_out_count_30d": {
+      "ato": {
+        "median": 0.0,
+        "missing_fraction": 0.0,
+        "nonzero_fraction_given_present": 0.0
+      },
+      "legitimate": {
+        "median": 0.0,
+        "missing_fraction": 0.0,
+        "nonzero_fraction_given_present": 0.4941698483128676
+      },
+      "social_engineering": {
+        "median": 0.0,
+        "missing_fraction": 0.0,
+        "nonzero_fraction_given_present": 0.0
+      }
+    }
+  },
+  "status": "read_only_development_diagnostic"
+}

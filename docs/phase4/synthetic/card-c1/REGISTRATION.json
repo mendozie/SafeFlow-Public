@@ -1,0 +1,254 @@
+{
+  "schema": "card-c1-registration.v1",
+  "study": "CARD-C1",
+  "date": "2026-10-15",
+  "baseline": "488c2cfd73e0ca17e48b39d1c297d7e6c65f5606",
+  "branch": "research/card-synthetic-c1-20261015",
+  "authorized": "full offline synthetic detection S2; no policy/product/main/PR/merge/deploy",
+  "splits": {
+    "development": {
+      "seeds": [
+        541001,
+        541002,
+        541003
+      ],
+      "components_per_world": 600,
+      "start": "2026-01-01"
+    },
+    "selection": {
+      "seeds": [
+        542001,
+        542002,
+        542003
+      ],
+      "components_per_world": 800,
+      "start": "2026-04-01"
+    },
+    "final": {
+      "seeds": [
+        543001,
+        543002,
+        543003,
+        543004,
+        543005
+      ],
+      "components_per_world": 1200,
+      "start": "2026-07-01"
+    }
+  },
+  "world": {
+    "version": "card-c1-world.v1",
+    "warmup_attempts": 24,
+    "evaluated_attempts_per_card": 21,
+    "merchant_catalogue": 64,
+    "favourite_merchants": 8,
+    "component_strata": {
+      "general": 0.4,
+      "familiar_merchant": 0.2,
+      "profile_mimic": 0.2,
+      "observational_twin": 0.2
+    },
+    "lawful_modes": {
+      "routine": 0.55,
+      "first_merchant": 0.15,
+      "large_familiar": 0.1,
+      "season_burst": 0.2
+    },
+    "profile_median_rub": 2500,
+    "profile_log_sigma": 0.9,
+    "routine_log_sigma": 0.5,
+    "attacker_median_multiplier": 1.5,
+    "attacker_log_sigma": 0.9,
+    "large_familiar_multiplier_range": [
+      3,
+      7
+    ],
+    "season_multiplier_range": [
+      1,
+      3
+    ],
+    "warmup_days": [
+      0,
+      27
+    ],
+    "evaluation_days": [
+      28,
+      34
+    ],
+    "timezone_offset_hours": 3,
+    "label_delay_days": 120,
+    "actor_slot": "uniform among all 21; independent of observations",
+    "truth": "actor differs from owner and has leaked static credential capability without consent",
+    "twin": "two opaque cards with same public schedule/prefix/candidate; label coin cannot alter observations",
+    "merchant_scope": "own-card only; no cross-card or future aggregates",
+    "visibility": "occurred_at equals available_at; no outcome or future labels"
+  },
+  "features": {
+    "baseline": [
+      "log_amount",
+      "sin_hour",
+      "cos_hour",
+      "count_1h",
+      "count_24h",
+      "log_sum_1h",
+      "log_sum_24h"
+    ],
+    "history": [
+      "log_median_30d",
+      "amount_to_median",
+      "merchant_seen",
+      "merchant_count_30d",
+      "merchant_recency_hours",
+      "log_merchant_median",
+      "amount_to_merchant_median",
+      "history_count_30d"
+    ],
+    "ratio_cap": 50,
+    "unknown_merchant_statistics": 0,
+    "ids_as_features": false,
+    "device_or_three_ds": false
+  },
+  "rules": {
+    "R0": "I(amount_minor > 5000000) + I(count_1h >= 4)",
+    "R1_base": {
+      "amount_log_weight": 0.45,
+      "amount_scale_minor": 1000000,
+      "velocity_weight": 0.35,
+      "velocity_scale": 3,
+      "sum_weight": 0.2,
+      "sum_scale_minor": 2000000
+    },
+    "R1_history_addition": {
+      "amount_ratio_log_weight": 0.65,
+      "new_merchant_amount_ratio_weight": 0.45,
+      "merchant_ratio_log_weight": 0.25,
+      "seen_merchant_discount": 0.3,
+      "clip_score_min": 0
+    }
+  },
+  "rf": {
+    "n_estimators": 100,
+    "max_depth": 8,
+    "min_samples_leaf": 5,
+    "max_features": "sqrt",
+    "class_weight": null,
+    "bootstrap": true,
+    "criterion": "gini",
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "hybrid": {
+    "rf_weight": 0.75,
+    "rules_weight": 0.25,
+    "rule_transform": "1-exp(-score/3)",
+    "reuse_rf_scores": true,
+    "additional_fits": 0
+  },
+  "fit_budget": {
+    "maximum": 4,
+    "planned": 2,
+    "refit_train_plus_selection": false,
+    "search": false
+  },
+  "thresholds": {
+    "budgets": [
+      0.001,
+      0.005,
+      0.01
+    ],
+    "primary_budget": 0.005,
+    "selection_empirical_fraction": 0.6,
+    "tie_rule": "whole ties; >= threshold; choose nextafter first excluded negative score toward +inf",
+    "selection_uncertainty_alpha": 0.025,
+    "fpr_guard": "max(paired component-bootstrap upper, zero-cluster envelope when all FP=0)",
+    "unqualified": "never alert and explicit unqualified, never success"
+  },
+  "primary": {
+    "contrasts": [
+      {
+        "name": "history",
+        "treatment": "RF_history",
+        "control": "RF_base"
+      },
+      {
+        "name": "algorithm",
+        "treatment": "RF_history",
+        "control": "R1_history"
+      }
+    ],
+    "minimum_recall_gain": 0.05,
+    "one_sided_alpha_each": 0.025,
+    "lcb_must_exceed": 0,
+    "fwer": 0.05,
+    "final_fpr_actual_and_ucb_must_not_exceed": 0.005,
+    "actual_fpr_cost_difference_max": 0.0005,
+    "all_contrasts_required": true
+  },
+  "subgroups": {
+    "fraud": [
+      "general",
+      "familiar_merchant",
+      "profile_mimic",
+      "observational_twin"
+    ],
+    "lawful": [
+      "routine",
+      "first_merchant",
+      "large_familiar",
+      "season_burst"
+    ],
+    "one_sided_alpha_each": 0.003125,
+    "familywise_checks": 16,
+    "recall_point_margin": -0.05,
+    "recall_lcb_margin": -0.1,
+    "fpr_point_margin": 0.005,
+    "fpr_ucb_margin": 0.01,
+    "all_required": true
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 549001,
+    "cluster": "component incl both twin cards",
+    "stratify": "world; weights fixed",
+    "target": "conditional registered mixture, not new bank or world distribution"
+  },
+  "support": {
+    "final_components": 6000,
+    "final_cards": 7200,
+    "final_fraud_attempts": 6000,
+    "final_lawful_attempts": 145200,
+    "final_evaluated_attempts": 151200,
+    "final_warmup_attempts": 172800,
+    "power_bound": "worst-case paired SD<=1; SE<=1/sqrt(6000); n80% approx3137 at 5pp vs0; not empirical power guarantee"
+  },
+  "execution": {
+    "one_worker": true,
+    "numeric_threads": 1,
+    "qualified_before_development": true,
+    "selection_frozen_before_final": true,
+    "final_once": true,
+    "fresh_process_reproduction": true,
+    "source_hash": "canonical UTF-8 LF for own text sources; raw-file SHA in manifests",
+    "no_external_code_or_models": true
+  },
+  "outcomes": [
+    "TP",
+    "FP",
+    "FN",
+    "TN",
+    "recall",
+    "precision",
+    "FPR",
+    "PR-AUC",
+    "nominal detected amount fraction",
+    "per-card/per-component lawful burden",
+    "cluster-aware intervals",
+    "world and required strata"
+  ],
+  "not_outcomes": [
+    "prevented debits",
+    "settlement",
+    "irrecoverable loss",
+    "real bank effectiveness"
+  ]
+}

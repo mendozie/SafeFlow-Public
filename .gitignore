@@ -1,0 +1,35 @@
+# Private runtime, credentials and database exports
+.local/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.dump
+*.sqlite*
+*.pgpass
+pgpass.conf
+*.log
+
+# Local dependencies and build output
+.venv*/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+playwright-report/
+test-results/
+output/
+.playwright-cli/
+graphify-out/
+.DS_Store
+Thumbs.db

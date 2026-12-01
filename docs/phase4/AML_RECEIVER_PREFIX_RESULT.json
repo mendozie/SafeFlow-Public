@@ -1,0 +1,3848 @@
+{
+  "schema": "safeflow.aml-receiver-result.v1",
+  "date": "09-10-2026",
+  "status": "MEASURED_DEVELOPMENT_RESULT",
+  "registration_sha256": "af27676c89731379992f76b29b7b971fa81e399c5add0b71a96ac19dda6eded2",
+  "producer_commit": "27b6af101e0145a9a609292ce52c0e0f1e07e667",
+  "target": "synthetic laundering among primary ACH/Wire",
+  "fit_calls": 8,
+  "predict_calls": 32,
+  "reload_processes": 8,
+  "load_calls": 16,
+  "call_accounting_complete": true,
+  "source_runtime_admission_wall_s": 3.3827141000001575,
+  "candidates": {
+    "logistic-payment": {
+      "family": "logistic",
+      "view": "payment",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment"
+      ],
+      "status": "VALIDATION_COMPLETE",
+      "fit_wall_s": 1.3527050000011513,
+      "fit_cpu_s": 2.984375,
+      "validation_predict_wall_s": 0.01222799999959534,
+      "model_sha256": "47576d35a7b600fb8b6893554c94eda937c10ca9d77e41936f2f95c4887f77c6",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.9656035161643838,
+          "tp": 7,
+          "fp": 92
+        },
+        "strict": null
+      },
+      "validation": {
+        "ap": 0.021055588791669473,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9656035161643838,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 7,
+              "fp": 92,
+              "flags": 99,
+              "recall": 0.007865168539325843,
+              "fpr": 0.0006041780223677211,
+              "precision": 0.0707070707070707,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 4,
+                "fp": 46,
+                "flags": 50,
+                "recall": 0.008602150537634409,
+                "fpr": 0.0006062123588250023,
+                "precision": 0.08,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 3,
+                "fp": 46,
+                "flags": 49,
+                "recall": 0.007058823529411765,
+                "fpr": 0.0006021572939574825,
+                "precision": 0.061224489795918366,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+            "threshold": null,
+            "pooled": null,
+            "daily": {},
+            "strict_gate": false
+          }
+        }
+      },
+      "reload_process_exit_code": 0,
+      "reload": {
+        "status": "PASS",
+        "fit_calls": 0,
+        "new_process": true,
+        "calls": {
+          "load": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.0018299999974260572
+          },
+          "transform": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.031072499998117564
+          },
+          "predict": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.00040470000021741726
+          }
+        },
+        "load_calls": 1,
+        "load_completed_calls": 1,
+        "transform_calls": 1,
+        "transform_completed_calls": 1,
+        "predict_calls": 1,
+        "predict_completed_calls": 1,
+        "model_sha256": "47576d35a7b600fb8b6893554c94eda937c10ca9d77e41936f2f95c4887f77c6",
+        "sample_sha256": "b34f223e8de467b4e15389686ff6b7af847751d174d084e07271459318eca243",
+        "raw_features_sha256": "e18505fc5ddea82c3b9333c2fd90e5955ecab325235e0f9b7a47444e40485bf7",
+        "rows": 49,
+        "preprocessor_and_estimator_parity": true
+      },
+      "reload_child_accounting": "RECORDED",
+      "development_test_predict_wall_s": 0.01824789999955101,
+      "development-test": {
+        "ap": 0.018559726714641806,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9656035161643838,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 1,
+              "fp": 126,
+              "flags": 127,
+              "recall": 0.0007698229407236335,
+              "fpr": 0.0005601145123002925,
+              "precision": 0.007874015748031496,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 0,
+                "fp": 46,
+                "flags": 46,
+                "recall": 0.0,
+                "fpr": 0.0006027490598424991,
+                "precision": 0.0,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 1,
+                "fp": 65,
+                "flags": 66,
+                "recall": 0.0023923444976076554,
+                "fpr": 0.0005835091341622156,
+                "precision": 0.015151515151515152,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 0,
+                "fp": 15,
+                "flags": 15,
+                "recall": 0.0,
+                "fpr": 0.00040277106492669565,
+                "precision": 0.0,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+            "threshold": null,
+            "pooled": null,
+            "daily": {},
+            "strict_gate": false
+          }
+        }
+      },
+      "format_breakdown": {
+        "ACH": {
+          "ap": 0.01855972671464181,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9656035161643838,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 1,
+                "fp": 126,
+                "flags": 127,
+                "recall": 0.0007698229407236335,
+                "fpr": 0.0007145490118240849,
+                "precision": 0.007874015748031496,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 0,
+                  "fp": 46,
+                  "flags": 46,
+                  "recall": 0.0,
+                  "fpr": 0.000793459136854452,
+                  "precision": 0.0,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 1,
+                  "fp": 65,
+                  "flags": 66,
+                  "recall": 0.0023923444976076554,
+                  "fpr": 0.0007355770318900935,
+                  "precision": 0.015151515151515152,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 0,
+                  "fp": 15,
+                  "flags": 15,
+                  "recall": 0.0,
+                  "fpr": 0.0005000833472245374,
+                  "precision": 0.0,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+              "threshold": null,
+              "pooled": null,
+              "daily": {},
+              "strict_gate": false
+            }
+          }
+        },
+        "Wire": {
+          "ap": 0.0,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9656035161643838,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+              "threshold": null,
+              "pooled": null,
+              "daily": {},
+              "strict_gate": false
+            }
+          }
+        }
+      }
+    },
+    "logistic-sender": {
+      "family": "logistic",
+      "view": "sender",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment",
+        "sender_out_count_log1p",
+        "sender_unique_receivers_log1p",
+        "sender_last_out_minutes_log1p",
+        "sender_history_missing",
+        "sender_receiver_count_log1p",
+        "sender_mean_paid_log1p",
+        "amount_to_sender_mean_log1p",
+        "sender_currency_history_missing",
+        "sender_mean_zero"
+      ],
+      "status": "VALIDATION_COMPLETE",
+      "fit_wall_s": 2.5993831000014325,
+      "fit_cpu_s": 5.9375,
+      "validation_predict_wall_s": 0.01042799999777344,
+      "model_sha256": "a8cc4b416e1b6740d8a320cc186d2473459edc01937df3025527b94ad03831af",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.9894314234357303,
+          "tp": 349,
+          "fp": 127
+        },
+        "strict": {
+          "threshold": 0.9525170829316884,
+          "tp": 389,
+          "fp": 343
+        }
+      },
+      "validation": {
+        "ap": 0.47396513826336945,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9894314234357303,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 349,
+              "fp": 127,
+              "flags": 476,
+              "recall": 0.3921348314606742,
+              "fpr": 0.0008340283569641367,
+              "precision": 0.7331932773109243,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 184,
+                "fp": 73,
+                "flags": 257,
+                "recall": 0.3956989247311828,
+                "fpr": 0.0009620326563961994,
+                "precision": 0.7159533073929961,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 165,
+                "fp": 54,
+                "flags": 219,
+                "recall": 0.38823529411764707,
+                "fpr": 0.000706880301602262,
+                "precision": 0.7534246575342466,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.9525170829316884,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 389,
+              "fp": 343,
+              "flags": 732,
+              "recall": 0.4370786516853933,
+              "fpr": 0.0022525332790448733,
+              "precision": 0.5314207650273224,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 204,
+                "fp": 188,
+                "flags": 392,
+                "recall": 0.43870967741935485,
+                "fpr": 0.002477563553458705,
+                "precision": 0.5204081632653061,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 185,
+                "fp": 155,
+                "flags": 340,
+                "recall": 0.43529411764705883,
+                "fpr": 0.0020290082731176037,
+                "precision": 0.5441176470588235,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          }
+        }
+      },
+      "reload_process_exit_code": 0,
+      "reload": {
+        "status": "PASS",
+        "fit_calls": 0,
+        "new_process": true,
+        "calls": {
+          "load": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.001649499998165993
+          },
+          "transform": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.0326212999971176
+          },
+          "predict": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.0002680000034160912
+          }
+        },
+        "load_calls": 1,
+        "load_completed_calls": 1,
+        "transform_calls": 1,
+        "transform_completed_calls": 1,
+        "predict_calls": 1,
+        "predict_completed_calls": 1,
+        "model_sha256": "a8cc4b416e1b6740d8a320cc186d2473459edc01937df3025527b94ad03831af",
+        "sample_sha256": "54e6a9f34d1b99e90a9871f5d7640c9ef166b34e66b78dd07e6251f4cb02ea51",
+        "raw_features_sha256": "72225c2546a1ddcb86d0c32f56154aa37808bf7fb1a4dc2143762ae5a6ac7194",
+        "rows": 49,
+        "preprocessor_and_estimator_parity": true
+      },
+      "reload_child_accounting": "RECORDED",
+      "development_test_predict_wall_s": 0.020384799998282688,
+      "development-test": {
+        "ap": 0.4243870268786258,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9894314234357303,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 483,
+              "fp": 318,
+              "flags": 801,
+              "recall": 0.371824480369515,
+              "fpr": 0.0014136223405674048,
+              "precision": 0.602996254681648,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 170,
+                "fp": 128,
+                "flags": 298,
+                "recall": 0.3655913978494624,
+                "fpr": 0.0016772147752139104,
+                "precision": 0.5704697986577181,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 154,
+                "fp": 76,
+                "flags": 230,
+                "recall": 0.3684210526315789,
+                "fpr": 0.0006822568337896674,
+                "precision": 0.6695652173913044,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 159,
+                "fp": 114,
+                "flags": 273,
+                "recall": 0.38221153846153844,
+                "fpr": 0.003061060093442887,
+                "precision": 0.5824175824175825,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.9525170829316884,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 529,
+              "fp": 878,
+              "flags": 1407,
+              "recall": 0.40723633564280215,
+              "fpr": 0.0039030201730131495,
+              "precision": 0.3759772565742715,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 185,
+                "fp": 307,
+                "flags": 492,
+                "recall": 0.3978494623655914,
+                "fpr": 0.004022694812427113,
+                "precision": 0.37601626016260165,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 168,
+                "fp": 279,
+                "flags": 447,
+                "recall": 0.4019138755980861,
+                "fpr": 0.002504600745096279,
+                "precision": 0.37583892617449666,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 176,
+                "fp": 292,
+                "flags": 468,
+                "recall": 0.4230769230769231,
+                "fpr": 0.007840610063906342,
+                "precision": 0.37606837606837606,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          }
+        }
+      },
+      "format_breakdown": {
+        "ACH": {
+          "ap": 0.4243870279740755,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9894314234357303,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 483,
+                "fp": 318,
+                "flags": 801,
+                "recall": 0.371824480369515,
+                "fpr": 0.0018033856012703094,
+                "precision": 0.602996254681648,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 170,
+                  "fp": 128,
+                  "flags": 298,
+                  "recall": 0.3655913978494624,
+                  "fpr": 0.0022078862938558663,
+                  "precision": 0.5704697986577181,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 154,
+                  "fp": 76,
+                  "flags": 230,
+                  "recall": 0.3684210526315789,
+                  "fpr": 0.0008600592988253401,
+                  "precision": 0.6695652173913044,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 159,
+                  "fp": 114,
+                  "flags": 273,
+                  "recall": 0.38221153846153844,
+                  "fpr": 0.0038006334389064844,
+                  "precision": 0.5824175824175825,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.9525170829316884,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 529,
+                "fp": 878,
+                "flags": 1407,
+                "recall": 0.40723633564280215,
+                "fpr": 0.004979158987155131,
+                "precision": 0.3759772565742715,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 185,
+                  "fp": 307,
+                  "flags": 492,
+                  "recall": 0.3978494623655914,
+                  "fpr": 0.0052954772829199295,
+                  "precision": 0.37601626016260165,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 168,
+                  "fp": 279,
+                  "flags": 447,
+                  "recall": 0.4019138755980861,
+                  "fpr": 0.003157322952266709,
+                  "precision": 0.37583892617449666,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 176,
+                  "fp": 292,
+                  "flags": 468,
+                  "recall": 0.4230769230769231,
+                  "fpr": 0.009734955825970995,
+                  "precision": 0.37606837606837606,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        },
+        "Wire": {
+          "ap": 0.0,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9894314234357303,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.9525170829316884,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        }
+      }
+    },
+    "logistic-bank_local": {
+      "family": "logistic",
+      "view": "bank_local",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment",
+        "sender_out_count_log1p",
+        "sender_unique_receivers_log1p",
+        "sender_last_out_minutes_log1p",
+        "sender_history_missing",
+        "sender_receiver_count_log1p",
+        "sender_mean_paid_log1p",
+        "amount_to_sender_mean_log1p",
+        "sender_currency_history_missing",
+        "sender_mean_zero",
+        "receiver_in_count_log1p",
+        "receiver_unique_senders_log1p",
+        "receiver_last_in_minutes_log1p",
+        "receiver_in_history_missing",
+        "recipient_out_known",
+        "receiver_out_count_log1p",
+        "receiver_unique_receivers_log1p",
+        "receiver_mean_paid_log1p",
+        "amount_to_receiver_mean_log1p",
+        "receiver_currency_history_missing",
+        "receiver_mean_zero"
+      ],
+      "status": "VALIDATION_COMPLETE",
+      "fit_wall_s": 3.067485499999748,
+      "fit_cpu_s": 8.4375,
+      "validation_predict_wall_s": 0.00976269999955548,
+      "model_sha256": "6cd5dfb189aca2479db59f8659a5a7093d5ca91a59b767628324581a2e6a6de0",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.9874827852744705,
+          "tp": 360,
+          "fp": 128
+        },
+        "strict": {
+          "threshold": 0.9465954826580587,
+          "tp": 397,
+          "fp": 377
+        }
+      },
+      "validation": {
+        "ap": 0.48627448487678837,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9874827852744705,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 360,
+              "fp": 128,
+              "flags": 488,
+              "recall": 0.4044943820224719,
+              "fpr": 0.0008405955093811772,
+              "precision": 0.7377049180327869,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 189,
+                "fp": 73,
+                "flags": 262,
+                "recall": 0.4064516129032258,
+                "fpr": 0.0009620326563961994,
+                "precision": 0.7213740458015268,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 171,
+                "fp": 55,
+                "flags": 226,
+                "recall": 0.4023529411764706,
+                "fpr": 0.0007199706775578594,
+                "precision": 0.7566371681415929,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.9465954826580587,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 397,
+              "fp": 377,
+              "flags": 774,
+              "recall": 0.4460674157303371,
+              "fpr": 0.0024758164612242485,
+              "precision": 0.5129198966408268,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 207,
+                "fp": 201,
+                "flags": 408,
+                "recall": 0.44516129032258067,
+                "fpr": 0.0026488844374744666,
+                "precision": 0.5073529411764706,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 190,
+                "fp": 176,
+                "flags": 366,
+                "recall": 0.4470588235294118,
+                "fpr": 0.0023039061681851504,
+                "precision": 0.5191256830601093,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          }
+        }
+      },
+      "reload_process_exit_code": 0,
+      "reload": {
+        "status": "PASS",
+        "fit_calls": 0,
+        "new_process": true,
+        "calls": {
+          "load": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.0014827000013610814
+          },
+          "transform": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.028444100000342587
+          },
+          "predict": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.00025970000206143595
+          }
+        },
+        "load_calls": 1,
+        "load_completed_calls": 1,
+        "transform_calls": 1,
+        "transform_completed_calls": 1,
+        "predict_calls": 1,
+        "predict_completed_calls": 1,
+        "model_sha256": "6cd5dfb189aca2479db59f8659a5a7093d5ca91a59b767628324581a2e6a6de0",
+        "sample_sha256": "73d95252b89859397072fd81c2b3ba7bbf8a29a61d020640d1b5d3cfcf51bb5d",
+        "raw_features_sha256": "82a7f9afc53c5553f2753597535a379d30311cc94533482f09c28ff53d5abb1f",
+        "rows": 49,
+        "preprocessor_and_estimator_parity": true
+      },
+      "reload_child_accounting": "RECORDED",
+      "development_test_predict_wall_s": 0.029712399998970795,
+      "development-test": {
+        "ap": 0.43734648381107144,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9874827852744705,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 496,
+              "fp": 271,
+              "flags": 767,
+              "recall": 0.38183217859892227,
+              "fpr": 0.0012046907367728513,
+              "precision": 0.6466753585397653,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 176,
+                "fp": 101,
+                "flags": 277,
+                "recall": 0.37849462365591396,
+                "fpr": 0.0013234272835672262,
+                "precision": 0.6353790613718412,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 155,
+                "fp": 77,
+                "flags": 232,
+                "recall": 0.3708133971291866,
+                "fpr": 0.000691233897392163,
+                "precision": 0.6681034482758621,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 165,
+                "fp": 93,
+                "flags": 258,
+                "recall": 0.39663461538461536,
+                "fpr": 0.002497180602545513,
+                "precision": 0.6395348837209303,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.9465954826580587,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 542,
+              "fp": 1084,
+              "flags": 1626,
+              "recall": 0.4172440338722094,
+              "fpr": 0.004818762947091405,
+              "precision": 0.3333333333333333,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 195,
+                "fp": 297,
+                "flags": 492,
+                "recall": 0.41935483870967744,
+                "fpr": 0.0038916624081135266,
+                "precision": 0.39634146341463417,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 171,
+                "fp": 506,
+                "flags": 677,
+                "recall": 0.4090909090909091,
+                "fpr": 0.004542394182862786,
+                "precision": 0.25258493353028066,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 176,
+                "fp": 281,
+                "flags": 457,
+                "recall": 0.4230769230769231,
+                "fpr": 0.0075452446162934325,
+                "precision": 0.3851203501094092,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          }
+        }
+      },
+      "format_breakdown": {
+        "ACH": {
+          "ap": 0.43734649952340726,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9874827852744705,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 496,
+                "fp": 271,
+                "flags": 767,
+                "recall": 0.38183217859892227,
+                "fpr": 0.001536847477812119,
+                "precision": 0.6466753585397653,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 176,
+                  "fp": 101,
+                  "flags": 277,
+                  "recall": 0.37849462365591396,
+                  "fpr": 0.0017421602787456446,
+                  "precision": 0.6353790613718412,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 155,
+                  "fp": 77,
+                  "flags": 232,
+                  "recall": 0.3708133971291866,
+                  "fpr": 0.0008713758685467262,
+                  "precision": 0.6681034482758621,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 165,
+                  "fp": 93,
+                  "flags": 258,
+                  "recall": 0.39663461538461536,
+                  "fpr": 0.0031005167527921322,
+                  "precision": 0.6395348837209303,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.9465954826580587,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 542,
+                "fp": 1084,
+                "flags": 1626,
+                "recall": 0.4172440338722094,
+                "fpr": 0.006147389911248476,
+                "precision": 0.3333333333333333,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 195,
+                  "fp": 297,
+                  "flags": 492,
+                  "recall": 0.41935483870967744,
+                  "fpr": 0.00512298616621244,
+                  "precision": 0.39634146341463417,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 171,
+                  "fp": 506,
+                  "flags": 677,
+                  "recall": 0.4090909090909091,
+                  "fpr": 0.005726184279021343,
+                  "precision": 0.25258493353028066,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 176,
+                  "fp": 281,
+                  "flags": 457,
+                  "recall": 0.4230769230769231,
+                  "fpr": 0.009368228038006335,
+                  "precision": 0.3851203501094092,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        },
+        "Wire": {
+          "ap": 0.0,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9874827852744705,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.9465954826580587,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        }
+      }
+    },
+    "logistic-global": {
+      "family": "logistic",
+      "view": "global",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment",
+        "sender_out_count_log1p",
+        "sender_unique_receivers_log1p",
+        "sender_last_out_minutes_log1p",
+        "sender_history_missing",
+        "sender_receiver_count_log1p",
+        "sender_mean_paid_log1p",
+        "amount_to_sender_mean_log1p",
+        "sender_currency_history_missing",
+        "sender_mean_zero",
+        "receiver_in_count_log1p",
+        "receiver_unique_senders_log1p",
+        "receiver_last_in_minutes_log1p",
+        "receiver_in_history_missing",
+        "recipient_out_known",
+        "receiver_out_count_log1p",
+        "receiver_unique_receivers_log1p",
+        "receiver_mean_paid_log1p",
+        "amount_to_receiver_mean_log1p",
+        "receiver_currency_history_missing",
+        "receiver_mean_zero"
+      ],
+      "status": "VALIDATION_COMPLETE",
+      "fit_wall_s": 3.031238800002029,
+      "fit_cpu_s": 8.171875,
+      "validation_predict_wall_s": 0.01217479999831994,
+      "model_sha256": "a31b59b248cc6e9f47557221a6369d8462d56314fe6b817a26d2dfe59b6c50c9",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.9903942325408102,
+          "tp": 366,
+          "fp": 147
+        },
+        "strict": {
+          "threshold": 0.979399430619032,
+          "tp": 406,
+          "fp": 388
+        }
+      },
+      "validation": {
+        "ap": 0.485709807862877,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9903942325408102,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 366,
+              "fp": 147,
+              "flags": 513,
+              "recall": 0.41123595505617977,
+              "fpr": 0.0009653714053049458,
+              "precision": 0.7134502923976608,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 190,
+                "fp": 75,
+                "flags": 265,
+                "recall": 0.40860215053763443,
+                "fpr": 0.0009883897154755472,
+                "precision": 0.7169811320754716,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 176,
+                "fp": 72,
+                "flags": 248,
+                "recall": 0.41411764705882353,
+                "fpr": 0.000942507068803016,
+                "precision": 0.7096774193548387,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.979399430619032,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 406,
+              "fp": 388,
+              "flags": 794,
+              "recall": 0.45617977528089887,
+              "fpr": 0.0025480551378116935,
+              "precision": 0.5113350125944585,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 210,
+                "fp": 192,
+                "flags": 402,
+                "recall": 0.45161290322580644,
+                "fpr": 0.002530277671617401,
+                "precision": 0.5223880597014925,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 196,
+                "fp": 196,
+                "flags": 392,
+                "recall": 0.4611764705882353,
+                "fpr": 0.0025657136872970993,
+                "precision": 0.5,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          }
+        }
+      },
+      "reload_process_exit_code": 0,
+      "reload": {
+        "status": "PASS",
+        "fit_calls": 0,
+        "new_process": true,
+        "calls": {
+          "load": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.0015639999983250163
+          },
+          "transform": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.028730099998938385
+          },
+          "predict": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.00033009999970090576
+          }
+        },
+        "load_calls": 1,
+        "load_completed_calls": 1,
+        "transform_calls": 1,
+        "transform_completed_calls": 1,
+        "predict_calls": 1,
+        "predict_completed_calls": 1,
+        "model_sha256": "a31b59b248cc6e9f47557221a6369d8462d56314fe6b817a26d2dfe59b6c50c9",
+        "sample_sha256": "d63a340ad51db155aa2eeb48ca2f0ee6527cd357fb57bf3d86c7b0c7adcacf3e",
+        "raw_features_sha256": "6e418c56f36f53ef5e876bb5f55a4de93a10e2e1c970d1c06be98a519b361e8b",
+        "rows": 49,
+        "preprocessor_and_estimator_parity": true
+      },
+      "reload_child_accounting": "RECORDED",
+      "development_test_predict_wall_s": 0.026603300000715535,
+      "development-test": {
+        "ap": 0.44861360367548697,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9903942325408102,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 537,
+              "fp": 498,
+              "flags": 1035,
+              "recall": 0.4133949191685912,
+              "fpr": 0.0022137859295678227,
+              "precision": 0.518840579710145,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 184,
+                "fp": 129,
+                "flags": 313,
+                "recall": 0.3956989247311828,
+                "fpr": 0.001690318015645269,
+                "precision": 0.5878594249201278,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 173,
+                "fp": 157,
+                "flags": 330,
+                "recall": 0.4138755980861244,
+                "fpr": 0.0014093989855918129,
+                "precision": 0.5242424242424243,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 180,
+                "fp": 212,
+                "flags": 392,
+                "recall": 0.4326923076923077,
+                "fpr": 0.005692497717630632,
+                "precision": 0.45918367346938777,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.979399430619032,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 631,
+              "fp": 1216,
+              "flags": 1847,
+              "recall": 0.4857582755966128,
+              "fpr": 0.005405549579025045,
+              "precision": 0.3416350839198701,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 219,
+                "fp": 342,
+                "flags": 561,
+                "recall": 0.47096774193548385,
+                "fpr": 0.0044813082275246665,
+                "precision": 0.39037433155080214,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 202,
+                "fp": 386,
+                "flags": 588,
+                "recall": 0.48325358851674644,
+                "fpr": 0.0034651465505633108,
+                "precision": 0.3435374149659864,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 210,
+                "fp": 488,
+                "flags": 698,
+                "recall": 0.5048076923076923,
+                "fpr": 0.013103485312281832,
+                "precision": 0.3008595988538682,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          }
+        }
+      },
+      "format_breakdown": {
+        "ACH": {
+          "ap": 0.44861360414025014,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9903942325408102,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 537,
+                "fp": 498,
+                "flags": 1035,
+                "recall": 0.4133949191685912,
+                "fpr": 0.002824169903876145,
+                "precision": 0.518840579710145,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 184,
+                  "fp": 129,
+                  "flags": 313,
+                  "recall": 0.3956989247311828,
+                  "fpr": 0.0022251354055266154,
+                  "precision": 0.5878594249201278,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 173,
+                  "fp": 157,
+                  "flags": 330,
+                  "recall": 0.4138755980861244,
+                  "fpr": 0.0017767014462576104,
+                  "precision": 0.5242424242424243,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 180,
+                  "fp": 212,
+                  "flags": 392,
+                  "recall": 0.4326923076923077,
+                  "fpr": 0.007067844640773462,
+                  "precision": 0.45918367346938777,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.979399430619032,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 631,
+                "fp": 1216,
+                "flags": 1847,
+                "recall": 0.4857582755966128,
+                "fpr": 0.006895965066492755,
+                "precision": 0.3416350839198701,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 219,
+                  "fp": 342,
+                  "flags": 561,
+                  "recall": 0.47096774193548385,
+                  "fpr": 0.0058991961913961435,
+                  "precision": 0.39037433155080214,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 202,
+                  "fp": 386,
+                  "flags": 588,
+                  "recall": 0.48325358851674644,
+                  "fpr": 0.004368195912455017,
+                  "precision": 0.3435374149659864,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 210,
+                  "fp": 488,
+                  "flags": 698,
+                  "recall": 0.5048076923076923,
+                  "fpr": 0.01626937822970495,
+                  "precision": 0.3008595988538682,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        },
+        "Wire": {
+          "ap": 0.0,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9903942325408102,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.979399430619032,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        }
+      }
+    },
+    "hgb-payment": {
+      "family": "hgb",
+      "view": "payment",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment"
+      ],
+      "status": "VALIDATION_COMPLETE",
+      "fit_wall_s": 2.5091915000011795,
+      "fit_cpu_s": 9.390625,
+      "validation_predict_wall_s": 0.666951600000175,
+      "model_sha256": "d13e4bbe25f0f548f2caaee4f399851ab6e97947aede080b31e799772e20df64",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.9418670128296502,
+          "tp": 40,
+          "fp": 141
+        },
+        "strict": null
+      },
+      "validation": {
+        "ap": 0.07751403836841349,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9418670128296502,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 40,
+              "fp": 141,
+              "flags": 181,
+              "recall": 0.0449438202247191,
+              "fpr": 0.000925968490802703,
+              "precision": 0.22099447513812154,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 19,
+                "fp": 74,
+                "flags": 93,
+                "recall": 0.04086021505376344,
+                "fpr": 0.0009752111859358733,
+                "precision": 0.20430107526881722,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 21,
+                "fp": 67,
+                "flags": 88,
+                "recall": 0.04941176470588235,
+                "fpr": 0.0008770551890250288,
+                "precision": 0.23863636363636365,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+            "threshold": null,
+            "pooled": null,
+            "daily": {},
+            "strict_gate": false
+          }
+        }
+      },
+      "reload_process_exit_code": 0,
+      "reload": {
+        "status": "PASS",
+        "fit_calls": 0,
+        "new_process": true,
+        "calls": {
+          "load": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.02251819999946747
+          },
+          "transform": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.04644180000104825
+          },
+          "predict": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.005082399999082554
+          }
+        },
+        "load_calls": 1,
+        "load_completed_calls": 1,
+        "transform_calls": 1,
+        "transform_completed_calls": 1,
+        "predict_calls": 1,
+        "predict_completed_calls": 1,
+        "model_sha256": "d13e4bbe25f0f548f2caaee4f399851ab6e97947aede080b31e799772e20df64",
+        "sample_sha256": "696e6e3b8870920b37210b1de18defa1443aeff7db2643b35c25dce245c4c030",
+        "raw_features_sha256": "e18505fc5ddea82c3b9333c2fd90e5955ecab325235e0f9b7a47444e40485bf7",
+        "rows": 49,
+        "preprocessor_and_estimator_parity": true
+      },
+      "reload_child_accounting": "RECORDED",
+      "development_test_predict_wall_s": 1.0135652000026312,
+      "development-test": {
+        "ap": 0.06732362192377926,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9418670128296502,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 63,
+              "fp": 219,
+              "flags": 282,
+              "recall": 0.04849884526558892,
+              "fpr": 0.000973532366617175,
+              "precision": 0.22340425531914893,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 19,
+                "fp": 86,
+                "flags": 105,
+                "recall": 0.04086021505376344,
+                "fpr": 0.001126878677096846,
+                "precision": 0.18095238095238095,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 25,
+                "fp": 98,
+                "flags": 123,
+                "recall": 0.05980861244019139,
+                "fpr": 0.0008797522330445711,
+                "precision": 0.2032520325203252,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 19,
+                "fp": 35,
+                "flags": 54,
+                "recall": 0.04567307692307692,
+                "fpr": 0.0009397991514956232,
+                "precision": 0.35185185185185186,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+            "threshold": null,
+            "pooled": null,
+            "daily": {},
+            "strict_gate": false
+          }
+        }
+      },
+      "format_breakdown": {
+        "ACH": {
+          "ap": 0.06732362204776692,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9418670128296502,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 63,
+                "fp": 219,
+                "flags": 282,
+                "recall": 0.04849884526558892,
+                "fpr": 0.0012419542348370998,
+                "precision": 0.22340425531914893,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 19,
+                  "fp": 86,
+                  "flags": 105,
+                  "recall": 0.04086021505376344,
+                  "fpr": 0.0014834236036844102,
+                  "precision": 0.18095238095238095,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 25,
+                  "fp": 98,
+                  "flags": 123,
+                  "recall": 0.05980861244019139,
+                  "fpr": 0.0011090238326958333,
+                  "precision": 0.2032520325203252,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 19,
+                  "fp": 35,
+                  "flags": 54,
+                  "recall": 0.04567307692307692,
+                  "fpr": 0.0011668611435239206,
+                  "precision": 0.35185185185185186,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+              "threshold": null,
+              "pooled": null,
+              "daily": {},
+              "strict_gate": false
+            }
+          }
+        },
+        "Wire": {
+          "ap": 0.0,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9418670128296502,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+              "threshold": null,
+              "pooled": null,
+              "daily": {},
+              "strict_gate": false
+            }
+          }
+        }
+      }
+    },
+    "hgb-sender": {
+      "family": "hgb",
+      "view": "sender",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment",
+        "sender_out_count_log1p",
+        "sender_unique_receivers_log1p",
+        "sender_last_out_minutes_log1p",
+        "sender_history_missing",
+        "sender_receiver_count_log1p",
+        "sender_mean_paid_log1p",
+        "amount_to_sender_mean_log1p",
+        "sender_currency_history_missing",
+        "sender_mean_zero"
+      ],
+      "status": "VALIDATION_COMPLETE",
+      "fit_wall_s": 3.727438499998243,
+      "fit_cpu_s": 14.03125,
+      "validation_predict_wall_s": 0.6899179000029108,
+      "model_sha256": "606f5519b8423bc08f2bd0190b2775ef7fbd1298d21c79496a29f8e97fb5f510",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.9420381426011787,
+          "tp": 429,
+          "fp": 121
+        },
+        "strict": {
+          "threshold": 0.9017106654523552,
+          "tp": 488,
+          "fp": 400
+        }
+      },
+      "validation": {
+        "ap": 0.5896463737299042,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9420381426011787,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 429,
+              "fp": 121,
+              "flags": 550,
+              "recall": 0.4820224719101124,
+              "fpr": 0.0007946254424618941,
+              "precision": 0.78,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 220,
+                "fp": 75,
+                "flags": 295,
+                "recall": 0.4731182795698925,
+                "fpr": 0.0009883897154755472,
+                "precision": 0.7457627118644068,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 209,
+                "fp": 46,
+                "flags": 255,
+                "recall": 0.49176470588235294,
+                "fpr": 0.0006021572939574825,
+                "precision": 0.8196078431372549,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.9017106654523552,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 488,
+              "fp": 400,
+              "flags": 888,
+              "recall": 0.5483146067415731,
+              "fpr": 0.0026268609668161787,
+              "precision": 0.5495495495495496,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 249,
+                "fp": 243,
+                "flags": 492,
+                "recall": 0.535483870967742,
+                "fpr": 0.003202382678140773,
+                "precision": 0.5060975609756098,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 239,
+                "fp": 157,
+                "flags": 396,
+                "recall": 0.5623529411764706,
+                "fpr": 0.0020551890250287987,
+                "precision": 0.6035353535353535,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          }
+        }
+      },
+      "reload_process_exit_code": 0,
+      "reload": {
+        "status": "PASS",
+        "fit_calls": 0,
+        "new_process": true,
+        "calls": {
+          "load": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.022832099999504862
+          },
+          "transform": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.03910900000119
+          },
+          "predict": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.005599000000074739
+          }
+        },
+        "load_calls": 1,
+        "load_completed_calls": 1,
+        "transform_calls": 1,
+        "transform_completed_calls": 1,
+        "predict_calls": 1,
+        "predict_completed_calls": 1,
+        "model_sha256": "606f5519b8423bc08f2bd0190b2775ef7fbd1298d21c79496a29f8e97fb5f510",
+        "sample_sha256": "1ef325a53cf98b658312a18e63905c1812e4a639a342c34183fb5df23fbda026",
+        "raw_features_sha256": "72225c2546a1ddcb86d0c32f56154aa37808bf7fb1a4dc2143762ae5a6ac7194",
+        "rows": 49,
+        "preprocessor_and_estimator_parity": true
+      },
+      "reload_child_accounting": "RECORDED",
+      "development_test_predict_wall_s": 1.1711184999985562,
+      "development-test": {
+        "ap": 0.5742992572065271,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9420381426011787,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 603,
+              "fp": 124,
+              "flags": 727,
+              "recall": 0.46420323325635104,
+              "fpr": 0.0005512238057558434,
+              "precision": 0.8294360385144429,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 217,
+                "fp": 41,
+                "flags": 258,
+                "recall": 0.4666666666666667,
+                "fpr": 0.0005372328576857057,
+                "precision": 0.8410852713178295,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 193,
+                "fp": 47,
+                "flags": 240,
+                "recall": 0.46172248803827753,
+                "fpr": 0.00042192198931729433,
+                "precision": 0.8041666666666667,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 193,
+                "fp": 36,
+                "flags": 229,
+                "recall": 0.4639423076923077,
+                "fpr": 0.0009666505558240696,
+                "precision": 0.8427947598253275,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.9017106654523552,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 663,
+              "fp": 462,
+              "flags": 1125,
+              "recall": 0.5103926096997691,
+              "fpr": 0.0020537532117677394,
+              "precision": 0.5893333333333334,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 240,
+                "fp": 162,
+                "flags": 402,
+                "recall": 0.5161290322580645,
+                "fpr": 0.0021227249498801054,
+                "precision": 0.5970149253731343,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 214,
+                "fp": 154,
+                "flags": 368,
+                "recall": 0.5119617224880383,
+                "fpr": 0.001382467794784326,
+                "precision": 0.5815217391304348,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 209,
+                "fp": 146,
+                "flags": 355,
+                "recall": 0.5024038461538461,
+                "fpr": 0.003920305031953171,
+                "precision": 0.5887323943661972,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          }
+        }
+      },
+      "format_breakdown": {
+        "ACH": {
+          "ap": 0.5743008202312765,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9420381426011787,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 603,
+                "fp": 124,
+                "flags": 727,
+                "recall": 0.46420323325635104,
+                "fpr": 0.0007032069640173533,
+                "precision": 0.8294360385144429,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 217,
+                  "fp": 41,
+                  "flags": 258,
+                  "recall": 0.4666666666666667,
+                  "fpr": 0.0007072135785007072,
+                  "precision": 0.8410852713178295,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 193,
+                  "fp": 47,
+                  "flags": 240,
+                  "recall": 0.46172248803827753,
+                  "fpr": 0.0005318787769051446,
+                  "precision": 0.8041666666666667,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 193,
+                  "fp": 36,
+                  "flags": 229,
+                  "recall": 0.4639423076923077,
+                  "fpr": 0.0012002000333388898,
+                  "precision": 0.8427947598253275,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.9017106654523552,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 663,
+                "fp": 462,
+                "flags": 1125,
+                "recall": 0.5103926096997691,
+                "fpr": 0.0026200130433549776,
+                "precision": 0.5893333333333334,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 240,
+                  "fp": 162,
+                  "flags": 402,
+                  "recall": 0.5161290322580645,
+                  "fpr": 0.002794356090661331,
+                  "precision": 0.5970149253731343,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 214,
+                  "fp": 154,
+                  "flags": 368,
+                  "recall": 0.5119617224880383,
+                  "fpr": 0.0017427517370934523,
+                  "precision": 0.5815217391304348,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 209,
+                  "fp": 146,
+                  "flags": 355,
+                  "recall": 0.5024038461538461,
+                  "fpr": 0.004867477912985497,
+                  "precision": 0.5887323943661972,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        },
+        "Wire": {
+          "ap": 0.0,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9420381426011787,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.9017106654523552,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        }
+      }
+    },
+    "hgb-bank_local": {
+      "family": "hgb",
+      "view": "bank_local",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment",
+        "sender_out_count_log1p",
+        "sender_unique_receivers_log1p",
+        "sender_last_out_minutes_log1p",
+        "sender_history_missing",
+        "sender_receiver_count_log1p",
+        "sender_mean_paid_log1p",
+        "amount_to_sender_mean_log1p",
+        "sender_currency_history_missing",
+        "sender_mean_zero",
+        "receiver_in_count_log1p",
+        "receiver_unique_senders_log1p",
+        "receiver_last_in_minutes_log1p",
+        "receiver_in_history_missing",
+        "recipient_out_known",
+        "receiver_out_count_log1p",
+        "receiver_unique_receivers_log1p",
+        "receiver_mean_paid_log1p",
+        "amount_to_receiver_mean_log1p",
+        "receiver_currency_history_missing",
+        "receiver_mean_zero"
+      ],
+      "status": "VALIDATION_COMPLETE",
+      "fit_wall_s": 5.032809299998917,
+      "fit_cpu_s": 19.078125,
+      "validation_predict_wall_s": 0.7519835000020976,
+      "model_sha256": "de6e928bd9fbee187784df54fd3b67dd3fd0f0ab56a8fd5a7e24ac894290fc41",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.9360961029747609,
+          "tp": 432,
+          "fp": 130
+        },
+        "strict": {
+          "threshold": 0.8992331178709388,
+          "tp": 494,
+          "fp": 420
+        }
+      },
+      "validation": {
+        "ap": 0.5936780841767222,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9360961029747609,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 432,
+              "fp": 130,
+              "flags": 562,
+              "recall": 0.4853932584269663,
+              "fpr": 0.0008537298142152582,
+              "precision": 0.7686832740213523,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 220,
+                "fp": 75,
+                "flags": 295,
+                "recall": 0.4731182795698925,
+                "fpr": 0.0009883897154755472,
+                "precision": 0.7457627118644068,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 212,
+                "fp": 55,
+                "flags": 267,
+                "recall": 0.4988235294117647,
+                "fpr": 0.0007199706775578594,
+                "precision": 0.7940074906367042,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.8992331178709388,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 494,
+              "fp": 420,
+              "flags": 914,
+              "recall": 0.5550561797752809,
+              "fpr": 0.002758204015156988,
+              "precision": 0.5404814004376368,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 252,
+                "fp": 240,
+                "flags": 492,
+                "recall": 0.5419354838709678,
+                "fpr": 0.003162847089521751,
+                "precision": 0.5121951219512195,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 242,
+                "fp": 180,
+                "flags": 422,
+                "recall": 0.5694117647058824,
+                "fpr": 0.00235626767200754,
+                "precision": 0.5734597156398105,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          }
+        }
+      },
+      "reload_process_exit_code": 0,
+      "reload": {
+        "status": "PASS",
+        "fit_calls": 0,
+        "new_process": true,
+        "calls": {
+          "load": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.01991679999991902
+          },
+          "transform": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.030821100001048762
+          },
+          "predict": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.004041600001073675
+          }
+        },
+        "load_calls": 1,
+        "load_completed_calls": 1,
+        "transform_calls": 1,
+        "transform_completed_calls": 1,
+        "predict_calls": 1,
+        "predict_completed_calls": 1,
+        "model_sha256": "de6e928bd9fbee187784df54fd3b67dd3fd0f0ab56a8fd5a7e24ac894290fc41",
+        "sample_sha256": "b26e226b08c6c58274380d6424b0bed1f5540131d99c98b3b6903969ca3d390d",
+        "raw_features_sha256": "82a7f9afc53c5553f2753597535a379d30311cc94533482f09c28ff53d5abb1f",
+        "rows": 49,
+        "preprocessor_and_estimator_parity": true
+      },
+      "reload_child_accounting": "RECORDED",
+      "development_test_predict_wall_s": 1.3917128999964916,
+      "development-test": {
+        "ap": 0.5801804976463911,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9360961029747609,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 594,
+              "fp": 150,
+              "flags": 744,
+              "recall": 0.45727482678983833,
+              "fpr": 0.0006668029908336816,
+              "precision": 0.7983870967741935,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 217,
+                "fp": 61,
+                "flags": 278,
+                "recall": 0.4666666666666667,
+                "fpr": 0.0007992976663128791,
+                "precision": 0.7805755395683454,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 191,
+                "fp": 42,
+                "flags": 233,
+                "recall": 0.4569377990430622,
+                "fpr": 0.0003770366713048162,
+                "precision": 0.8197424892703863,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 186,
+                "fp": 47,
+                "flags": 233,
+                "recall": 0.44711538461538464,
+                "fpr": 0.0012620160034369798,
+                "precision": 0.7982832618025751,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.8992331178709388,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 679,
+              "fp": 497,
+              "flags": 1176,
+              "recall": 0.5227097767513472,
+              "fpr": 0.0022093405762955982,
+              "precision": 0.5773809523809523,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 240,
+                "fp": 191,
+                "flags": 431,
+                "recall": 0.5161290322580645,
+                "fpr": 0.002502718922389507,
+                "precision": 0.5568445475638051,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 225,
+                "fp": 141,
+                "flags": 366,
+                "recall": 0.5382775119617225,
+                "fpr": 0.001265765967951883,
+                "precision": 0.6147540983606558,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 214,
+                "fp": 165,
+                "flags": 379,
+                "recall": 0.5144230769230769,
+                "fpr": 0.004430481714193652,
+                "precision": 0.5646437994722955,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          }
+        }
+      },
+      "format_breakdown": {
+        "ACH": {
+          "ap": 0.5801829628172485,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9360961029747609,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 594,
+                "fp": 150,
+                "flags": 744,
+                "recall": 0.45727482678983833,
+                "fpr": 0.000850653585504863,
+                "precision": 0.7983870967741935,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 217,
+                  "fp": 61,
+                  "flags": 278,
+                  "recall": 0.4666666666666667,
+                  "fpr": 0.0010521958119156863,
+                  "precision": 0.7805755395683454,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 191,
+                  "fp": 42,
+                  "flags": 233,
+                  "recall": 0.4569377990430622,
+                  "fpr": 0.00047529592829821427,
+                  "precision": 0.8197424892703863,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 186,
+                  "fp": 47,
+                  "flags": 233,
+                  "recall": 0.44711538461538464,
+                  "fpr": 0.0015669278213035506,
+                  "precision": 0.7982832618025751,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.8992331178709388,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 679,
+                "fp": 497,
+                "flags": 1176,
+                "recall": 0.5227097767513472,
+                "fpr": 0.002818498879972779,
+                "precision": 0.5773809523809523,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 240,
+                  "fp": 191,
+                  "flags": 431,
+                  "recall": 0.5161290322580645,
+                  "fpr": 0.0032945803291130507,
+                  "precision": 0.5568445475638051,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 225,
+                  "fp": 141,
+                  "flags": 366,
+                  "recall": 0.5382775119617225,
+                  "fpr": 0.0015956363307154334,
+                  "precision": 0.6147540983606558,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 214,
+                  "fp": 165,
+                  "flags": 379,
+                  "recall": 0.5144230769230769,
+                  "fpr": 0.005500916819469912,
+                  "precision": 0.5646437994722955,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        },
+        "Wire": {
+          "ap": 0.0,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.9360961029747609,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.8992331178709388,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        }
+      }
+    },
+    "hgb-global": {
+      "family": "hgb",
+      "view": "global",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment",
+        "sender_out_count_log1p",
+        "sender_unique_receivers_log1p",
+        "sender_last_out_minutes_log1p",
+        "sender_history_missing",
+        "sender_receiver_count_log1p",
+        "sender_mean_paid_log1p",
+        "amount_to_sender_mean_log1p",
+        "sender_currency_history_missing",
+        "sender_mean_zero",
+        "receiver_in_count_log1p",
+        "receiver_unique_senders_log1p",
+        "receiver_last_in_minutes_log1p",
+        "receiver_in_history_missing",
+        "recipient_out_known",
+        "receiver_out_count_log1p",
+        "receiver_unique_receivers_log1p",
+        "receiver_mean_paid_log1p",
+        "amount_to_receiver_mean_log1p",
+        "receiver_currency_history_missing",
+        "receiver_mean_zero"
+      ],
+      "status": "VALIDATION_COMPLETE",
+      "fit_wall_s": 7.409201200000098,
+      "fit_cpu_s": 22.640625,
+      "validation_predict_wall_s": 1.8835297000005085,
+      "model_sha256": "a9b23f2b4bcdf3c06f5b5fd63bc1405a0f528607b876c5d4d45acf63bb58d2cc",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.957730676332827,
+          "tp": 473,
+          "fp": 146
+        },
+        "strict": {
+          "threshold": 0.9201686123171929,
+          "tp": 551,
+          "fp": 547
+        }
+      },
+      "validation": {
+        "ap": 0.6296282100545147,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.957730676332827,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 473,
+              "fp": 146,
+              "flags": 619,
+              "recall": 0.5314606741573034,
+              "fpr": 0.0009588042528879052,
+              "precision": 0.7641357027463651,
+              "gate": false
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 239,
+                "fp": 75,
+                "flags": 314,
+                "recall": 0.513978494623656,
+                "fpr": 0.0009883897154755472,
+                "precision": 0.7611464968152867,
+                "gate": false
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 234,
+                "fp": 71,
+                "flags": 305,
+                "recall": 0.5505882352941176,
+                "fpr": 0.0009294166928474186,
+                "precision": 0.7672131147540984,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.9201686123171929,
+            "pooled": {
+              "rows": 153163,
+              "positive": 890,
+              "negative": 152273,
+              "tp": 551,
+              "fp": 547,
+              "flags": 1098,
+              "recall": 0.6191011235955056,
+              "fpr": 0.0035922323721211246,
+              "precision": 0.5018214936247724,
+              "gate": true
+            },
+            "daily": {
+              "6": {
+                "rows": 76346,
+                "positive": 465,
+                "negative": 75881,
+                "tp": 280,
+                "fp": 277,
+                "flags": 557,
+                "recall": 0.6021505376344086,
+                "fpr": 0.003650452682489688,
+                "precision": 0.5026929982046678,
+                "gate": true
+              },
+              "7": {
+                "rows": 76817,
+                "positive": 425,
+                "negative": 76392,
+                "tp": 271,
+                "fp": 270,
+                "flags": 541,
+                "recall": 0.6376470588235295,
+                "fpr": 0.00353440150801131,
+                "precision": 0.5009242144177449,
+                "gate": true
+              }
+            },
+            "strict_gate": true
+          }
+        }
+      },
+      "reload_process_exit_code": 0,
+      "reload": {
+        "status": "PASS",
+        "fit_calls": 0,
+        "new_process": true,
+        "calls": {
+          "load": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.019634700001915917
+          },
+          "transform": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.032847600003151456
+          },
+          "predict": {
+            "attempted": 1,
+            "completed": 1,
+            "wall_s": 0.004081800001586089
+          }
+        },
+        "load_calls": 1,
+        "load_completed_calls": 1,
+        "transform_calls": 1,
+        "transform_completed_calls": 1,
+        "predict_calls": 1,
+        "predict_completed_calls": 1,
+        "model_sha256": "a9b23f2b4bcdf3c06f5b5fd63bc1405a0f528607b876c5d4d45acf63bb58d2cc",
+        "sample_sha256": "2f085a28d1f1e5040566aea5dbafc0c04c2b284c5b8874596f130ea400dfd587",
+        "raw_features_sha256": "6e418c56f36f53ef5e876bb5f55a4de93a10e2e1c970d1c06be98a519b361e8b",
+        "rows": 49,
+        "preprocessor_and_estimator_parity": true
+      },
+      "reload_child_accounting": "RECORDED",
+      "development_test_predict_wall_s": 1.1343769000013708,
+      "development-test": {
+        "ap": 0.6117109466599203,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.957730676332827,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 659,
+              "fp": 199,
+              "flags": 858,
+              "recall": 0.5073133179368745,
+              "fpr": 0.0008846253011726842,
+              "precision": 0.7680652680652681,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 240,
+                "fp": 71,
+                "flags": 311,
+                "recall": 0.5161290322580645,
+                "fpr": 0.0009303300706264659,
+                "precision": 0.7717041800643086,
+                "gate": false
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 208,
+                "fp": 60,
+                "flags": 268,
+                "recall": 0.49760765550239233,
+                "fpr": 0.0005386238161497374,
+                "precision": 0.7761194029850746,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 211,
+                "fp": 68,
+                "flags": 279,
+                "recall": 0.5072115384615384,
+                "fpr": 0.0018258954943343537,
+                "precision": 0.7562724014336918,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.9201686123171929,
+            "pooled": {
+              "rows": 226253,
+              "positive": 1299,
+              "negative": 224954,
+              "tp": 769,
+              "fp": 739,
+              "flags": 1508,
+              "recall": 0.5919938414164743,
+              "fpr": 0.0032851160681739377,
+              "precision": 0.5099469496021221,
+              "gate": false
+            },
+            "daily": {
+              "8": {
+                "rows": 76782,
+                "positive": 465,
+                "negative": 76317,
+                "tp": 279,
+                "fp": 271,
+                "flags": 550,
+                "recall": 0.6,
+                "fpr": 0.003550978156898201,
+                "precision": 0.5072727272727273,
+                "gate": true
+              },
+              "9": {
+                "rows": 111813,
+                "positive": 418,
+                "negative": 111395,
+                "tp": 249,
+                "fp": 241,
+                "flags": 490,
+                "recall": 0.5956937799043063,
+                "fpr": 0.0021634723282014452,
+                "precision": 0.5081632653061224,
+                "gate": false
+              },
+              "10": {
+                "rows": 37658,
+                "positive": 416,
+                "negative": 37242,
+                "tp": 241,
+                "fp": 227,
+                "flags": 468,
+                "recall": 0.5793269230769231,
+                "fpr": 0.006095268782557328,
+                "precision": 0.5149572649572649,
+                "gate": false
+              }
+            },
+            "strict_gate": false
+          }
+        }
+      },
+      "format_breakdown": {
+        "ACH": {
+          "ap": 0.6117140867146893,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.957730676332827,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 659,
+                "fp": 199,
+                "flags": 858,
+                "recall": 0.5073133179368745,
+                "fpr": 0.0011285337567697848,
+                "precision": 0.7680652680652681,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 240,
+                  "fp": 71,
+                  "flags": 311,
+                  "recall": 0.5161290322580645,
+                  "fpr": 0.001224686928623176,
+                  "precision": 0.7717041800643086,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 208,
+                  "fp": 60,
+                  "flags": 268,
+                  "recall": 0.49760765550239233,
+                  "fpr": 0.0006789941832831632,
+                  "precision": 0.7761194029850746,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 211,
+                  "fp": 68,
+                  "flags": 279,
+                  "recall": 0.5072115384615384,
+                  "fpr": 0.002267044507417903,
+                  "precision": 0.7562724014336918,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.9201686123171929,
+              "pooled": {
+                "rows": 177634,
+                "positive": 1299,
+                "negative": 176335,
+                "tp": 769,
+                "fp": 739,
+                "flags": 1508,
+                "recall": 0.5919938414164743,
+                "fpr": 0.004190886664587291,
+                "precision": 0.5099469496021221,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 58439,
+                  "positive": 465,
+                  "negative": 57974,
+                  "tp": 279,
+                  "fp": 271,
+                  "flags": 550,
+                  "recall": 0.6,
+                  "fpr": 0.004674509262772967,
+                  "precision": 0.5072727272727273,
+                  "gate": true
+                },
+                "9": {
+                  "rows": 88784,
+                  "positive": 418,
+                  "negative": 88366,
+                  "tp": 249,
+                  "fp": 241,
+                  "flags": 490,
+                  "recall": 0.5956937799043063,
+                  "fpr": 0.0027272933028540387,
+                  "precision": 0.5081632653061224,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 30411,
+                  "positive": 416,
+                  "negative": 29995,
+                  "tp": 241,
+                  "fp": 227,
+                  "flags": 468,
+                  "recall": 0.5793269230769231,
+                  "fpr": 0.007567927987998,
+                  "precision": 0.5149572649572649,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        },
+        "Wire": {
+          "ap": 0.0,
+          "operating_points": {
+            "fpr_001": {
+              "status": "EVALUATED",
+              "threshold": 0.957730676332827,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            },
+            "strict": {
+              "status": "EVALUATED",
+              "threshold": 0.9201686123171929,
+              "pooled": {
+                "rows": 48619,
+                "positive": 0,
+                "negative": 48619,
+                "tp": 0,
+                "fp": 0,
+                "flags": 0,
+                "recall": null,
+                "fpr": 0.0,
+                "precision": null,
+                "gate": false
+              },
+              "daily": {
+                "8": {
+                  "rows": 18343,
+                  "positive": 0,
+                  "negative": 18343,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "9": {
+                  "rows": 23029,
+                  "positive": 0,
+                  "negative": 23029,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                },
+                "10": {
+                  "rows": 7247,
+                  "positive": 0,
+                  "negative": 7247,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false
+                }
+              },
+              "strict_gate": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "payment_quality_improved": false,
+  "native_activation": false,
+  "calls": {
+    "preprocess_fit": {
+      "attempted": 8,
+      "completed": 8,
+      "wall_s": 1.8067031000064162
+    },
+    "transform": {
+      "attempted": 24,
+      "completed": 24,
+      "wall_s": 1.7146818000037456
+    },
+    "fit": {
+      "attempted": 8,
+      "completed": 8,
+      "wall_s": 28.71268169999894
+    },
+    "predict": {
+      "attempted": 32,
+      "completed": 32,
+      "wall_s": 8.857551400004013
+    },
+    "reload_process": {
+      "attempted": 8,
+      "completed": 8,
+      "wall_s": 20.438744800008863
+    },
+    "load": {
+      "attempted": 16,
+      "completed": 16,
+      "wall_s": 0.21866439999212162
+    }
+  },
+  "preprocess_fit_calls": 8,
+  "preprocess_fit_completed_calls": 8,
+  "transform_calls": 24,
+  "transform_completed_calls": 24,
+  "fit_completed_calls": 8,
+  "predict_completed_calls": 32,
+  "reload_process_calls": 8,
+  "reload_process_completed_calls": 8,
+  "load_completed_calls": 16,
+  "selected_family": "hgb",
+  "contrasts": {
+    "logistic": {
+      "status": "MEASURED",
+      "pooled_recall_delta": 0.01000769822940728,
+      "daily_recall_delta": {
+        "8": 0.01290322580645159,
+        "9": 0.002392344497607668,
+        "10": 0.014423076923076927
+      },
+      "daily_burden_pass": false,
+      "utility_signal": false
+    },
+    "hgb": {
+      "status": "MEASURED",
+      "pooled_recall_delta": -0.006928406466512715,
+      "daily_recall_delta": {
+        "8": 0.0,
+        "9": -0.004784688995215336,
+        "10": -0.016826923076923073
+      },
+      "daily_burden_pass": false,
+      "utility_signal": false
+    }
+  },
+  "final_source_producer_runtime_registration_check": "PASS",
+  "elapsed_wall_s": 291.61147340000025
+}

@@ -1,0 +1,155 @@
+{
+  "schema": "safeflow.aml-li-control40-admission.v1",
+  "status": "CONTROL40_ADMITTED",
+  "source": {
+    "version": 8,
+    "file": "LI-Small_Trans.csv",
+    "bytes": 650422357,
+    "sha256": "f7a9940339c78b5d1476071505b5867c0f5319640b9c4279d13f531bf965319d"
+  },
+  "producer": {
+    "bytes": 75795,
+    "sha256": "249dbdd3ec60dd15fb42ecd0f9c3833278e09cc8ef260170275b4ff36e555704"
+  },
+  "census": {
+    "status": "COMPLETE_MODEL_FREE_CENSUS",
+    "complete": true,
+    "exit_code": 0,
+    "qualifier_exit_code": 0,
+    "full_primary_history_rows": 6923826,
+    "target_rows": 1024925
+  },
+  "input_pins": {
+    "features": {
+      "bytes": 47824989,
+      "sha256": "036f1fc6c6bcd0b0d6cfc6d1095d1269679bc72f4430ab127690afad8eb6d184"
+    },
+    "mapping": {
+      "bytes": 3179308,
+      "sha256": "6d8677250732c93989463318f15e578f04b4acfa5db0dd02e9a2f899b807077a"
+    },
+    "census": {
+      "bytes": 1049305,
+      "sha256": "a2a82222467b62025fb1fe1e6cd7dcad6618cbe59e5d84edf62d5e0231e0579e"
+    },
+    "contract": {
+      "bytes": 5101,
+      "sha256": "3c92ffb320ac5ca8385049a4fa640ee1a2c01c55fe9d12de3c9d095c9a24efb2"
+    },
+    "result": {
+      "bytes": 9016,
+      "sha256": "c0510291ce5b052077266d237fc105803a9eb4ad23fbbfe50da8061b3e00d616"
+    }
+  },
+  "terminal_receipts": {
+    "exit": {
+      "bytes": 674,
+      "sha256": "0e67ee73508b9b303cc48957a2d40ff2d3d481fd0a87bccb0f7598199ec1d416"
+    },
+    "qualifier": {
+      "bytes": 866,
+      "sha256": "0523f0bd3b0122c842c6d74249ae2576c91d1d73f22d76190ab4c29420162a8b"
+    }
+  },
+  "baseline_input_pins": {
+    "features": {
+      "bytes": 32966065,
+      "sha256": "cdc01211b1ae9cc2e6cd60ee390b9489f1cdb0d367579b9cad3791248a5d1225"
+    },
+    "mapping": {
+      "bytes": 3058582,
+      "sha256": "c3c1bb6a3516e5a6891de562dd3eb2bbebc00f68e87a8187f94e0c00fd694bbe"
+    },
+    "train": {
+      "bytes": 3773140,
+      "sha256": "320b0929f8f9d061273d0d70f33a92cb32a02be68c1c1e778281f457462507f4"
+    },
+    "validation": {
+      "bytes": 1510962,
+      "sha256": "1331719d9c57a3f75e2b89e5675679c47d82a62979ac44127ae054a60175bcd3"
+    },
+    "development-check": {
+      "bytes": 2155449,
+      "sha256": "a1d1a59a8a641db21578ed631cc56d8d33da3ff3d6a283c97453a2d323bf6f2d"
+    }
+  },
+  "audit_receipt_pin": {
+    "bytes": 1181075,
+    "sha256": "67d4c2dc0e8df00ac7f2b54f26870f29b55aeafa908c296413c54bba8ec608c7"
+  },
+  "admission_evidence": {
+    "sender16_full_parity": {
+      "status": "PASS",
+      "rows": 1024925
+    },
+    "mapping_full_parity": {
+      "status": "PASS",
+      "rows": 1024925,
+      "fields": [
+        "days",
+        "formats",
+        "labels",
+        "row_indices",
+        "timestamps"
+      ]
+    },
+    "control40": {
+      "status": "ADMITTED",
+      "visibility": "PASS",
+      "variation": "PASS",
+      "redundancy": "ASSESSED",
+      "ordered_names": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment",
+        "sender_out_count_log1p",
+        "sender_unique_receivers_log1p",
+        "sender_last_out_minutes_log1p",
+        "sender_history_missing",
+        "sender_receiver_count_log1p",
+        "sender_mean_paid_log1p",
+        "amount_to_sender_mean_log1p",
+        "sender_currency_history_missing",
+        "sender_mean_zero",
+        "sender_received_sum_1440_log1p",
+        "amount_to_sender_received_sum_1440_log1p",
+        "sender_received_currency_history_missing",
+        "sender_received_sum_zero",
+        "sender_in_count_60_log1p",
+        "sender_in_count_1440_log1p",
+        "sender_in_unique_sources_60_log1p",
+        "sender_in_unique_sources_1440_log1p",
+        "sender_last_in_minutes_1440_log1p",
+        "sender_in_history_missing",
+        "sender_in_window_60_complete",
+        "sender_in_window_1440_complete",
+        "r_visible_out_count_1440_log1p",
+        "r_visible_out_unique_dest_1440_log1p",
+        "r_visible_last_out_age_1440_log1p",
+        "r_visible_paid_sum_current_ccy_1440_log1p",
+        "r_visible_out_history_missing_1440",
+        "r_visible_out_currency_history_missing_1440",
+        "r_visible_out_sum_zero_1440",
+        "sender_in_owned_source_count_1440_log1p",
+        "sender_in_unique_owned_sources_1440_log1p",
+        "r_external_partial_scope",
+        "window_1440_complete",
+        "structural_eligible"
+      ]
+    }
+  },
+  "resource_policy": {
+    "mode": "COOPERATIVE_OPERATION_BOUNDARIES",
+    "observed_process_peak_max_bytes": 12884901888,
+    "available_floor_bytes": 1073741824,
+    "scope": "PARENT_AND_CHILD_SEPARATE_LIFETIME_PEAKS",
+    "continuous_watchdog": false,
+    "os_hard_cap": false,
+    "mid_call_interruption": false
+  },
+  "native_compatible": false
+}

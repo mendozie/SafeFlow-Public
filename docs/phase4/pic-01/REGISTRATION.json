@@ -1,0 +1,174 @@
+{
+  "schema": "pic-registration-v1",
+  "experiment": "PIC-01 component transfer v1",
+  "date": "20.10.2026",
+  "status": "PROPOSED_FOR_ORCHESTRATOR_ADMISSION_NO_FINAL_MATERIAL",
+  "question": "Does frozen composition extraction/binding improve micro recall of unique semantic contradiction claims over the frozen complete templates comparator on an independent constructed component stress mix, with identical authorized facts and observed safety/coverage guards?",
+  "interpretation_limits": [
+    "Constructed family mixture, not random bank traffic or estimated fraud-scheme prevalence.",
+    "Finite observed guards and descriptive family reweighting are not population non-inferiority, real-bank risk bounds, user behaviour or financial benefit.",
+    "The 10 percentage point minimum is a prospective laboratory usefulness threshold, not a calibrated bank ROI threshold.",
+    "No real-bank or human expert validation is available.",
+    "Contradicted is not fraud; supported is not a safe-payment guarantee.",
+    "Quote present in input checks substring provenance only; semantic explanation grounding is not established by that metric.",
+    "Rule extraction is incomplete for unrestricted Russian text; a finite component test is not a deployment assurance or universal semantic-correctness claim."
+  ],
+  "methods": [
+    "templates",
+    "composition"
+  ],
+  "python_version": "3.14.7",
+  "code_sha256": {
+    "safeflow/instruction_check.py": "51d595311a13ee6231823cb77e9a3fdb98786997973a4e3578f016bfd774fd43",
+    "scripts/phase4/pic01_metrics.py": "2a924bd77ab014c633c672c84991b2c2cc4625c8ad543bb34f1db6f3b4d5e9aa",
+    "scripts/phase4/pic01_run.py": "ceb09db8b5577291b63f8848323eb9bde273c6fc97c249453aef821f63dad6b2",
+    "scripts/phase4/pic01_compare.py": "95eeb0c6075a9214520d5bd86c1cdb5a4f725d8c33e031386944e738ad746903",
+    "scripts/phase4/pic01_registered.py": "aab0f5cf227168be502f57fa9b70938822912131fa83d0540b52807a7f7cd502"
+  },
+  "training_corpus_sha256": {
+    "docs/phase4/pic-01/corpus/development.json": "90b56c26767eaec53d089cdcbba2beac9c3e438e58270b5ef294f308e15099cf",
+    "docs/phase4/pic-01/corpus/development-structure.json": "11ab640b3eeaca868c561aac997325b779ba6c8b624f97ffb903ae46a5b0e12b",
+    "docs/phase4/pic-01/corpus/development-composition.json": "91967610e933d99b9931e7a86613de3f53e95c47b2457f1eacc330f3dcaef6f2",
+    "docs/phase4/pic-01/corpus/selection.json": "bd45496b072bcf17e0903437fcb7a9586319bb4077f1048ec2d43468c8f65ed8",
+    "docs/phase4/pic-01/corpus/development-unit-examples.json": "a7dd23d6be25631d0de71d4e929cd8c785328cfbaaad975bbfbbbf626264ccb1"
+  },
+  "comparability": {
+    "same": "One text and one permission-filtered snapshot, same deterministic verifier and no hidden labels/IDs/family metadata in extractor inputs.",
+    "baseline": "Complete lexical/template method including common synonyms, negation, questions/conditions, object/time scope, multiple explicit claims. Common lexical and contract fixes applied equally.",
+    "candidate_difference": "Existing shared-state predicate distribution and local state ellipsis binding. No new model or service.",
+    "selection_status": "All selection-v1/v2/v3 are seen adaptive diagnostics, not independent confirmation. Their outputs and exact source snapshots remain preserved.",
+    "support_gap": "Selection has no message with two state claims; its equality does not refute the shared-state/ellipsis mechanism. Targeted development benefit is not transfer evidence."
+  },
+  "material_design": {
+    "cases": 120,
+    "families": 30,
+    "cases_per_family": 4,
+    "role_track_quotas": {
+      "primary": {
+        "ownership": 4,
+        "state": 8,
+        "action": 4,
+        "mixed": 4
+      },
+      "guard": {
+        "nonassertive": 3,
+        "time": 3,
+        "permissions": 2,
+        "unavailable": 2
+      }
+    },
+    "primary_construction_quotas": {
+      "direct": 14,
+      "shared_predicate": 3,
+      "ellipsis": 3
+    },
+    "primary_contradictory_cases_per_family": 2,
+    "minimum_gold_contradictions": 40,
+    "minimum_noncontradictory_cases": 80,
+    "construction_track_allocation": {
+      "direct": {
+        "ownership": 4,
+        "state": 4,
+        "action": 4,
+        "mixed": 2
+      },
+      "shared_predicate": {
+        "state": 2,
+        "mixed": 1
+      },
+      "ellipsis": {
+        "state": 2,
+        "mixed": 1
+      }
+    },
+    "family_support": "Every primary family has two contradictory and two noncontradictory cases; all cases and multi-claim denominators remain. Each guard has no gold contradiction. Source/scenario/lexical family and all four twins stay in one split.",
+    "compact_explicit_pairs": "Each shared/ellipsis family has a compact and an explicitly expanded variant, each under a contrary and noncontrary authorized snapshot; paired facts and semantic meaning agree within the family. Direct families also use factual counterfactuals, without hand-selecting new texts to match implementation.",
+    "coverage": "All three target types; hard lawful/noncontradictory instructions; nonassertions/questions/conditions; negation; multiple objects; inaccessible object, cropped or ambiguous reference, historical assertion without history and unavailable external owner/action. Unknown/not_applicable/error cases are never removed by outcome.",
+    "author_blinding": "Fresh independent author receives semantic/fact contract, quotas and old corpus material only to avoid overlap. No implementation, regexes, vocabulary whitelist, method predictions or development performance examples. No final creation before frozen admission.",
+    "review_blinding": "Separate fresh semantic and split reviewer validates complete material before method predictions. Exact/literal/permutation checks plus manual paraphrase/source-family review; no automatic claim that string disjointness proves semantic independence.",
+    "source_status": "All new caselets explicitly constructed under project authorship; no invented real-bank provenance or fraud labels. Existing public scheme pages motivate the function, not gold transaction truth.",
+    "minimum_fact_coverage": 0.5,
+    "minimum_component_opportunity_ratio": 0.1,
+    "component_cases_schema": {
+      "compact_contra": "case id",
+      "expanded_contra": "case id",
+      "compact_supported": "case id",
+      "expanded_supported": "case id"
+    },
+    "component_support": "Each of six shared/ellipsis families must have exactly one current selected-X state contradiction in each contra variant, dependent on the stated shared/ellipsis construction. Compact/expanded pairs have identical facts and semantic gold; factual contra/supported twins have identical text and the same state expectation. Noncontra twins must have that state claim supported, not unknown. Assign four component_cases roles before predictions; an independent reviewer validates actual construction meaning, not parser performance.",
+    "pre_prediction_feasibility": "Before either method: material gold fact coverage >=.50, all three kinds have nonzero contradiction and eligible denominators, and the six compact state contradiction opportunities divided by all gold contradiction claims >=.10. Otherwise INVALID material support; no outcome-based pruning.",
+    "exposure_boundary": "Old test-literal fragments are provenance/exposure records, not a forbidden vocabulary or scenario families. Primitive meanings and grammar operators may repeat; direct/near caselet paraphrase or factual twins may not cross splits.",
+    "required_kinds": [
+      "own_account",
+      "payment_state",
+      "cancel_action"
+    ],
+    "positive_kind_support": "Before prediction, every required kind has at least one gold contradiction and one gold supported claim. Missing support is INVALID; absent method positives make its precision undefined and fail."
+  },
+  "criteria": {
+    "minimum_delta_recall": 0.1,
+    "minimum_positive_families": 4,
+    "maximum_gain_share": 0.5,
+    "maximum_false_warning_rate": 0.05,
+    "maximum_false_warning_delta": 0.02,
+    "minimum_precision": 0.95,
+    "minimum_support_precision": 0.95,
+    "minimum_fact_coverage": 0.5,
+    "minimum_eligible_coverage": 0.9,
+    "minimum_semantic_recall": 0.9,
+    "minimum_semantic_precision": 0.95,
+    "minimum_kind_recall": 0.75,
+    "minimum_kind_eligible_coverage": 0.85,
+    "minimum_kind_precision": 0.95,
+    "minimum_kind_support_precision": 0.95
+  },
+  "primary_unit": "One unique semantic claim per message: kind, typed expected value/polarity, object and assertion time. Repeated claims do not multiply the denominator. Recall denominators include all gold contradictions regardless of abstention or method error.",
+  "hard_guards": {
+    "both_methods": [
+      "technical_errors=0",
+      "false_supported_gold_contradictions=0",
+      "hard_guard_unsupported_warning_and_support_claims=0",
+      "hard_guard_errors=0"
+    ],
+    "candidate": [
+      "quote_present_in_input_rate=1",
+      "all numeric criteria above",
+      "descriptive primary-family percentile lower bound > 0"
+    ]
+  },
+  "family_reweighting": {
+    "seed": 20261020,
+    "repetitions": 10000,
+    "method": "Paired resampling with replacement of all 20 primary source families, sorted IDs, keeping every case in the chosen cluster; micro numerator/denominator for each draw; percentile 2.5/97.5 with linear interpolation.",
+    "zero_denominator": "Material INVALID before method calls if any primary family lacks gold contradiction; undefined draws are never conditionally dropped.",
+    "interpretation": "Descriptive sensitivity to constructed family weighting, not a population confidence interval; report exact family/type counts as well."
+  },
+  "secondary": "Per-kind/per-family semantic extraction and binding, supported/unknown/not-applicable, eligible case and claim coverage, complete case records and all errors, batch elapsed time and finite computational cost. No latency acceptance threshold or production latency claim.",
+  "invalidity_and_failures": {
+    "INVALID_before_prediction": [
+      "No matching orchestrator admission to exact registration hash",
+      "Source/Python/training-byte pin mismatch",
+      "No independent pre-prediction material receipt bound to exact corpus/registration/training hashes",
+      "Wrong material support/quotas or confirmed cross-split source/paraphrase/twin leak",
+      "Gold semantic/fact inconsistency not resolved transparently before method evaluation"
+    ],
+    "FAIL_finite_suite": "Any registered quality/effect/guard failure. Abstention and runtime errors remain in all relevant denominators. No automatic success from all-unknown or zero alerts.",
+    "after_final_seen": "No tuning of methods, criteria, data mixture or interpretation. A confirmed implementation/evaluator defect makes affected result INVALID and preserved; any repaired rerun is corrected diagnostic evidence, not a new independent final."
+  },
+  "execution": "One frozen final run in fresh Python process after admitted code/config commit, independently authored and reviewed new material; preserve complete responses, all metrics, source/data/receipt hashes and exact Git provenance. Fresh deterministic reproduction verifies same responses/metrics, excluding elapsed time.",
+  "money_and_deployment": "Read-only prototype. No payment execution, Android integration, activation, main/merge/deployment or claimed financial savings. Existing private-signing-key and immutable draft binding integration tests are a separate engineering check.",
+  "observer_facts": "Final corpus uses independently authored constructed snapshot fixtures under the canonical permission-filtered bank contract, not real-bank data or a claim of API-generated final transactions. Material review checks fact plausibility; integration correctness is checked separately by real PostgreSQL API tests.",
+  "gate_definitions": {
+    "positive_family": "TP_composition,f - TP_templates,f > 0 on unique semantic contradiction claims, for primary source families.",
+    "maximum_gain_share": "Largest positive family TP gain divided by sum of all positive family TP gains; not net gain. Undefined if no positive gain, which fails.",
+    "false_warning": "Case with any predicted contradiction and no gold contradiction; denominator is all gold-noncontradictory cases, including unknown/not_applicable. Extra warning claims in positive cases are separately counted.",
+    "maximum_false_warning_delta": "candidate false-warning rate minus baseline false-warning rate on the identical gold-noncontradictory denominator.",
+    "hard_guard": "All cases belonging to manifest source_role=guard; sum unique unsupported contradiction and supported semantic keys per case, for both methods.",
+    "eligible_coverage": "Both case-level (any definite answer in a gold-eligible case) and claim-level (definite answer at an exact gold-eligible semantic key) must meet .90. Per-kind eligible coverage is claim-level at .85; per-kind contradiction recall at .75.",
+    "undefined_precision": "No predicted positive/support yields undefined precision and fails the corresponding guard, not automatic success. No gold denominator is INVALID support before prediction.",
+    "family_reweighting": "Descriptive paired reweighting over the constructed 20 primary families. With only 3 positive families the zero-gain selection probability is (17/20)^20 ~=3.88%, so the explicit minimum is4, alongside delta>=10pp and positive 2.5 percentile.",
+    "per_kind_precision": "For each kind: correct unique contradiction claims / predicted unique contradiction claims >=.95, and correct supported unique claims / predicted supported unique claims >=.95; both retain all errors of that kind. Undefined precision fails."
+  },
+  "required_secondary_breakdowns": "Preserve all per-family/type metrics and direct/explicit, shared_predicate/compact, shared_predicate/expanded, ellipsis/compact, ellipsis/expanded groups, plus guard tracks. Overall PASS concerns the complete parser on this fixed mixture; do not claim both individual mechanisms transferred unless their separate results support that statement. Summary accuracy and explanation semantics are outside primary gates; PASS is not full user-facing checker acceptance.",
+  "code_review_status": "Independent bounded implementation reviews and self-review: all confirmed current findings addressed before freeze. No universal semantic-correctness assurance. Independent methodological review: no remaining draft blockers after fixes. Exact receipts to be bound by immutable task commit."
+}

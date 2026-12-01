@@ -1,0 +1,27 @@
+{
+  "protocol_version": "recipient-holdout.v1",
+  "declared_on": "15-09-2026",
+  "freeze_requirement": "mechanistic generator definition verified and this configuration hashed before any model fitting; no final data inspected for tuning",
+  "generator": {
+    "generator_version": "generator.v4", "n": 36100, "clients": 300, "duration_days": 30,
+    "active_slots": 2, "ttl_days": 7, "capacity_cases": 24, "reserve_accounts": 128,
+    "lawful_service_ratio": "0.40", "fundraiser_ratio": "0.10",
+    "initial_balance_minor": 10000000000,
+    "start_at": "2026-03-01T00:00:00Z", "timezone_offset_minutes": 180,
+    "warmup_seconds": 86400, "availability": "complete",
+    "label_noise_ratio": "0", "label_missing_ratio": "0", "signal_noise_ratio": "0", "signal_missing_ratio": "0"
+  },
+  "prevalences": ["0.01", "0.05"],
+  "history_rows": 6000,
+  "minimum_scored_rows_per_world_and_prevalence": 30000,
+  "split": "history only before payment boundary at row6000; score complete cases whose full900second preparation guard starts after boundary; reject if fewer than30000 scored attempts",
+  "worlds": [
+    {"seed": 92001, "name": "new_participants", "overrides": {}},
+    {"seed": 92002, "name": "wider_active_infrastructure", "overrides": {"clients": 450, "active_slots": 4}},
+    {"seed": 92003, "name": "faster_replacement", "overrides": {"ttl_days": 3, "capacity_cases": 12}},
+    {"seed": 92004, "name": "lawful_many_sender_activity", "overrides": {"clients": 600, "lawful_service_ratio": "0.60", "fundraiser_ratio": "0.20"}},
+    {"seed": 92005, "name": "narrow_long_lived_infrastructure", "overrides": {"clients": 450, "active_slots": 1, "ttl_days": 14, "capacity_cases": 48}}
+  ],
+  "unused_when": "no feasible mechanistic validation candidate; no-flag failure recorded without consuming these worlds",
+  "interpretation": "five independent new-ID world seeds with altered conditions, each paired at two prevalence settings; synthetic transfer only"
+}

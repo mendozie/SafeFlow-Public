@@ -1,0 +1,109 @@
+{
+  "schema_version": "bank-feasibility-registration.v1",
+  "registration": "BPF01",
+  "registered_on": "08-10-2026",
+  "producer_commit": "622bb08257fb8b8413c92d74c85ec8cc88879d7e",
+  "producer_tree": "ec97daa6d541fda7e0fb003cec28877c83ef66dc",
+  "protocol": "docs/phase4/BANK_FEASIBILITY_PROTOCOL.md",
+  "protocol_sha256": "7da5e58d10d0b637575e242233ad34afc5725b8b0819f14011f4a5588dbe49c2",
+  "status": "registered_before_actual_execution",
+  "scope": "historical tuning frontier and native manual API contract; not a new quality final",
+  "source_sha256": {
+    "scripts/phase4/bank_feasibility_frontier.py": "cc27dba86df44eaf2369666f78425240b3901ce0f9cb00f55caaaa8280ea14fd",
+    "scripts/phase4/test_bank_feasibility_frontier.py": "b06b64ad819b73a7af2f57d83822ad96ae57b86045e8505033fa75d8ad98d5e5",
+    "scripts/phase4/bank_feasibility_observations.py": "3d5336ba5cb8403f58b92abeb3c076b1bc4badc60bb453d91c5d4752b8a5225f",
+    "scripts/phase4/test_bank_feasibility_observations.py": "03821236ed108be48192f8557f894e1dde339ed8e9c705186e3ebef360afb9f1",
+    "scripts/phase4/event_world_v2.py": "c7f7ab36fa7880a06a0f9aed497b728f0fc6d9496080838850252360a633c954",
+    "scripts/phase4/event_executor_v2.py": "2366020343b5cb5d0376c02ce0e476d25cfa389733d761a80826979cf100fbb4",
+    "scripts/phase4/event_policy_projector.py": "c99364e7c7605fe22d8ff4eb792b24dd6953635ff5d3c768c3474fafe1e64894",
+    "scripts/phase4/event_prefix_v2.py": "997a271f901ad7ee9f32910cbb9023946c3d88dcb1052aa9530e219a2a84c693",
+    "bank/test_bank_feasibility_contract.py": "25d9fa5f73a7a862f85b2a626a36da417fb522c59e24d8439934bc836c100401",
+    "bank/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "bank/analyst.py": "0242f654adb2e0720edfa532d7b3dfc03c724dd21dc3e7a9fcabfa60288fc908",
+    "bank/authentication.py": "a249a944a9d5b7c276d28c736a215792e21e275450d90a0cfc2fa295707fc9a7",
+    "bank/credit_analyst.py": "58a8d77c59dc1098171e7ee51597dcbeca456bcbcc6699c2b39dd12933c3179a",
+    "bank/credit_api.py": "06bd8560b52b052010e162ed35b45626dd61823a5af80a42fa5287c2bb3ea7f1",
+    "bank/credit_engine.py": "50b9ff76f5ab25156893de6e796667d1aff32b4c5236e99e3bd18ba3e26cec4a",
+    "bank/credit_models.py": "6f50133e39ffc660bd4e94a55736f8d94da69ac26b9d55192a7781f6b9f15cfc",
+    "bank/credit_policy.py": "b2d1be398aba6ee6d17af6dea42856fb732f1eb45ff0c891c34cd49cbf666f5e",
+    "bank/credit_service.py": "5a096f87480b96160914b3047ac69f65f9b5726481c9597be9894e2027527861",
+    "bank/credit_terms.py": "663cf2a7a578845f4528efa4928684ea5ca5eb3dbf6a5f033ad4e34f119c95c8",
+    "bank/detector.py": "16ac82b78bbf70af1c1f047ed954d695d31bec4c412f2f6e1d5e72949585a991",
+    "bank/financial_deployment.py": "6086191a05681eba390d92042cc9f2bec4605cff994bd32cfeeba75c5c7a2330",
+    "bank/financial_events.py": "1d3ca24df0a43a474e9ea5f399b0e9252406ca64dd8996e6425082f946cf1a12",
+    "bank/financial_models.py": "d21a4c747f750725517b6f8f856a54a6d16e981af69881f55473e4f5ad62a604",
+    "bank/financial_payments.py": "fd14b392661ca0170bda08b7ee59162a9f6d7a91b3e8cefbf3a5de41b8d2f200",
+    "bank/financial_sandbox.py": "73584f5d5fc2369db320e8082011bb5cc8c2fe2f4db3e190cd17cf6eb5806ba0",
+    "bank/lab.py": "b2b94b39120cdcfd58add6304a5c35b25fff2125f84ba70a669a79b5a284b410",
+    "bank/lab_analysis.py": "68cd10b22fbbe72d0750c0c587b0d3038df775bcdef1b21c006587157fdd1336",
+    "bank/lab_detector_series.py": "03ad578eb81263609ae18fc914d6c0028aaff6e488bedba84bca622c6321e1d9",
+    "bank/lab_generation.py": "dc63dce178a00647c88fcab68e4770112098b42e6b01e10ba2ffac58698ec68c",
+    "bank/lab_sandbox_models.py": "64cf283321075033d3e10379904790f12192b25ee93e99040d49243638537447",
+    "bank/lab_sandbox_service.py": "7bc4a7666e530b42ccb3e9f3186b5b86b7e6a9367d26ed0f34be5a987948b520",
+    "bank/management/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "bank/management/commands/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "bank/management/commands/seed_demo.py": "51ced50ad876cb86bf897f60a46199df2cd4ab5aab0e84b007fa281df1bc667a",
+    "bank/models.py": "41ba30c0a6da82cc3ef27c4f377f7b9bafeeceb7ab7cd9e8fb1351138bcedda0",
+    "bank/replay_models.py": "b7d075067d74306741ef9a299b0a87c009f50d3fee4ca3b17a309074c5463df3",
+    "bank/replay_service.py": "e5a6a158875b113b235afb03d96452d8f9f6e8eb4c0a03e18db1c585cd7fd582",
+    "bank/services.py": "02f776d77e2e52fcc9b48be2d11ce5a147debc6d1ab9d6b9b9927707f8a94492",
+    "bank/settings.py": "bfff235de0a00ff87709a651c5b2c79b2887de4fb730e6732f7d720d0e8205d6",
+    "bank/tasks.py": "d2a42a7af59de32980240aafdd3ca06d7e0e7023b3ca566d207dd18461f89ef1",
+    "bank/urls.py": "4317dfed4c34bd81517e9e8c5b678692bf965a2ea8191636cd477a9b23ef1f4a",
+    "bank/worker.py": "b7c2902639b0fd7048dd57792b3933b8a48b6d2c4b1748043aa4717cf54bc7ed"
+  },
+  "input_sha256": {
+    "protocol.json": "3cda290039310dc6203e3e4ede53a81543ca7a1c172af4f071a51a0644b8c51a",
+    "tuning/manifest.json": "52dad3272e37ac1e8233208f90fcacb34b79912630cfc7aaba8e703cc401ffab",
+    "tuning/groups.json": "79bb82849ae4d365ed7275594432575c9c54e6cdadf28972e55a9505c0ae51f2",
+    "tuning/selection.json": "206e8eeebfb42d315c4b0f88a3ee55a37f4a8cda4b66295c587460431b739f1a"
+  },
+  "runtime": {
+    "numpy": "2.5.3",
+    "numerical_threads": 1,
+    "postgresql": "18.6",
+    "python": "3.14.7",
+    "django": "6.1.1",
+    "xgboost": "3.4.1"
+  },
+  "scientific_calls": {
+    "new_population_generation": 0,
+    "native_predict_planned": 2,
+    "fit": 0,
+    "audit_read": 0,
+    "frontier_families": 6
+  },
+  "paired_unit_fixtures": {
+    "seed": 301001,
+    "pairs": 6,
+    "split": "fixture",
+    "stress": [
+      "primary",
+      "S2"
+    ],
+    "owners": [
+      0,
+      1,
+      2
+    ],
+    "scope": "literal contract tests only"
+  },
+  "native_artifact": {
+    "model_sha256": "49985548e9ac6a2cf98efe26316cd586cc7569c38dfe80bdd5625de5598255ae",
+    "descriptor_sha256": "21970f9854ac50b0f3bf3a9b904548dbd9877a83af03652a086b68d6558a3e20",
+    "descriptor": "artifacts/financial-policy/credit-events-v1/deployment.json",
+    "quality_status": "quality_target_not_met"
+  },
+  "private_config": ".local/BANK_FEASIBILITY_RUN.json",
+  "commands": [
+    "python -B -m scripts.phase4.bank_feasibility_frontier --source-root CONFIG.source_root --output CONFIG.output_root",
+    "SAFEFLOW_BANK_FEASIBILITY_CONFIG=CONFIG; SAFEFLOW_DATABASE=CONFIG.database; SAFEFLOW_TEST_DATABASE=CONFIG.test_database; python -B -m django test bank.test_bank_feasibility_contract --settings=bank.settings --noinput -v 2"
+  ],
+  "stop_conditions": [
+    "any source/input hash mismatch",
+    "frozen action mismatch before scientific reduction",
+    "unsafe/nonfresh test database",
+    "native contract failure retained as failure"
+  ],
+  "decision": "Compare exact threshold headroom; choose one next discriminating observation/learner packet afterward. No integration or model activation."
+}

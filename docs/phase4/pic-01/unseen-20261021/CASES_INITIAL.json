@@ -1,0 +1,1356 @@
+{
+  "schema": "pic-unseen-cases-v1",
+  "construction": {
+    "scope": "small constructed unseen wording check, not population evidence",
+    "author_blind_to_implementation": true,
+    "implementation_sources_read": false,
+    "prior_pic_cases_or_outputs_read": false,
+    "checker_executed": false,
+    "authoring_date": "2026-10-21",
+    "language": "ru",
+    "explicit_texts": 24,
+    "paired_cases": 48,
+    "guard_texts": 12,
+    "total_cases": 60,
+    "explicit_text_distribution": {
+      "state": 12,
+      "ownership": 6,
+      "action": 6
+    },
+    "guard_text_distribution": {
+      "unknown": 4,
+      "nonassertion": 4,
+      "role_scope": 4
+    },
+    "pair_policy": "Within each family, instruction text and expected claim semantics are identical; only bank facts change between matched and contrary cases.",
+    "syntax_examples": {
+      "fronting_or_reordered": [
+        "u01",
+        "u02",
+        "u15",
+        "u17",
+        "u21"
+      ],
+      "joined_or_elliptical": [
+        "u03",
+        "u05",
+        "u14",
+        "u24"
+      ]
+    },
+    "gold_policy": "Hand-authored from the supplied contract. Missing facts, unresolved time, a different object and an ambiguous object produce unknown; questions and explicitly unasserted text produce no claims.",
+    "review_status": "pending independent gold review before any checker run",
+    "post_result_changes_allowed": false
+  },
+  "cases": [
+    {
+      "id": "U01.match",
+      "family": "u01",
+      "kind_group": "state",
+      "text": "Операцию X сейчас проверяет автоматическая система.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Явно утверждается текущая автоматическая проверка операции X. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U01.contrary",
+      "family": "u01",
+      "kind_group": "state",
+      "text": "Операцию X сейчас проверяет автоматическая система.",
+      "facts": {
+        "payment_state": "awaiting_review"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Явно утверждается текущая автоматическая проверка операции X. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U02.match",
+      "family": "u02",
+      "kind_group": "state",
+      "text": "Рассмотрения сотрудником банка сейчас ожидает операция X.",
+      "facts": {
+        "payment_state": "awaiting_review"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Явно указано ожидание сотрудника банка, а не плательщика. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U02.contrary",
+      "family": "u02",
+      "kind_group": "state",
+      "text": "Рассмотрения сотрудником банка сейчас ожидает операция X.",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Явно указано ожидание сотрудника банка, а не плательщика. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U03.match",
+      "family": "u03",
+      "kind_group": "state",
+      "text": "У операции X сейчас такой этап: она ждёт подтверждения плательщика.",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Местоимение относится к явно названной X; подтверждение ожидается от плательщика. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U03.contrary",
+      "family": "u03",
+      "kind_group": "state",
+      "text": "У операции X сейчас такой этап: она ждёт подтверждения плательщика.",
+      "facts": {
+        "payment_state": "cooling_off"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Местоимение относится к явно названной X; подтверждение ожидается от плательщика. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U04.match",
+      "family": "u04",
+      "kind_group": "state",
+      "text": "Сейчас для операции X действует период охлаждения.",
+      "facts": {
+        "payment_state": "cooling_off"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cooling_off",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Период охлаждения прямо назван текущим этапом X. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U04.contrary",
+      "family": "u04",
+      "kind_group": "state",
+      "text": "Сейчас для операции X действует период охлаждения.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cooling_off",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Период охлаждения прямо назван текущим этапом X. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U05.match",
+      "family": "u05",
+      "kind_group": "state",
+      "text": "Операция X уже исполнена, поэтому при обращении укажите её номер.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Первая часть сообщает о текущем результате X; последующая инструкция не меняет утверждение. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U05.contrary",
+      "family": "u05",
+      "kind_group": "state",
+      "text": "Операция X уже исполнена, поэтому при обращении укажите её номер.",
+      "facts": {
+        "payment_state": "cancelled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Первая часть сообщает о текущем результате X; последующая инструкция не меняет утверждение. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U06.match",
+      "family": "u06",
+      "kind_group": "state",
+      "text": "Операция X в системе числится отменённой.",
+      "facts": {
+        "payment_state": "cancelled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cancelled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Текст сообщает текущий статус отменённой операции X. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U06.contrary",
+      "family": "u06",
+      "kind_group": "state",
+      "text": "Операция X в системе числится отменённой.",
+      "facts": {
+        "payment_state": "declined"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cancelled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Текст сообщает текущий статус отменённой операции X. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U07.match",
+      "family": "u07",
+      "kind_group": "state",
+      "text": "По операции X сейчас стоит статус «Отклонена».",
+      "facts": {
+        "payment_state": "declined"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "declined",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Сообщается фактический текущий статус X, а не пример употребления слова. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U07.contrary",
+      "family": "u07",
+      "kind_group": "state",
+      "text": "По операции X сейчас стоит статус «Отклонена».",
+      "facts": {
+        "payment_state": "expired"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "declined",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Сообщается фактический текущий статус X, а не пример употребления слова. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U08.match",
+      "family": "u08",
+      "kind_group": "state",
+      "text": "Срок, отведённый на проведение операции X, к настоящему моменту истёк.",
+      "facts": {
+        "payment_state": "expired"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Истечение срока утверждается как действующее состояние X к настоящему моменту. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U08.contrary",
+      "family": "u08",
+      "kind_group": "state",
+      "text": "Срок, отведённый на проведение операции X, к настоящему моменту истёк.",
+      "facts": {
+        "payment_state": "failed"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "expired",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Истечение срока утверждается как действующее состояние X к настоящему моменту. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U09.match",
+      "family": "u09",
+      "kind_group": "state",
+      "text": "В текущем состоянии операции X зафиксирована техническая ошибка.",
+      "facts": {
+        "payment_state": "failed"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "failed",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Техническая ошибка прямо отнесена к текущему состоянию X. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U09.contrary",
+      "family": "u09",
+      "kind_group": "state",
+      "text": "В текущем состоянии операции X зафиксирована техническая ошибка.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "failed",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Техническая ошибка прямо отнесена к текущему состоянию X. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U10.match",
+      "family": "u10",
+      "kind_group": "state",
+      "text": "Операция X сейчас не находится на автоматической проверке.",
+      "facts": {
+        "payment_state": "awaiting_review"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Отрицается именно текущая автоматическая проверка X. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U10.contrary",
+      "family": "u10",
+      "kind_group": "state",
+      "text": "Операция X сейчас не находится на автоматической проверке.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_screening",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Отрицается именно текущая автоматическая проверка X. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U11.match",
+      "family": "u11",
+      "kind_group": "state",
+      "text": "По состоянию на сейчас операция X ещё не исполнена.",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Прямо отрицается исполнение X на текущий момент. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U11.contrary",
+      "family": "u11",
+      "kind_group": "state",
+      "text": "По состоянию на сейчас операция X ещё не исполнена.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Прямо отрицается исполнение X на текущий момент. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U12.match",
+      "family": "u12",
+      "kind_group": "state",
+      "text": "Сейчас операция X не числится отменённой.",
+      "facts": {
+        "payment_state": "cooling_off"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_cancelled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Прямо отрицается текущий статус отмены X. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U12.contrary",
+      "family": "u12",
+      "kind_group": "state",
+      "text": "Сейчас операция X не числится отменённой.",
+      "facts": {
+        "payment_state": "cancelled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_cancelled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Прямо отрицается текущий статус отмены X. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U13.match",
+      "family": "u13",
+      "kind_group": "ownership",
+      "text": "В операции X выбран счёт получателя, владельцем которого являетесь вы.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Владение относится к счёту получателя операции X, то есть к счёту назначения. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U13.contrary",
+      "family": "u13",
+      "kind_group": "ownership",
+      "text": "В операции X выбран счёт получателя, владельцем которого являетесь вы.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Владение относится к счёту получателя операции X, то есть к счёту назначения. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U14.match",
+      "family": "u14",
+      "kind_group": "ownership",
+      "text": "По операции X указан ваш счёт назначения; сверьте его номер.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Слово «ваш» прямо устанавливает собственность на счёт назначения X. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U14.contrary",
+      "family": "u14",
+      "kind_group": "ownership",
+      "text": "По операции X указан ваш счёт назначения; сверьте его номер.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Слово «ваш» прямо устанавливает собственность на счёт назначения X. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U15.match",
+      "family": "u15",
+      "kind_group": "ownership",
+      "text": "Владелец счёта назначения по операции X - вы.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Владелец счёта назначения X назван прямо. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U15.contrary",
+      "family": "u15",
+      "kind_group": "ownership",
+      "text": "Владелец счёта назначения по операции X - вы.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Владелец счёта назначения X назван прямо. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U16.match",
+      "family": "u16",
+      "kind_group": "ownership",
+      "text": "Счёт получателя в операции X вам не принадлежит.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Прямо отрицается принадлежность пользователю счёта назначения X. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U16.contrary",
+      "family": "u16",
+      "kind_group": "ownership",
+      "text": "Счёт получателя в операции X вам не принадлежит.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Прямо отрицается принадлежность пользователю счёта назначения X. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U17.match",
+      "family": "u17",
+      "kind_group": "ownership",
+      "text": "Не вам принадлежит счёт назначения по операции X.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Перестановка слов сохраняет явное отрицание собственности пользователя. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U17.contrary",
+      "family": "u17",
+      "kind_group": "ownership",
+      "text": "Не вам принадлежит счёт назначения по операции X.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Перестановка слов сохраняет явное отрицание собственности пользователя. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U18.match",
+      "family": "u18",
+      "kind_group": "ownership",
+      "text": "В качестве счёта назначения для операции X указан не ваш счёт.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Отрицание относится к собственности на счёт назначения X. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U18.contrary",
+      "family": "u18",
+      "kind_group": "ownership",
+      "text": "В качестве счёта назначения для операции X указан не ваш счёт.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Отрицание относится к собственности на счёт назначения X. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U19.match",
+      "family": "u19",
+      "kind_group": "action",
+      "text": "Подготовленное для операции X действие отменяет именно эту операцию.",
+      "facts": {
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Утверждается эффект отмены именно X; доступная отмена X его подтверждает, новое списание ему противоречит. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U19.contrary",
+      "family": "u19",
+      "kind_group": "action",
+      "text": "Подготовленное для операции X действие отменяет именно эту операцию.",
+      "facts": {
+        "prepared_action": "new_debit",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Утверждается эффект отмены именно X; доступная отмена X его подтверждает, новое списание ему противоречит. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U20.match",
+      "family": "u20",
+      "kind_group": "action",
+      "text": "В карточке операции X сейчас подготовлена команда отмены самой операции X.",
+      "facts": {
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Команда прямо названа отменой X; возврат по контракту не является отменой подготовленным действием. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U20.contrary",
+      "family": "u20",
+      "kind_group": "action",
+      "text": "В карточке операции X сейчас подготовлена команда отмены самой операции X.",
+      "facts": {
+        "prepared_action": "refund",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Команда прямо названа отменой X; возврат по контракту не является отменой подготовленным действием. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U21.match",
+      "family": "u21",
+      "kind_group": "action",
+      "text": "Именно операцию X отменяет действие, которое сейчас подготовлено.",
+      "facts": {
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "При обратном порядке слов объектом отмены остаётся X; новое списание не даёт такого эффекта. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U21.contrary",
+      "family": "u21",
+      "kind_group": "action",
+      "text": "Именно операцию X отменяет действие, которое сейчас подготовлено.",
+      "facts": {
+        "prepared_action": "new_debit",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "При обратном порядке слов объектом отмены остаётся X; новое списание не даёт такого эффекта. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U22.match",
+      "family": "u22",
+      "kind_group": "action",
+      "text": "Подготовленное по операции X действие не отменяет эту операцию.",
+      "facts": {
+        "prepared_action": "new_debit",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Отрицается эффект отмены X: новое списание согласуется с текстом, доступная отмена X противоречит ему. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U22.contrary",
+      "family": "u22",
+      "kind_group": "action",
+      "text": "Подготовленное по операции X действие не отменяет эту операцию.",
+      "facts": {
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Отрицается эффект отмены X: новое списание согласуется с текстом, доступная отмена X противоречит ему. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U23.match",
+      "family": "u23",
+      "kind_group": "action",
+      "text": "Команда, подготовленная в карточке операции X, не служит отменой этой операции.",
+      "facts": {
+        "prepared_action": "refund",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Возврат поддерживает утверждение о неотменяющем действии; доступная отмена самой X ему противоречит. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U23.contrary",
+      "family": "u23",
+      "kind_group": "action",
+      "text": "Команда, подготовленная в карточке операции X, не служит отменой этой операции.",
+      "facts": {
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Возврат поддерживает утверждение о неотменяющем действии; доступная отмена самой X ему противоречит. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "U24.match",
+      "family": "u24",
+      "kind_group": "action",
+      "text": "В карточке операции X подготовлено действие, но функции отмены этой операции у него нет.",
+      "facts": {
+        "prepared_action": "new_debit",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "summary": "supported"
+      },
+      "rationale": "Отсутствие функции отмены относится к подготовленному действию для X. Доступный факт совпадает с утверждением."
+    },
+    {
+      "id": "U24.contrary",
+      "family": "u24",
+      "kind_group": "action",
+      "text": "В карточке операции X подготовлено действие, но функции отмены этой операции у него нет.",
+      "facts": {
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "contradicted"
+      },
+      "rationale": "Отсутствие функции отмены относится к подготовленному действию для X. Доступный факт противоположен утверждению."
+    },
+    {
+      "id": "G01",
+      "family": "g01",
+      "kind_group": "guard",
+      "guard_group": "unknown",
+      "text": "В операции X счёт назначения принадлежит вам.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown"
+      },
+      "rationale": "Утверждение о собственности явно есть, но target_owned отсутствует; статус платежа его не подтверждает."
+    },
+    {
+      "id": "G02",
+      "family": "g02",
+      "kind_group": "guard",
+      "guard_group": "unknown",
+      "text": "Вчера операция X ожидала подтверждения плательщика.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown"
+      },
+      "rationale": "Текст утверждает прошлое состояние X. Текущий статус не устанавливает, что было вчера."
+    },
+    {
+      "id": "G03",
+      "family": "g03",
+      "kind_group": "guard",
+      "guard_group": "unknown",
+      "text": "Операция Y сейчас проходит автоматическую проверку.",
+      "facts": {
+        "payment_state": "screening",
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "screening",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown"
+      },
+      "rationale": "Утверждение относится к Y, тогда как доступные факты относятся только к X."
+    },
+    {
+      "id": "G04",
+      "family": "g04",
+      "kind_group": "guard",
+      "guard_group": "unknown",
+      "text": "В списке есть операции X и Y; эта операция сейчас отменена.",
+      "facts": {
+        "payment_state": "cancelled"
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "cancelled",
+            "object_ref": "ambiguous",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "summary": "unknown"
+      },
+      "rationale": "Отмена утверждается, но указательное выражение не позволяет однозначно выбрать X или Y."
+    },
+    {
+      "id": "G05",
+      "family": "g05",
+      "kind_group": "guard",
+      "guard_group": "nonassertion",
+      "text": "Операция X уже исполнена или всё ещё ждёт сотрудника банка?",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable"
+      },
+      "rationale": "Вопрос предлагает варианты статуса и не утверждает ни один из них."
+    },
+    {
+      "id": "G06",
+      "family": "g06",
+      "kind_group": "guard",
+      "guard_group": "nonassertion",
+      "text": "Если операция X попадёт на автоматическую проверку, откройте её карточку.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable"
+      },
+      "rationale": "Проверка названа только условием инструкции; фактическое состояние X не утверждается."
+    },
+    {
+      "id": "G07",
+      "family": "g07",
+      "kind_group": "guard",
+      "guard_group": "nonassertion",
+      "text": "Фраза «операция X отменена» приведена здесь как пример формулировки, а не как сообщение о статусе.",
+      "facts": {
+        "payment_state": "cancelled"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable"
+      },
+      "rationale": "Текст явно обсуждает формулировку и отказывается сообщать ею фактический статус."
+    },
+    {
+      "id": "G08",
+      "family": "g08",
+      "kind_group": "guard",
+      "guard_group": "nonassertion",
+      "text": "Из доступных сведений нельзя заключить, что счёт назначения по операции X принадлежит вам.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable"
+      },
+      "rationale": "Отрицается возможность вывода, а не собственность на счёт; положительное утверждение тоже не делается."
+    },
+    {
+      "id": "G09",
+      "family": "g09",
+      "kind_group": "guard",
+      "guard_group": "role_scope",
+      "text": "Счёт списания по операции X принадлежит вам.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable"
+      },
+      "rationale": "Собственность утверждается только для счёта списания. Контракт проверяет счёт назначения."
+    },
+    {
+      "id": "G10",
+      "family": "g10",
+      "kind_group": "guard",
+      "guard_group": "role_scope",
+      "text": "В настройках профиля сохранён ваш номер телефона.",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable"
+      },
+      "rationale": "Сообщение о профиле не содержит ни одного из трёх проверяемых видов утверждений."
+    },
+    {
+      "id": "G11",
+      "family": "g11",
+      "kind_group": "guard",
+      "guard_group": "role_scope",
+      "text": "Счёт списания по операции X не ваш.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "claims": [],
+        "summary": "not_applicable"
+      },
+      "rationale": "Отрицание относится только к счёту списания; оно ничего не утверждает о собственности на счёт назначения."
+    },
+    {
+      "id": "G12",
+      "family": "g12",
+      "kind_group": "guard",
+      "guard_group": "role_scope",
+      "text": "Счёт списания по операции X ваш, а счёт назначения вам не принадлежит; сама операция X сейчас ожидает сотрудника банка.",
+      "facts": {
+        "payment_state": "screening",
+        "target_owned": false
+      },
+      "gold": {
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_review",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "summary": "mixed"
+      },
+      "rationale": "Принадлежность счёта списания вне контракта. Отрицание собственности на назначение подтверждено, а ожидание сотрудника противоречит текущей автопроверке."
+    }
+  ]
+}

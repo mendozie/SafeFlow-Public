@@ -1,0 +1,114 @@
+{
+  "$defs": {
+    "Money": {
+      "additionalProperties": false,
+      "properties": {
+        "amount_minor": {
+          "pattern": "^[1-9][0-9]{0,12}$",
+          "title": "Amount Minor",
+          "type": "string"
+        },
+        "currency": {
+          "const": "RUB",
+          "default": "RUB",
+          "title": "Currency",
+          "type": "string"
+        }
+      },
+      "required": [
+        "amount_minor"
+      ],
+      "title": "Money",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "contract_version": {
+      "const": "event.v2",
+      "default": "event.v2",
+      "title": "Contract Version",
+      "type": "string"
+    },
+    "stream_id": {
+      "format": "uuid",
+      "title": "Stream Id",
+      "type": "string"
+    },
+    "event_id": {
+      "format": "uuid",
+      "title": "Event Id",
+      "type": "string"
+    },
+    "event_seq": {
+      "minimum": 1,
+      "title": "Event Seq",
+      "type": "integer"
+    },
+    "occurred_at": {
+      "format": "date-time",
+      "title": "Occurred At",
+      "type": "string"
+    },
+    "source_account_id": {
+      "format": "uuid",
+      "title": "Source Account Id",
+      "type": "string"
+    },
+    "target_account_id": {
+      "format": "uuid",
+      "title": "Target Account Id",
+      "type": "string"
+    },
+    "money": {
+      "$ref": "#/$defs/Money"
+    },
+    "transfer_kind": {
+      "default": "peer",
+      "enum": [
+        "own",
+        "peer",
+        "external_synthetic"
+      ],
+      "title": "Transfer Kind",
+      "type": "string"
+    },
+    "recipient_new": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Recipient New"
+    },
+    "device_changed": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Device Changed"
+    }
+  },
+  "required": [
+    "stream_id",
+    "event_id",
+    "event_seq",
+    "occurred_at",
+    "source_account_id",
+    "target_account_id",
+    "money"
+  ],
+  "title": "ObservedEvent",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://safeflow.local/schemas/event.v2.schema.json"
+}

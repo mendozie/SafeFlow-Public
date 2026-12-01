@@ -1,0 +1,322 @@
+{
+  "protocol_version": "lab-quality-cycle5.v2",
+  "declared_on": "27-09-2026",
+  "status": "prefit_frozen_before_fit",
+  "supersedes_preserved_blocked_draft_sha256": "aa562f8ef4f57e5a061b8743623c3d36049e6152dbba568f3e823e56813684cb",
+  "hypothesis": "Transaction-bound owner confirmation can expose some ATO. Prior verified receiver logins and delayed complaint reports shared through directly observed devices can expose repeated recipient abuse, including first-use receiver accounts. Both can fail on coached APP, compromised keys, clean or rotated receiver devices, shared lawful managers and mixed-use recipient accounts.",
+  "scope": "Research-only synthetic counterfactual over exact six archived H3 capability development groups. The primary arm replays public plans with genuine mixed-use receiving accounts. No bank activation, real-bank quality claim or service prevalence estimate.",
+  "source": {
+    "h3_index_sha256": "c41918c15c2b834da7f6f5c7a0ffa8e356d56cb3ead1b4d6d6023afd67e75c47",
+    "groups": "0.01 and 0.05 prevalence x seeds 83001, 83002, 83003; exact archived H3 source and 61-column matrices",
+    "base_feature_version": "features.v6",
+    "decision_boundary": "Each existing payment intent is scored before execution. Receiver login, complaint and confirmation results enter only if available before the payment. Original event/case identities, source account, amount, time, split and private actor intent remain fixed. Mixed-use target choices are made before authentication planning, then the common actor-blind public executor recomputes events and all 61 source features."
+  },
+  "mixed_use": {
+    "primary_seed": 5105,
+    "primary_lawful_service_fraction": 0.1,
+    "primary_fraud_fraction": 0.15,
+    "stress_seed": 5106,
+    "stress_lawful_service_fraction": 0.2,
+    "stress_fraud_fraction": 0.3,
+    "recent_receipt_hours": 24,
+    "lawful_denominator": "Eligible legitimate cases whose original recipient kind is merchant, aggregator or fundraiser after an earlier account of that same kind exists; peer cases are not retargeted.",
+    "fraud_denominator": "Eligible ATO or manipulated-owner cases after an earlier account of their original recipient kind exists.",
+    "causal_target_rule": "At planning time first payment minus 900 seconds, a requested lawful-service case may choose only an attacker-managed account with a publicly visible receipt in the prior 24 hours and a requested fraud case only a merchant/aggregator/fundraiser account meeting that same recency rule, with different source client. Deterministic seed choice among sorted eligible accounts; future account activity or reports cannot change eligibility. Preserve the selected receiving account actual existing manager, update the original beneficiary action target, and execute every changed and unchanged case through execute_access_plans. Same truth_for_plans actor/control check; receiver identity never defines label.",
+    "interpretation": "Fraud-controlled receivers are dual-use merchants for some genuine purchases; some fraud payments use a compromised or colluding established service receiver. These are hypothetical capabilities, not prevalence estimates. Original pure H3 is an explicit role-exclusive diagnostic only."
+  },
+  "transaction_confirmation": {
+    "seed": 5107,
+    "service_coverage": 0.98,
+    "owner_key_available_per_source_case": 0.997,
+    "attacker_key_possession_per_source": 0.2,
+    "stress_attacker_key_possession_per_source": 0.6,
+    "exchange": "Before each payment the bank issues unique source-and-event-bound nonce at payment minus 2 seconds, deadline at minus 0.5 seconds. Actor submits HMAC over source, recipient, amount, currency, event ID and bank nonce at minus 1 second. One actor-blind verifier checks exact bank nonce, complete payload and request window. Owner genuine and manipulated use the same availability rule; attacker possession is fixed per source. Half of actors without a key omit proof; half submit invalid proof. Only verified/invalid/missing/unavailable status enters X; every attempted payment remains in denominator.",
+    "limits": "A valid proof establishes access to a registered independent key for these bytes, not benign intent; compromised trusted device and coached owner are hard positives."
+  },
+  "receiver_telemetry": {
+    "seed": 5109,
+    "login_coverage_per_account": 0.95,
+    "report_coverage_per_account": 0.8,
+    "fraud_case_report_probability": 0.6,
+    "lawful_case_false_report_probability": 0.003,
+    "minimum_report_delay_hours": 24,
+    "maximum_report_delay_hours": 168,
+    "account_enrollment": "Every receiving account gets one registry credential before the horizon. Its actual manager has the finite account credential and submits a login from a stable device at first payment minus five minutes. A common actor-blind verifier checks account credential and produces public account/device/time/success rows. Existing pool operators and peer clients both share devices across accounts they actually manage. Account coverage and device policy do not depend on truth or kind.",
+    "projection": "At decision_at use successful logins and complaint reports with available_at strictly earlier. Direct account->device->account links only; count unique linked accounts and unique reports once across devices. A complaint can be filed only after the source case ended, no earlier than 24 hours later. No future transitive closure, raw IDs, operator labels, truth or account kind enters numeric X.",
+    "limitations": "Public manager device sharing is simulated, not measured bank telemetry; account control can be compromised or devices rotated in stress."
+  },
+  "features": [
+    "confirmation_verified",
+    "confirmation_invalid",
+    "confirmation_missing",
+    "confirmation_unavailable",
+    "receiver_has_prior_login",
+    "receiver_direct_reports",
+    "receiver_linked_accounts",
+    "receiver_linked_reported_accounts",
+    "receiver_linked_reports",
+    "receiver_max_device_degree"
+  ],
+  "model_comparison": {
+    "schedule": [
+      "baseline_61_xgb",
+      "confirmation_65_xgb",
+      "receiver_67_xgb",
+      "combined_71_xgb",
+      "combined_71_catboost"
+    ],
+    "training": "Fit on primary mixed-use train split only. Same recomputed public stream/split for every arm. ObservedTrainingColumns is fit only on train. Use truth solely for development metrics, not X or fit labels. Pure H3 saved artifacts are historical diagnostic, not a paired mixed-use baseline.",
+    "xgb_parameters": {
+      "n_estimators": 250,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "min_child_weight": 1,
+      "tree_method": "hist",
+      "max_bin": 128,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.0,
+      "scale_pos_weight": 1.0,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "device": "cpu",
+      "n_jobs": 4,
+      "random_state": 42,
+      "verbosity": 0
+    },
+    "catboost_parameters": {
+      "iterations": 500,
+      "depth": 6,
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 5.0,
+      "loss_function": "Logloss",
+      "thread_count": 4,
+      "random_seed": 42,
+      "verbose": false,
+      "allow_writing_files": false
+    },
+    "selection": "Select one common threshold per candidate on all six nominal validation groups only, maximizing minimum group recall while requiring positive detector alerts, FPR<=0.005 and precision>=0.50 in every group; break ties by lower worst FPR and higher threshold. Transfer each candidate threshold unchanged to every required development stress. A candidate is globally eligible only when recall>=0.60, FPR<=0.005, precision>=0.50 and nonzero alerts hold separately in every nominal and required stress group. Among globally eligible candidates choose the greatest minimum nominal-group recall, then lower worst nominal-group FPR, then fixed schedule order. Threshold values from different model families are not comparable for global ranking. Null or zero-alert choices fail. This rule is frozen before any cycle5 fit.",
+    "maximum_completed_new_fits": 5,
+    "maximum_attempts_per_candidate": 1
+  },
+  "development_stress": {
+    "required_before_final": [
+      "increased_mixed_use",
+      "quarter_manager_device_rotation",
+      "delayed_noisy_reports",
+      "more_stolen_keys",
+      "single_use_recipients"
+    ],
+    "information_controls": [
+      "pure_h3_role_exclusive",
+      "all_receiver_devices_fresh",
+      "all_reports_unavailable",
+      "hidden_intent_permutation"
+    ],
+    "increased_mixed_use": "Replan every archived group with seed5106 and 20% eligible lawful-service to used attacker receiving accounts, 30% eligible fraud to seasoned service receivers. Full public replay and 61-feature recomputation, no refit or retuning.",
+    "quarter_manager_device_rotation": {
+      "seed": 7111,
+      "fraction_of_managers": 0.25,
+      "rule": "One deterministic manager-level draw independent of kind/truth. Selected managers use stable account-specific devices instead of their shared manager device for every receiving account, preserving account credentials, report times and source payments."
+    },
+    "delayed_noisy_reports": {
+      "seed": 7112,
+      "report_coverage_per_account": 0.65,
+      "fraud_case_report_probability": 0.45,
+      "lawful_case_false_report_probability": 0.01,
+      "minimum_report_delay_hours": 48,
+      "maximum_report_delay_hours": 240,
+      "rule": "Primary mixed stream and receiver logins held fixed; reports regenerated under this fixed policy, no fit/threshold change."
+    },
+    "more_stolen_keys": {
+      "seed": 7113,
+      "attacker_key_possession_per_source": 0.6,
+      "rule": "Primary mixed stream and owner confirmation policy held fixed; attacker source-key possession redrawn once per source, no fit/threshold change."
+    },
+    "single_use_recipients": {
+      "groups": [
+        {
+          "name": "cycle5-single-use-p001",
+          "seed": 126901,
+          "fraud_ratio": "0.01"
+        },
+        {
+          "name": "cycle5-single-use-p005",
+          "seed": 126902,
+          "fraud_ratio": "0.05"
+        }
+      ],
+      "generator_overrides": {
+        "n": 24000,
+        "reserve_accounts": 1024,
+        "active_slots": 1,
+        "capacity_cases": 1,
+        "ttl_days": 1
+      },
+      "primary_mixed_use_seed": 5105,
+      "confirmation_seed": 5107,
+      "receiver_seed": 5109,
+      "history_prefix_attempts": 3000,
+      "whole_case_guard_attempts": 1000,
+      "minimum_scored_attempts_per_group": 19000,
+      "scoring_rule": "Score only whole cases whose first event_seq exceeds4000. Gate applies to the entire resulting mixed-use group; untouched first-ever receiver account slice is reported separately without a new numerical gate. Retargeting can deliberately reuse an account, so do not call every scored target single-use."
+    },
+    "control_interpretation": "All-device-fresh and all-reports-unavailable deliberately remove information, so are diagnostics, not required universal pass gates. Matched hidden-intent projection holding public actions fixed must be byte-identical."
+  },
+  "fresh_final_reserved": {
+    "status": "Closed until candidate, common threshold and all development reports are frozen; no final generation after any required development gate failure",
+    "prevalences": [
+      "0.01",
+      "0.05"
+    ],
+    "minimum_scored_attempts_per_group": 30000,
+    "generated_attempts_per_group": 42000,
+    "history_prefix_attempts": 6000,
+    "whole_case_guard_attempts": 4000,
+    "worlds": [
+      {
+        "name": "new_participants",
+        "seed": 125001,
+        "overrides": {},
+        "overlay": {
+          "mixed_use_seed": 6201,
+          "lawful_service_fraction": 0.1,
+          "fraud_fraction": 0.15,
+          "confirmation_seed": 6301,
+          "attacker_key_possession_per_source": 0.2,
+          "receiver_seed": 6401,
+          "report_coverage": 0.8,
+          "fraud_report_probability": 0.6,
+          "lawful_false_report_probability": 0.003,
+          "report_delay_hours": [
+            24,
+            168
+          ],
+          "manager_rotation_fraction": 0.0
+        }
+      },
+      {
+        "name": "short_sessions",
+        "seed": 125002,
+        "overrides": {
+          "clients": 450,
+          "session_ttl_seconds": 21600
+        },
+        "overlay": {
+          "mixed_use_seed": 6202,
+          "lawful_service_fraction": 0.1,
+          "fraud_fraction": 0.15,
+          "confirmation_seed": 6302,
+          "attacker_key_possession_per_source": 0.2,
+          "receiver_seed": 6402,
+          "report_coverage": 0.8,
+          "fraud_report_probability": 0.6,
+          "lawful_false_report_probability": 0.003,
+          "report_delay_hours": [
+            24,
+            168
+          ],
+          "manager_rotation_fraction": 0.0
+        }
+      },
+      {
+        "name": "stronger_attacker",
+        "seed": 125003,
+        "overrides": {
+          "attacker_resource_budget": 2,
+          "session_ttl_seconds": 259200
+        },
+        "overlay": {
+          "mixed_use_seed": 6203,
+          "lawful_service_fraction": 0.1,
+          "fraud_fraction": 0.15,
+          "confirmation_seed": 6303,
+          "attacker_key_possession_per_source": 0.6,
+          "receiver_seed": 6403,
+          "report_coverage": 0.8,
+          "fraud_report_probability": 0.6,
+          "lawful_false_report_probability": 0.003,
+          "report_delay_hours": [
+            24,
+            168
+          ],
+          "manager_rotation_fraction": 0.25
+        }
+      },
+      {
+        "name": "lawful_changes",
+        "seed": 125004,
+        "overrides": {
+          "clients": 600,
+          "lawful_service_ratio": "0.60",
+          "fundraiser_ratio": "0.20"
+        },
+        "overlay": {
+          "mixed_use_seed": 6204,
+          "lawful_service_fraction": 0.2,
+          "fraud_fraction": 0.3,
+          "confirmation_seed": 6304,
+          "attacker_key_possession_per_source": 0.2,
+          "receiver_seed": 6404,
+          "report_coverage": 0.65,
+          "fraud_report_probability": 0.45,
+          "lawful_false_report_probability": 0.01,
+          "report_delay_hours": [
+            48,
+            240
+          ],
+          "manager_rotation_fraction": 0.0
+        }
+      },
+      {
+        "name": "single_use_recipient",
+        "seed": 125005,
+        "overrides": {
+          "reserve_accounts": 1024,
+          "active_slots": 1,
+          "capacity_cases": 1,
+          "ttl_days": 1
+        },
+        "overlay": {
+          "mixed_use_seed": 6205,
+          "lawful_service_fraction": 0.1,
+          "fraud_fraction": 0.15,
+          "confirmation_seed": 6305,
+          "attacker_key_possession_per_source": 0.2,
+          "receiver_seed": 6405,
+          "report_coverage": 0.8,
+          "fraud_report_probability": 0.6,
+          "lawful_false_report_probability": 0.003,
+          "report_delay_hours": [
+            24,
+            168
+          ],
+          "manager_rotation_fraction": 0.0
+        }
+      }
+    ],
+    "scoring_rule": "Use only whole cases whose first event has event_seq above 10000. Preserve all alerts, misses and no-alert groups. Score ten groups exactly once at the locked threshold, without retuning. Gate applies to the whole mixed-use group, with first-ever receiver, changed-target and truthful APP/ATO slices reported separately. No post-final rule changes."
+  },
+  "prefit_audit": "Hash all archived H3 inputs and protocol/source snapshots; assert exact old 61-column parity when mixed fractions are zero; verify public replay identities, dates, source/amount/time/split/truth parity, beneficiary action targets, source-session links, funds replay, no private IDs in X, strict availability, owner/APP proof equivalence, manager credential verification, direct-link unique report counts, first-use and degree tails, actual mixed-use fractions and fallback counts. All stressed streams and labels remain development-only until gates permit final.",
+  "resources": {
+    "maximum_completed_new_fits": 5,
+    "logical_cpu_affinity": 4,
+    "numerical_library_threads": 1,
+    "sampled_total_rss_bytes": 5368709120,
+    "windows_job_commit_bytes": 6442450944,
+    "minimum_free_ram_before_start_bytes": 10737418240,
+    "minimum_free_disk_before_start_bytes": 21474836480,
+    "maximum_new_output_bytes": 8589934592,
+    "sampling_interval_seconds": 0.25,
+    "per_fit_wall_seconds": 900,
+    "total_wall_seconds": 3600,
+    "max_simultaneous_fit_workers": 1
+  },
+  "stopping_rule": "Maximum five scheduled candidate fits, one attempt per candidate, serially under declared resource caps. Select one common validation threshold per arm, then assess all nominal and required stress groups with that unchanged threshold. Fresh final stays closed unless at least one candidate passes every declared gate; one candidate's failure does not disqualify a passing candidate. Select the passing candidate by the frozen global ranking. Only that frozen candidate is evaluated once on all ten reserved groups; no retuning or refit on final.",
+  "external_rationale": [
+    "https://www.w3.org/TR/secure-payment-confirmation/",
+    "https://www.fca.org.uk/publications/multi-firm-reviews/proceeds-fraud-detecting-preventing-money-mules",
+    "https://www.wearepay.uk/what-we-do/overlay-services/confirmation-of-payee/faqs/"
+  ]
+}

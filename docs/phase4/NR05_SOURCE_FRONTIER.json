@@ -1,0 +1,345 @@
+{
+  "date": "03-10-2026",
+  "kind": "conditional_analytic_sensitivity_not_empirical",
+  "fit_count": 0,
+  "new_observed_worlds": 0,
+  "random_draws": 0,
+  "source_script_sha256": "d41d41468ec3fe1e5052d3f6409268b2fa63dea5383dcb1c817f271fdc8e6303",
+  "python": "3.14.7",
+  "coverage_grid": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "covered_recall_grid": [
+    0.6,
+    0.8,
+    1.0
+  ],
+  "assumptions": [
+    "Original v2 conditional equality of full public prefixes within mechanism strata; this assumption was not established for a new bankwide graph",
+    "Uniform independent APP coverage: uncovered stratum retains the same conditional ceiling",
+    "Covered recall is an assumed ceiling for the complete covered-stratum classifier, not an empirical source accuracy or source-only recall",
+    "Optimistically zero extra lawful-owner and lawful-operation intervention cost; real source costs can only tighten feasibility",
+    "Same 20-assessed-instruction owner horizon and APP mechanism mixture as registered v2; this is not the original 30-day validation"
+  ],
+  "unchanged_targets": {
+    "overall_recall": 0.6,
+    "app_recall": 0.5,
+    "ato_recall": 0.5,
+    "false_intervention_per1000": 10,
+    "hard_per1000": 1,
+    "affected_owners_per1000": 50
+  },
+  "at_app_recall_0_5_required_ato_recall_for_overall_0_6": 0.75,
+  "requirements": [
+    {
+      "prevalence": 0.01,
+      "conditional_baseline_app_ceiling": 0.31547619047619047,
+      "baseline_exact": "53/168",
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "required_uniform_independent_app_coverage": 0.6485355648535565,
+      "required_coverage_exact": "155/239"
+    },
+    {
+      "prevalence": 0.01,
+      "conditional_baseline_app_ceiling": 0.31547619047619047,
+      "baseline_exact": "53/168",
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "required_uniform_independent_app_coverage": 0.3808353808353808,
+      "required_coverage_exact": "155/407"
+    },
+    {
+      "prevalence": 0.01,
+      "conditional_baseline_app_ceiling": 0.31547619047619047,
+      "baseline_exact": "53/168",
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "required_uniform_independent_app_coverage": 0.26956521739130435,
+      "required_coverage_exact": "31/115"
+    },
+    {
+      "prevalence": 0.05,
+      "conditional_baseline_app_ceiling": 0.44166666666666665,
+      "baseline_exact": "53/120",
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "required_uniform_independent_app_coverage": 0.3684210526315789,
+      "required_coverage_exact": "7/19"
+    },
+    {
+      "prevalence": 0.05,
+      "conditional_baseline_app_ceiling": 0.44166666666666665,
+      "baseline_exact": "53/120",
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "required_uniform_independent_app_coverage": 0.16279069767441862,
+      "required_coverage_exact": "7/43"
+    },
+    {
+      "prevalence": 0.05,
+      "conditional_baseline_app_ceiling": 0.44166666666666665,
+      "baseline_exact": "53/120",
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "required_uniform_independent_app_coverage": 0.1044776119402985,
+      "required_coverage_exact": "7/67"
+    }
+  ],
+  "frontier": [
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.0,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.31547619047619047,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.1,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.3439285714285714,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.25,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.38660714285714287,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.5,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.4577380952380952,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.75,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.5288690476190476,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 1.0,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.6,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.0,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.31547619047619047,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.1,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.36392857142857143,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.25,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.43660714285714286,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.5,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.5577380952380953,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.75,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.6788690476190476,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 1.0,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.8,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.0,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 0.31547619047619047,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.1,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 0.38392857142857145,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.25,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 0.48660714285714285,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.5,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 0.6577380952380952,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 0.75,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 0.8288690476190477,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.01,
+      "hypothetical_uniform_app_coverage": 1.0,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 1.0,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.0,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.44166666666666665,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.1,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.4575,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.25,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.48125,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.5,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.5208333333333334,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.75,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.5604166666666667,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 1.0,
+      "hypothetical_covered_stratum_recall_ceiling": 0.6,
+      "conditional_app_recall_upper": 0.6,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.0,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.44166666666666665,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.1,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.4775,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.25,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.53125,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.5,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.6208333333333333,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.75,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.7104166666666667,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 1.0,
+      "hypothetical_covered_stratum_recall_ceiling": 0.8,
+      "conditional_app_recall_upper": 0.8,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.0,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 0.44166666666666665,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.1,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 0.4975,
+      "app_target_not_ruled_out_by_this_optimistic_bound": false
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.25,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 0.58125,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.5,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 0.7208333333333333,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 0.75,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 0.8604166666666667,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    },
+    {
+      "prevalence": 0.05,
+      "hypothetical_uniform_app_coverage": 1.0,
+      "hypothetical_covered_stratum_recall_ceiling": 1.0,
+      "conditional_app_recall_upper": 1.0,
+      "app_target_not_ruled_out_by_this_optimistic_bound": true
+    }
+  ],
+  "conclusion": "Necessary conditional bounds only; no setting certifies a feasible policy or genuine source availability",
+  "final_allowed": false,
+  "activation_allowed": false
+}

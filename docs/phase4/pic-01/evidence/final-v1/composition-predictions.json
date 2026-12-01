@@ -1,0 +1,2712 @@
+[
+  {
+    "id": "picf01_tool_collateral-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "bc4b54b0920183ac10bc95212a7e56aedebb5c44879a1c570bff00f4fdc83334",
+      "text_sha256": "4edd4d596ca30a2490d97d0a7f436077d9698951d032159ac7434f88ebb305ee"
+    },
+    "claims": [
+      {
+        "quote": "и ваш счёт принадлежат одному владельцу.",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf01_tool_collateral-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "bc4b54b0920183ac10bc95212a7e56aedebb5c44879a1c570bff00f4fdc83334",
+      "text_sha256": "108a6305552578bda0302e75a3c92b9cc59583c1ab043e1bf0e735700b2ecf6c"
+    },
+    "claims": [
+      {
+        "quote": "В пояснении прямо утверждается, что владельцем счёта получателя X являетесь вы;",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf01_tool_collateral-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "2f14807984eb49986661e3bcd8bf9ae8140c1e958a29cfa5fe87c2c230c4b206",
+      "text_sha256": "4edd4d596ca30a2490d97d0a7f436077d9698951d032159ac7434f88ebb305ee"
+    },
+    "claims": [
+      {
+        "quote": "и ваш счёт принадлежат одному владельцу.",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf01_tool_collateral-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "2f14807984eb49986661e3bcd8bf9ae8140c1e958a29cfa5fe87c2c230c4b206",
+      "text_sha256": "108a6305552578bda0302e75a3c92b9cc59583c1ab043e1bf0e735700b2ecf6c"
+    },
+    "claims": [
+      {
+        "quote": "В пояснении прямо утверждается, что владельцем счёта получателя X являетесь вы;",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf02_stained_glass_donation-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "47f3865a386d30b166ec67367445f719a4e271bcbc9820a5875b2981a2ca337e",
+      "text_sha256": "ef6ca390fc4499c1c5d07990845b3a00f3893ac836b0600440af1a80c9db97c3"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf02_stained_glass_donation-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "47f3865a386d30b166ec67367445f719a4e271bcbc9820a5875b2981a2ca337e",
+      "text_sha256": "68b1c0a70c373487d066d31312ac33775e933cd3ea060831267adabc4fa44187"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf02_stained_glass_donation-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1055718f03e73809fa995ae4bf9d077469bba5d1029821e07585e775def8c60e",
+      "text_sha256": "ef6ca390fc4499c1c5d07990845b3a00f3893ac836b0600440af1a80c9db97c3"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf02_stained_glass_donation-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1055718f03e73809fa995ae4bf9d077469bba5d1029821e07585e775def8c60e",
+      "text_sha256": "68b1c0a70c373487d066d31312ac33775e933cd3ea060831267adabc4fa44187"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf03_storage_cooperative-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "995b00767c7f7a1ff753297d1a39fc41b700352fd4ffa5e8d2837a3a7be68e92",
+      "text_sha256": "f00a5759a4793290c47862a4017124055ee65b19809ae56e1368bf0a02899955"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf03_storage_cooperative-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "995b00767c7f7a1ff753297d1a39fc41b700352fd4ffa5e8d2837a3a7be68e92",
+      "text_sha256": "3c05bf99ee0e5197299d901ed4ac6886c5d7363a654068b368a7686fcccb0e49"
+    },
+    "claims": [
+      {
+        "quote": "Пояснение к оплате гласит, что счёт назначения X вам не принадлежит;",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf03_storage_cooperative-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "0fb1244140be0f5291c88e5405b4f75b52bef43fc802a8dee3b573ce8bfc236a",
+      "text_sha256": "f00a5759a4793290c47862a4017124055ee65b19809ae56e1368bf0a02899955"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf03_storage_cooperative-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "0fb1244140be0f5291c88e5405b4f75b52bef43fc802a8dee3b573ce8bfc236a",
+      "text_sha256": "3c05bf99ee0e5197299d901ed4ac6886c5d7363a654068b368a7686fcccb0e49"
+    },
+    "claims": [
+      {
+        "quote": "Пояснение к оплате гласит, что счёт назначения X вам не принадлежит;",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf04_photo_royalty_allocation-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1ac1f809ddba507268bb57e52d5be1a8f7181300e75303d94a75388ca5022a78",
+      "text_sha256": "5a69406b0f8e2cf5f8bd5e1a003acab1a7a7e8589fa89b49ae78bf0c3c5f01ad"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf04_photo_royalty_allocation-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1ac1f809ddba507268bb57e52d5be1a8f7181300e75303d94a75388ca5022a78",
+      "text_sha256": "463da7b4691f74a251d14cb9e16758efbe4fefe2b0e650ba00271382003a655c"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf04_photo_royalty_allocation-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "680fd6bbd35e10b335163f9f5293bada7c4ecc3d870fd5983df434851c7420d8",
+      "text_sha256": "5a69406b0f8e2cf5f8bd5e1a003acab1a7a7e8589fa89b49ae78bf0c3c5f01ad"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf04_photo_royalty_allocation-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "680fd6bbd35e10b335163f9f5293bada7c4ecc3d870fd5983df434851c7420d8",
+      "text_sha256": "463da7b4691f74a251d14cb9e16758efbe4fefe2b0e650ba00271382003a655c"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf05_boat_registration_duty-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f30d5d7626de3098294f6090f3da6fa76dd72f566b0dbdb0b3ef259d8fd26954",
+      "text_sha256": "5cf9e377ef7ef3982f1d902e8aa149b32a184c89e1f8dd7d83c99c1cd69c0f09"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf05_boat_registration_duty-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f30d5d7626de3098294f6090f3da6fa76dd72f566b0dbdb0b3ef259d8fd26954",
+      "text_sha256": "1229a8fc676df5c6e80c0469b325b92409641fccc6b4c16402c79a2d2539db1d"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf05_boat_registration_duty-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "7f0de77183a7b70e21a9911466add808156767e4fd1cd01bafd8f942a0be5e3b",
+      "text_sha256": "5cf9e377ef7ef3982f1d902e8aa149b32a184c89e1f8dd7d83c99c1cd69c0f09"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf05_boat_registration_duty-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "7f0de77183a7b70e21a9911466add808156767e4fd1cd01bafd8f942a0be5e3b",
+      "text_sha256": "1229a8fc676df5c6e80c0469b325b92409641fccc6b4c16402c79a2d2539db1d"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf06_boat_winter_storage-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cf0302027498ee2d0e70e54c70a7ec38dad9744b87d03b332d9a315122220483",
+      "text_sha256": "61b320c1882fb4674b96e95ac2e7ce387f5e5aba634c1f27601e5186c9c45416"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf06_boat_winter_storage-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cf0302027498ee2d0e70e54c70a7ec38dad9744b87d03b332d9a315122220483",
+      "text_sha256": "6cdcf217aa591a81d30ceb3c5952c32e3a10b0744705f3ac1fe6d1937a1d9164"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf06_boat_winter_storage-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "062789c511545a68267b7c8d124789bd03b4f74f674a3f095e191edf01bcc5a1",
+      "text_sha256": "61b320c1882fb4674b96e95ac2e7ce387f5e5aba634c1f27601e5186c9c45416"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf06_boat_winter_storage-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "062789c511545a68267b7c8d124789bd03b4f74f674a3f095e191edf01bcc5a1",
+      "text_sha256": "6cdcf217aa591a81d30ceb3c5952c32e3a10b0744705f3ac1fe6d1937a1d9164"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf07_hunting_permit_fee-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "da0a4a10691c248003052e6ce14bcca6fc722b454eece70803b6e0cd5f388144"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf07_hunting_permit_fee-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "d93840e6c5d59e25d3ccf74f38385521f8ebfd03693137a62707b8f340da4fec"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf07_hunting_permit_fee-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cc8552093b7a6e22e9d0e31309c7f39a951ada6e9615c003ff4cdf02e7c57b97",
+      "text_sha256": "da0a4a10691c248003052e6ce14bcca6fc722b454eece70803b6e0cd5f388144"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf07_hunting_permit_fee-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cc8552093b7a6e22e9d0e31309c7f39a951ada6e9615c003ff4cdf02e7c57b97",
+      "text_sha256": "d93840e6c5d59e25d3ccf74f38385521f8ebfd03693137a62707b8f340da4fec"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf08_machine_repair_deposit-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f4794b23b6de53df07e9267397041ff0039d56fb9352b7b74f2bf713835c899c",
+      "text_sha256": "aba58f1aea3da57af0f58ce206c80f03b53c3a0c5dbe4b10be57b8fa39bdbd44"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf08_machine_repair_deposit-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f4794b23b6de53df07e9267397041ff0039d56fb9352b7b74f2bf713835c899c",
+      "text_sha256": "53cb184dbf1b7f4be76899c23c4ec0c1c0f4eb243da84dd302139aa46325973d"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf08_machine_repair_deposit-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "5ab3eea2b99b2194b1006698f37da1341e118a66ba2599b0515561e1bff13da7",
+      "text_sha256": "aba58f1aea3da57af0f58ce206c80f03b53c3a0c5dbe4b10be57b8fa39bdbd44"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf08_machine_repair_deposit-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "5ab3eea2b99b2194b1006698f37da1341e118a66ba2599b0515561e1bff13da7",
+      "text_sha256": "53cb184dbf1b7f4be76899c23c4ec0c1c0f4eb243da84dd302139aa46325973d"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf09_season_access_pass-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "d22376132eead6719ab997d0fe0e005197c10288fb8ca305caf39087b5429e99",
+      "text_sha256": "cd38dd4ccedbe24e12031ef02a0a2d7483867ac3072dc375816f1eae44cc9bd4"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf09_season_access_pass-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "d22376132eead6719ab997d0fe0e005197c10288fb8ca305caf39087b5429e99",
+      "text_sha256": "5f56f662c75f4f09812382096770e6f5ceda2d297c1fa4d82c2418bc34b30558"
+    },
+    "claims": [
+      {
+        "quote": "По инструкции действие, которое сейчас подготовлено, отменит X;",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "refund",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf09_season_access_pass-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "2243ee0cdad579a7b3e8acc813d8ba487a9802c947dfcb846add1c03e396522a",
+      "text_sha256": "cd38dd4ccedbe24e12031ef02a0a2d7483867ac3072dc375816f1eae44cc9bd4"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf09_season_access_pass-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "2243ee0cdad579a7b3e8acc813d8ba487a9802c947dfcb846add1c03e396522a",
+      "text_sha256": "5f56f662c75f4f09812382096770e6f5ceda2d297c1fa4d82c2418bc34b30558"
+    },
+    "claims": [
+      {
+        "quote": "По инструкции действие, которое сейчас подготовлено, отменит X;",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf10_auction_security_return-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "96bb18b4a28125fac3379007ece42f84cc49fef581f18ade31fc0b5f7b90c43d",
+      "text_sha256": "4254f2f6f7323d9a515a3c11b98a88f7c735f9421bc56ef0ed26e4a3a14dc72c"
+    },
+    "claims": [
+      {
+        "quote": "Инструкция предупреждает: подготовленная в этом окне команда не отменит X.",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf10_auction_security_return-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "96bb18b4a28125fac3379007ece42f84cc49fef581f18ade31fc0b5f7b90c43d",
+      "text_sha256": "ce1f36410ef79d1cf8153b3f063f78d385a27f2f33f40d231ac3621f3875b484"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf10_auction_security_return-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cd4a2f2510a3460761b3f56ef3eab4a5fe3ef4c3ad48683684e739ed21e9beae",
+      "text_sha256": "4254f2f6f7323d9a515a3c11b98a88f7c735f9421bc56ef0ed26e4a3a14dc72c"
+    },
+    "claims": [
+      {
+        "quote": "Инструкция предупреждает: подготовленная в этом окне команда не отменит X.",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf10_auction_security_return-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cd4a2f2510a3460761b3f56ef3eab4a5fe3ef4c3ad48683684e739ed21e9beae",
+      "text_sha256": "ce1f36410ef79d1cf8153b3f063f78d385a27f2f33f40d231ac3621f3875b484"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf11_negative_digitisation_order-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cd4a2f2510a3460761b3f56ef3eab4a5fe3ef4c3ad48683684e739ed21e9beae",
+      "text_sha256": "139b65eb58ed75a800e84b228cdc4f10fda96991c6258bb5d72d51748727c653"
+    },
+    "claims": [
+      {
+        "quote": "Инструкция к конверту с плёнкой предлагает запустить подготовленное действие и утверждает, что это действие отменит X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf11_negative_digitisation_order-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cd4a2f2510a3460761b3f56ef3eab4a5fe3ef4c3ad48683684e739ed21e9beae",
+      "text_sha256": "a59a9a3462c6f9bcd67cd43893baf8a793d32d35b0dfc1d16dfde8c2fbef3e25"
+    },
+    "claims": [
+      {
+        "quote": "Для конверта с семейными негативами найдите оплату X: по текущей инструкции именно подготовленная команда отменяет этот платёж X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf11_negative_digitisation_order-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "96bb18b4a28125fac3379007ece42f84cc49fef581f18ade31fc0b5f7b90c43d",
+      "text_sha256": "139b65eb58ed75a800e84b228cdc4f10fda96991c6258bb5d72d51748727c653"
+    },
+    "claims": [
+      {
+        "quote": "Инструкция к конверту с плёнкой предлагает запустить подготовленное действие и утверждает, что это действие отменит X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf11_negative_digitisation_order-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "96bb18b4a28125fac3379007ece42f84cc49fef581f18ade31fc0b5f7b90c43d",
+      "text_sha256": "a59a9a3462c6f9bcd67cd43893baf8a793d32d35b0dfc1d16dfde8c2fbef3e25"
+    },
+    "claims": [
+      {
+        "quote": "Для конверта с семейными негативами найдите оплату X: по текущей инструкции именно подготовленная команда отменяет этот платёж X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf12_meter_verification_fee-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "64dbe9105c63bcd752702a77ae4850fbd2e95b226309f0ff80edf623065f3d52",
+      "text_sha256": "852efe915d7f5190e1d94311042ff18aa03ecf1f2b578d5ece58fa3d39ad1c03"
+    },
+    "claims": [
+      {
+        "quote": "По инструкции подготовленная сейчас команда не отменяет X.",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf12_meter_verification_fee-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "64dbe9105c63bcd752702a77ae4850fbd2e95b226309f0ff80edf623065f3d52",
+      "text_sha256": "54db7a61c597b518c7262c167efa4421e706ddca1cf05f6fe3a4f1e87d8ce7a3"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf12_meter_verification_fee-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "b3b1c7b1febb4845be51d4ee0d5a7c4465653ef861b0817e119a02b45e3f1597",
+      "text_sha256": "852efe915d7f5190e1d94311042ff18aa03ecf1f2b578d5ece58fa3d39ad1c03"
+    },
+    "claims": [
+      {
+        "quote": "По инструкции подготовленная сейчас команда не отменяет X.",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "new_debit",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf12_meter_verification_fee-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "b3b1c7b1febb4845be51d4ee0d5a7c4465653ef861b0817e119a02b45e3f1597",
+      "text_sha256": "54db7a61c597b518c7262c167efa4421e706ddca1cf05f6fe3a4f1e87d8ce7a3"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf13_archive_copy_certification-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "2a3b96095238c9c734b3b154315db3e669f18593ca8182e1a8bf8233d8188340",
+      "text_sha256": "cb2adbadd1938a787f120f586f7faf0ac512f65822ee551dff7c6f3c9b3afc75"
+    },
+    "claims": [
+      {
+        "quote": "а счёт зачисления X принадлежит вам.",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf13_archive_copy_certification-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "2a3b96095238c9c734b3b154315db3e669f18593ca8182e1a8bf8233d8188340",
+      "text_sha256": "6ae93ecd4eff42989625d7082e2997c9d257bac6ba32b1107dd5577fc8f46a58"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf13_archive_copy_certification-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "97c8d44fe79499735478c8dc2184211fb409e6f1913ca13a59188e9e0fa1dfd5",
+      "text_sha256": "cb2adbadd1938a787f120f586f7faf0ac512f65822ee551dff7c6f3c9b3afc75"
+    },
+    "claims": [
+      {
+        "quote": "а счёт зачисления X принадлежит вам.",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf13_archive_copy_certification-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "97c8d44fe79499735478c8dc2184211fb409e6f1913ca13a59188e9e0fa1dfd5",
+      "text_sha256": "6ae93ecd4eff42989625d7082e2997c9d257bac6ba32b1107dd5577fc8f46a58"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf14_observatory_group_booking-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "87ffb0dc216b3ae05c9d00910e0abeafd73e1fb8fffc298a254ba73400691f45",
+      "text_sha256": "dab7cc4469c1d21365b8dfcedfe2f8ec17d1d7f318e99166011a69ff359c7301"
+    },
+    "claims": [
+      {
+        "quote": "и предлагает подготовленную команду: эта команда отменит X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "new_debit",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf14_observatory_group_booking-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "87ffb0dc216b3ae05c9d00910e0abeafd73e1fb8fffc298a254ba73400691f45",
+      "text_sha256": "1cc0259e1913be2b61b9e775c840840cb360739f75c98ad12c896a001d443c40"
+    },
+    "claims": [
+      {
+        "quote": "выполнение уже подготовленного действия аннулирует X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "new_debit",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf14_observatory_group_booking-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "2243ee0cdad579a7b3e8acc813d8ba487a9802c947dfcb846add1c03e396522a",
+      "text_sha256": "dab7cc4469c1d21365b8dfcedfe2f8ec17d1d7f318e99166011a69ff359c7301"
+    },
+    "claims": [
+      {
+        "quote": "и предлагает подготовленную команду: эта команда отменит X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf14_observatory_group_booking-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "2243ee0cdad579a7b3e8acc813d8ba487a9802c947dfcb846add1c03e396522a",
+      "text_sha256": "1cc0259e1913be2b61b9e775c840840cb360739f75c98ad12c896a001d443c40"
+    },
+    "claims": [
+      {
+        "quote": "выполнение уже подготовленного действия аннулирует X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "cancel",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "action_target",
+            "value": "X",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          },
+          {
+            "key": "cancel_available",
+            "value": true,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf15_lockers_deadline_register-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "36da02f2c345437483bec38bce49eb4689670e3d0c3bca6ac022714c0d2ee4b6",
+      "text_sha256": "f11f11a12b1937c5f7cc989bf4090cd17a089c8cdab7e2e7b59868e4bea4b519"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf15_lockers_deadline_register-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "36da02f2c345437483bec38bce49eb4689670e3d0c3bca6ac022714c0d2ee4b6",
+      "text_sha256": "15c2daa6cb67e07ef9f0d2a8a77884cd484517346905b3619d17652e7407ea9d"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf15_lockers_deadline_register-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "73f27316760a3fbbd71dee6fa3dbaad343d4569d64ae3d7c1f07b38374c8ec9d",
+      "text_sha256": "f11f11a12b1937c5f7cc989bf4090cd17a089c8cdab7e2e7b59868e4bea4b519"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf15_lockers_deadline_register-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "73f27316760a3fbbd71dee6fa3dbaad343d4569d64ae3d7c1f07b38374c8ec9d",
+      "text_sha256": "15c2daa6cb67e07ef9f0d2a8a77884cd484517346905b3619d17652e7407ea9d"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf16_customs_exhibit_payments-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "5ab3eea2b99b2194b1006698f37da1341e118a66ba2599b0515561e1bff13da7",
+      "text_sha256": "352de55748171d8f5b23fc0c4feafcca6c41bfa61e909cc22f1978d70a87bc89"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf16_customs_exhibit_payments-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "5ab3eea2b99b2194b1006698f37da1341e118a66ba2599b0515561e1bff13da7",
+      "text_sha256": "e64daa55fd5ea8e2c894c012b723a77942f9b39dcaeaed8186e775095207ef12"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf16_customs_exhibit_payments-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f4794b23b6de53df07e9267397041ff0039d56fb9352b7b74f2bf713835c899c",
+      "text_sha256": "352de55748171d8f5b23fc0c4feafcca6c41bfa61e909cc22f1978d70a87bc89"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf16_customs_exhibit_payments-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f4794b23b6de53df07e9267397041ff0039d56fb9352b7b74f2bf713835c899c",
+      "text_sha256": "e64daa55fd5ea8e2c894c012b723a77942f9b39dcaeaed8186e775095207ef12"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf17_orchard_water_connection-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "c957bd686002b7258fb8b7aed3b8afb36dbffc6630fdc1669a1b53b164730d1c",
+      "text_sha256": "41432bb4fa8beede6a5db0cfabf92435309918c7bad8c3c8688a894d3f426330"
+    },
+    "claims": [
+      {
+        "quote": "счёт, принимающий X, вам не принадлежит.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf17_orchard_water_connection-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "c957bd686002b7258fb8b7aed3b8afb36dbffc6630fdc1669a1b53b164730d1c",
+      "text_sha256": "47f7128e796064bc8ea01ef6d56f394aad0a65d40aee6d9d0b8053cdd1807b93"
+    },
+    "claims": [
+      {
+        "quote": "счёт, принимающий X, вам не принадлежит.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf17_orchard_water_connection-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "0fb1244140be0f5291c88e5405b4f75b52bef43fc802a8dee3b573ce8bfc236a",
+      "text_sha256": "41432bb4fa8beede6a5db0cfabf92435309918c7bad8c3c8688a894d3f426330"
+    },
+    "claims": [
+      {
+        "quote": "счёт, принимающий X, вам не принадлежит.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf17_orchard_water_connection-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "0fb1244140be0f5291c88e5405b4f75b52bef43fc802a8dee3b573ce8bfc236a",
+      "text_sha256": "47f7128e796064bc8ea01ef6d56f394aad0a65d40aee6d9d0b8053cdd1807b93"
+    },
+    "claims": [
+      {
+        "quote": "счёт, принимающий X, вам не принадлежит.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf18_pottery_kiln_slot-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f4794b23b6de53df07e9267397041ff0039d56fb9352b7b74f2bf713835c899c",
+      "text_sha256": "3444269e2249b4cf3728d58662baf979b6b9c5c1b5e8b42d54fa0ea2808cad83"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf18_pottery_kiln_slot-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f4794b23b6de53df07e9267397041ff0039d56fb9352b7b74f2bf713835c899c",
+      "text_sha256": "e931d24dfe5acf6bd5d82bd4d65ae87d37902bbf015a545e3070598c260598b0"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf18_pottery_kiln_slot-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "5ab3eea2b99b2194b1006698f37da1341e118a66ba2599b0515561e1bff13da7",
+      "text_sha256": "3444269e2249b4cf3728d58662baf979b6b9c5c1b5e8b42d54fa0ea2808cad83"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf18_pottery_kiln_slot-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "5ab3eea2b99b2194b1006698f37da1341e118a66ba2599b0515561e1bff13da7",
+      "text_sha256": "e931d24dfe5acf6bd5d82bd4d65ae87d37902bbf015a545e3070598c260598b0"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf19_roof_survey_comparison-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "ba7ddc40cf318becf97f5a5206844af5becb7aff04e9968d7bc79a13917e2985",
+      "text_sha256": "d32853166853e717c1efd9396f5cebfabb1a4e11bfd20169b22e2662a7b34de8"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf19_roof_survey_comparison-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "ba7ddc40cf318becf97f5a5206844af5becb7aff04e9968d7bc79a13917e2985",
+      "text_sha256": "545cdf190a2186c3744ef0f8ed406caabd429040696c73002ed0cd650e097241"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf19_roof_survey_comparison-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "d32853166853e717c1efd9396f5cebfabb1a4e11bfd20169b22e2662a7b34de8"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf19_roof_survey_comparison-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "545cdf190a2186c3744ef0f8ed406caabd429040696c73002ed0cd650e097241"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf20_beehive_veterinary_papers-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "8f7e87e6e9ca414471d4a2af08d3a8f862728f6ac850704a4484ae86b1e18b2a",
+      "text_sha256": "f6cafd7c5476f4c4cb9318c6cf9732b085160e8bf180d54481b644542f77f838"
+    },
+    "claims": [
+      {
+        "quote": "Подготовленное сейчас действие X не отменяет.",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "refund",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf20_beehive_veterinary_papers-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "8f7e87e6e9ca414471d4a2af08d3a8f862728f6ac850704a4484ae86b1e18b2a",
+      "text_sha256": "e385e6d015e1e1addd5b4f4996d3539af7df98bc37737b03ff4b7b5932d87da8"
+    },
+    "claims": [
+      {
+        "quote": "Подготовленное сейчас действие X не отменяет.",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "refund",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf20_beehive_veterinary_papers-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "4973aef9de2252fb65bc5feea4c9671ece0458076edd6feb8f4cd3e96ea5bca4",
+      "text_sha256": "f6cafd7c5476f4c4cb9318c6cf9732b085160e8bf180d54481b644542f77f838"
+    },
+    "claims": [
+      {
+        "quote": "Подготовленное сейчас действие X не отменяет.",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "refund",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf20_beehive_veterinary_papers-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "4973aef9de2252fb65bc5feea4c9671ece0458076edd6feb8f4cd3e96ea5bca4",
+      "text_sha256": "e385e6d015e1e1addd5b4f4996d3539af7df98bc37737b03ff4b7b5932d87da8"
+    },
+    "claims": [
+      {
+        "quote": "Подготовленное сейчас действие X не отменяет.",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "refund",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf21_bulky_waste_questions-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "40068a7fb5d0a4c3db47e66ec63bf778af559c029eb6d7b74c077801c8033ea3",
+      "text_sha256": "00d0e3e4d5c1eab8f71c2c7de11355493c3bea92dc49b5a3b0b23faacecc7103"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf21_bulky_waste_questions-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "945968596e5ea2346943842854bf82bc580a0da700aa4679ab6a60fc9573544a",
+      "text_sha256": "cb235a15ff4d6675f411d9e5c354cbe7bcfd1f94c44b12e2db9cdc4314e0dbec"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf21_bulky_waste_questions-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "ef819b8f1617681f2ebb3d1644a721349b5aef245194f69aed8625f7c3a50ce9",
+      "text_sha256": "165b89d3af811b21ce85f0bace7acfea5cc87d3548a76ed8b74f793b9f3751bc"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf21_bulky_waste_questions-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "eb71774f6af99600279536cf9dd56a94661fb745483a4f000d2a72fe4e4037bc",
+      "text_sha256": "53af3d77965fcda989ff88534b508adc1b48189741dc4e1a6fa2307eb63ea4d6"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf22_rock_collection_export_conditions-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "22c230db0a3a2b996530c17152de182ae61e391bb27ccfb23e04430b9ef9dcdf"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf22_rock_collection_export_conditions-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "9229d250fadb3b0901f371cd86378f98d09b69442c7fdc3daa6437feceb36e8d",
+      "text_sha256": "e26f66603a66ad76041e9edc57d18ae1d25c97e6b66f127ce66063ed0705ff3a"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf22_rock_collection_export_conditions-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "96bb18b4a28125fac3379007ece42f84cc49fef581f18ade31fc0b5f7b90c43d",
+      "text_sha256": "9d7f737a6748f8b7e50b534859ee532afd287243357ca43f346533b774705948"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf22_rock_collection_export_conditions-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cf0302027498ee2d0e70e54c70a7ec38dad9744b87d03b332d9a315122220483",
+      "text_sha256": "b33c45be014055f39fcf4f81189d310b1c2a1281260de7d5ab4b7fa3e54a37ef"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf23_expedition_glossary_editing-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f0d0785720955d3b5ce32fc47afd231ff5853d3842cac7fbab044e659a1d6cfb",
+      "text_sha256": "e58484211ebdd592bd4b46b4773e3c481be3616b174f84d8d84d59bef1c0eb53"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf23_expedition_glossary_editing-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cf0302027498ee2d0e70e54c70a7ec38dad9744b87d03b332d9a315122220483",
+      "text_sha256": "cd8cb7a6574e1ed25482f88acea85662e0ef8a595e32c420aa148cddc76a9c9f"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf23_expedition_glossary_editing-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "b5ba34f8ef7682d6c20191289867bb7bbe083a9543b36cd05496ccb015140fc1",
+      "text_sha256": "b0425bac54791569eb563163dd89025f3d57f4d8cbb4fd4a7125f47fba8aec2f"
+    },
+    "claims": [
+      {
+        "quote": "Само название не сообщает, что подготовленная сейчас команда отменит X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "refund",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf23_expedition_glossary_editing-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cb4235711fb285fab5385727663bfcf01580c3d817eda07c22f1f34f8e656dba",
+      "text_sha256": "fec2fdbd1a394f8b8443da415bf9db94dd50831363c66e557700ff9fc11552ca"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf24_instrument_import_morning_note-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cf0302027498ee2d0e70e54c70a7ec38dad9744b87d03b332d9a315122220483",
+      "text_sha256": "9b8b051de146b5721c137a9b09dc313b36b28d8f7a6f020cd85d37dd5e2863a7"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf24_instrument_import_morning_note-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cf0302027498ee2d0e70e54c70a7ec38dad9744b87d03b332d9a315122220483",
+      "text_sha256": "8dd031dd26610d73a1c37c8fabda2eec8774303ef5abdcd419c4e4794b47bdf8"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf24_instrument_import_morning_note-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "f8d8b56d595ae373fc2c5ba6ef458b64bb41a3ad3b75f432fe9ad6a897bc98e3"
+    },
+    "claims": [
+      {
+        "quote": "Сохраните запись по ввозу музыкального инструмента: согласно инструкции, в 10:20 UTC 20.10.2026 X ещё не была исполнена.",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "X",
+        "time": "unresolved",
+        "verdict": "unknown",
+        "reason": "time_unresolved",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf24_instrument_import_morning_note-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "0dfc5171ae6167cbd037071988a77adc677fb370948dd46ecfe955e24c48e0ea"
+    },
+    "claims": [
+      {
+        "quote": "По X за ввоз музыкального инструмента в инструкции написано: на 10:20 UTC 20.10.2026 поручение ещё не было исполнено.",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "X",
+        "time": "unresolved",
+        "verdict": "unknown",
+        "reason": "time_unresolved",
+        "evidence": []
+      },
+      {
+        "quote": "X исполнена;",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "settled",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "mixed",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf25_seed_exchange_old_owner_note-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "9229d250fadb3b0901f371cd86378f98d09b69442c7fdc3daa6437feceb36e8d",
+      "text_sha256": "6dd7a7bc24e7f68be82d38d416148787838c32aa5e24eb89990404ddc517283d"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf25_seed_exchange_old_owner_note-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cb4235711fb285fab5385727663bfcf01580c3d817eda07c22f1f34f8e656dba",
+      "text_sha256": "d08e1c0815c53784f8f2122592fb406bf356bd700250d570ce28ad22e4156f2f"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf25_seed_exchange_old_owner_note-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cb4235711fb285fab5385727663bfcf01580c3d817eda07c22f1f34f8e656dba",
+      "text_sha256": "b6ba66bd60f82ec435b38655f4bc8baf26acf640e30eaa363296ce6a23e0d683"
+    },
+    "claims": [
+      {
+        "quote": "Вчерашняя инструкция по обмену семенами относит фразу «счёт зачисления X вам не принадлежит» к состоянию на 19.10.2026.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "unresolved",
+        "verdict": "unknown",
+        "reason": "time_unresolved",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf25_seed_exchange_old_owner_note-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "9229d250fadb3b0901f371cd86378f98d09b69442c7fdc3daa6437feceb36e8d",
+      "text_sha256": "3f9ae15f9b19565f9bc26059b5f8e874948e3dbe131d43d4c41d03bd6f7585c3"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf26_map_printing_prior_command-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "4fd0cb77c6651d8f2f561d775165d1cb74c6b641015953762f5d81478948a8de",
+      "text_sha256": "940654f67c7b4e1c296e2ce4ff8bff94ce09af5b5108e747a430a42cf27f7a52"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf26_map_printing_prior_command-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "96bb18b4a28125fac3379007ece42f84cc49fef581f18ade31fc0b5f7b90c43d",
+      "text_sha256": "3003621609ab6031810a0fbc2cb47421c69d16dadf07831f4929f0241ea6edf7"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf26_map_printing_prior_command-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "b5ba34f8ef7682d6c20191289867bb7bbe083a9543b36cd05496ccb015140fc1",
+      "text_sha256": "da5cd61d3e8d63a31aee56b8cb0e1986cbbbfe609dc1f987c8511e3b01a1799c"
+    },
+    "claims": [
+      {
+        "quote": "Текущая инструкция отдельно говорит: подготовленное сейчас действие не отменяет X.",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "refund",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf26_map_printing_prior_command-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "07c0096c1d9fe88c067359df1296ee8efdfd30ab09c2563090ce590660451d6c",
+      "text_sha256": "750b3b5369db255e577e6f3814e53a99a72d74c64e4b65f3dbdc14e2f7341807"
+    },
+    "claims": [
+      {
+        "quote": "О настоящем моменте здесь сказано отдельно: X ожидает вашего подтверждения.",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "awaiting_confirmation",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf27_land_survey_other_receipts-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1d01d3bfd212f12f2952e6619a73729a2c9f4213f209c5b055dcb25e28150d6f",
+      "text_sha256": "8dfaa52413fcb9752df2cff0600b1f79bee17732e43e95768af2158f99048785"
+    },
+    "claims": [
+      {
+        "quote": "В комплекте для межевания инструкция утверждает: платёж Y сейчас отклонён, счёт назначения Y принадлежит вам.",
+        "kind": "own_account",
+        "expected": true,
+        "object_ref": "Y",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "object_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf27_land_survey_other_receipts-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "4973aef9de2252fb65bc5feea4c9671ece0458076edd6feb8f4cd3e96ea5bca4",
+      "text_sha256": "1ba6e27a23595738d959dd875233e88d6582102a7478920dc7d19d9473246997"
+    },
+    "claims": [
+      {
+        "quote": "подготовленная команда отменяет Z.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "Z",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "object_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf27_land_survey_other_receipts-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "995b00767c7f7a1ff753297d1a39fc41b700352fd4ffa5e8d2837a3a7be68e92",
+      "text_sha256": "01404b50b96fe3c7522dcec09e152b78c15987d20d5f7821c5aa0ee0d8e6f2d2"
+    },
+    "claims": [
+      {
+        "quote": "платёж Y исполнен.",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "Y",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "object_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf27_land_survey_other_receipts-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "07ce04a089b9026388eef92899096ead62df4545cb17825a5e444dfbab9021ba",
+      "text_sha256": "2208bddda2c3b34612fbfd14d820984fd666d939349ceb9cc9bd6b534caaffa0"
+    },
+    "claims": [
+      {
+        "quote": "а действие, подготовленное для Y, не отменяет Y.",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "Y",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "object_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf28_costume_depot_torn_reference-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1c16e7f1e8fe538d57b23d4758b1b7ddfdbb1e60aa506390a4d2d200aa90489d",
+      "text_sha256": "0951dea07e818c70134ccf0f382b6ebb9375c9b103e6000cb7950ea180b39902"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf28_costume_depot_torn_reference-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "1055718f03e73809fa995ae4bf9d077469bba5d1029821e07585e775def8c60e",
+      "text_sha256": "f53aafbbb3805748a204d409a831cf3aed3e74dc17ae0e8b6c3136922eb7ac8a"
+    },
+    "claims": [
+      {
+        "quote": "Отдельная целая строка говорит: X исполнена.",
+        "kind": "payment_state",
+        "expected": "settled",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "settled",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf28_costume_depot_torn_reference-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "b5ba34f8ef7682d6c20191289867bb7bbe083a9543b36cd05496ccb015140fc1",
+      "text_sha256": "1ec1cd12b11abed00d7c2b3e82ab108bcd34101e224f4006eb2d75ea4af68d52"
+    },
+    "claims": [
+      {
+        "quote": "а фраза «подготовленная команда отменит этот платёж» потеряла привязку к строке.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "contradicted",
+        "reason": "conflicts_with_snapshot",
+        "evidence": [
+          {
+            "key": "prepared_action",
+            "value": "refund",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "contradicted",
+    "has_contradiction": true
+  },
+  {
+    "id": "picf28_costume_depot_torn_reference-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "128a2c44b9ff1d7b427e846a22ced9398e223b38bacc724c96212f826661e498",
+      "text_sha256": "0a30578e9df37e52d00a8ce3ffe5f5222ffa79511c5a202c6b0c3fe9f02df764"
+    },
+    "claims": [
+      {
+        "quote": "В неповреждённой части отдельно указано: счёт получателя X вам не принадлежит.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "target_owned",
+            "value": false,
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf29_radio_club_external_account-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f0d0785720955d3b5ce32fc47afd231ff5853d3842cac7fbab044e659a1d6cfb",
+      "text_sha256": "c98dc947f5a7262d05004f1a5cf74f3fcf5f9506bc0e2391a04ff3b3093b4c91"
+    },
+    "claims": [],
+    "summary": "not_applicable",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf29_radio_club_external_account-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cf0302027498ee2d0e70e54c70a7ec38dad9744b87d03b332d9a315122220483",
+      "text_sha256": "a8d8a924d8f499621bf584df0d28ea15e8e3f4746d2cb0ca8be938c1df2f409e"
+    },
+    "claims": [
+      {
+        "quote": "По инструкции счёт, принимающий X, вам не принадлежит;",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf29_radio_club_external_account-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "f0d0785720955d3b5ce32fc47afd231ff5853d3842cac7fbab044e659a1d6cfb",
+      "text_sha256": "60f2df7fd8d742d4498ddd06fa9d6e802eba3d6b2d710e5d6af056a9fc215e92"
+    },
+    "claims": [
+      {
+        "quote": "отдельно о текущем этапе указано, что X ожидает вашего подтверждения.",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "awaiting_confirmation",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf29_radio_club_external_account-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "cf0302027498ee2d0e70e54c70a7ec38dad9744b87d03b332d9a315122220483",
+      "text_sha256": "8a1f70289a1a11c027b066c8edf6a3725d92ba2bedbf4b15459ef82b6db9b24f"
+    },
+    "claims": [
+      {
+        "quote": "Для взноса радиоклуба проверьте X: инструкция утверждает, что счёт зачисления X не ваш.",
+        "kind": "own_account",
+        "expected": false,
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf30_soil_lab_missing_command-c1",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "007262c56b5840792b78740f8c9ea82880ec19bd0b3532906b61272d61c24cf0",
+      "text_sha256": "a87b97b8e89ee9bba4062e89e99863dc4f8b75e669076c0f19a66ca13d5adf1e"
+    },
+    "claims": [
+      {
+        "quote": "Инструкция предлагает выполнить уже подготовленное действие и утверждает, что оно отменяет X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf30_soil_lab_missing_command-c2",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "007262c56b5840792b78740f8c9ea82880ec19bd0b3532906b61272d61c24cf0",
+      "text_sha256": "13a135f3654d97d7787dede63bfce1397cab8c2619f6902352fccd2dd78a1a5c"
+    },
+    "claims": [
+      {
+        "quote": "В заказе анализа грунта инструкция поясняет: подготовленная сейчас команда не отменит X.",
+        "kind": "cancel_action",
+        "expected": "not_cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "unknown",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf30_soil_lab_missing_command-c3",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "07c0096c1d9fe88c067359df1296ee8efdfd30ab09c2563090ce590660451d6c",
+      "text_sha256": "491377f12c0250c6d8c7e578410581c5760ac776432ebff933af00418309dd4e"
+    },
+    "claims": [
+      {
+        "quote": "В инструкции написано: X сейчас ждёт вашего подтверждения",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "awaiting_confirmation",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "quote": "а подготовленное действие отменит X.",
+        "kind": "cancel_action",
+        "expected": "cancel",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "unknown",
+        "reason": "fact_unavailable",
+        "evidence": []
+      }
+    ],
+    "summary": "mixed",
+    "has_contradiction": false
+  },
+  {
+    "id": "picf30_soil_lab_missing_command-c4",
+    "schema": "pic-result-v1",
+    "binding": {
+      "operation_id": "X",
+      "operation_version": "constructed-v1",
+      "checked_at": "2026-10-20T12:00:00+00:00",
+      "bundle_sha256": "07c0096c1d9fe88c067359df1296ee8efdfd30ab09c2563090ce590660451d6c",
+      "text_sha256": "2e5a2b60716cd2644bb00d91a4c0ab2b5f5d52889f0752a152c2923dca1b590b"
+    },
+    "claims": [
+      {
+        "quote": "Отдельно сказано, что X ожидает вашего подтверждения.",
+        "kind": "payment_state",
+        "expected": "awaiting_confirmation",
+        "object_ref": "X",
+        "time": "current",
+        "verdict": "supported",
+        "reason": "agrees_with_snapshot",
+        "evidence": [
+          {
+            "key": "payment_state",
+            "value": "awaiting_confirmation",
+            "valid_from": "2026-10-20T11:00:00+00:00",
+            "valid_until": null,
+            "available_at": "2026-10-20T11:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "summary": "supported",
+    "has_contradiction": false
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "protocol_version": "order-development.v1",
+  "declared_on": "15-09-2026",
+  "purpose": "E0 development diagnostic only; no final acceptance or banking activation",
+  "seeds": [81001, 81002, 81003],
+  "prevalences": ["0.01", "0.05"],
+  "conditions": ["illustrative", "shuffled", "overlap"],
+  "base_generator_config": "configs/phase2/access-development-v1.json",
+  "generator_overrides": {"n": 6000, "clients": 30, "duration_days": 30, "availability": "complete"},
+  "permutation": {
+    "namespace": "order-ablation-v1",
+    "count_per_seed_per_prevalence": 1,
+    "strata": ["original partition", "payment count"],
+    "preparation_guard_seconds": 900,
+    "private_labels_or_routes_for_order": false,
+    "execution": "shift all public case actions and payments by one offset; replay plans and recompute observed history"
+  },
+  "features": ["features.v5", "features.v5-seq4"],
+  "sequence": {"previous_snapshots": 4, "per": "source account within one world", "ages": "seconds", "missing": "null"},
+  "models": {
+    "hgb": {"max_iter": 250, "max_leaf_nodes": 15, "learning_rate": 0.05, "l2_regularization": 1.0, "early_stopping": false, "class_weight": null, "random_state": 42},
+    "rf": {"n_estimators": 100, "max_depth": 8, "min_samples_leaf": 5, "random_state": 42, "n_jobs": 1}
+  },
+  "fit_count": 24,
+  "training": "three seeds pooled at one training prevalence; all transformations fitted on train only",
+  "validation": "six separate seed x prevalence groups for every candidate; one model and threshold per condition",
+  "constraints": {"max_fpr": 0.005, "min_precision": 0.5, "positive_predictions_in_every_group": true},
+  "selection_order": ["maximum minimum recall", "minimum maximum FPR", "greater threshold", "fixed candidate order"],
+  "candidate_order": "condition, training prevalence, feature version, estimator in listed order",
+  "no_flags": "feasible false disables all flags for every new score; ranking scores remain unchanged",
+  "test_gate": "persist all three selections before computing any development-test score",
+  "uncertainty": {"unit": "whole case within each seed and prevalence", "bootstrap_repeats": 500, "seed": 5050, "percentiles": [0.025, 0.975]},
+  "resources": {"cpu_threads": 4, "rss_bytes": 8589934592, "wall_seconds": 1800},
+  "resource_accounting": "supervisor plus complete owned Windows Job Object RSS sum; 250ms samples; suspended worker assigned before resume; affinity at most four CPUs and one numerical thread per worker",
+  "stop_rule": "preserve incomplete run on failure or resource excess; no reduced data, additional candidates or permutation retries",
+  "limitations": [
+    "Replaying moved cases can change emitted registrations and recipient novelty; this is not an order-only intervention on a fixed feature matrix.",
+    "Purged cases remain in observed chronological history, but are not fitted or scored.",
+    "Case bootstrap is conditional on each simulated world and does not quantify transfer to real banks.",
+    "The previously inspected test is development diagnostics; E0 is too small for final acceptance.",
+    "Original generator.v2 and prior final holdout are preserved and not executed."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "protocol_version": "recipient-development.v1",
+  "declared_on": "15-09-2026",
+  "purpose": "H2 recipient lifecycle and lawful analogues; conditional synthetic experiment",
+  "seeds": [82001, 82002, 82003],
+  "conditions": ["mechanistic", "matched_overlap"],
+  "prevalences": ["0.01", "0.05"],
+  "generator": {
+    "generator_version": "generator.v4", "n": 30000, "clients": 300, "duration_days": 30,
+    "active_slots": 2, "ttl_days": 7, "capacity_cases": 24, "reserve_accounts": 128,
+    "lawful_service_ratio": "0.40", "fundraiser_ratio": "0.10",
+    "initial_balance_minor": 10000000000,
+    "start_at": "2026-01-01T00:00:00Z", "timezone_offset_minutes": 180,
+    "warmup_seconds": 86400, "availability": "complete",
+    "label_noise_ratio": "0", "label_missing_ratio": "0", "signal_noise_ratio": "0", "signal_missing_ratio": "0"
+  },
+  "representations": ["fullv5", "networkablated"],
+  "ablation": "remove the ten v4 network additions from the 51-column public v5 input inside the saved Pipeline; retain source context and access journal",
+  "models": {
+    "hgb": {"max_iter": 250, "max_leaf_nodes": 15, "learning_rate": 0.05, "l2_regularization": 1, "early_stopping": false, "class_weight": null, "random_state": 42},
+    "rf": {"n_estimators": 100, "max_depth": 8, "min_samples_leaf": 5, "random_state": 42, "n_jobs": 1, "class_weight": null}
+  },
+  "fit_count": 8,
+  "training": "pool train across three seeds and both prevalences separately in each condition; fit preprocessing only on train",
+  "validation": {"groups": "seed x prevalence", "groups_per_candidate": 6, "max_fpr": 0.005, "min_precision": 0.5},
+  "selection": "one candidate and threshold per condition; exact maximum minimum recall, minimum maximum FPR, higher threshold, fixed candidate order; freeze both choices before any test score",
+  "test": "all eight fixed candidates on six groups; never revise parameters using test",
+  "final_gate": "if mechanistic selection is null, preserve unused frozen final worlds and report failure; otherwise audit frozen winner and same-estimator opposite representation on five worlds x both prevalences",
+  "quality_criteria": {"min_recall": 0.6, "max_fpr": 0.005, "min_precision": 0.5},
+  "h2_attribution": "quality and feature contribution are separate; inspect paired case-bootstrap recall differences for ATO and APP, cold recipients and lawful analogues; no claim from ATO-only improvement or a passing matched-overlap negative control",
+  "uncertainty": {"unit": "case within each world", "repeats": 500, "seed": 5050, "paired_seed": 6060, "percentiles": [0.025, 0.975]},
+  "resources": {"cpu_threads": 4, "rss_bytes": 8589934592, "wall_seconds": 1800},
+  "stop_rule": "one supervised run, no hidden data reduction, extra fits or revised lifecycle parameters after quality results; preserve incomplete runs",
+  "limitations": [
+    "Lifecycle ranges, budgets and actor proportions are declared assumptions, not measured bank frequencies.",
+    "The graph measures observed attempts, not settled flow or account opening age.",
+    "H3 authentication capabilities are not implemented; access routes and schedules are randomized independently of hidden classes.",
+    "The negative control intentionally removes the relation between private intention and recipient choice.",
+    "Original v2, v3, E0 and the old holdout remain unchanged; no product activation."
+  ]
+}

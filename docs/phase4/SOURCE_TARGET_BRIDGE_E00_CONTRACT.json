@@ -1,0 +1,138 @@
+{
+  "schema": "source-target-bridge.e00.contract.v1",
+  "checked_on": "03-10-2026",
+  "scope": "Document and ER preview; not exact live DDL or an implemented data adapter",
+  "existing_source_rows_obtained": 0,
+  "catalogue": {"version_label": "9.3", "schema": "dsp", "latest_table_names": 72, "exact_version_bound_to_export": false},
+  "readiness_dimensions": {
+    "rights": null,
+    "version": null,
+    "rows": false,
+    "keys": null,
+    "settlement": null,
+    "timing": null,
+    "labels": null,
+    "coverage": null,
+    "entitlement": null,
+    "target": false
+  },
+  "scope_targets": {
+    "consumer_APP_bank_transfer": "Documented candidate population; predecision attempt/settlement bridge and row support unestablished",
+    "ATO": "No documented ATO outcome or session observation support in inspected source",
+    "historical_v2_transfer_credit_purchase_APP_ATO": "INAPPLICABLE_TARGET: no composite FCA APP plus external ATO mixture and no purchase-scam to credit-purchase substitution",
+    "Russian_bank_population": "Not calibrated or measured; UK synthetic source remains separately labelled",
+    "first_vs_subsequent": "First quiet receiver may have valid empty history; later history does not establish first-payment fraud discrimination",
+    "support_unit": "Existing rows/cases/owners/components and linked repeated scam payments must be counted separately; current rows=0, all such support unknown"
+  },
+  "field_groups": [
+    {
+      "table_template": "bank_personal_transactions and bank_business_transactions",
+      "source_fields": ["tid", "sort_code", "account_number", "counterparty_sort_code", "counterparty_account_number"],
+      "role": "join_only",
+      "target": "instruction/event identity and namespaced sender/receiver account keys",
+      "first_availability": "unknown",
+      "bank_view": "Own bank export or separately established feed; matching foreign IDs does not confer visibility",
+      "nr05_mapping": "event_id/instruction_id/account keys only after uniqueness, nullable endpoint, direction and namespace proof",
+      "conditions": "Keep sort_code/account_number as strings including leading zeros; tid uniqueness and cross-bank replication are unknown; no raw ID predictor",
+      "evidence": "Unversioned ER diagram, not exact v9.3 DDL"
+    },
+    {
+      "table_template": "bank_personal_transactions and bank_business_transactions",
+      "source_fields": ["timestamp", "amount", "original_currency", "transaction_type", "account_type", "transaction_category"],
+      "role": "conditional_past_observation",
+      "target": "Settled historical transfer amount, event time, direction, currency and operation type",
+      "first_availability": "No source_observed_at/bank_received_at/decision_available_at visible in inspected ER; unknown",
+      "bank_view": "Own available past only; foreign onward unknown without entitled feed",
+      "nr05_mapping": "occurred_at/positive amount_minor require documented settlement, debit-credit direction, unit conversion and currency-homogeneous windows; observed_at must not be invented",
+      "conditions": "No direct float-to-minor truncation, GBP-as-RUB import or treating every transaction as an assessed instruction; category c.refunds is separate retrospective event",
+      "evidence": "ER; overview pages 6 and 9; paymentcodes.csv lookup only"
+    },
+    {
+      "table_template": "bank_personal_transactions and bank_business_transactions",
+      "source_fields": ["balance", "narrative", "merchant_name", "first_party_agent_id", "counterparty_agent_id"],
+      "role": "excluded_or_separate_future_contract",
+      "target": "Post-transaction balance, free text and synthetic cross-organisation IDs",
+      "first_availability": "unknown",
+      "bank_view": "Research export access is separate from a bank's predecision entitlement",
+      "nr05_mapping": "Not in fixed numeric 57; current balance/outcome cannot enter history; global IDs are not receiver roles or source-routing rules",
+      "conditions": "Historical causally available balance/text would need a separately registered projection, redaction and timestamp semantics; no unannounced feature expansion",
+      "evidence": "ER; overview pages 6 and 10"
+    },
+    {
+      "table_template": "bank_cop",
+      "source_fields": ["tid", "timestamp", "transaction_timestamp", "first_party_sort_code", "first_party_account_number", "counterparty_sort_code", "counterparty_account_number", "first_party_agent_id", "counterparty_agent_id", "counterparty_name_check", "cop_check_result", "cop_overridden"],
+      "role": "conditional_predecision_response_or_later_action",
+      "target": "CoP query/response and distinct customer override action",
+      "first_availability": "Response received_at/expiry and override ordering unknown; timestamp alone insufficient",
+      "bank_view": "Querying bank response only if separately documented; no raw onward ledger entitlement",
+      "nr05_mapping": "Risk response cannot be imported as complete receiver edges; no CoP predictor in existing 57",
+      "conditions": "Do not route observation by fraud.kind/success; distinguish absent, failed, expired, negative and positive response; override may occur after chosen decision point",
+      "evidence": "ER; overview pages 9-10, modelled CoP likelihoods, not measured banking frequencies"
+    },
+    {
+      "table_template": "bank_personal_accounts, credit_card_accounts, loan_accounts, savings_accounts, mortgage_accounts",
+      "source_fields": ["account_id", "customer_id", "account_number", "sort_code", "account_currency", "open_date", "balance_amount", "current_balance", "available_credit", "credit_limit", "loan_status", "interest_rate"],
+      "role": "join_only_or_excluded_end_state",
+      "target": "Account linkage, funding capabilities and final product state",
+      "first_availability": "Historical product terms and balances unversioned; final snapshot not predecision history",
+      "bank_view": "Own account only after namespaced relationship proof",
+      "nr05_mapping": "Keys only where proved; no final balance/available credit, final SETTLED loan or later product state as historical capacity",
+      "conditions": "No attempt/hold/credit-reserve model inferred from final account tables. Documented credit bills paid in full without interest are a simplification, not RF product coverage",
+      "evidence": "ER; overview pages 7-8"
+    },
+    {
+      "table_template": "people, people_vulnerabilities, people_credit_history and bank_personal_customers",
+      "source_fields": ["agent_id", "is_fraudster", "credit_score", "date", "category", "subtype", "customer_id"],
+      "role": "private_or_excluded_end_state_join_only",
+      "target": "Private roles, final vulnerability/credit and customer joins",
+      "first_availability": "End-state/static vulnerability and credit score; no proved historical value",
+      "bank_view": "Bank customer knowledge is not access to global person/telco records",
+      "nr05_mapping": "is_fraudster/private role excluded; IDs join-only after entitlement; no static final state in 57",
+      "conditions": "Consumer vulnerability is not fraud truth; roles cannot determine which records are made available",
+      "evidence": "ER; overview pages 5-6, 8 and 10"
+    },
+    {
+      "table_template": "fraud",
+      "source_fields": ["fraud_id", "tid", "timestamp", "kind", "fraudster_agent_id", "victim_agent_id", "victim_account_number", "victim_sort_code", "fraudster_account_number", "fraudster_sort_code", "amount", "success", "failure_reason", "refunded_fraud"],
+      "role": "truth_outcome_case_grouping_only",
+      "target": "Attempted/successful consumer APP event and linked recurring scam case; distinct from action or investigation",
+      "first_availability": "Report/adjudication/label-arrival/maturity clocks unknown; event timestamp is not label-arrival",
+      "bank_view": "Ground truth evaluation layer; not a predecision feature or automatic mature lawful label",
+      "nr05_mapping": "No predictor/private routing. Join case and transaction separately, keep repeated payments and unsuccessful attempts; successful recurring scam may coexist with failure_reason",
+      "conditions": "No fraud table absence=lawful inference without completeness; outcome success/refund separate from intent truth; ATO unsupported; pending/censored retained",
+      "evidence": "ER; overview pages 8-9"
+    },
+    {
+      "table_template": "operator_cdrs and operator_tmdrs",
+      "source_fields": ["cdrid", "tmdrid", "start_time", "stop_time", "time", "origin_number", "destination_number", "duration"],
+      "role": "unestablished_external_observation",
+      "target": "Calls/texts potentially preceding APP or external risk-response metadata",
+      "first_availability": "Bank receipt, entitlement, consent/provider scope and retention unknown; call start is not receipt or call end",
+      "bank_view": "Telco export does not imply bank access; separate authorised source required",
+      "nr05_mapping": "No raw telco history in receiver ledger or fixed 57; cannot create session ATO support",
+      "conditions": "Cross-sector global agent_id linkage is a simulation simplification, not bank permissions",
+      "evidence": "ER; overview pages 6 and 10"
+    },
+    {
+      "table_template": "external_payment_codes",
+      "source_fields": ["bank_id", "transaction_type", "description"],
+      "role": "schema_lookup_only",
+      "target": "Bank-specific transaction type descriptions",
+      "first_availability": "Document lookup known now; temporal validity per row unknown",
+      "bank_view": "Public lookup, not a transaction feed",
+      "nr05_mapping": "Can guide future direction/operation decoding after exact table/version and semantics proof",
+      "conditions": "CSV lookup rows do not count as the requested 100-500 linked transaction/CoP/fraud samples",
+      "evidence": "ER; overview page 4; pinned paymentcodes.csv"
+    }
+  ],
+  "missing_contract": [
+    "Exact v9.3 live DDL/export hashes, nullable keys and uniqueness/order constraints",
+    "Documented export/research/training/redistribution terms; source bank entitlement separately",
+    "Existing linked 100-500 transaction/CoP/fraud rows including lawful/attempted/blocked/successful/repeated and quiet-first cases",
+    "Settlement/attempt/funding/debit-credit/refund and revision semantics, currency and minor units",
+    "source_observed_at/bank_received_at/decision_available_at/revision_available_at or explicitly declared timing assumptions",
+    "Label report/adjudication/arrival/maturity, pending/censored and lawful completeness",
+    "Own-bank/foreign/telco scope, coverage from/until, completeness and known zero vs partial vs unknown",
+    "Separately defined target population/operations and support units; no composite APP/ATO quality gate"
+  ]
+}

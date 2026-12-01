@@ -1,0 +1,201 @@
+{
+  "version": "event-world.v2-cycle1-r1a",
+  "authored_date": "03-10-2026",
+  "rows_per_group": 60000,
+  "measurement_horizon": "20 assessed instructions per owner; six warmup payments history-only; no full 30-day quality validation",
+  "owners_per_group": 3000,
+  "assessed_per_owner": 20,
+  "targets_per_case": 3,
+  "seeds": {
+    "development": [
+      140001,
+      140002,
+      140003
+    ],
+    "train": [
+      141001,
+      141002,
+      141003
+    ],
+    "tuning": [
+      142001,
+      142002,
+      142003
+    ],
+    "audit": [
+      143001,
+      143002,
+      143003
+    ],
+    "control_public": [
+      144001,
+      144002,
+      144003
+    ],
+    "control_labels": [
+      145001,
+      145002,
+      145003,
+      145004,
+      145005,
+      145006
+    ],
+    "bootstrap": 149001,
+    "randomization": 149002,
+    "position_randomization": 149003
+  },
+  "prevalence": [
+    0.01,
+    0.05
+  ],
+  "train_prevalence": 0.05,
+  "train_stress": [
+    "primary",
+    "S2"
+  ],
+  "tuning_stress": [
+    "primary",
+    "S2"
+  ],
+  "audit_stress": [
+    "primary",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "required_stress": [
+    "primary",
+    "S1",
+    "S2"
+  ],
+  "representations": {
+    "A": "X",
+    "B": "X_prefix179"
+  },
+  "maximum_fit_attempts": 6,
+  "fit_schedule": [
+    "A-0",
+    "B-0",
+    "A-1",
+    "B-1",
+    "A-2",
+    "B-2"
+  ],
+  "final_allowed": false,
+  "activation_allowed": false,
+  "xgboost": {
+    "n_estimators": 250,
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "min_child_weight": 1,
+    "tree_method": "hist",
+    "max_bin": 128,
+    "subsample": 1,
+    "colsample_bytree": 1,
+    "n_jobs": 1,
+    "random_state": 20260929,
+    "eval_metric": "logloss",
+    "objective": "binary:logistic",
+    "booster": "gbtree",
+    "grow_policy": "depthwise",
+    "gamma": 0,
+    "reg_lambda": 1,
+    "reg_alpha": 0,
+    "scale_pos_weight": 1,
+    "device": "cpu",
+    "validate_parameters": true,
+    "verbosity": 0
+  },
+  "policies": {
+    "model": {
+      "mode": "ml",
+      "reaction": "verify"
+    },
+    "rules": {
+      "mode": "rules",
+      "strength": 2,
+      "reaction": "verify"
+    }
+  },
+  "selection": "Each model threshold: 41 pooled tuning quantiles .90..1 plus1.000001, inconvenience feasible first then macro recall then lower worst FP then higher threshold. Representation: all12 tuning groups inconvenience feasible first, macro recall next, lower worst FP next, exact tie A. Never select best seed.",
+  "gates": {
+    "recall": 0.6,
+    "app_recall": 0.5,
+    "ato_recall": 0.5,
+    "false_intervention_per1000": 10,
+    "hard_per1000": 1,
+    "affected_owners_per1000": 50,
+    "min_cases": 150,
+    "min_app_cases": 50,
+    "min_ato_cases": 50
+  },
+  "controls": {
+    "draws": 1999,
+    "alpha": 0.01,
+    "public_world_prevalence": 0.05,
+    "minimum_condition_owners": 20,
+    "required_support": [
+      "unknown_inflow_24h",
+      "credit_released_24h",
+      "decline_count_24h",
+      "outstanding_reserved_minor"
+    ],
+    "panel": "179 numeric KS +179 missing TV + position/time_days/account/eligible/response/delay/funding",
+    "positive_fixture_required": true
+  },
+  "intervals": {
+    "draws": 300,
+    "level": 0.95,
+    "unit": "owner; identical sampled owner multiplicities across representations and paired prevalence/stress groups within family",
+    "missing_denominator": "null; report invalid replicate count; no zero substitution",
+    "decision": "point gates; descriptive percentile intervals"
+  },
+  "resources": {
+    "logical_cpu_affinity": 4,
+    "numerical_library_threads": 1,
+    "sampled_total_rss_bytes": 5368709120,
+    "windows_job_commit_bytes": 6442450944,
+    "minimum_free_ram_before_start_bytes": 8589934592,
+    "minimum_free_disk_before_start_bytes": 21474836480,
+    "maximum_new_output_bytes": 2142245449,
+    "sampling_interval_seconds": 1,
+    "per_fit_wall_seconds": 600,
+    "total_wall_seconds": 7196.82220169995,
+    "max_simultaneous_fit_workers": 1
+  },
+  "closure": "No final, activation, deployment, old artifact mutation, automatic fit retry, seed rescue, or audit-driven selection.",
+  "technical_repair": {
+    "previous_registration_sha256": "5bc9bb893b156de13af12a46d774767e32139e4497b4847475d892083d78860e",
+    "previous_checkpoint_sha256": "3e863531ca5e9c70837eed32776e93491905c0fa5ab64a05a20f89505d5f54eb",
+    "previous_source_commit": "21877c6b43f6c868add9530640505489ffdf2c52",
+    "previous_closure_sha256": "71d2b0d49426001e912cc7aa4f97cd6fac0f66be06f462a58607facaca497111",
+    "previous_attempted_stage": "development",
+    "previous_reason": "registered_supervisor_parent_required",
+    "previous_study_worlds": 0,
+    "previous_study_fit_attempts": 0,
+    "previous_compute_seconds": 3.177798300050199,
+    "previous_output_bytes": 2611099,
+    "combined_compute_limit_seconds": 7200,
+    "combined_new_output_limit_bytes": 2147483648,
+    "seeds_unchanged": true,
+    "scientific_world_and_learner_unchanged": true,
+    "justification": "Windows venv launcher parent identity repair before any study data; no fit retry or seed rescue"
+  },
+  "predata_resource_amendment": {
+    "date": "03-10-2026",
+    "user_decision": "Run with current RAM; previous 10 GiB preflight requirement overridden",
+    "adopted_minimum_free_ram_gib": 8,
+    "worker_sampled_rss_gib": 5,
+    "windows_job_commit_gib": 6,
+    "previous_registration_sha256": "f762e4a85f6bd64b28f746c157d5cac522ceeac71c765d2c7b4cbd9cf3940214",
+    "previous_protocol_sha256": "06c0060f8abedf6862732e5e99513f68ada435b8d55a7120f7bafb25c0af6246",
+    "previous_closure_sha256": "27478c472c98e913bbb1d20cba0e1b1f5c3233d7691954445f80700d546716f5",
+    "previous_output_bytes": 2627100,
+    "previous_study_worlds": 0,
+    "previous_study_fit_attempts": 0,
+    "previous_study_compute_seconds": 0,
+    "new_data_fit_or_selection_before_amendment": false,
+    "seeds_and_scientific_protocol_unchanged": true
+  }
+}

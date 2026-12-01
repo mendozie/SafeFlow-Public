@@ -1,0 +1,47 @@
+{
+  "protocol_version": "lab-quality-cycle6.domain-augmentation.v1",
+  "declared_on": "27-09-2026",
+  "status": "prefit_frozen_before_fit",
+  "hypothesis": "Training the unchanged 71 public features on five already-declared observable worlds with equal per-original-payment weight may improve robustness to recipient and confirmation shifts, compared with the paired cycle5 combined-feature models. This changes the training distribution only; the validation, required stresses, model parameters and acceptance gates stay fixed.",
+  "adaptivity_disclosure": "Cycle6 was defined after cycle5 development failure. The cycle5 validation and stress worlds are reused and hence domain-seen for this new experiment, but never used as fit rows or thresholds beyond the declared selection. The fresh ten-group final remains unopened and cannot be used unless all current development gates pass.",
+  "source": {
+    "cycle5_protocol_sha256": "cbc7c2f1b457e2ef33187487f2f363bdc919268ca0fbd40a803baa8716c537e3",
+    "cycle5_primary_index_sha256": "52f9ba3a2182cbeb4741d90885089e16c4c5e7fc6bebbf926c80f3a57d886cd2",
+    "cycle5_stress_index_sha256": "b45a8ee466a48306a2330872c38fb20cc625e2d83ea6f01649d723eb5568d08a",
+    "cycle5_selection": "no_development_quality_candidate_final_closed",
+    "baseline_candidate_manifest_sha256": {
+      "combined_71_xgb": "26c5a918e8a8e03915a967bcb4215b98ef821bf84153c97ba45f60f7a81a757e",
+      "combined_71_catboost": "0c5f860ade90ffb864b59bdc263c71ed6e15fed287689329d7a964cb21d1b7f6"
+    }
+  },
+  "training_worlds": [
+    "nominal",
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys"
+  ],
+  "training_rule": "Only pre-existing train-part rows of the six H3 development groups enter fit. Each original event appears exactly once in each of five worlds with identical truth, observed label, split and case ID. Give each copy sample_weight=0.2 so each original payment has total weight 1.0. All retained and NaN availability columns are fit only on this augmented train. Validation/test parts are never fit or used for imputation. The five worlds expose declared recipient/confirmation changes without using private truth in X.",
+  "candidates": [
+    {"name": "augmented_71_xgb", "paired_cycle5_baseline": "combined_71_xgb", "same_parameters": true},
+    {"name": "augmented_71_catboost", "paired_cycle5_baseline": "combined_71_catboost", "same_parameters": true}
+  ],
+  "selection": "Use the same six nominal validation groups to choose one common threshold per candidate under FPR<=0.005 and precision>=0.50, maximizing minimum group recall; null or zero-alert decisions fail. Transfer unchanged to each required development stress. A candidate must have recall>=0.60, FPR<=0.005, precision>=0.50 and nonzero alerts in each nominal and required stress group. Among passing candidates rank by higher minimum nominal-group recall, lower worst nominal-group FPR, then listed candidate order. Baselines are compared on exactly the same saved matrices but cannot replace these two candidates.",
+  "required_stress": [
+    "increased_mixed_use",
+    "quarter_manager_device_rotation",
+    "delayed_noisy_reports",
+    "more_stolen_keys",
+    "single_use_recipients"
+  ],
+  "diagnostic_controls": [
+    "pure_h3_role_exclusive",
+    "all_receiver_devices_fresh",
+    "all_reports_unavailable",
+    "hidden_intent_permutation"
+  ],
+  "maximum_new_fit_attempts": 2,
+  "resources_from_cycle5": true,
+  "fresh_final_status": "closed_until_current_development_gates_pass",
+  "stopping_rule": "Exactly two serial, once-only fit attempts under the unchanged cycle5 resource limits. Freeze input hashes and runner before the first attempt. Do not retune parameters, signals, threshold rules, stress gates or final worlds after seeing these scores. If no candidate passes every required development group, retain null selection and do not generate fresh final."
+}

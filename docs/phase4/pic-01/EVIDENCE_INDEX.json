@@ -1,0 +1,124 @@
+{
+  "schema": "pic-research-evidence-v2",
+  "final_run_performed": true,
+  "runs": [
+    {
+      "path": "evidence/development-v2",
+      "status": "historical development replay; exact source bytes retained in immutable PIC-2 task commit",
+      "source_commit": "d7692e3508e9af6b02058741e3a72ff0feaa8412"
+    },
+    {
+      "path": "evidence/development-v1",
+      "status": "earlier diagnostic output; code hashes recorded but historical complete source snapshot not retained; not claimed exactly replayable"
+    },
+    {
+      "path": "evidence/development-structure-v2",
+      "status": "historical development replay; exact source bytes retained in immutable PIC-2 task commit",
+      "source_commit": "d7692e3508e9af6b02058741e3a72ff0feaa8412"
+    },
+    {
+      "path": "evidence/development-structure-v1",
+      "status": "earlier diagnostic output; code hashes recorded but historical complete source snapshot not retained; not claimed exactly replayable"
+    },
+    {
+      "path": "evidence/development-composition-v2",
+      "status": "historical development replay; exact source bytes retained in immutable PIC-2 task commit",
+      "source_commit": "d7692e3508e9af6b02058741e3a72ff0feaa8412"
+    },
+    {
+      "path": "evidence/development-composition-v1",
+      "status": "earlier diagnostic output; code hashes recorded but historical complete source snapshot not retained; not claimed exactly replayable"
+    },
+    {
+      "path": "evidence/development-v3",
+      "status": "development regression replay after common lexical/scope corrections; not independent confirmation",
+      "source_snapshot": "evidence/selection-v3/source-snapshot.json"
+    },
+    {
+      "path": "evidence/development-structure-v3",
+      "status": "development regression replay after common lexical/scope corrections; not independent confirmation",
+      "source_snapshot": "evidence/selection-v3/source-snapshot.json"
+    },
+    {
+      "path": "evidence/development-composition-v3",
+      "status": "development regression replay after common lexical/scope corrections; not independent confirmation",
+      "source_snapshot": "evidence/selection-v3/source-snapshot.json"
+    },
+    {
+      "path": "evidence/development-v4",
+      "status": "development regression replay after common lexical/scope corrections; not independent confirmation",
+      "source_snapshot": "evidence/selection-v4/source-snapshot.json"
+    },
+    {
+      "path": "evidence/development-structure-v4",
+      "status": "development regression replay after common lexical/scope corrections; not independent confirmation",
+      "source_snapshot": "evidence/selection-v4/source-snapshot.json"
+    },
+    {
+      "path": "evidence/development-composition-v4",
+      "status": "development regression replay after common lexical/scope corrections; not independent confirmation",
+      "source_snapshot": "evidence/selection-v4/source-snapshot.json"
+    },
+    {
+      "path": "evidence/selection-v1",
+      "status": "seen adaptive selection diagnostic; all 48 cases and denominators retained; exact three-source snapshot included",
+      "source_snapshot": "evidence/selection-v1/source-snapshot.json"
+    },
+    {
+      "path": "evidence/selection-v2",
+      "status": "seen adaptive selection diagnostic; all 48 cases and denominators retained; exact three-source snapshot included",
+      "source_snapshot": "evidence/selection-v2/source-snapshot.json"
+    },
+    {
+      "path": "evidence/selection-v3",
+      "status": "seen adaptive selection diagnostic; all 48 cases and denominators retained; exact three-source snapshot included",
+      "source_snapshot": "evidence/selection-v3/source-snapshot.json"
+    },
+    {
+      "path": "evidence/selection-v4",
+      "status": "seen adaptive selection diagnostic; all 48 cases and denominators retained; exact three-source snapshot included",
+      "source_snapshot": "evidence/selection-v4/source-snapshot.json"
+    },
+    {
+      "path": "evidence/development-v5",
+      "status": "current development/seen-selection diagnostic after reviewed subject/predicate corrections; not independent confirmation",
+      "source_snapshot": "evidence/selection-v5/source-snapshot.json"
+    },
+    {
+      "path": "evidence/development-structure-v5",
+      "status": "current development/seen-selection diagnostic after reviewed subject/predicate corrections; not independent confirmation",
+      "source_snapshot": "evidence/selection-v5/source-snapshot.json"
+    },
+    {
+      "path": "evidence/development-composition-v5",
+      "status": "current development/seen-selection diagnostic after reviewed subject/predicate corrections; not independent confirmation",
+      "source_snapshot": "evidence/selection-v5/source-snapshot.json"
+    },
+    {
+      "path": "evidence/selection-v5",
+      "status": "current development/seen-selection diagnostic after reviewed subject/predicate corrections; not independent confirmation",
+      "source_snapshot": "evidence/selection-v5/source-snapshot.json"
+    },
+    {
+      "path": "evidence/final-v1",
+      "status": "admitted frozen constructed final; FAIL_FINITE_SUITE",
+      "code_config_commit": "bcc240a5c5a72818d2591ab45f10faf3659abd30",
+      "material_and_execution_commit": "d5694e920303a3393c98e35e173aa5b3e153d980",
+      "registration_sha256": "deba104aa4848cfdd6e9809400f47cb6dc18347fd6792befa9248b2c67bb1620",
+      "corpus_sha256": "f61a740ec6ed2118a32ec0a15682929815ffd15cd87c3f0aba1f28d90def49c2",
+      "admission": "ADMISSION.json",
+      "material_review": "corpus/final-review.json",
+      "reproduction": "REPRODUCTION.json",
+      "file_sha256": {
+        "templates-predictions.json": "efd10ee1d637203ff35e12b318284e1b4221af84f7365c61e3963430f76f50aa",
+        "composition-predictions.json": "221e6bbc40da6f0c4cdc50b3881cc27e94cc67d747cd65fb0de0ced98e9b374c",
+        "result.json": "b73f8a17074fd7da26adb43a497898e31ab27918955a724519910da42d6d8b39"
+      },
+      "result_review": "FINAL_REVIEW.json",
+      "result_review_sha256": "db779aec311b6ec8634a67bd6f93de2738e3fd81321a53be4a3d8ffe0a8b0b83",
+      "whole_parser_disposition": "VALID_FAIL_NO_GO_IN_TESTED_FORM",
+      "isolated_binder_disposition": "NOT_ESTABLISHED"
+    }
+  ],
+  "interpretation": "Twenty preserved development/seen-selection diagnostics plus one admitted frozen constructed final, FAIL_FINITE_SUITE; deterministic reproduction is not another independent confirmation. No bank-population inference or user/financial efficacy claim."
+}

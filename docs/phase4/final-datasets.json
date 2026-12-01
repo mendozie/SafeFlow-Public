@@ -1,0 +1,322 @@
+[
+  {
+    "condition": "capability",
+    "dataset_id": "final-capability-p0.01-seed104001",
+    "file_hashes": {
+      "auth-logs.jsonl": "7e3c63bc94f2f31803b7140aa5725046907d7ee00b7ac1563c4c9f91caf89a23",
+      "auth-traces.jsonl": "e4899125cebef76bffd96f49a734b1f7937775b89f2256892385d00d1004fc9d",
+      "case-ids.json": "6a599ca58db4413da6d4ee236187841a2f63ec218d26bc5ff2894b0af9d23983",
+      "case-plans.jsonl": "4a589ab5970c55f39d5b26cb263db33d9d5a60adf57acd44c9fc44c43ffcbf28",
+      "config.json": "f0d762d0343b5fb145ced6be393b442a064517100109d07532c5665c876feb7f",
+      "events.jsonl": "5c90c6f5cfa78f15062af984d29f153225174cd0a7588c996c36e6e6e38cd4f0",
+      "matrix.npz": "7d00d92531ba0aa8593220c8e6c9a89c36b753b9562f3cdab5ddb238eaa95a02",
+      "observations.jsonl": "578ffad0dbe30f18a23f3e96563d1800810c0eb2d5eeafe24993a8a61f6f0d02",
+      "payment-access-links.jsonl": "2cf126b4bb1ca0db95eeac4f63dce2b4096798ea1911860ed166e30742b9ecea",
+      "private-capabilities.jsonl": "dc21cca0ec21161c8442ec172c30d415ee1bb57094c2ecc66a3c0f528635cb0d",
+      "private-infrastructure.json": "9feaffb4779642e247591a28d40e7f082489423d0c52d7126f95f223be83021f",
+      "public-plans.jsonl": "dc9c4afb0e5d7fe4585a5246e8fb97146976daee5e2993483e44804b1d162e09",
+      "recipient-traces.jsonl": "73fb871589999d4f1c910945adee1b7ec41f234a7354f8edf651b7e2533b9c55",
+      "replay.json": "ef498aea9dfadf259789bc0bdeca917b9c92a8ad95b5baebc0716503d8295295",
+      "schema.json": "1dc87bcee972c8d19e737046cdd1d3609552f5373c318cd15e7f1098ce3f07fd",
+      "split.json": "76960dd49498418551dffd7d4b8a2a231f34102814ac9340ed53d91006309360",
+      "truth.jsonl": "8601c204c575e4c0edf11f2309d598da15d0bf8a36322510b21930a22941d0f4",
+      "world.json": "0f791794b83fae2db634e4f55d948ce8bf243ba9ea21ec86bcb350a19a96ce42"
+    },
+    "part_counts": {
+      "excluded": 6014,
+      "test": 30086
+    },
+    "path": "datasets/final-capability-p0.01-seed104001",
+    "prevalence": "0.01",
+    "rows": 36100,
+    "seed": 104001
+  },
+  {
+    "condition": "capability",
+    "dataset_id": "final-capability-p0.05-seed104001",
+    "file_hashes": {
+      "auth-logs.jsonl": "09eae6871e32d499db54c29da0eabbcbe7163b3dedc061484edb3ca12f7463d5",
+      "auth-traces.jsonl": "89339bc348fc16ce562885080990dd6806a3bbe755263430e00d7f00bf371ced",
+      "case-ids.json": "6a599ca58db4413da6d4ee236187841a2f63ec218d26bc5ff2894b0af9d23983",
+      "case-plans.jsonl": "83ba322162f5cadf5412e2e99bbd3cc13b7124030c3f0fca96ad9c169ee991a8",
+      "config.json": "4470de53325db20cbd7f58aec27a3bf66c7fffbcd28316adc1c4bfa69c7bf027",
+      "events.jsonl": "ab7e4ac943ae0df136825b5a9a2a915cc748c982eb86aa14a1012251af2fdaa4",
+      "matrix.npz": "9f1c93c951d8bc8328c33d6732a4c26033d8d0dcd3daad62d4a04ed19dafad0e",
+      "observations.jsonl": "2a8cdfcc3d56dc5dbb720572e7f4cb170206ba4fde25c07791a4190f71a89f6b",
+      "payment-access-links.jsonl": "2b039bc738deba59c8da27258cdd6f05d2f11a0f597d51b8540e4f2b7358c114",
+      "private-capabilities.jsonl": "ad697b033239ef92f5436a2ac5d931e31c5d2a9654496c13dad223dc844a47c9",
+      "private-infrastructure.json": "d411fdb5d674f1fc672bd0eff56e94be86be2e1464dfb745f2f32f34c918eb13",
+      "public-plans.jsonl": "264672c7d706c17744b22289d6b8643dec0b1d1fb3d66d1a113dd02b6352fde9",
+      "recipient-traces.jsonl": "1d372d49e3fb5fb3a4ba2a256b009d391401b620f11a251e2d175fcb585a4e5d",
+      "replay.json": "76ca3991c62d643a3cfc82cd7fc2f6208d9a8cf48715e7bfaefbcd3f1bd0570e",
+      "schema.json": "1dc87bcee972c8d19e737046cdd1d3609552f5373c318cd15e7f1098ce3f07fd",
+      "split.json": "76960dd49498418551dffd7d4b8a2a231f34102814ac9340ed53d91006309360",
+      "truth.jsonl": "1ff4800abcc079756d573655e3c22287ba91685c61154423585cca8287c7a36d",
+      "world.json": "0f791794b83fae2db634e4f55d948ce8bf243ba9ea21ec86bcb350a19a96ce42"
+    },
+    "part_counts": {
+      "excluded": 6014,
+      "test": 30086
+    },
+    "path": "datasets/final-capability-p0.05-seed104001",
+    "prevalence": "0.05",
+    "rows": 36100,
+    "seed": 104001
+  },
+  {
+    "condition": "capability",
+    "dataset_id": "final-capability-p0.01-seed104002",
+    "file_hashes": {
+      "auth-logs.jsonl": "c845d3e6e5921dd996f14a6d54a47d0f0c07337899220ec863a0655bbb74fe94",
+      "auth-traces.jsonl": "ff03a941127daa3151a7e1269679d38710aba76fb9d61f9c512db8b29e5a6262",
+      "case-ids.json": "a59381a89e44239551fcfa1c55954468c478651fdc6c9bff914aee9db63d8622",
+      "case-plans.jsonl": "67fa763b46edb8808c2183f903881707d9eab905c17b1f46ebdaa9bc2f6c5849",
+      "config.json": "ec72ff15ef281ab518771da5dea88979e7bcd51f895c2b40002cda5cfad83301",
+      "events.jsonl": "9e4910b677a0cb8c18ed0646eb4027dc365ef031eb18f9a8a914f79c0f6db58f",
+      "matrix.npz": "b09fbfde2728949d60fb0237d983825fef8f45a3973cc935818b6a98a1e12ef3",
+      "observations.jsonl": "571ed949f7caf8d70c78b5db385475d6e42d4586375734008f9ab3bbb3506799",
+      "payment-access-links.jsonl": "247ba1a64a8ad5ee03467d1399c9126914365d21f88251de29b481070c69560a",
+      "private-capabilities.jsonl": "0037cc51834ffb7f63c06e69910cf6c0d7b017925d88efcee49ad0b3f1e07855",
+      "private-infrastructure.json": "31318c949e830aa5c25b655064856612e1ab35334eb9d97b175d3db9e44068c2",
+      "public-plans.jsonl": "fc1d7e424df7df42441e9f499901abf9a2c886fbda8d8fdce94e35e592c58b72",
+      "recipient-traces.jsonl": "8a9c0a937c389704100a2c510b4c5c79ed04a49c3f5ea0bf2fab4c36efb223c4",
+      "replay.json": "1225bfdf6ca4d0443b2162280e0dc38b5f061e9e1fe002f20248de91c6d7e0a9",
+      "schema.json": "1dc87bcee972c8d19e737046cdd1d3609552f5373c318cd15e7f1098ce3f07fd",
+      "split.json": "ccb50fba185a8d5ee375796e42b1f0e5eb17d2ab085530c14151dd17d2c775a8",
+      "truth.jsonl": "2c2cb8fba2eaaec981db5fc87037be8ce45f10f0da76121cf0b2d56f020c9dc9",
+      "world.json": "0455697981f88a79f11a9948ffe2b4f78fe9c2cbe08f0324b99dadc8a647e091"
+    },
+    "part_counts": {
+      "excluded": 6015,
+      "test": 30085
+    },
+    "path": "datasets/final-capability-p0.01-seed104002",
+    "prevalence": "0.01",
+    "rows": 36100,
+    "seed": 104002
+  },
+  {
+    "condition": "capability",
+    "dataset_id": "final-capability-p0.05-seed104002",
+    "file_hashes": {
+      "auth-logs.jsonl": "85713cd46d139bcd241f54bd925bba7d12e48ba06a52a249507b90ebd859a542",
+      "auth-traces.jsonl": "e528e75a202bc36eeb896a897aa3bea3da4f4926d52d9a0058d63e9b5ffb7778",
+      "case-ids.json": "a59381a89e44239551fcfa1c55954468c478651fdc6c9bff914aee9db63d8622",
+      "case-plans.jsonl": "982917da58a185b1ca4ea7c072ed5b7542851b5f4bca8eea65f9bed22af0d8d2",
+      "config.json": "6578bfbb976329f6e2e5f0251433b6f8907c397ebc61f7b7697ce2556351680e",
+      "events.jsonl": "d266c6f9c718a125019e029fc94aff949677bbfb660d9914c0009ccb39fafe79",
+      "matrix.npz": "be542dde4c2030123e8f8d16b4bc33db00ec7ea9937ae2cede90786ed06c58c7",
+      "observations.jsonl": "49a20c52c843e01c6259e30e286b911394d6437c1dedc3dd8be782934dd334c6",
+      "payment-access-links.jsonl": "8dad8353eb43ce2d55b01155a6311a537a0a932531299c2bd3442a8f65a2b558",
+      "private-capabilities.jsonl": "4213cd994dd39b4146125bdae09713c315a18b4b38c96cf29d5e660912d6321a",
+      "private-infrastructure.json": "b114f3a9066ec3355f1eb7968330d8c6a9af83cbb6a3c48761c4f08344d0d366",
+      "public-plans.jsonl": "f80f11f04c519e8f451e915db523aaab010e1f5401e3f88439ebe7a1ac08e25a",
+      "recipient-traces.jsonl": "abf22f32035260d64b226e326cf592b002fe2b6878f6f72e3fffd3f85ad1feff",
+      "replay.json": "71345a986d09c085a4d2440e140d3ee7d8fdcdd5038fdd2285ab92f45e9d96d3",
+      "schema.json": "1dc87bcee972c8d19e737046cdd1d3609552f5373c318cd15e7f1098ce3f07fd",
+      "split.json": "ccb50fba185a8d5ee375796e42b1f0e5eb17d2ab085530c14151dd17d2c775a8",
+      "truth.jsonl": "27c0e3676556c9879b8447d1220f62aeba4113943c6c6207c2494dee71471477",
+      "world.json": "0455697981f88a79f11a9948ffe2b4f78fe9c2cbe08f0324b99dadc8a647e091"
+    },
+    "part_counts": {
+      "excluded": 6015,
+      "test": 30085
+    },
+    "path": "datasets/final-capability-p0.05-seed104002",
+    "prevalence": "0.05",
+    "rows": 36100,
+    "seed": 104002
+  },
+  {
+    "condition": "capability",
+    "dataset_id": "final-capability-p0.01-seed104003",
+    "file_hashes": {
+      "auth-logs.jsonl": "7f13572f6502977a2c087261bbcbd6bdf72775ed276c70d413e8c4c753b68674",
+      "auth-traces.jsonl": "68ad967ccdccf81c2a62c0156723847df7f71b4915957f3daddf2091f5140507",
+      "case-ids.json": "a0e4e433a309ae46a2ebdade8a727dc2f82a79f4c939a2e376adb797f3de106e",
+      "case-plans.jsonl": "d8303e127d82a5fa990c904b94f51cae2a0ccd44bd9110aea79e27349c8593cc",
+      "config.json": "e00af4b7966b32233643787593765e6b6ac2b1597cc38aa14f79669e58e28e80",
+      "events.jsonl": "b883837428aca53916d6b5e4ddc48033306c420b2c6346e6b6ae47949f550901",
+      "matrix.npz": "d779ec5ba46f9884832f395e84d86f2dc73a1e5a8982c69528cda3a077f689e4",
+      "observations.jsonl": "b793e58de49a8ea12bfedec6f29514363c0c0375acd31b21f95cea159c21db1d",
+      "payment-access-links.jsonl": "545f11157c3d7492d2d585e0044e738c3d80bc64037582a23a6e31a99d22bf72",
+      "private-capabilities.jsonl": "acf7c8bb93a7f2dc1fcd6eaf9f33ef58fe1ed627898d6965d5ad7d7372c931bb",
+      "private-infrastructure.json": "dd71a07c8d0bd8ecfb4e09caf69c7b6e341f06cc0e5c34b034533f8ffa8f40f3",
+      "public-plans.jsonl": "1eb9575de9522caa44153f27d44808794c5c8814bde5bcdeae1d48b725892ca0",
+      "recipient-traces.jsonl": "d168b0fbd2f00bbc04288d4a6a68dc6a46716b382ad258a4a1c8819fba32061f",
+      "replay.json": "dc11272c886e28fc58a675970ab920830944ea46312f96ca8842fd427c46b2e6",
+      "schema.json": "1dc87bcee972c8d19e737046cdd1d3609552f5373c318cd15e7f1098ce3f07fd",
+      "split.json": "a7044a8719f89386f20e68713c1ba29acd00faa006dbc76e7852e58ce0360b14",
+      "truth.jsonl": "0f8406f9ac18419a332a2d92e4fb989e8d29f103d8760a7f0dfd9e6d44bd7f36",
+      "world.json": "5b41478e6ddae4a75ec46136dad75a1564bad00593aa02cd921cd3ff17a418fd"
+    },
+    "part_counts": {
+      "excluded": 6014,
+      "test": 30086
+    },
+    "path": "datasets/final-capability-p0.01-seed104003",
+    "prevalence": "0.01",
+    "rows": 36100,
+    "seed": 104003
+  },
+  {
+    "condition": "capability",
+    "dataset_id": "final-capability-p0.05-seed104003",
+    "file_hashes": {
+      "auth-logs.jsonl": "876ba5076bfb6d2f956ec41000f7569bbe76eddcd7400036b0c87c99d7c2a9d3",
+      "auth-traces.jsonl": "c7c421aed1540803d663b6e02d610051b6048effcae1f988fe7abc191894fa08",
+      "case-ids.json": "a0e4e433a309ae46a2ebdade8a727dc2f82a79f4c939a2e376adb797f3de106e",
+      "case-plans.jsonl": "a05f614bc2960edd76194937fb1471d14df8679b64b066a34305d53d11ed2bf5",
+      "config.json": "bed2d91e082610f8570dc0a5a9c0ce8d86c44c61122e39d293e2a6029ba6d7bb",
+      "events.jsonl": "62c0d9d7922da5bcc6b4881439a3d54409a1f53a4eee38109ad5d65e20cfde81",
+      "matrix.npz": "1cc2fd4886683401f7ec59dbc46cf658680b05ace7ae8d99ee46d097c573f8bb",
+      "observations.jsonl": "e37c71f333f09ef24a1bbf6c6a8b656bbe25cb600f2160c3cf455fd07e09de46",
+      "payment-access-links.jsonl": "6f05d0bd3c378bca1a4f8c5aeb50fc81189485dd5fd7840a336f40b2326cc8e0",
+      "private-capabilities.jsonl": "3bab86f8498b7d80461bff733aac5527905786c3114331359573038789c54c72",
+      "private-infrastructure.json": "d89f4dd2b41d975671abd1c03430e7f2eeef8c87a787d3c6d59328fd70e90733",
+      "public-plans.jsonl": "de6948b82fbfff7086c9202d6fe74392bd85219cf843dacf1b697325d4cdb21f",
+      "recipient-traces.jsonl": "7a48b5afa88db2abfb1385d805686edb2455121cdbc26daa745fe39054fdfad0",
+      "replay.json": "39004f9e50b3d1e861b663fb85f1c81bea84bb5adb6565c8eb3190e635b5b832",
+      "schema.json": "1dc87bcee972c8d19e737046cdd1d3609552f5373c318cd15e7f1098ce3f07fd",
+      "split.json": "a7044a8719f89386f20e68713c1ba29acd00faa006dbc76e7852e58ce0360b14",
+      "truth.jsonl": "e4b39da4c2a41093cd353d4ac6fdcfee95317a73067a20e515132133c9147374",
+      "world.json": "5b41478e6ddae4a75ec46136dad75a1564bad00593aa02cd921cd3ff17a418fd"
+    },
+    "part_counts": {
+      "excluded": 6014,
+      "test": 30086
+    },
+    "path": "datasets/final-capability-p0.05-seed104003",
+    "prevalence": "0.05",
+    "rows": 36100,
+    "seed": 104003
+  },
+  {
+    "condition": "capability",
+    "dataset_id": "final-capability-p0.01-seed104004",
+    "file_hashes": {
+      "auth-logs.jsonl": "b2bd36590e500f005fafecad69680c65a496ccd68b3b53451ec668a6a39116f1",
+      "auth-traces.jsonl": "6e41625f8acfe2219f5d4befdaae84811752a167ab03a1b7dc4fe83c163f16d8",
+      "case-ids.json": "65c02d43f54324c02493e1d6efc44f1a4cb67568c9c670f7cbef7061642c11a0",
+      "case-plans.jsonl": "3050130a01871e7e39e333177dae7d7af628a2e07a2b401f0f9b9794f453a868",
+      "config.json": "15461816b0f83c96a7d9f29f053239429c6340adf96a0b8e299250574f820cb9",
+      "events.jsonl": "90d66b07ff7ecac5a1ac8f568e7e461c4403814b3a79b7181e9573dd020dc428",
+      "matrix.npz": "50d29d6bdfb6cbcdc682744698b989209e0cf320f73828c27a5251a4ce049f65",
+      "observations.jsonl": "767accf73b8b38c09a31a7c935250511cb6eb4f848034727b0019d7b3cf25abf",
+      "payment-access-links.jsonl": "b31037e41178e6ddece81e008b636c121575af3bf414ccaa54f5fb85640c8e76",
+      "private-capabilities.jsonl": "34f0ef90c3ddc009cb774cdb6f945d1a0d8c899159951d1a6eb808c0ba6903ef",
+      "private-infrastructure.json": "22c13fa0ecf6776f6cada232b175e3462f29a1f15feed8a30d7843f08be4d061",
+      "public-plans.jsonl": "94ae5d7aec92341a48ea79241695c4d45dcd875d04c926896ad209489bc919a9",
+      "recipient-traces.jsonl": "3f62a0250108df5eb8140f0c7673acd0cf47c1dfb4430b3f6402352be4c20cbe",
+      "replay.json": "35992f4387436165ce89c0cc48dddcb8c9724a31739403459f3532186f8aeaf8",
+      "schema.json": "1dc87bcee972c8d19e737046cdd1d3609552f5373c318cd15e7f1098ce3f07fd",
+      "split.json": "133710c27058192a9cf0a3f77a3b8ce5cd8e61b7d5d438931214439f5aed9f7a",
+      "truth.jsonl": "7b8ebb454ef395b9ee50a2020511cfbc084c2ce975816d34120d7e206534aa01",
+      "world.json": "f7c464a206f3b6b3d7d33ade9d3ee334266de31786d1d425eb5d1ad53fe2b5b7"
+    },
+    "part_counts": {
+      "excluded": 6013,
+      "test": 30087
+    },
+    "path": "datasets/final-capability-p0.01-seed104004",
+    "prevalence": "0.01",
+    "rows": 36100,
+    "seed": 104004
+  },
+  {
+    "condition": "capability",
+    "dataset_id": "final-capability-p0.05-seed104004",
+    "file_hashes": {
+      "auth-logs.jsonl": "dcff80c27828bdca26d451da9098f1873e26bcbb9ef23f4e0288ab5bb666cc4e",
+      "auth-traces.jsonl": "c8e4c96dfe8fac5eb37622c5cbb275fffda8b9682717b5118ea4be3a29e21fcb",
+      "case-ids.json": "65c02d43f54324c02493e1d6efc44f1a4cb67568c9c670f7cbef7061642c11a0",
+      "case-plans.jsonl": "8860aef5994988356bdd1b3ac723762bd0650cf0df2c4ca04021b27de71e8163",
+      "config.json": "25243ee5297bf861fe3aae82ce56ebe64de28a4530f0a13ed1f408eb25c1f5e1",
+      "events.jsonl": "a045603958309324c07f193a8756cf996659b305b46c8a386448414bb4cf0c54",
+      "matrix.npz": "62d2770e5ba3b0089c893db69ea3e53bb4a3e589a43bb1bd4e1c2163c2869e82",
+      "observations.jsonl": "665ad7c9c43765e0a4aa04a597121f2473c197ed83d9fd48c7c5212d6f7131e9",
+      "payment-access-links.jsonl": "275a466ef64d8e20bfe7f76bea848e83c393f462a756e78ca6ad07cb9536f81d",
+      "private-capabilities.jsonl": "b8e5e7505962b3654560271de392f626d8e46c6e748cadd3826185fadb332b25",
+      "private-infrastructure.json": "459c079e0c3c85b59a9ff3fa4280a817eec52533c81ae3cc5849a993122c4221",
+      "public-plans.jsonl": "da87edb319419d3db3d586257c9a237b90f78449a18e1808d76758518cad2d4f",
+      "recipient-traces.jsonl": "bd272bf30ac905dd51a515657eef21129a8948e67402614530219ffb39a921a7",
+      "replay.json": "f4a5cc25dc82ee1c6d8be231f1f53a94f7c3554717c3d1fc4bc1c26f79665519",
+      "schema.json": "1dc87bcee972c8d19e737046cdd1d3609552f5373c318cd15e7f1098ce3f07fd",
+      "split.json": "133710c27058192a9cf0a3f77a3b8ce5cd8e61b7d5d438931214439f5aed9f7a",
+      "truth.jsonl": "383034668143e26a42edb458d6985d715f4feb21271d744370204d8786d0a319",
+      "world.json": "f7c464a206f3b6b3d7d33ade9d3ee334266de31786d1d425eb5d1ad53fe2b5b7"
+    },
+    "part_counts": {
+      "excluded": 6013,
+      "test": 30087
+    },
+    "path": "datasets/final-capability-p0.05-seed104004",
+    "prevalence": "0.05",
+    "rows": 36100,
+    "seed": 104004
+  },
+  {
+    "condition": "capability",
+    "dataset_id": "final-capability-p0.01-seed104005",
+    "file_hashes": {
+      "auth-logs.jsonl": "4e00ae796564a1249fc21ed0b18efdeba42381449c2683f276e5134be95a33a5",
+      "auth-traces.jsonl": "872e6f944f967cfc10c84d99e91a681c0f0f9bcd4378ef5049f02eb63004ad2b",
+      "case-ids.json": "6783fc30e21df5c2f72429ff6e64c0f11014cee3d749b35deab93d6e7e3bbe5c",
+      "case-plans.jsonl": "2216c2cef4979fda55ed2c60e1be594870ad17e0621c0270d12d7a92272b7ac8",
+      "config.json": "c99094cf80eebf53b7751a57761a58a16c5cc7ed8e8c98517b23cae2050327b9",
+      "events.jsonl": "604fcea24c2af2d99c0c1385ec4c9ea077f4283c681ae430aaae434a14f124fb",
+      "matrix.npz": "2024949b4c5cd197cff6eb796fbd676d77b28cf9b457df6168346e81448b59a0",
+      "observations.jsonl": "55ea34fe91aef84ef814090f04baf57f1638a344a943ff78c121c141844c17aa",
+      "payment-access-links.jsonl": "f3a4630a063d56f8dc8bd4968177acc4c0021bd18af7927de57828e91b4b5173",
+      "private-capabilities.jsonl": "af08a8b2f5e38fb5ba5933dcf76dba3aa4bf6b41a8b4cee3bee41c44772eb5b5",
+      "private-infrastructure.json": "4741fbf97dcc8f8ebfd08d68f900a22ed0568e63939f90e3f10d1f71f9d13bd4",
+      "public-plans.jsonl": "1b2480b1cdd18dcb54424f84d343f918e8d89b7e0d6bb9a2486c1c5d04154b03",
+      "recipient-traces.jsonl": "26b6492cc58e58b7fd0352d54420ddc66cb43628a44374ebec761a38a0a08013",
+      "replay.json": "f26b57b2b2d8d14be10ac31de26e0f6c4ed2dd42f4ff22f7c2244fa4b354a4dd",
+      "schema.json": "1dc87bcee972c8d19e737046cdd1d3609552f5373c318cd15e7f1098ce3f07fd",
+      "split.json": "c42ce291e0e545603e9f6b8250cb546725a707dd34e3387c19b9c5c2b5620211",
+      "truth.jsonl": "5d50ad0e3c1129a1e356177e5b3cb6e8d0ca4555362b301d65bc543dc7ac2629",
+      "world.json": "0850fd09beb6dc728edffc49599f6ff4069d0dae75b7ea45e4de5e7f3aff3e6b"
+    },
+    "part_counts": {
+      "excluded": 6013,
+      "test": 30087
+    },
+    "path": "datasets/final-capability-p0.01-seed104005",
+    "prevalence": "0.01",
+    "rows": 36100,
+    "seed": 104005
+  },
+  {
+    "condition": "capability",
+    "dataset_id": "final-capability-p0.05-seed104005",
+    "file_hashes": {
+      "auth-logs.jsonl": "b65561cd8986f510b5d72975f5ce6cdad3a32a5b6e25488288fd10ea4b343377",
+      "auth-traces.jsonl": "a9bad4214f361b50d2ee2b10adbb7d6005470d63cd4684276c80410799aaa515",
+      "case-ids.json": "6783fc30e21df5c2f72429ff6e64c0f11014cee3d749b35deab93d6e7e3bbe5c",
+      "case-plans.jsonl": "55c06ac972323f1ab6fc5252f490cb193e29a5773fd06f5b90247da5f162f4d6",
+      "config.json": "e528775cb79258205d7d8104ee3acad929c0d779c442f40491b96ca1e85c8390",
+      "events.jsonl": "b2e5123b9d2b0c2bc592d05d5e36172ccd25ff30f22b5de6a39525f701143573",
+      "matrix.npz": "5ec4415420511c4ac647f7a46a697a2c37f04f68a7f968214858e3f8329e2c56",
+      "observations.jsonl": "a389920cb35e07407751690900e2ae6a9355a64b3064c651ad12f0a99ce6fe7c",
+      "payment-access-links.jsonl": "807bba610f9c5506477c3209e0ffa4b337670fb07cd93f475a9fd4a5db9d1b0f",
+      "private-capabilities.jsonl": "49255cf3c25b2be2739170642824d62d226d9015c6d15f1aee33f0c5ac4465b4",
+      "private-infrastructure.json": "f41bab11ed21edd5356d906c995ef78f38f20685b1ed1c78d188956bb672f8d8",
+      "public-plans.jsonl": "2cf389976300260ba23d488961bf641652a72f7bedd58f91587cc1a12f57214b",
+      "recipient-traces.jsonl": "f76d7791ee0cb3b5444fae7df22216b65132b012c27fbb7a28c75be9ce1e1771",
+      "replay.json": "bb895bfeb21d834896c273fad503cc98a7392af5980de1def0a545a3228ead57",
+      "schema.json": "1dc87bcee972c8d19e737046cdd1d3609552f5373c318cd15e7f1098ce3f07fd",
+      "split.json": "c42ce291e0e545603e9f6b8250cb546725a707dd34e3387c19b9c5c2b5620211",
+      "truth.jsonl": "168471225412187b193f22264690eb6c226b9c467a4961b3582bf20bbe892968",
+      "world.json": "0850fd09beb6dc728edffc49599f6ff4069d0dae75b7ea45e4de5e7f3aff3e6b"
+    },
+    "part_counts": {
+      "excluded": 6013,
+      "test": 30087
+    },
+    "path": "datasets/final-capability-p0.05-seed104005",
+    "prevalence": "0.05",
+    "rows": 36100,
+    "seed": 104005
+  }
+]

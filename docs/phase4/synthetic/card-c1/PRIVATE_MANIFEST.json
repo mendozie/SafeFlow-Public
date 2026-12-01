@@ -1,0 +1,10 @@
+{
+  "schema": "card-c1-private-snapshot.v1",
+  "snapshot_closed_utc": "2026-10-15T17:34:34.369882+00:00",
+  "root_relative": ".local/phase4/card-c1-20261015-r1",
+  "scientific_outcome": "FAIL",
+  "file_count": 197,
+  "total_bytes": 963265642,
+  "scope": "All task-root files present at closure; manifest itself and later append-only readback/hygiene receipts excluded",
+  "manifest_sha256": "8d51a5143d585bfe3ce4a781fc8ea04ff5cbc63fdde050591b01da3777cd79b4"
+}

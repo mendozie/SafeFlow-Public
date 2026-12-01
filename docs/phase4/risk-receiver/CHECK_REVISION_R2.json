@@ -1,0 +1,63 @@
+{
+  "id": "RR01-CHECK-R2",
+  "date": "13-10-2026",
+  "status": "PROSPECTIVE_BEFORE_VALID_DEVELOPMENT_SELECTION_CHECK",
+  "extends": "RR01-R1+RR01-L1",
+  "original_registration_commit": "ad9ab89d1d6a1a7df03fe75bb43b2a8ccdd0bf72",
+  "original_check_seeds_quarantined": [
+    133001,
+    133002,
+    133003,
+    133004,
+    133005,
+    133006,
+    133007,
+    133008,
+    133009,
+    133010,
+    133011,
+    133012
+  ],
+  "replacement_check_seeds": [
+    134001,
+    134002,
+    134003,
+    134004,
+    134005,
+    134006,
+    134007,
+    134008,
+    134009,
+    134010,
+    134011,
+    134012
+  ],
+  "development_seeds_unchanged": [
+    131001,
+    131002,
+    131003,
+    131004,
+    131005,
+    131006
+  ],
+  "selection_seeds_unchanged": [
+    132001,
+    132002,
+    132003,
+    132004,
+    132005,
+    132006
+  ],
+  "hypotheses_gates_scores_thresholds_allocations_actors_actions_unchanged": true,
+  "invalid_unit_dispatch_attempts": 1,
+  "invalid_attempt_receipt": ".local/phase4/risk-checks-20261013-r1/INVALID_CHECK_DISPATCH_UNIT_ATTEMPT_02.json",
+  "invalid_attempt_receipt_sha256": "973ed389fac33cd206408703f5396a36dc5a369088ba4f4b60dfb5dd87d3861d",
+  "manual_protected_inspection": "worker_reported_false_not_used_to_retain_primary_status",
+  "protected_old_data_policy": "preserve_do_not_decode_do_not_select_do_not_promote",
+  "ordinary_unit_context_full_registered_check_generation_or_decode": "FORBIDDEN_EVEN_WITH_FIXTURE_RECEIPT",
+  "effective_registration_source_pin_required": true,
+  "check_requires_joint_frozen_A_B_both_profiles_before_decode": true,
+  "old_cached_runs_eligible": false,
+  "fit": 0,
+  "main_activation_deployment": false
+}

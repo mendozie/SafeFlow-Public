@@ -1,0 +1,138 @@
+{
+  "schema": "pic-development-diagnostic-checks-v1",
+  "date": "21.10.2026",
+  "disposition": "CONTINUE_DIAGNOSTIC",
+  "version": "pic-diagnostic-v2-development",
+  "python_version": "3.14.7",
+  "execution_base_head": "6c2e339e3860a842605b784968442ec3e22c8100",
+  "source_sha256": {
+    "safeflow/instruction_check.py": "51d595311a13ee6231823cb77e9a3fdb98786997973a4e3578f016bfd774fd43",
+    "safeflow/instruction_check_diagnostic_v2.py": "4c07803129e0bf63956a44894c545f36101231015dda478d34d873d40d5e2982",
+    "scripts/phase4/pic01_diagnostic_v2.py": "f34faf58aecd87259b0e74935bf1bdb49a434c6b206374aa34f2654b3f0c68bf",
+    "scripts/phase4/pic01_metrics.py": "2a924bd77ab014c633c672c84991b2c2cc4625c8ad543bb34f1db6f3b4d5e9aa",
+    "tests/phase4/test_pic01_diagnostic_v2.py": "d1eb42ec565b0c7d39e324508005b29237b4f2283ea0aac638d9421dd89fed1f"
+  },
+  "matrix_sha256": "53f8db935bfe8096d740d428ac81043d181547e6f97b24353177ffb4eafa3aa0",
+  "outcomes_sha256": "7eec8f41fe172e8a96b2d5a17a0d5491a3117431f0a70ab589b17be83c1357ad",
+  "matrix_defined_before_implementation": true,
+  "matrix_cases": 184,
+  "unique_texts": 74,
+  "protected_files_unchanged": {
+    "docs/phase4/pic-01/ADMISSION.json": "870fbccf58bb8a8199a9dc00506634b943aa70c43db259ccd442584bd5dacee5",
+    "docs/phase4/pic-01/FINAL_REVIEW.json": "db779aec311b6ec8634a67bd6f93de2738e3fd81321a53be4a3d8ffe0a8b0b83",
+    "docs/phase4/pic-01/REGISTRATION.json": "deba104aa4848cfdd6e9809400f47cb6dc18347fd6792befa9248b2c67bb1620",
+    "docs/phase4/pic-01/REPRODUCTION.json": "e250b6c27a73ed9d5efe3dc86169f436ec7e306247ecbc724dd4e37cc2ba9abc",
+    "docs/phase4/pic-01/corpus/development-composition.json": "91967610e933d99b9931e7a86613de3f53e95c47b2457f1eacc330f3dcaef6f2",
+    "docs/phase4/pic-01/corpus/development-structure.json": "11ab640b3eeaca868c561aac997325b779ba6c8b624f97ffb903ae46a5b0e12b",
+    "docs/phase4/pic-01/corpus/development-unit-examples.json": "a7dd23d6be25631d0de71d4e929cd8c785328cfbaaad975bbfbbbf626264ccb1",
+    "docs/phase4/pic-01/corpus/development.json": "90b56c26767eaec53d089cdcbba2beac9c3e438e58270b5ef294f308e15099cf",
+    "docs/phase4/pic-01/corpus/final-author.json": "96deb135e97c350e8c4f0ff4593900ee1ff44ea45ae3274a5e9137f0df0043f1",
+    "docs/phase4/pic-01/corpus/final-review.json": "574d89736034c413c7ca8514cb95dd8b12f91b2466b8a5d74a8a379a0d58c5da",
+    "docs/phase4/pic-01/corpus/final.json": "f61a740ec6ed2118a32ec0a15682929815ffd15cd87c3f0aba1f28d90def49c2",
+    "docs/phase4/pic-01/corpus/selection.json": "bd45496b072bcf17e0903437fcb7a9586319bb4077f1048ec2d43468c8f65ed8",
+    "docs/phase4/pic-01/evidence/final-v1/composition-predictions.json": "221e6bbc40da6f0c4cdc50b3881cc27e94cc67d747cd65fb0de0ced98e9b374c",
+    "docs/phase4/pic-01/evidence/final-v1/result.json": "b73f8a17074fd7da26adb43a497898e31ab27918955a724519910da42d6d8b39",
+    "docs/phase4/pic-01/evidence/final-v1/templates-predictions.json": "efd10ee1d637203ff35e12b318284e1b4221af84f7365c61e3963430f76f50aa",
+    "safeflow/instruction_check.py": "51d595311a13ee6231823cb77e9a3fdb98786997973a4e3578f016bfd774fd43",
+    "scripts/phase4/pic01_compare.py": "95eeb0c6075a9214520d5bd86c1cdb5a4f725d8c33e031386944e738ad746903",
+    "scripts/phase4/pic01_metrics.py": "2a924bd77ab014c633c672c84991b2c2cc4625c8ad543bb34f1db6f3b4d5e9aa",
+    "scripts/phase4/pic01_registered.py": "aab0f5cf227168be502f57fa9b70938822912131fa83d0540b52807a7f7cd502",
+    "scripts/phase4/pic01_run.py": "ceb09db8b5577291b63f8848323eb9bde273c6fc97c249453aef821f63dad6b2"
+  },
+  "unchanged_functions_ast": {
+    "_time": true,
+    "_validate": true,
+    "_fact": true,
+    "_verify": true,
+    "check_instruction": true
+  },
+  "tests": {
+    "command": "$ProjectPython -X utf8 -m pytest tests/phase4/test_pic01_diagnostic_v2.py tests/phase4/test_pic01_check.py -q",
+    "passed": 305,
+    "diagnostic_tests": 203,
+    "frozen_regression_tests": 102,
+    "ruff_check": "passed",
+    "ruff_format": "3 files left unchanged"
+  },
+  "red_green_evidence": [
+    {
+      "path": ".local/pic01/diagnostic-20261021/red-state-domain.txt",
+      "summary": "13 failed, 6 passed",
+      "sha256": "a95de06030340c02d9d78af592be56c5869fa45c7645a3cc508f5f62d52cb6cd"
+    },
+    {
+      "path": ".local/pic01/diagnostic-20261021/green-state-domain.txt",
+      "summary": "19 passed",
+      "sha256": "3bf025f05edaf69e70606c5748e0909c16ab50af78e437426f23557919b2fd09"
+    },
+    {
+      "path": ".local/pic01/diagnostic-20261021/red-shared-domain.txt",
+      "summary": "15 failed, 49 passed",
+      "sha256": "81b656973e0dae7b0cb20d3cea3b0ccd4b85b4ebd4f3250f908679af3226d57e"
+    },
+    {
+      "path": ".local/pic01/diagnostic-20261021/green-shared-domain.txt",
+      "summary": "64 passed",
+      "sha256": "88c56f49f12896a9e0ff7d7a02502cb06f36fcf395f9002dec2f6e7edcdddeb3"
+    },
+    {
+      "path": ".local/pic01/diagnostic-20261021/red-review-findings.txt",
+      "summary": "26 failed, 17 passed, 116 deselected",
+      "sha256": "7b62db8f17898819cefc63a05ed0444b144eae1401589a1c0ca0c483c4d37282"
+    },
+    {
+      "path": ".local/pic01/diagnostic-20261021/red-review-target-first.txt",
+      "summary": "4 failed, 4 passed, 195 deselected",
+      "sha256": "dafcb49361f930312ba6a12dcb65d2185ce2816cd10544ad7a56f64a8f9e2719"
+    },
+    {
+      "path": ".local/pic01/diagnostic-20261021/green-review-target-first.txt",
+      "summary": "22 passed, 181 deselected",
+      "sha256": "34daa2a7543aa41ee4d6ed2737e367a3100cea35e4a94579c4b2982ed9435894"
+    },
+    {
+      "path": ".local/pic01/diagnostic-20261021/targeted-after-boundary.txt",
+      "summary": "305 passed",
+      "sha256": "9c9634225bce4ba2acf14305e3b06b4bdd0700b986d416a3799ebebb9918891d"
+    }
+  ],
+  "retained_unsuccessful_attempt": {
+    "path": ".local/pic01/diagnostic-20261021/green-ownership.txt",
+    "disposition": "FAILED_INTERMEDIATE_NOT_A_GREEN_RECEIPT",
+    "sha256": "7057dfb65d1a4930fb2ba7372c6d794838685dc48d5b0c60cc14cf2e353b7573"
+  },
+  "review_corrections": [
+    "payment subject versus active-verb complement",
+    "destination versus source ownership, both word orders and ownership polarities",
+    "multi-object meta scope and preceding independent assertion",
+    "outer/local cancellation negation and nominal negation",
+    "double denial of new debit; single negative does not establish cancellation"
+  ],
+  "reproduction": {
+    "outcomes_byte_identical": true,
+    "raw_byte_identical": {
+      "diagnostic_v2-composition.json": true,
+      "diagnostic_v2-templates.json": true,
+      "frozen-composition.json": true,
+      "frozen-templates.json": true
+    },
+    "raw_predictions_sha256": {
+      "frozen/templates": "fa323f64a3409d7efa1946785ed6769b018441bfe0c6e9ffe9ab91053f0286f6",
+      "frozen/composition": "adfa639338da3822d8383fb269b9e7c63b27348331ff49edc7b1a902aeb0eac4",
+      "diagnostic_v2/templates": "face7265d6c8d4cb4bb3cde32d0a61ec30de556ee4ed2b0b2d91b49e5106d799",
+      "diagnostic_v2/composition": "60d3f19f8d9d38b4895fa594eb82814e120ff88434ddf2d74f7c0edc50da99e4"
+    }
+  },
+  "retained_before_last_correction": {
+    "outcomes_path": ".local/pic01/diagnostic-20261021/replay-outcomes.json",
+    "outcomes_sha256": "6489167cf5237e73f49dfde7c49248b16d5d236769f82e38802dbb49f26b8810",
+    "all_intermediate_logs_retained": true
+  },
+  "limits": [
+    "Development-only finite grammar, exposed during fixes; not a new holdout.",
+    "184 exact cases apply only to diagnostic_v2/composition; all four profiles are reported separately.",
+    "Frozen final, gold, registration, predictions and FAIL retained byte-for-byte.",
+    "No API, database, Android or product activation change; previous PostgreSQL/API suites not rerun.",
+    "No measured real-bank, user-process or monetary effect."
+  ]
+}

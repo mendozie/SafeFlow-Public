@@ -1,0 +1,111 @@
+{
+  "schema_version": "bank-feasibility-result.v1",
+  "packet": "BPF01",
+  "completed_on": "08-10-2026",
+  "producer_commit": "622bb08257fb8b8413c92d74c85ec8cc88879d7e",
+  "registration_commit": "4ffdb2ce059dbbb26c85578cbca0793636bb6070",
+  "frontier_report_sha256": "ec859b763e9a6b396e8566cc64ade1b8f38fb93c344e925ed15793cddf81774c",
+  "frontier_producer_sha256": "cc27dba86df44eaf2369666f78425240b3901ce0f9cb00f55caaaa8280ea14fd",
+  "input_sha256": {
+    "protocol.json": "3cda290039310dc6203e3e4ede53a81543ca7a1c172af4f071a51a0644b8c51a",
+    "tuning/manifest.json": "52dad3272e37ac1e8233208f90fcacb34b79912630cfc7aaba8e703cc401ffab",
+    "tuning/groups.json": "79bb82849ae4d365ed7275594432575c9c54e6cdadf28972e55a9505c0ae51f2",
+    "tuning/selection.json": "206e8eeebfb42d315c4b0f88a3ee55a37f4a8cda4b66295c587460431b739f1a",
+    "tuning/0-primary-0.01.npz": "c1381be7183efb7174062aabf1a8b4374257b464cc986f473ec3cec69b56cda7",
+    "tuning/0-primary-0.05.npz": "e79963fca8db50c1718b027969516ece30d22334286950815391108137e206df",
+    "tuning/0-S2-0.01.npz": "3c4ac65742c8b4184b7124ce5499853aca627bd1c7e40f14822f37648cf89230",
+    "tuning/0-S2-0.05.npz": "640c2f63ddde8f2fa37ebfb44327b0f6631b07d227c5ef1ab97b90a739f60296",
+    "tuning/1-primary-0.01.npz": "0e620dd4ec05efb882ad9a2be5ea25cf9d39fb902af134e684a80da5103fe3fb",
+    "tuning/1-primary-0.05.npz": "af0719b7a25a02d756b8c3c6642bfe7250d93561f06e7a02ac8f5af3531bb797",
+    "tuning/1-S2-0.01.npz": "9ed6e86fe72d8de9f4ac68fabdbd715f4dc1098a2335340a5c3f215358327a76",
+    "tuning/1-S2-0.05.npz": "d2a1727ae2b672791b59fffc52c75f60086672049eee84cba41ec60c63df3588",
+    "tuning/2-primary-0.01.npz": "e4f4e9e360ad86286fc0f4873ab31bc9bfa2af3ed6a37e554bb706520235fc8e",
+    "tuning/2-primary-0.05.npz": "e01f6cfb5d4a484cb54425912eb9a45dc445ef0ea51e16e9fd637d84574b7760",
+    "tuning/2-S2-0.01.npz": "faa45bb6459639e233bf5e7ede2b197879a47a547d63cbff774b5d032ad32dad",
+    "tuning/2-S2-0.05.npz": "e1fad5540dc447b8953e808332f7fa385e743b2987ec554dd4e939bdb07aea21"
+  },
+  "score_representations": 2,
+  "operating_points": 452127,
+  "all_frozen_actions_parity": true,
+  "support_sufficient_all_groups": true,
+  "frontier_elapsed_seconds": 3.1870568,
+  "fit_count": 0,
+  "native_predict_count": 2,
+  "native_api": {
+    "tests": 1,
+    "passed": true,
+    "feature_count": 27,
+    "score": 0.7995301485061646,
+    "quality_status": "quality_target_not_met",
+    "elapsed_seconds_with_profile": 14.5564985,
+    "test_database_destroyed_by_django": true,
+    "dedicated_cluster": true,
+    "explicit_financial_policy_world": true,
+    "default_or_live_world_activation_verified": false
+  },
+  "models": {
+    "A-0": {
+      "operating_points": 72688,
+      "feasible_points": 1761,
+      "frozen_min_ato_recall": 0.31666666666666665,
+      "best_min_ato_recall": 0.3358333333333333,
+      "best_threshold": 0.7973145246505737,
+      "joint_ato_50_at_nuisance_feasible": false,
+      "first_joint_ato_50_max_affected_owners_per1000": 97.66666666666667
+    },
+    "B-0": {
+      "operating_points": 76679,
+      "feasible_points": 2190,
+      "frozen_min_ato_recall": 0.4558333333333333,
+      "best_min_ato_recall": 0.47833333333333333,
+      "best_threshold": 0.7890416383743286,
+      "joint_ato_50_at_nuisance_feasible": false,
+      "first_joint_ato_50_max_affected_owners_per1000": 54.666666666666664
+    },
+    "A-1": {
+      "operating_points": 72091,
+      "feasible_points": 1593,
+      "frozen_min_ato_recall": 0.29,
+      "best_min_ato_recall": 0.29583333333333334,
+      "best_threshold": 0.8303788900375366,
+      "joint_ato_50_at_nuisance_feasible": false,
+      "first_joint_ato_50_max_affected_owners_per1000": 97.66666666666667
+    },
+    "B-1": {
+      "operating_points": 77266,
+      "feasible_points": 2117,
+      "frozen_min_ato_recall": 0.4,
+      "best_min_ato_recall": 0.42916666666666664,
+      "best_threshold": 0.8109363913536072,
+      "joint_ato_50_at_nuisance_feasible": false,
+      "first_joint_ato_50_max_affected_owners_per1000": 59.333333333333336
+    },
+    "A-2": {
+      "operating_points": 75445,
+      "feasible_points": 1332,
+      "frozen_min_ato_recall": 0.16666666666666666,
+      "best_min_ato_recall": 0.17083333333333334,
+      "best_threshold": 0.8468052744865417,
+      "joint_ato_50_at_nuisance_feasible": false,
+      "first_joint_ato_50_max_affected_owners_per1000": 112.37079026342114
+    },
+    "B-2": {
+      "operating_points": 77958,
+      "feasible_points": 1964,
+      "frozen_min_ato_recall": 0.3333333333333333,
+      "best_min_ato_recall": 0.4041666666666667,
+      "best_threshold": 0.8145189881324768,
+      "joint_ato_50_at_nuisance_feasible": false,
+      "first_joint_ato_50_max_affected_owners_per1000": 65.68856285428477
+    }
+  },
+  "paired_literal_tests": {
+    "pairs": 6,
+    "equal_manual_plans_histories_money_and_A27_B179": true,
+    "scope": "unit contract witnesses, not population quality"
+  },
+  "scope": "Historical tuning and native contract; no new training, fresh quality population, old audit reopening or deployment",
+  "decision": "Threshold-only recovery rejected for all six frozen rankings; investigate observation identifiability and actual receiver-history source before learners.",
+  "stored_tuning_rows": 720000,
+  "paired_conditions_are_not_independent_populations": true
+}

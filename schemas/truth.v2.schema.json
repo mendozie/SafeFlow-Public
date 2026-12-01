@@ -1,0 +1,75 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "contract_version": {
+      "const": "truth.v2",
+      "default": "truth.v2",
+      "title": "Contract Version",
+      "type": "string"
+    },
+    "event_id": {
+      "format": "uuid",
+      "title": "Event Id",
+      "type": "string"
+    },
+    "is_fraud": {
+      "title": "Is Fraud",
+      "type": "boolean"
+    },
+    "scenario": {
+      "enum": [
+        "legitimate",
+        "ato",
+        "social_engineering"
+      ],
+      "title": "Scenario",
+      "type": "string"
+    },
+    "episode_id": {
+      "anyOf": [
+        {
+          "format": "uuid",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Episode Id"
+    },
+    "observed_label": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Observed Label"
+    },
+    "legitimate_kind": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Legitimate Kind"
+    }
+  },
+  "required": [
+    "event_id",
+    "is_fraud",
+    "scenario"
+  ],
+  "title": "Truth",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://safeflow.local/schemas/truth.v2.schema.json"
+}

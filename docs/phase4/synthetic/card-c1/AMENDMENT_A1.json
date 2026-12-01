@@ -1,0 +1,39 @@
+{
+  "schema": "card-c1-amendment.v1",
+  "id": "A1",
+  "time_utc": "2026-10-15T16:59:52.519793+00:00",
+  "before_study_generation": true,
+  "base_registration_sha256": "33b875cf972fc4e9851192abba0d18f99baa07220df755cb48ac04683017dcf0",
+  "reason": [
+    "PREREG_REVIEW: complete R1 formulas before data",
+    "increase bootstrap from2000 to16000 for tail support",
+    "link published common S2 execution contract"
+  ],
+  "common_contract": {
+    "commit": "3ede81ee63f1673ab55a9880abb6dc25e71ac515",
+    "path": "docs/EXPERIMENT_PROTOCOL.md",
+    "section": "Исполнение трёх синтетических опытов S2 - 15.10.2026",
+    "file_sha256": "e19300be4c30c4207fe13378b47bd69f5ed24fc79980e1c5b85858d642a3af4f"
+  },
+  "effective_overrides": {
+    "bootstrap_replicates": 16000,
+    "rule_expressions": {
+      "R0": "I(amount_minor > 5000000) + I(count_1h >= 4)",
+      "R1_base": "0.45*log1p(amount_minor/1000000) + 0.35*count_1h/3 + 0.20*log1p(sum_24h_minor/2000000)",
+      "R1_history": "max(0, R1_base + 0.65*log1p(amount_to_median) + 0.45*(1-merchant_seen)*log1p(amount_to_median) + 0.25*log1p(amount_to_merchant_median) - 0.30*merchant_seen)",
+      "hybrid": "0.75*RF_probability + 0.25*(1-exp(-R1_score/3))"
+    },
+    "rule_clock": "same decision available_at; previous own-card attempt count_1h inclusive lower1h bound; sum_24h inclusive lower24h bound; no current event; past <=30d; ratios<=50; unknown medians0",
+    "amount_recovery": "round(expm1(log_amount)) for risk score only; saved raw amount remains integer",
+    "bootstrap_quantiles": "numpy quantile method=linear; conditional percentile approximation; no finite-sample coverage guarantee"
+  },
+  "unchanged": [
+    "generator parameters and seeds",
+    "splits and sample sizes",
+    "RF recipe and fit budget",
+    "threshold procedure and primary budgets",
+    "both primary contrasts/effect/FWER",
+    "subgroup margins and sixteen gates",
+    "stop and policy/product restrictions"
+  ]
+}

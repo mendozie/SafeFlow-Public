@@ -1,0 +1,501 @@
+{
+  "schema_version": "bank-probe-safety-registration.v1",
+  "registration": "BPF03",
+  "registered_on": "08-10-2026",
+  "status": "registered_before_actual_execution",
+  "scope": "engineering qualification of protected probe execution; no new fraud quality experiment",
+  "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+  "producer_tree": "6d4351fda4ee9d47fd2c001ac1141480e2437f39",
+  "protocol": "docs/phase4/BANK_PROBE_SAFETY_PROTOCOL.md",
+  "protocol_sha256": "f84eb18cbc6e1e18598443c876918b983e913f607ae872af177aac5cdc5af18b",
+  "protocol_provenance": {
+    "executed_raw_sha256": "f84eb18cbc6e1e18598443c876918b983e913f607ae872af177aac5cdc5af18b",
+    "executed_size_bytes": 5646,
+    "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+    "git_blob_oid": "d07a2d441f1f2d7eaa09786b29e767d8350f8a05",
+    "git_blob_sha256": "f84eb18cbc6e1e18598443c876918b983e913f607ae872af177aac5cdc5af18b",
+    "git_blob_size_bytes": 5646,
+    "byte_transform": "identity"
+  },
+  "sources": {
+    "bank/__init__.py": {
+      "executed_raw_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "executed_size_bytes": 2,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "git_blob_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "git_blob_size_bytes": 1,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/analyst.py": {
+      "executed_raw_sha256": "0242f654adb2e0720edfa532d7b3dfc03c724dd21dc3e7a9fcabfa60288fc908",
+      "executed_size_bytes": 17242,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "1aad87d2cc8f76bf333baf37e56496f99dc84493",
+      "git_blob_sha256": "34bab57ef2ebd3b34b137ea7f691bcebe8df35c5cf5fa54ad473202bb4c06da0",
+      "git_blob_size_bytes": 16819,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/authentication.py": {
+      "executed_raw_sha256": "a249a944a9d5b7c276d28c736a215792e21e275450d90a0cfc2fa295707fc9a7",
+      "executed_size_bytes": 609,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "6a7c51d18e6a00106d051dbbe977f8228a6f992d",
+      "git_blob_sha256": "098772df80a3ff815cd49f402cb78ad6aacea52f978ca5b7888816c460a98e76",
+      "git_blob_size_bytes": 592,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/credit_analyst.py": {
+      "executed_raw_sha256": "58a8d77c59dc1098171e7ee51597dcbeca456bcbcc6699c2b39dd12933c3179a",
+      "executed_size_bytes": 4689,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "53ec110dcb54e91caca5818404270d33e22d8051",
+      "git_blob_sha256": "5c682aea5e80d6a5f9aab7ad77184122b05e56c3c6342c31f0e74f5f28446247",
+      "git_blob_size_bytes": 4583,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/credit_api.py": {
+      "executed_raw_sha256": "06bd8560b52b052010e162ed35b45626dd61823a5af80a42fa5287c2bb3ea7f1",
+      "executed_size_bytes": 13213,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "abc2964810d8a55c86b6b59afeca678d2f46a3bf",
+      "git_blob_sha256": "215abaacbfdc8dcf61b793e244de795595f5920cd7fdf091f86d10f279eaba85",
+      "git_blob_size_bytes": 12912,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/credit_engine.py": {
+      "executed_raw_sha256": "50b9ff76f5ab25156893de6e796667d1aff32b4c5236e99e3bd18ba3e26cec4a",
+      "executed_size_bytes": 18911,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "88cb666a6b60248384a1acb64e9f1b126f343dc8",
+      "git_blob_sha256": "50b9ff76f5ab25156893de6e796667d1aff32b4c5236e99e3bd18ba3e26cec4a",
+      "git_blob_size_bytes": 18911,
+      "byte_transform": "identity"
+    },
+    "bank/credit_models.py": {
+      "executed_raw_sha256": "6f50133e39ffc660bd4e94a55736f8d94da69ac26b9d55192a7781f6b9f15cfc",
+      "executed_size_bytes": 3685,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "bd4cb48625c03837b84fb57bc19ffb9dc25a4959",
+      "git_blob_sha256": "137c91bebec9fc39c8f3e53b07e6037fe19a42ca9b29b7f12ea608261e10fe8c",
+      "git_blob_size_bytes": 3598,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/credit_policy.py": {
+      "executed_raw_sha256": "b2d1be398aba6ee6d17af6dea42856fb732f1eb45ff0c891c34cd49cbf666f5e",
+      "executed_size_bytes": 4021,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "b1e42133180eac0cb99bf033a5f165c2175b63e2",
+      "git_blob_sha256": "27a2d7a2d8f723ec0c6b174773a53b58d5034e7a811b7af19cea24eaeba478e9",
+      "git_blob_size_bytes": 3908,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/credit_service.py": {
+      "executed_raw_sha256": "5a096f87480b96160914b3047ac69f65f9b5726481c9597be9894e2027527861",
+      "executed_size_bytes": 14912,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "8b992b66b082ccf909011aeb972dbfded1fa2527",
+      "git_blob_sha256": "2a430a4c1bc6034732baded999a6e25aa21e9c4e3a1a09c44c09ef7fdc84c917",
+      "git_blob_size_bytes": 14559,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/credit_terms.py": {
+      "executed_raw_sha256": "663cf2a7a578845f4528efa4928684ea5ca5eb3dbf6a5f033ad4e34f119c95c8",
+      "executed_size_bytes": 401,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "3b1ceb0db851f0fabbd9b22ccf9dc9208d76125f",
+      "git_blob_sha256": "fd53b960c6bc8b56c0ae4980b9b77fafabba5a4ef8e69d2284ae1ea3108e2cce",
+      "git_blob_size_bytes": 391,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/detector.py": {
+      "executed_raw_sha256": "16ac82b78bbf70af1c1f047ed954d695d31bec4c412f2f6e1d5e72949585a991",
+      "executed_size_bytes": 8308,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "e9ad42d7c58a9ae56d5c6a3805f76b117e56958c",
+      "git_blob_sha256": "b8609c3143437f6f642cba30108a87c7c9d13133070262104ccc76483c0be3e8",
+      "git_blob_size_bytes": 8117,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/financial_deployment.py": {
+      "executed_raw_sha256": "6086191a05681eba390d92042cc9f2bec4605cff994bd32cfeeba75c5c7a2330",
+      "executed_size_bytes": 5578,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "3088e9b7c474cba970f4738351231770a276a53c",
+      "git_blob_sha256": "87c8f0b6cde8363a64d5be7d68d942c82be27a0a6f5be2c22d3f591321bb3b8a",
+      "git_blob_size_bytes": 5446,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/financial_events.py": {
+      "executed_raw_sha256": "1d3ca24df0a43a474e9ea5f399b0e9252406ca64dd8996e6425082f946cf1a12",
+      "executed_size_bytes": 7741,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "a716c3246b3065dc776216362feb3221eaef3f98",
+      "git_blob_sha256": "3f9d6521a55449e3ffab54790e0734a6380570038d610aac70182258cc9d8475",
+      "git_blob_size_bytes": 7539,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/financial_models.py": {
+      "executed_raw_sha256": "d21a4c747f750725517b6f8f856a54a6d16e981af69881f55473e4f5ad62a604",
+      "executed_size_bytes": 1544,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "8e9a04728323fb6530cfb08390477c0f8d349e26",
+      "git_blob_sha256": "cc8bedf1354c7276207275bc0165265d37a72ac6925f14150e5985be8566b5cd",
+      "git_blob_size_bytes": 1509,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/financial_payments.py": {
+      "executed_raw_sha256": "fd14b392661ca0170bda08b7ee59162a9f6d7a91b3e8cefbf3a5de41b8d2f200",
+      "executed_size_bytes": 3399,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "bc3840f3922fb4fa4adc096e7e786656daed9b74",
+      "git_blob_sha256": "8ebd7fce257ec85b528277472960b433d3ece3061fbc8ed121aa529d55364d14",
+      "git_blob_size_bytes": 3314,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/financial_sandbox.py": {
+      "executed_raw_sha256": "73584f5d5fc2369db320e8082011bb5cc8c2fe2f4db3e190cd17cf6eb5806ba0",
+      "executed_size_bytes": 9680,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "3fa65914a59fa857a968a4a182bc45637ad2219b",
+      "git_blob_sha256": "8b28cc6fe1cc26150fb030075c9b2e5e3a1f29164805cb0a00cbba5cd25d0e2c",
+      "git_blob_size_bytes": 9436,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/lab.py": {
+      "executed_raw_sha256": "b2b94b39120cdcfd58add6304a5c35b25fff2125f84ba70a669a79b5a284b410",
+      "executed_size_bytes": 27461,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "ad2ee950f1cbf6d6c977c3672e4431ee5e060eaa",
+      "git_blob_sha256": "2a46d96ddfaad54715215d0ac4eb76924d2b24d04391fc340db2b7c3bfdc7135",
+      "git_blob_size_bytes": 26798,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/lab_analysis.py": {
+      "executed_raw_sha256": "68cd10b22fbbe72d0750c0c587b0d3038df775bcdef1b21c006587157fdd1336",
+      "executed_size_bytes": 28897,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "7eaa44e4f9a3290f63531009635841962ea3fd66",
+      "git_blob_sha256": "da75349af2e70342f6b14ec2e9d262368e2600130613ec4b03cb01b8ceb97517",
+      "git_blob_size_bytes": 28256,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/lab_detector_series.py": {
+      "executed_raw_sha256": "03ad578eb81263609ae18fc914d6c0028aaff6e488bedba84bca622c6321e1d9",
+      "executed_size_bytes": 7709,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "b7766d18a57d0c860d006417bfaf00706284e4af",
+      "git_blob_sha256": "304071ed77c2529c0a520fb6b225b7996db893eb55088f6859efe0cac1ebf80f",
+      "git_blob_size_bytes": 7536,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/lab_generation.py": {
+      "executed_raw_sha256": "dc63dce178a00647c88fcab68e4770112098b42e6b01e10ba2ffac58698ec68c",
+      "executed_size_bytes": 13718,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "4645d3af3694301a84e6f9d5124950e100b17372",
+      "git_blob_sha256": "02d5d8120bbe360b66314a77a63fcae144dd58dd4811e50b16ddc2e3bc9d822d",
+      "git_blob_size_bytes": 13392,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/lab_sandbox_models.py": {
+      "executed_raw_sha256": "64cf283321075033d3e10379904790f12192b25ee93e99040d49243638537447",
+      "executed_size_bytes": 1294,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "355afc7035f587b81d2991004c420b2dd7ac625f",
+      "git_blob_sha256": "5e5cf2849d9deb843d968c4ce681dd179b0712c575caeef5e867fddb6c8b712a",
+      "git_blob_size_bytes": 1266,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/lab_sandbox_service.py": {
+      "executed_raw_sha256": "7bc4a7666e530b42ccb3e9f3186b5b86b7e6a9367d26ed0f34be5a987948b520",
+      "executed_size_bytes": 6178,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "7a8d3c731879365423a10e7a5a099c71e70c2341",
+      "git_blob_sha256": "1723609517b29d2eb91b1b452147607df11749f1650ba4a6d07d4e5249605230",
+      "git_blob_size_bytes": 6029,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/management/__init__.py": {
+      "executed_raw_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "executed_size_bytes": 2,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "git_blob_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "git_blob_size_bytes": 1,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/management/commands/__init__.py": {
+      "executed_raw_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "executed_size_bytes": 2,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "git_blob_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "git_blob_size_bytes": 1,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/management/commands/seed_demo.py": {
+      "executed_raw_sha256": "51ced50ad876cb86bf897f60a46199df2cd4ab5aab0e84b007fa281df1bc667a",
+      "executed_size_bytes": 6296,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "c5620a514e5f9d1917961cab244068451b851860",
+      "git_blob_sha256": "62236ac10a47a2ac777244707d0ebf15c443a2bb6bdacf6fc8dd91d6d564d70a",
+      "git_blob_size_bytes": 6174,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/models.py": {
+      "executed_raw_sha256": "41ba30c0a6da82cc3ef27c4f377f7b9bafeeceb7ab7cd9e8fb1351138bcedda0",
+      "executed_size_bytes": 5405,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "3ef01d5dc82d760d93de3aef9816662a3eeb7003",
+      "git_blob_sha256": "80a00511f8b2fa5d48ffc6087d216d298f8d1d4bec58150fd957f96a46e12575",
+      "git_blob_size_bytes": 5284,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/replay_models.py": {
+      "executed_raw_sha256": "b7d075067d74306741ef9a299b0a87c009f50d3fee4ca3b17a309074c5463df3",
+      "executed_size_bytes": 1841,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "f234e75371e10953f2ea84a972bab639766c7f8e",
+      "git_blob_sha256": "8b7ee5aa78a8652d49cd31fd4e54369b6284a78b4f1e2541202708749955d9b9",
+      "git_blob_size_bytes": 1797,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/replay_service.py": {
+      "executed_raw_sha256": "e5a6a158875b113b235afb03d96452d8f9f6e8eb4c0a03e18db1c585cd7fd582",
+      "executed_size_bytes": 9208,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "d1e8ace5561d5114c6c481be4e5d0baf4a8678a5",
+      "git_blob_sha256": "fc37234c91ed6fc5cd06c0a3597891fc897cac1ef1dddb94ad60523c2d8d76f8",
+      "git_blob_size_bytes": 9002,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/services.py": {
+      "executed_raw_sha256": "02f776d77e2e52fcc9b48be2d11ce5a147debc6d1ab9d6b9b9927707f8a94492",
+      "executed_size_bytes": 13541,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "c27cd90ba654f4c1ac8f4a1711384ac6cc88ff7a",
+      "git_blob_sha256": "2510d0998e74f866180d4db6ac22807a31a6847d11b7a6684a0d91603a55455d",
+      "git_blob_size_bytes": 13223,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/settings.py": {
+      "executed_raw_sha256": "bfff235de0a00ff87709a651c5b2c79b2887de4fb730e6732f7d720d0e8205d6",
+      "executed_size_bytes": 2480,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "34e70424b754fcb1d6d9c1945bae3e2b11d80aa2",
+      "git_blob_sha256": "c8f08e23b638cc295525df32d8842acbadf8e6edec7bed7d8d34001e983b3ac2",
+      "git_blob_size_bytes": 2415,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/tasks.py": {
+      "executed_raw_sha256": "d2a42a7af59de32980240aafdd3ca06d7e0e7023b3ca566d207dd18461f89ef1",
+      "executed_size_bytes": 1178,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "cbbf72dce49db2b9e895c757506bda5f90485ce8",
+      "git_blob_sha256": "2fb182e5f50f79381573ef806f1375fc80e00f6791cab81fb27587f8843b3c73",
+      "git_blob_size_bytes": 1143,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/test_bank_feasibility_contract.py": {
+      "executed_raw_sha256": "69c462ba1dbf145ebe5d6ffef87bd0596da2f9681193da5458292c47b2d8c722",
+      "executed_size_bytes": 12434,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "b9403fdb54b031e94860159c83735b79dbc0de98",
+      "git_blob_sha256": "69c462ba1dbf145ebe5d6ffef87bd0596da2f9681193da5458292c47b2d8c722",
+      "git_blob_size_bytes": 12434,
+      "byte_transform": "identity"
+    },
+    "bank/test_bank_receiver_admission.py": {
+      "executed_raw_sha256": "028ea878406312f0d8fd07abf7506a5cfb170666a1ea1dbe22b8ceb2f0413c27",
+      "executed_size_bytes": 19490,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "12c8073a09f28072de8d1414f32df79cd1251b5e",
+      "git_blob_sha256": "028ea878406312f0d8fd07abf7506a5cfb170666a1ea1dbe22b8ceb2f0413c27",
+      "git_blob_size_bytes": 19490,
+      "byte_transform": "identity"
+    },
+    "bank/urls.py": {
+      "executed_raw_sha256": "4317dfed4c34bd81517e9e8c5b678692bf965a2ea8191636cd477a9b23ef1f4a",
+      "executed_size_bytes": 10693,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "8b013bf1f365508315a78cb3439d04512211df7f",
+      "git_blob_sha256": "ff83725985ddfdae6d947168aad550a256d1e62905a9fd096618d8211195f940",
+      "git_blob_size_bytes": 10428,
+      "byte_transform": "lf_to_crlf"
+    },
+    "bank/worker.py": {
+      "executed_raw_sha256": "b7c2902639b0fd7048dd57792b3933b8a48b6d2c4b1748043aa4717cf54bc7ed",
+      "executed_size_bytes": 1932,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "4ff8dc110d02d9edab78ec8d3f961b5633edb634",
+      "git_blob_sha256": "91273145e7d56553971fb671830c1344ccaa2e8f952e5e372831889d186fcbec",
+      "git_blob_size_bytes": 1880,
+      "byte_transform": "lf_to_crlf"
+    },
+    "scripts/phase4/bank_feasibility_frontier.py": {
+      "executed_raw_sha256": "cc27dba86df44eaf2369666f78425240b3901ce0f9cb00f55caaaa8280ea14fd",
+      "executed_size_bytes": 18614,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "f5fda8e86a4157aec4963663204fd0bafd3a8cc6",
+      "git_blob_sha256": "cc27dba86df44eaf2369666f78425240b3901ce0f9cb00f55caaaa8280ea14fd",
+      "git_blob_size_bytes": 18614,
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/bank_feasibility_observations.py": {
+      "executed_raw_sha256": "3d5336ba5cb8403f58b92abeb3c076b1bc4badc60bb453d91c5d4752b8a5225f",
+      "executed_size_bytes": 1551,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "5a63d975e2fc33472cf1d31eef7845e62352b16e",
+      "git_blob_sha256": "3d5336ba5cb8403f58b92abeb3c076b1bc4badc60bb453d91c5d4752b8a5225f",
+      "git_blob_size_bytes": 1551,
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/bank_probe_runner.py": {
+      "executed_raw_sha256": "cfb7f5da33206159ef395e0f71bd929438eb8581dab6d55aab2a0b2bfc1e726e",
+      "executed_size_bytes": 8749,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "da31fe803d11e7e5a770df7bd0d8e43961797689",
+      "git_blob_sha256": "cfb7f5da33206159ef395e0f71bd929438eb8581dab6d55aab2a0b2bfc1e726e",
+      "git_blob_size_bytes": 8749,
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/bank_receiver_snapshot.py": {
+      "executed_raw_sha256": "dc513fe7abb71a8ffafccf942f0a38a34c7ce74cf8feacca2c1d3d19cdc4908e",
+      "executed_size_bytes": 5976,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "5f1a5e7bf39409d00f83a3adcf00706989cce755",
+      "git_blob_sha256": "dc513fe7abb71a8ffafccf942f0a38a34c7ce74cf8feacca2c1d3d19cdc4908e",
+      "git_blob_size_bytes": 5976,
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/event_executor_v2.py": {
+      "executed_raw_sha256": "2366020343b5cb5d0376c02ce0e476d25cfa389733d761a80826979cf100fbb4",
+      "executed_size_bytes": 11345,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "3e2fd8bd88acd5fa31f389ce759331c5bfb89028",
+      "git_blob_sha256": "2366020343b5cb5d0376c02ce0e476d25cfa389733d761a80826979cf100fbb4",
+      "git_blob_size_bytes": 11345,
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/event_policy_projector.py": {
+      "executed_raw_sha256": "c99364e7c7605fe22d8ff4eb792b24dd6953635ff5d3c768c3474fafe1e64894",
+      "executed_size_bytes": 7743,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "e3e6dd487bba62c8f59c13cdb14100ceebb488b2",
+      "git_blob_sha256": "c99364e7c7605fe22d8ff4eb792b24dd6953635ff5d3c768c3474fafe1e64894",
+      "git_blob_size_bytes": 7743,
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/event_prefix_v2.py": {
+      "executed_raw_sha256": "997a271f901ad7ee9f32910cbb9023946c3d88dcb1052aa9530e219a2a84c693",
+      "executed_size_bytes": 7127,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "1b8ec9783e1ce9bf3fbec971749ad9492f2b664e",
+      "git_blob_sha256": "997a271f901ad7ee9f32910cbb9023946c3d88dcb1052aa9530e219a2a84c693",
+      "git_blob_size_bytes": 7127,
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/event_world_v2.py": {
+      "executed_raw_sha256": "c7f7ab36fa7880a06a0f9aed497b728f0fc6d9496080838850252360a633c954",
+      "executed_size_bytes": 13720,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "187d2bfaf3c6ecc5e5c006a7be4ecca9cd86f0b8",
+      "git_blob_sha256": "c7f7ab36fa7880a06a0f9aed497b728f0fc6d9496080838850252360a633c954",
+      "git_blob_size_bytes": 13720,
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/test_bank_feasibility_frontier.py": {
+      "executed_raw_sha256": "b06b64ad819b73a7af2f57d83822ad96ae57b86045e8505033fa75d8ad98d5e5",
+      "executed_size_bytes": 13302,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "befd0c7990f0a5f8eab1f90973b465b4ecc0be9e",
+      "git_blob_sha256": "b06b64ad819b73a7af2f57d83822ad96ae57b86045e8505033fa75d8ad98d5e5",
+      "git_blob_size_bytes": 13302,
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/test_bank_feasibility_observations.py": {
+      "executed_raw_sha256": "03821236ed108be48192f8557f894e1dde339ed8e9c705186e3ebef360afb9f1",
+      "executed_size_bytes": 9132,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "65bfecb54e6fe1b8841d105352ac0ec122dcb3d5",
+      "git_blob_sha256": "03821236ed108be48192f8557f894e1dde339ed8e9c705186e3ebef360afb9f1",
+      "git_blob_size_bytes": 9132,
+      "byte_transform": "identity"
+    },
+    "scripts/phase4/test_bank_probe_runner.py": {
+      "executed_raw_sha256": "a5940dfb7035267f49a75bd53f9c700c74fac552fd43a375090939ffef5a1675",
+      "executed_size_bytes": 15683,
+      "producer_commit": "dd989c169b7c73f75aee741b18d9567837c85cf6",
+      "git_blob_oid": "49666d3ef1f94221d253b0a8fb69d5d889e921a5",
+      "git_blob_sha256": "a5940dfb7035267f49a75bd53f9c700c74fac552fd43a375090939ffef5a1675",
+      "git_blob_size_bytes": 15683,
+      "byte_transform": "identity"
+    }
+  },
+  "reconstruction": {
+    "identity": "Use Git blob bytes unchanged.",
+    "lf_to_crlf": "Reject any 0x0D in Git blob; replace each 0x0A with 0x0D 0x0A, preserving all other bytes and EOF."
+  },
+  "private_driver_sha256": "d8f53d9d64429ee00164669f5d7361ae4647988f16b782fc111fbccb1d1a679c",
+  "private_run_map": ".local/BPF03_RUN.json",
+  "private_run_map_sha256": "853aa15b577c9979ac2026e9ffb0c84ab97fc06dbea253b34b8983b9616bb191",
+  "private_config_sha256": {
+    "receiver_existing": "7fb1e9841a179ff3997c5596bb721bb7285a3e844c037e40dd047dcbebbcf6e9",
+    "receiver_base": "6d6b5b084b484d18ad3ec613d81bb2e5e232deb8eeb8eb328b86e72d22321cbb",
+    "native_existing": "64d61690374fe1294d50a63a9706ce00996ea7396548fd95f36680fde3769e5c",
+    "receiver_fresh": "f4b1b0b5a573fbe146164bc077fa14ecf7e59df9ab5df63f7f8f74bf2c043eff"
+  },
+  "runtime": {
+    "python": "3.14.7",
+    "django": "6.1.1",
+    "postgresql": "18.6",
+    "numerical_threads": 1
+  },
+  "negative_cases": [
+    "direct default receiver runner with existing test DB",
+    "direct default bank-native runner with existing test DB",
+    "protected receiver runner with existing test DB",
+    "protected receiver runner with existing base DB"
+  ],
+  "fresh_case": {
+    "test_label": "bank.test_bank_receiver_admission.BankReceiverAdmissionTests",
+    "native_api_assertions": 2,
+    "runner": "scripts.phase4.bank_probe_runner.BankProbeRunner"
+  },
+  "acceptance": [
+    "four negative commands fail before test DB setup with registered diagnostic",
+    "three task-owned sentinel DB OIDs and unique rows unchanged after every command",
+    "fresh receiver command passes two tests without skips and destroys only its created test DB",
+    "owned DB inventory restored after removal of verified sentinel fixtures",
+    "all source bytes unchanged and measured model operation counts zero"
+  ],
+  "pure_regression": {
+    "guard_tests_passed": 13,
+    "includes": [
+      "collision propagates without DROP",
+      "cached opt-in class discovery rejected after active context reset",
+      "disabled probes remain discoverable",
+      "configuration and mode/label constraints"
+    ]
+  },
+  "scientific_calls_planned": {
+    "fit": 0,
+    "model_predict": 0,
+    "population_generation": 0,
+    "audit_read": 0
+  },
+  "limits": [
+    "source/fake collision does not simulate a concurrent external DB writer",
+    "manually pre-instantiated suites are outside the supported CLI/class discovery contract",
+    "migration/setup failure can retain an owned test DB; retry rejects it rather than deleting it",
+    "this registration does not revise historical BPF01 or BPF02 execution",
+    "no new model quality or activation"
+  ],
+  "stop_conditions": [
+    "any source/protocol/private config mismatch",
+    "unexpected database setup or sentinel change",
+    "any assertion or unexpected model operation",
+    "failed attempt retained without reusing historical registrations or output paths"
+  ]
+}

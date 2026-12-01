@@ -1,0 +1,275 @@
+{
+  "id": "RR01-CHECK-R2_RR02-R1-A1_COMPARISON",
+  "date": "13-10-2026",
+  "status": "MEASURED_REPRODUCED_INDEPENDENTLY_REVIEWED",
+  "fit": 0,
+  "native_fraud_quality_gate": "UNCHANGED_OPEN",
+  "vkr_foundation": "USER_CHOICE_PENDING",
+  "recommended_engineering_candidate": "RR02 conditional adaptive authorization; exposed signer compromise loss",
+  "main_activation_deployment": false,
+  "samples": {
+    "RR01_A_B_shared_check_worlds": 2880,
+    "RR02_separate_check_worlds": 2880,
+    "cross_RR01_RR02_paired_comparison": false,
+    "replay_and_stress_rows_are_independent_samples": false
+  },
+  "directions": [
+    {
+      "id": "RR01-A",
+      "branch": "research/risk-checks-20261013",
+      "final_head": "7a9457c685ce095133f5d63fc73325e086177374",
+      "report": "RESULT_R2.md",
+      "status": "MEASURED_NEGATIVE_A_BOTH_PROFILES_REPRODUCED",
+      "selected_thresholds": [
+        0,
+        null
+      ],
+      "lawful_challenge_reduction": 0.0,
+      "lawful_challenged_S": 1920,
+      "lawful_challenged_ALL": 1920,
+      "key_available_completion": [
+        1560,
+        1560
+      ],
+      "overall_lawful_completion": [
+        1560,
+        1920
+      ],
+      "no_key_ATO_settled_clean": [
+        0,
+        480
+      ],
+      "APP_settled_clean": [
+        480,
+        480
+      ],
+      "original_check_rows": 120960,
+      "replay_rows": 120960,
+      "review_sha256": "a2372304fff1b92a52102e95960cb911484e64c495e1aa89bff4f3967b0f83c1"
+    },
+    {
+      "id": "RR01-B",
+      "branch": "research/receiver-information-20261013",
+      "final_head": "775b4517221e3a14024d891c57796aa56a1f81c0",
+      "report": "B_RESULT_C4_R2.md",
+      "primary_profile": "ordinary_account_confirm",
+      "primary_gain": 0.0,
+      "primary_positive_seeds": [
+        0,
+        12
+      ],
+      "primary_clean": "FAIL",
+      "primary_full_stress": "FAIL",
+      "diagnostic_RI": {
+        "clean": "PASS",
+        "full_stress": "FAIL",
+        "gain": 1.0,
+        "positive_seeds": [
+          12,
+          12
+        ],
+        "repeat_count_S_B": [
+          240,
+          0
+        ],
+        "repeat_amount_minor_S_B": [
+          210500000,
+          0
+        ],
+        "R1_not_accepted_as_product_policy": true
+      },
+      "effect_of_information_ABSENT_to_PRESENT_measured": false,
+      "mandatory_I_common_to_L1_arms": true,
+      "original_check_rows": 138240,
+      "replay_rows": 138240,
+      "review_sha256": "2aef8589ef3d6485b2b6310870856d1fd60399c51b4d5cc75525fcf71882b8cf"
+    },
+    {
+      "id": "RR02",
+      "branch": "research/layered-device-proof-20261013",
+      "final_head": "85d527056a13e88cd8f720b763329dd8d7a7b644",
+      "report": "layered-device-proof/RESULT.md",
+      "status": "CONDITIONAL_PASSWORD_ONLY_PASS_WITH_EXPOSED_ASSURANCE_TRADEOFF",
+      "selected_threshold": 3,
+      "paired_outcome_independent_lawful_cohort": 1560,
+      "UV_ALWAYS": 1560,
+      "UV_RISK_clean": 360,
+      "UV_RISK_corruption": 381,
+      "UV_reduction_clean": 0.7692307692307693,
+      "UV_reduction_corruption": 0.7557692307692307,
+      "key_available_completion": [
+        1560,
+        1560
+      ],
+      "no_key_ATO_settled_clean": [
+        0,
+        480
+      ],
+      "APP_settled_clean_each_arm": [
+        480,
+        480
+      ],
+      "stolen_base_or_compromised_signer_each_paired_boundary": {
+        "RISK_extra_ATO_count": 240,
+        "RISK_extra_ATO_amount_minor": 215000000,
+        "ALWAYS_ATO_count": 0,
+        "boundaries_not_independent": true
+      },
+      "clean_base_signatures_each_arm": 2400,
+      "bulk_HTTP_counters": "MODELED_API_OPERATIONS_NOT_TCP_ROUNDTRIPS",
+      "software_keys": true,
+      "human_UX_or_hardware_effectiveness_measured": false,
+      "original_check_rows": 86400,
+      "replay_rows": 86400,
+      "saved_crypto_verifications": 125541,
+      "review_sha256": "71e0743695a804004e64258754c3db6dca43c4f8fcd5f7e0c97b3415f57a54e5",
+      "reproduction_sha256": "523df33c29204b6bdfd2e126a54f3b86821dd3115cb8212753627132d867d994"
+    }
+  ],
+  "data_pins": {
+    "RR01_input_sha256": "87f354cd906b9b2b9838209bf1b39798528e69f61e7c5ca5b5b5e21a5340453f",
+    "RR01_public_sources_sha256": "b1229e7d6cfe312d54e66bf1cc2f2ef34ea92ed58cfe19b955714be439a67634",
+    "RR02_check_input_sha256": "76b96400da59413add189715455d975bc721a842868c35228723e261e5a74f95",
+    "RR02_original_reproduced_outcomes_sha256": "97f489e82b2b914e34e726064df238a24f4e2a49ddef2d3dc4f1db17a6be1208"
+  },
+  "qualified_source": {
+    "RR01_common_pins": 38,
+    "RR01_B_pins": 4,
+    "RR01_unique_files": 40,
+    "RR01_qualification_sha256": "a38378579611431fb17a7027f83fcfb02e9d7204abf26ad18c3a7ca6e87552a2",
+    "RR02_pins": 35,
+    "RR02_qualification_sha256": "1ebeef8fdc30d5c009adbe915b437db1a49ba50783c3f482d8e4d73e8952008d",
+    "RR02_source_archive": "artifacts/rr02-layered-device-proof/rr02-source-v1.zip",
+    "RR02_source_archive_sha256": "aad3682192737104f6e70dbb9e0f7b0d41020aed424ea8ad82e747fd6061b868"
+  },
+  "cross_direction_review": {
+    "conclusion": "No material discrepancy for the conditional numerical comparisons; paired denominators and assurance tradeoff preserved",
+    "full_raw_audits_repeated_by_root_reviewer": false,
+    "RR02_replay_was_not_opened_by_cross_reviewer": true,
+    "final_replay_closure_verified_separately": true
+  },
+  "artifacts": [
+    {
+      "path": "docs/phase4/risk-receiver/A_REPRODUCTION_R2_DIAGNOSTIC_R1.json",
+      "bytes": 14557,
+      "sha256": "7afa0cddfcdfd4f11137f7b4ca21fb401762f78a831c5625ed81d4dcd21437ba"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/A_REPRODUCTION_R2_PRIMARY_L1.json",
+      "bytes": 14563,
+      "sha256": "42bc40d25d1ea5e895fa8bbfa3842a673c55fc912f417146a81412d08d46e890"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/A_RESULT_R2_DIAGNOSTIC_R1.json",
+      "bytes": 14510,
+      "sha256": "fa21a2591afeaf5cad8e4c30ced08d072cfde0fe8e30c02cb81a3190e403cd37"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/A_RESULT_R2_PRIMARY_L1.json",
+      "bytes": 14516,
+      "sha256": "5e0ad1b851d36843e293054bbda96fe451fad4182744cc8abe6dfa7c12ed8142"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/RESULT_R2.md",
+      "bytes": 7724,
+      "sha256": "319ef45cfa72394cb4e081033bbe85f6cf03e73a08e5dfae61c6fb936094ec0d"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/RESULT_R2.json",
+      "bytes": 6987363,
+      "sha256": "5d6445bd7a8f05372dafcec59817558e7d1ac3cd3c82285df640e5a30872db2e"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/B_RESULT_C4_R2.md",
+      "sha256": "f1510680f1fab5a616a19bad666397eddcd8fbecc4afdb294901dd8e91c76373",
+      "bytes": 8213
+    },
+    {
+      "path": "docs/phase4/risk-receiver/B_RESULT_C4_R2.json",
+      "sha256": "219d5db07ac302074bae447bd3ecd0aad71c1123b1f03c6040a88811df665c27",
+      "bytes": 49589
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/ALL_SPLITS_DISJOINTNESS.json",
+      "bytes": 14018,
+      "sha256": "6a250a157b0ebbe50f52b1e139a9389960a1388b2198bcf8cb7b060eecf04d41"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/CHECK_AUTHORIZATION.json",
+      "bytes": 5381,
+      "sha256": "756240a2d44ff45f63478d1558ae1fd1977776323e72e1cf3d8a3d6c3bde584a"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/DISJOINTNESS.json",
+      "bytes": 7511,
+      "sha256": "d7b6860d18aec8cb1ba03fbc7483267ae37486ec07826c625b4466f9e3873b5a"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/PROTOCOL.md",
+      "bytes": 16077,
+      "sha256": "85bbbe46b72363a36fb50aee7b6b47bd06ad0a387e2a1b52de72a9fc36359d84"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/QUALIFICATION.json",
+      "bytes": 6618,
+      "sha256": "1ebeef8fdc30d5c009adbe915b437db1a49ba50783c3f482d8e4d73e8952008d"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/QUALIFICATION.md",
+      "bytes": 5373,
+      "sha256": "0ea81b69bee021f083860891cd277ec41c23efb2f9c6209241344ca928d83956"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/REGISTRATION.json",
+      "bytes": 6554,
+      "sha256": "a9d45dc97a91267524602a572610789dcf336d4e4b1fd2c441cad7a1b6821e5b"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/REPRODUCTION.json",
+      "bytes": 555,
+      "sha256": "523df33c29204b6bdfd2e126a54f3b86821dd3115cb8212753627132d867d994"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/RESULT.json",
+      "bytes": 89221,
+      "sha256": "4d595641ba9819877904397748c99ff6b00654430b153e0b01ff740603db7614"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/RESULT.md",
+      "bytes": 11064,
+      "sha256": "717743082b54715391b271de470177c07cd7e0101122a56d4cbc429eca0622b5"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/SELECTION.json",
+      "bytes": 23865,
+      "sha256": "92bb5b0d7a2556fbe518c096e22b01742b1d37e6727d6928ab8cba541f565c6a"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/SELECTION.md",
+      "bytes": 5942,
+      "sha256": "6d496468c358f7a329af73540838f1975f889ff14cf442611bbb67003972f829"
+    },
+    {
+      "path": "docs/phase4/risk-receiver/layered-device-proof/SELECTION_VALIDATION.json",
+      "bytes": 4337,
+      "sha256": "92375c45ce80c29dcd736c187e8d6c6d03dcad8c5efe9ec426bc7d5c8d4d2911"
+    },
+    {
+      "path": "artifacts/rr02-layered-device-proof/rr02-source-v1.zip",
+      "bytes": 87564,
+      "sha256": "aad3682192737104f6e70dbb9e0f7b0d41020aed424ea8ad82e747fd6061b868"
+    }
+  ],
+  "prior_portfolio_preservation": {
+    "verified_full_snapshots": 5,
+    "files": 8995,
+    "bytes": 3444617341,
+    "git_bundle_sha256": "64f28a74e5f6cbcb328a21ceba31ec3db8cf9a7dac556581abcae3c426bb105f",
+    "snapshot_manifest_sha256": "f9f2a27c7d7511ecad87075561f68aa61e66cf4bb45bfe4db43f49569fe03746",
+    "checkout_removal": "UNFINISHED_PRIMARY_CHECKOUT_MANAGED_ARCHIVE_REFUSAL",
+    "remote_refs_retained": true
+  },
+  "active_research_worktree_policy": "KEEP_FOR_VKR_CHOICE",
+  "local_recovery_map": ".local/phase4/risk-receiver-20261013-r1/RESULT_RECOVERY_MAP.json",
+  "local_source_registry": "canonical ignored .local/SOURCES.md"
+}

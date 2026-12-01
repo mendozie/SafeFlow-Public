@@ -1,0 +1,3440 @@
+{
+  "schema": "safeflow.aml-transfer-result.v1",
+  "status": "MEASURED_FROZEN_TRANSFER",
+  "stage": "COMPLETE",
+  "registration_sha256": "5c91a26347eb0ded27f1ed9212d1bb52c382f1970bdc7bdace7d1e924d431200",
+  "source_sha256": "f7a9940339c78b5d1476071505b5867c0f5319640b9c4279d13f531bf965319d",
+  "target": "synthetic laundering among primary ACH/Wire",
+  "primary_view": "bank_local",
+  "native_payment_compatible": false,
+  "fit_calls": 0,
+  "load_calls": 5,
+  "transform_calls": 5,
+  "predict_calls": 5,
+  "fit_completed_calls": 0,
+  "load_completed_calls": 5,
+  "transform_completed_calls": 5,
+  "predict_completed_calls": 5,
+  "calls": {
+    "load": {
+      "attempted": 5,
+      "completed": 5,
+      "wall_s": 0.11724319999484578
+    },
+    "transform": {
+      "attempted": 5,
+      "completed": 5,
+      "wall_s": 0.545074099998601
+    },
+    "predict": {
+      "attempted": 5,
+      "completed": 5,
+      "wall_s": 6.71999849999338
+    }
+  },
+  "candidates": {
+    "hgb-payment": {
+      "family": "hgb",
+      "view": "payment",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment"
+      ],
+      "role": "diagnostic",
+      "registration_sha256": "af27676c89731379992f76b29b7b971fa81e399c5add0b71a96ac19dda6eded2",
+      "source_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+      "model_sha256": "d13e4bbe25f0f548f2caaee4f399851ab6e97947aede080b31e799772e20df64",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.9418670128296502,
+          "tp": 40,
+          "fp": 141
+        },
+        "strict": null
+      },
+      "file": "HI_INPUTS/hgb-payment.joblib",
+      "status": "MEASURED_FROZEN_TRANSFER",
+      "check": {
+        "status": "SUPPORTED",
+        "support": {
+          "rows": 299690,
+          "positive": 793,
+          "negative": 298897
+        },
+        "ap": 0.01362326944628258,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9418670128296502,
+            "pooled": {
+              "rows": 299690,
+              "positive": 793,
+              "negative": 298897,
+              "tp": 7,
+              "fp": 566,
+              "flags": 573,
+              "recall": 0.008827238335435058,
+              "fpr": 0.0018936289089552588,
+              "precision": 0.012216404886561954,
+              "gate": false,
+              "fn": 786,
+              "tn": 298331
+            },
+            "daily": {
+              "8": {
+                "rows": 102379,
+                "positive": 292,
+                "negative": 102087,
+                "tp": 2,
+                "fp": 222,
+                "flags": 224,
+                "recall": 0.00684931506849315,
+                "fpr": 0.0021746157689029946,
+                "precision": 0.008928571428571428,
+                "gate": false,
+                "fn": 290,
+                "tn": 101865
+              },
+              "9": {
+                "rows": 148832,
+                "positive": 255,
+                "negative": 148577,
+                "tp": 1,
+                "fp": 234,
+                "flags": 235,
+                "recall": 0.00392156862745098,
+                "fpr": 0.0015749409397147608,
+                "precision": 0.00425531914893617,
+                "gate": false,
+                "fn": 254,
+                "tn": 148343
+              },
+              "10": {
+                "rows": 48479,
+                "positive": 246,
+                "negative": 48233,
+                "tp": 4,
+                "fp": 110,
+                "flags": 114,
+                "recall": 0.016260162601626018,
+                "fpr": 0.0022805962722617294,
+                "precision": 0.03508771929824561,
+                "gate": false,
+                "fn": 242,
+                "tn": 48123
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+            "threshold": null,
+            "pooled": null,
+            "daily": {},
+            "strict_gate": false
+          }
+        },
+        "daily": {
+          "8": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 102379,
+              "positive": 292,
+              "negative": 102087
+            },
+            "ap": 0.015177290596694717,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9418670128296502,
+                "pooled": {
+                  "rows": 102379,
+                  "positive": 292,
+                  "negative": 102087,
+                  "tp": 2,
+                  "fp": 222,
+                  "flags": 224,
+                  "recall": 0.00684931506849315,
+                  "fpr": 0.0021746157689029946,
+                  "precision": 0.008928571428571428,
+                  "gate": false,
+                  "fn": 290,
+                  "tn": 101865
+                },
+                "daily": {
+                  "8": {
+                    "rows": 102379,
+                    "positive": 292,
+                    "negative": 102087,
+                    "tp": 2,
+                    "fp": 222,
+                    "flags": 224,
+                    "recall": 0.00684931506849315,
+                    "fpr": 0.0021746157689029946,
+                    "precision": 0.008928571428571428,
+                    "gate": false,
+                    "fn": 290,
+                    "tn": 101865
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+                "threshold": null,
+                "pooled": null,
+                "daily": {},
+                "strict_gate": false
+              }
+            }
+          },
+          "9": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 148832,
+              "positive": 255,
+              "negative": 148577
+            },
+            "ap": 0.010256035989833587,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9418670128296502,
+                "pooled": {
+                  "rows": 148832,
+                  "positive": 255,
+                  "negative": 148577,
+                  "tp": 1,
+                  "fp": 234,
+                  "flags": 235,
+                  "recall": 0.00392156862745098,
+                  "fpr": 0.0015749409397147608,
+                  "precision": 0.00425531914893617,
+                  "gate": false,
+                  "fn": 254,
+                  "tn": 148343
+                },
+                "daily": {
+                  "9": {
+                    "rows": 148832,
+                    "positive": 255,
+                    "negative": 148577,
+                    "tp": 1,
+                    "fp": 234,
+                    "flags": 235,
+                    "recall": 0.00392156862745098,
+                    "fpr": 0.0015749409397147608,
+                    "precision": 0.00425531914893617,
+                    "gate": false,
+                    "fn": 254,
+                    "tn": 148343
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+                "threshold": null,
+                "pooled": null,
+                "daily": {},
+                "strict_gate": false
+              }
+            }
+          },
+          "10": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 48479,
+              "positive": 246,
+              "negative": 48233
+            },
+            "ap": 0.019996872177173074,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9418670128296502,
+                "pooled": {
+                  "rows": 48479,
+                  "positive": 246,
+                  "negative": 48233,
+                  "tp": 4,
+                  "fp": 110,
+                  "flags": 114,
+                  "recall": 0.016260162601626018,
+                  "fpr": 0.0022805962722617294,
+                  "precision": 0.03508771929824561,
+                  "gate": false,
+                  "fn": 242,
+                  "tn": 48123
+                },
+                "daily": {
+                  "10": {
+                    "rows": 48479,
+                    "positive": 246,
+                    "negative": 48233,
+                    "tp": 4,
+                    "fp": 110,
+                    "flags": 114,
+                    "recall": 0.016260162601626018,
+                    "fpr": 0.0022805962722617294,
+                    "precision": 0.03508771929824561,
+                    "gate": false,
+                    "fn": 242,
+                    "tn": 48123
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+                "threshold": null,
+                "pooled": null,
+                "daily": {},
+                "strict_gate": false
+              }
+            }
+          }
+        },
+        "format_breakdown": {
+          "ACH": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 235116,
+              "positive": 793,
+              "negative": 234323
+            },
+            "ap": 0.013623274589862068,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9418670128296502,
+                "pooled": {
+                  "rows": 235116,
+                  "positive": 793,
+                  "negative": 234323,
+                  "tp": 7,
+                  "fp": 566,
+                  "flags": 573,
+                  "recall": 0.008827238335435058,
+                  "fpr": 0.0024154692454432555,
+                  "precision": 0.012216404886561954,
+                  "gate": false,
+                  "fn": 786,
+                  "tn": 233757
+                },
+                "daily": {
+                  "8": {
+                    "rows": 77980,
+                    "positive": 292,
+                    "negative": 77688,
+                    "tp": 2,
+                    "fp": 222,
+                    "flags": 224,
+                    "recall": 0.00684931506849315,
+                    "fpr": 0.0028575841828853876,
+                    "precision": 0.008928571428571428,
+                    "gate": false,
+                    "fn": 290,
+                    "tn": 77466
+                  },
+                  "9": {
+                    "rows": 118276,
+                    "positive": 255,
+                    "negative": 118021,
+                    "tp": 1,
+                    "fp": 234,
+                    "flags": 235,
+                    "recall": 0.00392156862745098,
+                    "fpr": 0.0019826979944247212,
+                    "precision": 0.00425531914893617,
+                    "gate": false,
+                    "fn": 254,
+                    "tn": 117787
+                  },
+                  "10": {
+                    "rows": 38860,
+                    "positive": 246,
+                    "negative": 38614,
+                    "tp": 4,
+                    "fp": 110,
+                    "flags": 114,
+                    "recall": 0.016260162601626018,
+                    "fpr": 0.0028487077225876627,
+                    "precision": 0.03508771929824561,
+                    "gate": false,
+                    "fn": 242,
+                    "tn": 38504
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+                "threshold": null,
+                "pooled": null,
+                "daily": {},
+                "strict_gate": false
+              }
+            }
+          },
+          "Wire": {
+            "status": "UNSUPPORTED_NO_POSITIVES",
+            "support": {
+              "rows": 64574,
+              "positive": 0,
+              "negative": 64574
+            },
+            "ap": null,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9418670128296502,
+                "pooled": {
+                  "rows": 64574,
+                  "positive": 0,
+                  "negative": 64574,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false,
+                  "fn": 0,
+                  "tn": 64574
+                },
+                "daily": {
+                  "8": {
+                    "rows": 24399,
+                    "positive": 0,
+                    "negative": 24399,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 24399
+                  },
+                  "9": {
+                    "rows": 30556,
+                    "positive": 0,
+                    "negative": 30556,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 30556
+                  },
+                  "10": {
+                    "rows": 9619,
+                    "positive": 0,
+                    "negative": 9619,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 9619
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "NO_ADMISSIBLE_VALIDATION_POINT",
+                "threshold": null,
+                "pooled": null,
+                "daily": {},
+                "strict_gate": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "hgb-sender": {
+      "family": "hgb",
+      "view": "sender",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment",
+        "sender_out_count_log1p",
+        "sender_unique_receivers_log1p",
+        "sender_last_out_minutes_log1p",
+        "sender_history_missing",
+        "sender_receiver_count_log1p",
+        "sender_mean_paid_log1p",
+        "amount_to_sender_mean_log1p",
+        "sender_currency_history_missing",
+        "sender_mean_zero"
+      ],
+      "role": "diagnostic",
+      "registration_sha256": "af27676c89731379992f76b29b7b971fa81e399c5add0b71a96ac19dda6eded2",
+      "source_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+      "model_sha256": "606f5519b8423bc08f2bd0190b2775ef7fbd1298d21c79496a29f8e97fb5f510",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.9420381426011787,
+          "tp": 429,
+          "fp": 121
+        },
+        "strict": {
+          "threshold": 0.9017106654523552,
+          "tp": 488,
+          "fp": 400
+        }
+      },
+      "file": "HI_INPUTS/hgb-sender.joblib",
+      "status": "MEASURED_FROZEN_TRANSFER",
+      "check": {
+        "status": "SUPPORTED",
+        "support": {
+          "rows": 299690,
+          "positive": 793,
+          "negative": 298897
+        },
+        "ap": 0.28525396765490557,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9420381426011787,
+            "pooled": {
+              "rows": 299690,
+              "positive": 793,
+              "negative": 298897,
+              "tp": 192,
+              "fp": 176,
+              "flags": 368,
+              "recall": 0.2421185372005044,
+              "fpr": 0.0005888316041981017,
+              "precision": 0.5217391304347826,
+              "gate": false,
+              "fn": 601,
+              "tn": 298721
+            },
+            "daily": {
+              "8": {
+                "rows": 102379,
+                "positive": 292,
+                "negative": 102087,
+                "tp": 70,
+                "fp": 64,
+                "flags": 134,
+                "recall": 0.23972602739726026,
+                "fpr": 0.0006269162577017642,
+                "precision": 0.5223880597014925,
+                "gate": false,
+                "fn": 222,
+                "tn": 102023
+              },
+              "9": {
+                "rows": 148832,
+                "positive": 255,
+                "negative": 148577,
+                "tp": 67,
+                "fp": 53,
+                "flags": 120,
+                "recall": 0.2627450980392157,
+                "fpr": 0.0003567173923285569,
+                "precision": 0.5583333333333333,
+                "gate": false,
+                "fn": 188,
+                "tn": 148524
+              },
+              "10": {
+                "rows": 48479,
+                "positive": 246,
+                "negative": 48233,
+                "tp": 55,
+                "fp": 59,
+                "flags": 114,
+                "recall": 0.22357723577235772,
+                "fpr": 0.0012232289096676548,
+                "precision": 0.4824561403508772,
+                "gate": false,
+                "fn": 191,
+                "tn": 48174
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.9017106654523552,
+            "pooled": {
+              "rows": 299690,
+              "positive": 793,
+              "negative": 298897,
+              "tp": 219,
+              "fp": 711,
+              "flags": 930,
+              "recall": 0.27616645649432536,
+              "fpr": 0.0023787458555957403,
+              "precision": 0.23548387096774193,
+              "gate": false,
+              "fn": 574,
+              "tn": 298186
+            },
+            "daily": {
+              "8": {
+                "rows": 102379,
+                "positive": 292,
+                "negative": 102087,
+                "tp": 84,
+                "fp": 250,
+                "flags": 334,
+                "recall": 0.2876712328767123,
+                "fpr": 0.0024488916316475163,
+                "precision": 0.25149700598802394,
+                "gate": false,
+                "fn": 208,
+                "tn": 101837
+              },
+              "9": {
+                "rows": 148832,
+                "positive": 255,
+                "negative": 148577,
+                "tp": 74,
+                "fp": 220,
+                "flags": 294,
+                "recall": 0.2901960784313726,
+                "fpr": 0.0014807137040053306,
+                "precision": 0.25170068027210885,
+                "gate": false,
+                "fn": 181,
+                "tn": 148357
+              },
+              "10": {
+                "rows": 48479,
+                "positive": 246,
+                "negative": 48233,
+                "tp": 61,
+                "fp": 241,
+                "flags": 302,
+                "recall": 0.24796747967479674,
+                "fpr": 0.004996579105591608,
+                "precision": 0.20198675496688742,
+                "gate": false,
+                "fn": 185,
+                "tn": 47992
+              }
+            },
+            "strict_gate": false
+          }
+        },
+        "daily": {
+          "8": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 102379,
+              "positive": 292,
+              "negative": 102087
+            },
+            "ap": 0.28955036029189707,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9420381426011787,
+                "pooled": {
+                  "rows": 102379,
+                  "positive": 292,
+                  "negative": 102087,
+                  "tp": 70,
+                  "fp": 64,
+                  "flags": 134,
+                  "recall": 0.23972602739726026,
+                  "fpr": 0.0006269162577017642,
+                  "precision": 0.5223880597014925,
+                  "gate": false,
+                  "fn": 222,
+                  "tn": 102023
+                },
+                "daily": {
+                  "8": {
+                    "rows": 102379,
+                    "positive": 292,
+                    "negative": 102087,
+                    "tp": 70,
+                    "fp": 64,
+                    "flags": 134,
+                    "recall": 0.23972602739726026,
+                    "fpr": 0.0006269162577017642,
+                    "precision": 0.5223880597014925,
+                    "gate": false,
+                    "fn": 222,
+                    "tn": 102023
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9017106654523552,
+                "pooled": {
+                  "rows": 102379,
+                  "positive": 292,
+                  "negative": 102087,
+                  "tp": 84,
+                  "fp": 250,
+                  "flags": 334,
+                  "recall": 0.2876712328767123,
+                  "fpr": 0.0024488916316475163,
+                  "precision": 0.25149700598802394,
+                  "gate": false,
+                  "fn": 208,
+                  "tn": 101837
+                },
+                "daily": {
+                  "8": {
+                    "rows": 102379,
+                    "positive": 292,
+                    "negative": 102087,
+                    "tp": 84,
+                    "fp": 250,
+                    "flags": 334,
+                    "recall": 0.2876712328767123,
+                    "fpr": 0.0024488916316475163,
+                    "precision": 0.25149700598802394,
+                    "gate": false,
+                    "fn": 208,
+                    "tn": 101837
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "9": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 148832,
+              "positive": 255,
+              "negative": 148577
+            },
+            "ap": 0.3032404515581403,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9420381426011787,
+                "pooled": {
+                  "rows": 148832,
+                  "positive": 255,
+                  "negative": 148577,
+                  "tp": 67,
+                  "fp": 53,
+                  "flags": 120,
+                  "recall": 0.2627450980392157,
+                  "fpr": 0.0003567173923285569,
+                  "precision": 0.5583333333333333,
+                  "gate": false,
+                  "fn": 188,
+                  "tn": 148524
+                },
+                "daily": {
+                  "9": {
+                    "rows": 148832,
+                    "positive": 255,
+                    "negative": 148577,
+                    "tp": 67,
+                    "fp": 53,
+                    "flags": 120,
+                    "recall": 0.2627450980392157,
+                    "fpr": 0.0003567173923285569,
+                    "precision": 0.5583333333333333,
+                    "gate": false,
+                    "fn": 188,
+                    "tn": 148524
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9017106654523552,
+                "pooled": {
+                  "rows": 148832,
+                  "positive": 255,
+                  "negative": 148577,
+                  "tp": 74,
+                  "fp": 220,
+                  "flags": 294,
+                  "recall": 0.2901960784313726,
+                  "fpr": 0.0014807137040053306,
+                  "precision": 0.25170068027210885,
+                  "gate": false,
+                  "fn": 181,
+                  "tn": 148357
+                },
+                "daily": {
+                  "9": {
+                    "rows": 148832,
+                    "positive": 255,
+                    "negative": 148577,
+                    "tp": 74,
+                    "fp": 220,
+                    "flags": 294,
+                    "recall": 0.2901960784313726,
+                    "fpr": 0.0014807137040053306,
+                    "precision": 0.25170068027210885,
+                    "gate": false,
+                    "fn": 181,
+                    "tn": 148357
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "10": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 48479,
+              "positive": 246,
+              "negative": 48233
+            },
+            "ap": 0.26413113753041956,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9420381426011787,
+                "pooled": {
+                  "rows": 48479,
+                  "positive": 246,
+                  "negative": 48233,
+                  "tp": 55,
+                  "fp": 59,
+                  "flags": 114,
+                  "recall": 0.22357723577235772,
+                  "fpr": 0.0012232289096676548,
+                  "precision": 0.4824561403508772,
+                  "gate": false,
+                  "fn": 191,
+                  "tn": 48174
+                },
+                "daily": {
+                  "10": {
+                    "rows": 48479,
+                    "positive": 246,
+                    "negative": 48233,
+                    "tp": 55,
+                    "fp": 59,
+                    "flags": 114,
+                    "recall": 0.22357723577235772,
+                    "fpr": 0.0012232289096676548,
+                    "precision": 0.4824561403508772,
+                    "gate": false,
+                    "fn": 191,
+                    "tn": 48174
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9017106654523552,
+                "pooled": {
+                  "rows": 48479,
+                  "positive": 246,
+                  "negative": 48233,
+                  "tp": 61,
+                  "fp": 241,
+                  "flags": 302,
+                  "recall": 0.24796747967479674,
+                  "fpr": 0.004996579105591608,
+                  "precision": 0.20198675496688742,
+                  "gate": false,
+                  "fn": 185,
+                  "tn": 47992
+                },
+                "daily": {
+                  "10": {
+                    "rows": 48479,
+                    "positive": 246,
+                    "negative": 48233,
+                    "tp": 61,
+                    "fp": 241,
+                    "flags": 302,
+                    "recall": 0.24796747967479674,
+                    "fpr": 0.004996579105591608,
+                    "precision": 0.20198675496688742,
+                    "gate": false,
+                    "fn": 185,
+                    "tn": 47992
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          }
+        },
+        "format_breakdown": {
+          "ACH": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 235116,
+              "positive": 793,
+              "negative": 234323
+            },
+            "ap": 0.2852549819193694,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9420381426011787,
+                "pooled": {
+                  "rows": 235116,
+                  "positive": 793,
+                  "negative": 234323,
+                  "tp": 192,
+                  "fp": 176,
+                  "flags": 368,
+                  "recall": 0.2421185372005044,
+                  "fpr": 0.0007510999773816485,
+                  "precision": 0.5217391304347826,
+                  "gate": false,
+                  "fn": 601,
+                  "tn": 234147
+                },
+                "daily": {
+                  "8": {
+                    "rows": 77980,
+                    "positive": 292,
+                    "negative": 77688,
+                    "tp": 70,
+                    "fp": 64,
+                    "flags": 134,
+                    "recall": 0.23972602739726026,
+                    "fpr": 0.0008238080527237154,
+                    "precision": 0.5223880597014925,
+                    "gate": false,
+                    "fn": 222,
+                    "tn": 77624
+                  },
+                  "9": {
+                    "rows": 118276,
+                    "positive": 255,
+                    "negative": 118021,
+                    "tp": 67,
+                    "fp": 53,
+                    "flags": 120,
+                    "recall": 0.2627450980392157,
+                    "fpr": 0.00044907262266884705,
+                    "precision": 0.5583333333333333,
+                    "gate": false,
+                    "fn": 188,
+                    "tn": 117968
+                  },
+                  "10": {
+                    "rows": 38860,
+                    "positive": 246,
+                    "negative": 38614,
+                    "tp": 55,
+                    "fp": 59,
+                    "flags": 114,
+                    "recall": 0.22357723577235772,
+                    "fpr": 0.0015279432330242916,
+                    "precision": 0.4824561403508772,
+                    "gate": false,
+                    "fn": 191,
+                    "tn": 38555
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9017106654523552,
+                "pooled": {
+                  "rows": 235116,
+                  "positive": 793,
+                  "negative": 234323,
+                  "tp": 219,
+                  "fp": 711,
+                  "flags": 930,
+                  "recall": 0.27616645649432536,
+                  "fpr": 0.0030342732040815456,
+                  "precision": 0.23548387096774193,
+                  "gate": false,
+                  "fn": 574,
+                  "tn": 233612
+                },
+                "daily": {
+                  "8": {
+                    "rows": 77980,
+                    "positive": 292,
+                    "negative": 77688,
+                    "tp": 84,
+                    "fp": 250,
+                    "flags": 334,
+                    "recall": 0.2876712328767123,
+                    "fpr": 0.003218000205952013,
+                    "precision": 0.25149700598802394,
+                    "gate": false,
+                    "fn": 208,
+                    "tn": 77438
+                  },
+                  "9": {
+                    "rows": 118276,
+                    "positive": 255,
+                    "negative": 118021,
+                    "tp": 74,
+                    "fp": 220,
+                    "flags": 294,
+                    "recall": 0.2901960784313726,
+                    "fpr": 0.0018640750374933274,
+                    "precision": 0.25170068027210885,
+                    "gate": false,
+                    "fn": 181,
+                    "tn": 117801
+                  },
+                  "10": {
+                    "rows": 38860,
+                    "positive": 246,
+                    "negative": 38614,
+                    "tp": 61,
+                    "fp": 241,
+                    "flags": 302,
+                    "recall": 0.24796747967479674,
+                    "fpr": 0.0062412596467602425,
+                    "precision": 0.20198675496688742,
+                    "gate": false,
+                    "fn": 185,
+                    "tn": 38373
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "Wire": {
+            "status": "UNSUPPORTED_NO_POSITIVES",
+            "support": {
+              "rows": 64574,
+              "positive": 0,
+              "negative": 64574
+            },
+            "ap": null,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9420381426011787,
+                "pooled": {
+                  "rows": 64574,
+                  "positive": 0,
+                  "negative": 64574,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false,
+                  "fn": 0,
+                  "tn": 64574
+                },
+                "daily": {
+                  "8": {
+                    "rows": 24399,
+                    "positive": 0,
+                    "negative": 24399,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 24399
+                  },
+                  "9": {
+                    "rows": 30556,
+                    "positive": 0,
+                    "negative": 30556,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 30556
+                  },
+                  "10": {
+                    "rows": 9619,
+                    "positive": 0,
+                    "negative": 9619,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 9619
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9017106654523552,
+                "pooled": {
+                  "rows": 64574,
+                  "positive": 0,
+                  "negative": 64574,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false,
+                  "fn": 0,
+                  "tn": 64574
+                },
+                "daily": {
+                  "8": {
+                    "rows": 24399,
+                    "positive": 0,
+                    "negative": 24399,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 24399
+                  },
+                  "9": {
+                    "rows": 30556,
+                    "positive": 0,
+                    "negative": 30556,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 30556
+                  },
+                  "10": {
+                    "rows": 9619,
+                    "positive": 0,
+                    "negative": 9619,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 9619
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "hgb-bank_local": {
+      "family": "hgb",
+      "view": "bank_local",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment",
+        "sender_out_count_log1p",
+        "sender_unique_receivers_log1p",
+        "sender_last_out_minutes_log1p",
+        "sender_history_missing",
+        "sender_receiver_count_log1p",
+        "sender_mean_paid_log1p",
+        "amount_to_sender_mean_log1p",
+        "sender_currency_history_missing",
+        "sender_mean_zero",
+        "receiver_in_count_log1p",
+        "receiver_unique_senders_log1p",
+        "receiver_last_in_minutes_log1p",
+        "receiver_in_history_missing",
+        "recipient_out_known",
+        "receiver_out_count_log1p",
+        "receiver_unique_receivers_log1p",
+        "receiver_mean_paid_log1p",
+        "amount_to_receiver_mean_log1p",
+        "receiver_currency_history_missing",
+        "receiver_mean_zero"
+      ],
+      "role": "primary",
+      "registration_sha256": "af27676c89731379992f76b29b7b971fa81e399c5add0b71a96ac19dda6eded2",
+      "source_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+      "model_sha256": "de6e928bd9fbee187784df54fd3b67dd3fd0f0ab56a8fd5a7e24ac894290fc41",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.9360961029747609,
+          "tp": 432,
+          "fp": 130
+        },
+        "strict": {
+          "threshold": 0.8992331178709388,
+          "tp": 494,
+          "fp": 420
+        }
+      },
+      "file": "HI_INPUTS/hgb-bank_local.joblib",
+      "status": "MEASURED_FROZEN_TRANSFER",
+      "check": {
+        "status": "SUPPORTED",
+        "support": {
+          "rows": 299690,
+          "positive": 793,
+          "negative": 298897
+        },
+        "ap": 0.2910550747012031,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9360961029747609,
+            "pooled": {
+              "rows": 299690,
+              "positive": 793,
+              "negative": 298897,
+              "tp": 195,
+              "fp": 206,
+              "flags": 401,
+              "recall": 0.2459016393442623,
+              "fpr": 0.0006892006276409599,
+              "precision": 0.486284289276808,
+              "gate": false,
+              "fn": 598,
+              "tn": 298691
+            },
+            "daily": {
+              "8": {
+                "rows": 102379,
+                "positive": 292,
+                "negative": 102087,
+                "tp": 69,
+                "fp": 75,
+                "flags": 144,
+                "recall": 0.2363013698630137,
+                "fpr": 0.0007346674894942549,
+                "precision": 0.4791666666666667,
+                "gate": false,
+                "fn": 223,
+                "tn": 102012
+              },
+              "9": {
+                "rows": 148832,
+                "positive": 255,
+                "negative": 148577,
+                "tp": 72,
+                "fp": 63,
+                "flags": 135,
+                "recall": 0.2823529411764706,
+                "fpr": 0.0004240225606924356,
+                "precision": 0.5333333333333333,
+                "gate": false,
+                "fn": 183,
+                "tn": 148514
+              },
+              "10": {
+                "rows": 48479,
+                "positive": 246,
+                "negative": 48233,
+                "tp": 54,
+                "fp": 68,
+                "flags": 122,
+                "recall": 0.21951219512195122,
+                "fpr": 0.0014098231501254329,
+                "precision": 0.4426229508196721,
+                "gate": false,
+                "fn": 192,
+                "tn": 48165
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.8992331178709388,
+            "pooled": {
+              "rows": 299690,
+              "positive": 793,
+              "negative": 298897,
+              "tp": 228,
+              "fp": 816,
+              "flags": 1044,
+              "recall": 0.287515762925599,
+              "fpr": 0.002730037437645744,
+              "precision": 0.21839080459770116,
+              "gate": false,
+              "fn": 565,
+              "tn": 298081
+            },
+            "daily": {
+              "8": {
+                "rows": 102379,
+                "positive": 292,
+                "negative": 102087,
+                "tp": 81,
+                "fp": 276,
+                "flags": 357,
+                "recall": 0.2773972602739726,
+                "fpr": 0.002703576361338858,
+                "precision": 0.226890756302521,
+                "gate": false,
+                "fn": 211,
+                "tn": 101811
+              },
+              "9": {
+                "rows": 148832,
+                "positive": 255,
+                "negative": 148577,
+                "tp": 82,
+                "fp": 255,
+                "flags": 337,
+                "recall": 0.3215686274509804,
+                "fpr": 0.001716281793278906,
+                "precision": 0.2433234421364985,
+                "gate": false,
+                "fn": 173,
+                "tn": 148322
+              },
+              "10": {
+                "rows": 48479,
+                "positive": 246,
+                "negative": 48233,
+                "tp": 65,
+                "fp": 285,
+                "flags": 350,
+                "recall": 0.26422764227642276,
+                "fpr": 0.0059088176144963,
+                "precision": 0.18571428571428572,
+                "gate": false,
+                "fn": 181,
+                "tn": 47948
+              }
+            },
+            "strict_gate": false
+          }
+        },
+        "daily": {
+          "8": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 102379,
+              "positive": 292,
+              "negative": 102087
+            },
+            "ap": 0.29089983221627735,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9360961029747609,
+                "pooled": {
+                  "rows": 102379,
+                  "positive": 292,
+                  "negative": 102087,
+                  "tp": 69,
+                  "fp": 75,
+                  "flags": 144,
+                  "recall": 0.2363013698630137,
+                  "fpr": 0.0007346674894942549,
+                  "precision": 0.4791666666666667,
+                  "gate": false,
+                  "fn": 223,
+                  "tn": 102012
+                },
+                "daily": {
+                  "8": {
+                    "rows": 102379,
+                    "positive": 292,
+                    "negative": 102087,
+                    "tp": 69,
+                    "fp": 75,
+                    "flags": 144,
+                    "recall": 0.2363013698630137,
+                    "fpr": 0.0007346674894942549,
+                    "precision": 0.4791666666666667,
+                    "gate": false,
+                    "fn": 223,
+                    "tn": 102012
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.8992331178709388,
+                "pooled": {
+                  "rows": 102379,
+                  "positive": 292,
+                  "negative": 102087,
+                  "tp": 81,
+                  "fp": 276,
+                  "flags": 357,
+                  "recall": 0.2773972602739726,
+                  "fpr": 0.002703576361338858,
+                  "precision": 0.226890756302521,
+                  "gate": false,
+                  "fn": 211,
+                  "tn": 101811
+                },
+                "daily": {
+                  "8": {
+                    "rows": 102379,
+                    "positive": 292,
+                    "negative": 102087,
+                    "tp": 81,
+                    "fp": 276,
+                    "flags": 357,
+                    "recall": 0.2773972602739726,
+                    "fpr": 0.002703576361338858,
+                    "precision": 0.226890756302521,
+                    "gate": false,
+                    "fn": 211,
+                    "tn": 101811
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "9": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 148832,
+              "positive": 255,
+              "negative": 148577
+            },
+            "ap": 0.31693325138544265,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9360961029747609,
+                "pooled": {
+                  "rows": 148832,
+                  "positive": 255,
+                  "negative": 148577,
+                  "tp": 72,
+                  "fp": 63,
+                  "flags": 135,
+                  "recall": 0.2823529411764706,
+                  "fpr": 0.0004240225606924356,
+                  "precision": 0.5333333333333333,
+                  "gate": false,
+                  "fn": 183,
+                  "tn": 148514
+                },
+                "daily": {
+                  "9": {
+                    "rows": 148832,
+                    "positive": 255,
+                    "negative": 148577,
+                    "tp": 72,
+                    "fp": 63,
+                    "flags": 135,
+                    "recall": 0.2823529411764706,
+                    "fpr": 0.0004240225606924356,
+                    "precision": 0.5333333333333333,
+                    "gate": false,
+                    "fn": 183,
+                    "tn": 148514
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.8992331178709388,
+                "pooled": {
+                  "rows": 148832,
+                  "positive": 255,
+                  "negative": 148577,
+                  "tp": 82,
+                  "fp": 255,
+                  "flags": 337,
+                  "recall": 0.3215686274509804,
+                  "fpr": 0.001716281793278906,
+                  "precision": 0.2433234421364985,
+                  "gate": false,
+                  "fn": 173,
+                  "tn": 148322
+                },
+                "daily": {
+                  "9": {
+                    "rows": 148832,
+                    "positive": 255,
+                    "negative": 148577,
+                    "tp": 82,
+                    "fp": 255,
+                    "flags": 337,
+                    "recall": 0.3215686274509804,
+                    "fpr": 0.001716281793278906,
+                    "precision": 0.2433234421364985,
+                    "gate": false,
+                    "fn": 173,
+                    "tn": 148322
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "10": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 48479,
+              "positive": 246,
+              "negative": 48233
+            },
+            "ap": 0.2657223194123715,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9360961029747609,
+                "pooled": {
+                  "rows": 48479,
+                  "positive": 246,
+                  "negative": 48233,
+                  "tp": 54,
+                  "fp": 68,
+                  "flags": 122,
+                  "recall": 0.21951219512195122,
+                  "fpr": 0.0014098231501254329,
+                  "precision": 0.4426229508196721,
+                  "gate": false,
+                  "fn": 192,
+                  "tn": 48165
+                },
+                "daily": {
+                  "10": {
+                    "rows": 48479,
+                    "positive": 246,
+                    "negative": 48233,
+                    "tp": 54,
+                    "fp": 68,
+                    "flags": 122,
+                    "recall": 0.21951219512195122,
+                    "fpr": 0.0014098231501254329,
+                    "precision": 0.4426229508196721,
+                    "gate": false,
+                    "fn": 192,
+                    "tn": 48165
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.8992331178709388,
+                "pooled": {
+                  "rows": 48479,
+                  "positive": 246,
+                  "negative": 48233,
+                  "tp": 65,
+                  "fp": 285,
+                  "flags": 350,
+                  "recall": 0.26422764227642276,
+                  "fpr": 0.0059088176144963,
+                  "precision": 0.18571428571428572,
+                  "gate": false,
+                  "fn": 181,
+                  "tn": 47948
+                },
+                "daily": {
+                  "10": {
+                    "rows": 48479,
+                    "positive": 246,
+                    "negative": 48233,
+                    "tp": 65,
+                    "fp": 285,
+                    "flags": 350,
+                    "recall": 0.26422764227642276,
+                    "fpr": 0.0059088176144963,
+                    "precision": 0.18571428571428572,
+                    "gate": false,
+                    "fn": 181,
+                    "tn": 47948
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          }
+        },
+        "format_breakdown": {
+          "ACH": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 235116,
+              "positive": 793,
+              "negative": 234323
+            },
+            "ap": 0.2910577686403884,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9360961029747609,
+                "pooled": {
+                  "rows": 235116,
+                  "positive": 793,
+                  "negative": 234323,
+                  "tp": 195,
+                  "fp": 206,
+                  "flags": 401,
+                  "recall": 0.2459016393442623,
+                  "fpr": 0.0008791283826171567,
+                  "precision": 0.486284289276808,
+                  "gate": false,
+                  "fn": 598,
+                  "tn": 234117
+                },
+                "daily": {
+                  "8": {
+                    "rows": 77980,
+                    "positive": 292,
+                    "negative": 77688,
+                    "tp": 69,
+                    "fp": 75,
+                    "flags": 144,
+                    "recall": 0.2363013698630137,
+                    "fpr": 0.0009654000617856039,
+                    "precision": 0.4791666666666667,
+                    "gate": false,
+                    "fn": 223,
+                    "tn": 77613
+                  },
+                  "9": {
+                    "rows": 118276,
+                    "positive": 255,
+                    "negative": 118021,
+                    "tp": 72,
+                    "fp": 63,
+                    "flags": 135,
+                    "recall": 0.2823529411764706,
+                    "fpr": 0.000533803306191271,
+                    "precision": 0.5333333333333333,
+                    "gate": false,
+                    "fn": 183,
+                    "tn": 117958
+                  },
+                  "10": {
+                    "rows": 38860,
+                    "positive": 246,
+                    "negative": 38614,
+                    "tp": 54,
+                    "fp": 68,
+                    "flags": 122,
+                    "recall": 0.21951219512195122,
+                    "fpr": 0.0017610193194178276,
+                    "precision": 0.4426229508196721,
+                    "gate": false,
+                    "fn": 192,
+                    "tn": 38546
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.8992331178709388,
+                "pooled": {
+                  "rows": 235116,
+                  "positive": 793,
+                  "negative": 234323,
+                  "tp": 228,
+                  "fp": 816,
+                  "flags": 1044,
+                  "recall": 0.287515762925599,
+                  "fpr": 0.0034823726224058244,
+                  "precision": 0.21839080459770116,
+                  "gate": false,
+                  "fn": 565,
+                  "tn": 233507
+                },
+                "daily": {
+                  "8": {
+                    "rows": 77980,
+                    "positive": 292,
+                    "negative": 77688,
+                    "tp": 81,
+                    "fp": 276,
+                    "flags": 357,
+                    "recall": 0.2773972602739726,
+                    "fpr": 0.0035526722273710224,
+                    "precision": 0.226890756302521,
+                    "gate": false,
+                    "fn": 211,
+                    "tn": 77412
+                  },
+                  "9": {
+                    "rows": 118276,
+                    "positive": 255,
+                    "negative": 118021,
+                    "tp": 82,
+                    "fp": 255,
+                    "flags": 337,
+                    "recall": 0.3215686274509804,
+                    "fpr": 0.0021606324298218114,
+                    "precision": 0.2433234421364985,
+                    "gate": false,
+                    "fn": 173,
+                    "tn": 117766
+                  },
+                  "10": {
+                    "rows": 38860,
+                    "positive": 246,
+                    "negative": 38614,
+                    "tp": 65,
+                    "fp": 285,
+                    "flags": 350,
+                    "recall": 0.26422764227642276,
+                    "fpr": 0.0073807427357953075,
+                    "precision": 0.18571428571428572,
+                    "gate": false,
+                    "fn": 181,
+                    "tn": 38329
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "Wire": {
+            "status": "UNSUPPORTED_NO_POSITIVES",
+            "support": {
+              "rows": 64574,
+              "positive": 0,
+              "negative": 64574
+            },
+            "ap": null,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9360961029747609,
+                "pooled": {
+                  "rows": 64574,
+                  "positive": 0,
+                  "negative": 64574,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false,
+                  "fn": 0,
+                  "tn": 64574
+                },
+                "daily": {
+                  "8": {
+                    "rows": 24399,
+                    "positive": 0,
+                    "negative": 24399,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 24399
+                  },
+                  "9": {
+                    "rows": 30556,
+                    "positive": 0,
+                    "negative": 30556,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 30556
+                  },
+                  "10": {
+                    "rows": 9619,
+                    "positive": 0,
+                    "negative": 9619,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 9619
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.8992331178709388,
+                "pooled": {
+                  "rows": 64574,
+                  "positive": 0,
+                  "negative": 64574,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false,
+                  "fn": 0,
+                  "tn": 64574
+                },
+                "daily": {
+                  "8": {
+                    "rows": 24399,
+                    "positive": 0,
+                    "negative": 24399,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 24399
+                  },
+                  "9": {
+                    "rows": 30556,
+                    "positive": 0,
+                    "negative": 30556,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 30556
+                  },
+                  "10": {
+                    "rows": 9619,
+                    "positive": 0,
+                    "negative": 9619,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 9619
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "hgb-global": {
+      "family": "hgb",
+      "view": "global",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment",
+        "sender_out_count_log1p",
+        "sender_unique_receivers_log1p",
+        "sender_last_out_minutes_log1p",
+        "sender_history_missing",
+        "sender_receiver_count_log1p",
+        "sender_mean_paid_log1p",
+        "amount_to_sender_mean_log1p",
+        "sender_currency_history_missing",
+        "sender_mean_zero",
+        "receiver_in_count_log1p",
+        "receiver_unique_senders_log1p",
+        "receiver_last_in_minutes_log1p",
+        "receiver_in_history_missing",
+        "recipient_out_known",
+        "receiver_out_count_log1p",
+        "receiver_unique_receivers_log1p",
+        "receiver_mean_paid_log1p",
+        "amount_to_receiver_mean_log1p",
+        "receiver_currency_history_missing",
+        "receiver_mean_zero"
+      ],
+      "role": "diagnostic",
+      "registration_sha256": "af27676c89731379992f76b29b7b971fa81e399c5add0b71a96ac19dda6eded2",
+      "source_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+      "model_sha256": "a9b23f2b4bcdf3c06f5b5fd63bc1405a0f528607b876c5d4d45acf63bb58d2cc",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.957730676332827,
+          "tp": 473,
+          "fp": 146
+        },
+        "strict": {
+          "threshold": 0.9201686123171929,
+          "tp": 551,
+          "fp": 547
+        }
+      },
+      "file": "HI_INPUTS/hgb-global.joblib",
+      "status": "MEASURED_FROZEN_TRANSFER",
+      "check": {
+        "status": "SUPPORTED",
+        "support": {
+          "rows": 299690,
+          "positive": 793,
+          "negative": 298897
+        },
+        "ap": 0.3168758290642424,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.957730676332827,
+            "pooled": {
+              "rows": 299690,
+              "positive": 793,
+              "negative": 298897,
+              "tp": 227,
+              "fp": 267,
+              "flags": 494,
+              "recall": 0.2862547288776797,
+              "fpr": 0.0008932843086414383,
+              "precision": 0.45951417004048584,
+              "gate": false,
+              "fn": 566,
+              "tn": 298630
+            },
+            "daily": {
+              "8": {
+                "rows": 102379,
+                "positive": 292,
+                "negative": 102087,
+                "tp": 86,
+                "fp": 85,
+                "flags": 171,
+                "recall": 0.2945205479452055,
+                "fpr": 0.0008326231547601555,
+                "precision": 0.5029239766081871,
+                "gate": false,
+                "fn": 206,
+                "tn": 102002
+              },
+              "9": {
+                "rows": 148832,
+                "positive": 255,
+                "negative": 148577,
+                "tp": 75,
+                "fp": 83,
+                "flags": 158,
+                "recall": 0.29411764705882354,
+                "fpr": 0.0005586328974201929,
+                "precision": 0.47468354430379744,
+                "gate": false,
+                "fn": 180,
+                "tn": 148494
+              },
+              "10": {
+                "rows": 48479,
+                "positive": 246,
+                "negative": 48233,
+                "tp": 66,
+                "fp": 99,
+                "flags": 165,
+                "recall": 0.2682926829268293,
+                "fpr": 0.0020525366450355564,
+                "precision": 0.4,
+                "gate": false,
+                "fn": 180,
+                "tn": 48134
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.9201686123171929,
+            "pooled": {
+              "rows": 299690,
+              "positive": 793,
+              "negative": 298897,
+              "tp": 272,
+              "fp": 1070,
+              "flags": 1342,
+              "recall": 0.34300126103404793,
+              "fpr": 0.0035798285027952774,
+              "precision": 0.20268256333830104,
+              "gate": false,
+              "fn": 521,
+              "tn": 297827
+            },
+            "daily": {
+              "8": {
+                "rows": 102379,
+                "positive": 292,
+                "negative": 102087,
+                "tp": 107,
+                "fp": 347,
+                "flags": 454,
+                "recall": 0.3664383561643836,
+                "fpr": 0.003399061584726753,
+                "precision": 0.2356828193832599,
+                "gate": false,
+                "fn": 185,
+                "tn": 101740
+              },
+              "9": {
+                "rows": 148832,
+                "positive": 255,
+                "negative": 148577,
+                "tp": 84,
+                "fp": 363,
+                "flags": 447,
+                "recall": 0.32941176470588235,
+                "fpr": 0.0024431776116087952,
+                "precision": 0.18791946308724833,
+                "gate": false,
+                "fn": 171,
+                "tn": 148214
+              },
+              "10": {
+                "rows": 48479,
+                "positive": 246,
+                "negative": 48233,
+                "tp": 81,
+                "fp": 360,
+                "flags": 441,
+                "recall": 0.32926829268292684,
+                "fpr": 0.007463769618311114,
+                "precision": 0.1836734693877551,
+                "gate": false,
+                "fn": 165,
+                "tn": 47873
+              }
+            },
+            "strict_gate": false
+          }
+        },
+        "daily": {
+          "8": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 102379,
+              "positive": 292,
+              "negative": 102087
+            },
+            "ap": 0.35579898688874767,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.957730676332827,
+                "pooled": {
+                  "rows": 102379,
+                  "positive": 292,
+                  "negative": 102087,
+                  "tp": 86,
+                  "fp": 85,
+                  "flags": 171,
+                  "recall": 0.2945205479452055,
+                  "fpr": 0.0008326231547601555,
+                  "precision": 0.5029239766081871,
+                  "gate": false,
+                  "fn": 206,
+                  "tn": 102002
+                },
+                "daily": {
+                  "8": {
+                    "rows": 102379,
+                    "positive": 292,
+                    "negative": 102087,
+                    "tp": 86,
+                    "fp": 85,
+                    "flags": 171,
+                    "recall": 0.2945205479452055,
+                    "fpr": 0.0008326231547601555,
+                    "precision": 0.5029239766081871,
+                    "gate": false,
+                    "fn": 206,
+                    "tn": 102002
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9201686123171929,
+                "pooled": {
+                  "rows": 102379,
+                  "positive": 292,
+                  "negative": 102087,
+                  "tp": 107,
+                  "fp": 347,
+                  "flags": 454,
+                  "recall": 0.3664383561643836,
+                  "fpr": 0.003399061584726753,
+                  "precision": 0.2356828193832599,
+                  "gate": false,
+                  "fn": 185,
+                  "tn": 101740
+                },
+                "daily": {
+                  "8": {
+                    "rows": 102379,
+                    "positive": 292,
+                    "negative": 102087,
+                    "tp": 107,
+                    "fp": 347,
+                    "flags": 454,
+                    "recall": 0.3664383561643836,
+                    "fpr": 0.003399061584726753,
+                    "precision": 0.2356828193832599,
+                    "gate": false,
+                    "fn": 185,
+                    "tn": 101740
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "9": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 148832,
+              "positive": 255,
+              "negative": 148577
+            },
+            "ap": 0.30078111656638123,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.957730676332827,
+                "pooled": {
+                  "rows": 148832,
+                  "positive": 255,
+                  "negative": 148577,
+                  "tp": 75,
+                  "fp": 83,
+                  "flags": 158,
+                  "recall": 0.29411764705882354,
+                  "fpr": 0.0005586328974201929,
+                  "precision": 0.47468354430379744,
+                  "gate": false,
+                  "fn": 180,
+                  "tn": 148494
+                },
+                "daily": {
+                  "9": {
+                    "rows": 148832,
+                    "positive": 255,
+                    "negative": 148577,
+                    "tp": 75,
+                    "fp": 83,
+                    "flags": 158,
+                    "recall": 0.29411764705882354,
+                    "fpr": 0.0005586328974201929,
+                    "precision": 0.47468354430379744,
+                    "gate": false,
+                    "fn": 180,
+                    "tn": 148494
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9201686123171929,
+                "pooled": {
+                  "rows": 148832,
+                  "positive": 255,
+                  "negative": 148577,
+                  "tp": 84,
+                  "fp": 363,
+                  "flags": 447,
+                  "recall": 0.32941176470588235,
+                  "fpr": 0.0024431776116087952,
+                  "precision": 0.18791946308724833,
+                  "gate": false,
+                  "fn": 171,
+                  "tn": 148214
+                },
+                "daily": {
+                  "9": {
+                    "rows": 148832,
+                    "positive": 255,
+                    "negative": 148577,
+                    "tp": 84,
+                    "fp": 363,
+                    "flags": 447,
+                    "recall": 0.32941176470588235,
+                    "fpr": 0.0024431776116087952,
+                    "precision": 0.18791946308724833,
+                    "gate": false,
+                    "fn": 171,
+                    "tn": 148214
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "10": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 48479,
+              "positive": 246,
+              "negative": 48233
+            },
+            "ap": 0.3026866451450641,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.957730676332827,
+                "pooled": {
+                  "rows": 48479,
+                  "positive": 246,
+                  "negative": 48233,
+                  "tp": 66,
+                  "fp": 99,
+                  "flags": 165,
+                  "recall": 0.2682926829268293,
+                  "fpr": 0.0020525366450355564,
+                  "precision": 0.4,
+                  "gate": false,
+                  "fn": 180,
+                  "tn": 48134
+                },
+                "daily": {
+                  "10": {
+                    "rows": 48479,
+                    "positive": 246,
+                    "negative": 48233,
+                    "tp": 66,
+                    "fp": 99,
+                    "flags": 165,
+                    "recall": 0.2682926829268293,
+                    "fpr": 0.0020525366450355564,
+                    "precision": 0.4,
+                    "gate": false,
+                    "fn": 180,
+                    "tn": 48134
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9201686123171929,
+                "pooled": {
+                  "rows": 48479,
+                  "positive": 246,
+                  "negative": 48233,
+                  "tp": 81,
+                  "fp": 360,
+                  "flags": 441,
+                  "recall": 0.32926829268292684,
+                  "fpr": 0.007463769618311114,
+                  "precision": 0.1836734693877551,
+                  "gate": false,
+                  "fn": 165,
+                  "tn": 47873
+                },
+                "daily": {
+                  "10": {
+                    "rows": 48479,
+                    "positive": 246,
+                    "negative": 48233,
+                    "tp": 81,
+                    "fp": 360,
+                    "flags": 441,
+                    "recall": 0.32926829268292684,
+                    "fpr": 0.007463769618311114,
+                    "precision": 0.1836734693877551,
+                    "gate": false,
+                    "fn": 165,
+                    "tn": 47873
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          }
+        },
+        "format_breakdown": {
+          "ACH": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 235116,
+              "positive": 793,
+              "negative": 234323
+            },
+            "ap": 0.3168783878768383,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.957730676332827,
+                "pooled": {
+                  "rows": 235116,
+                  "positive": 793,
+                  "negative": 234323,
+                  "tp": 227,
+                  "fp": 267,
+                  "flags": 494,
+                  "recall": 0.2862547288776797,
+                  "fpr": 0.0011394528065960235,
+                  "precision": 0.45951417004048584,
+                  "gate": false,
+                  "fn": 566,
+                  "tn": 234056
+                },
+                "daily": {
+                  "8": {
+                    "rows": 77980,
+                    "positive": 292,
+                    "negative": 77688,
+                    "tp": 86,
+                    "fp": 85,
+                    "flags": 171,
+                    "recall": 0.2945205479452055,
+                    "fpr": 0.0010941200700236844,
+                    "precision": 0.5029239766081871,
+                    "gate": false,
+                    "fn": 206,
+                    "tn": 77603
+                  },
+                  "9": {
+                    "rows": 118276,
+                    "positive": 255,
+                    "negative": 118021,
+                    "tp": 75,
+                    "fp": 83,
+                    "flags": 158,
+                    "recall": 0.29411764705882354,
+                    "fpr": 0.000703264673236119,
+                    "precision": 0.47468354430379744,
+                    "gate": false,
+                    "fn": 180,
+                    "tn": 117938
+                  },
+                  "10": {
+                    "rows": 38860,
+                    "positive": 246,
+                    "negative": 38614,
+                    "tp": 66,
+                    "fp": 99,
+                    "flags": 165,
+                    "recall": 0.2682926829268293,
+                    "fpr": 0.002563836950328896,
+                    "precision": 0.4,
+                    "gate": false,
+                    "fn": 180,
+                    "tn": 38515
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9201686123171929,
+                "pooled": {
+                  "rows": 235116,
+                  "positive": 793,
+                  "negative": 234323,
+                  "tp": 272,
+                  "fp": 1070,
+                  "flags": 1342,
+                  "recall": 0.34300126103404793,
+                  "fpr": 0.004566346453399794,
+                  "precision": 0.20268256333830104,
+                  "gate": false,
+                  "fn": 521,
+                  "tn": 233253
+                },
+                "daily": {
+                  "8": {
+                    "rows": 77980,
+                    "positive": 292,
+                    "negative": 77688,
+                    "tp": 107,
+                    "fp": 347,
+                    "flags": 454,
+                    "recall": 0.3664383561643836,
+                    "fpr": 0.0044665842858613945,
+                    "precision": 0.2356828193832599,
+                    "gate": false,
+                    "fn": 185,
+                    "tn": 77341
+                  },
+                  "9": {
+                    "rows": 118276,
+                    "positive": 255,
+                    "negative": 118021,
+                    "tp": 84,
+                    "fp": 363,
+                    "flags": 447,
+                    "recall": 0.32941176470588235,
+                    "fpr": 0.0030757238118639904,
+                    "precision": 0.18791946308724833,
+                    "gate": false,
+                    "fn": 171,
+                    "tn": 117658
+                  },
+                  "10": {
+                    "rows": 38860,
+                    "positive": 246,
+                    "negative": 38614,
+                    "tp": 81,
+                    "fp": 360,
+                    "flags": 441,
+                    "recall": 0.32926829268292684,
+                    "fpr": 0.00932304345574144,
+                    "precision": 0.1836734693877551,
+                    "gate": false,
+                    "fn": 165,
+                    "tn": 38254
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "Wire": {
+            "status": "UNSUPPORTED_NO_POSITIVES",
+            "support": {
+              "rows": 64574,
+              "positive": 0,
+              "negative": 64574
+            },
+            "ap": null,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.957730676332827,
+                "pooled": {
+                  "rows": 64574,
+                  "positive": 0,
+                  "negative": 64574,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false,
+                  "fn": 0,
+                  "tn": 64574
+                },
+                "daily": {
+                  "8": {
+                    "rows": 24399,
+                    "positive": 0,
+                    "negative": 24399,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 24399
+                  },
+                  "9": {
+                    "rows": 30556,
+                    "positive": 0,
+                    "negative": 30556,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 30556
+                  },
+                  "10": {
+                    "rows": 9619,
+                    "positive": 0,
+                    "negative": 9619,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 9619
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9201686123171929,
+                "pooled": {
+                  "rows": 64574,
+                  "positive": 0,
+                  "negative": 64574,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false,
+                  "fn": 0,
+                  "tn": 64574
+                },
+                "daily": {
+                  "8": {
+                    "rows": 24399,
+                    "positive": 0,
+                    "negative": 24399,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 24399
+                  },
+                  "9": {
+                    "rows": 30556,
+                    "positive": 0,
+                    "negative": 30556,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 30556
+                  },
+                  "10": {
+                    "rows": 9619,
+                    "positive": 0,
+                    "negative": 9619,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 9619
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "hgb-sender-minus4": {
+      "family": "hgb",
+      "view": "sender",
+      "features": [
+        "amount_paid_log1p",
+        "payment_currency",
+        "payment_format",
+        "hour_sin",
+        "hour_cos",
+        "same_bank",
+        "self_payment",
+        "sender_out_count_log1p",
+        "sender_unique_receivers_log1p",
+        "sender_last_out_minutes_log1p",
+        "sender_history_missing",
+        "sender_receiver_count_log1p"
+      ],
+      "role": "exploratory_controlled_ablation",
+      "registration_sha256": "33a9ca3923621d270c0dde87418c6eac23170178c164ef8b1eb6417e0e3433ad",
+      "source_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+      "model_sha256": "8eb57868ca1f594a335b35e3880b5361c529c7d879b8d4f366781c315fe93e2c",
+      "selectors": {
+        "fpr_001": {
+          "threshold": 0.9578479115372567,
+          "tp": 250,
+          "fp": 149
+        },
+        "strict": {
+          "threshold": 0.9363882281808124,
+          "tp": 318,
+          "fp": 318
+        }
+      },
+      "file": "HI_INPUTS/hgb-sender-minus4.joblib",
+      "status": "MEASURED_FROZEN_TRANSFER",
+      "check": {
+        "status": "SUPPORTED",
+        "support": {
+          "rows": 299690,
+          "positive": 793,
+          "negative": 298897
+        },
+        "ap": 0.17116481086197505,
+        "operating_points": {
+          "fpr_001": {
+            "status": "EVALUATED",
+            "threshold": 0.9578479115372567,
+            "pooled": {
+              "rows": 299690,
+              "positive": 793,
+              "negative": 298897,
+              "tp": 164,
+              "fp": 455,
+              "flags": 619,
+              "recall": 0.2068095838587642,
+              "fpr": 0.0015222635222166834,
+              "precision": 0.2649434571890145,
+              "gate": false,
+              "fn": 629,
+              "tn": 298442
+            },
+            "daily": {
+              "8": {
+                "rows": 102379,
+                "positive": 292,
+                "negative": 102087,
+                "tp": 58,
+                "fp": 146,
+                "flags": 204,
+                "recall": 0.19863013698630136,
+                "fpr": 0.0014301527128821494,
+                "precision": 0.28431372549019607,
+                "gate": false,
+                "fn": 234,
+                "tn": 101941
+              },
+              "9": {
+                "rows": 148832,
+                "positive": 255,
+                "negative": 148577,
+                "tp": 60,
+                "fp": 156,
+                "flags": 216,
+                "recall": 0.23529411764705882,
+                "fpr": 0.0010499606264765071,
+                "precision": 0.2777777777777778,
+                "gate": false,
+                "fn": 195,
+                "tn": 148421
+              },
+              "10": {
+                "rows": 48479,
+                "positive": 246,
+                "negative": 48233,
+                "tp": 46,
+                "fp": 153,
+                "flags": 199,
+                "recall": 0.18699186991869918,
+                "fpr": 0.0031721020877822238,
+                "precision": 0.23115577889447236,
+                "gate": false,
+                "fn": 200,
+                "tn": 48080
+              }
+            },
+            "strict_gate": false
+          },
+          "strict": {
+            "status": "EVALUATED",
+            "threshold": 0.9363882281808124,
+            "pooled": {
+              "rows": 299690,
+              "positive": 793,
+              "negative": 298897,
+              "tp": 200,
+              "fp": 970,
+              "flags": 1170,
+              "recall": 0.25220680958385877,
+              "fpr": 0.003245265091319083,
+              "precision": 0.17094017094017094,
+              "gate": false,
+              "fn": 593,
+              "tn": 297927
+            },
+            "daily": {
+              "8": {
+                "rows": 102379,
+                "positive": 292,
+                "negative": 102087,
+                "tp": 68,
+                "fp": 272,
+                "flags": 340,
+                "recall": 0.2328767123287671,
+                "fpr": 0.0026643940952324977,
+                "precision": 0.2,
+                "gate": false,
+                "fn": 224,
+                "tn": 101815
+              },
+              "9": {
+                "rows": 148832,
+                "positive": 255,
+                "negative": 148577,
+                "tp": 69,
+                "fp": 330,
+                "flags": 399,
+                "recall": 0.27058823529411763,
+                "fpr": 0.002221070556007996,
+                "precision": 0.17293233082706766,
+                "gate": false,
+                "fn": 186,
+                "tn": 148247
+              },
+              "10": {
+                "rows": 48479,
+                "positive": 246,
+                "negative": 48233,
+                "tp": 63,
+                "fp": 368,
+                "flags": 431,
+                "recall": 0.25609756097560976,
+                "fpr": 0.007629631165384695,
+                "precision": 0.14617169373549885,
+                "gate": false,
+                "fn": 183,
+                "tn": 47865
+              }
+            },
+            "strict_gate": false
+          }
+        },
+        "daily": {
+          "8": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 102379,
+              "positive": 292,
+              "negative": 102087
+            },
+            "ap": 0.17777521365606574,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9578479115372567,
+                "pooled": {
+                  "rows": 102379,
+                  "positive": 292,
+                  "negative": 102087,
+                  "tp": 58,
+                  "fp": 146,
+                  "flags": 204,
+                  "recall": 0.19863013698630136,
+                  "fpr": 0.0014301527128821494,
+                  "precision": 0.28431372549019607,
+                  "gate": false,
+                  "fn": 234,
+                  "tn": 101941
+                },
+                "daily": {
+                  "8": {
+                    "rows": 102379,
+                    "positive": 292,
+                    "negative": 102087,
+                    "tp": 58,
+                    "fp": 146,
+                    "flags": 204,
+                    "recall": 0.19863013698630136,
+                    "fpr": 0.0014301527128821494,
+                    "precision": 0.28431372549019607,
+                    "gate": false,
+                    "fn": 234,
+                    "tn": 101941
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9363882281808124,
+                "pooled": {
+                  "rows": 102379,
+                  "positive": 292,
+                  "negative": 102087,
+                  "tp": 68,
+                  "fp": 272,
+                  "flags": 340,
+                  "recall": 0.2328767123287671,
+                  "fpr": 0.0026643940952324977,
+                  "precision": 0.2,
+                  "gate": false,
+                  "fn": 224,
+                  "tn": 101815
+                },
+                "daily": {
+                  "8": {
+                    "rows": 102379,
+                    "positive": 292,
+                    "negative": 102087,
+                    "tp": 68,
+                    "fp": 272,
+                    "flags": 340,
+                    "recall": 0.2328767123287671,
+                    "fpr": 0.0026643940952324977,
+                    "precision": 0.2,
+                    "gate": false,
+                    "fn": 224,
+                    "tn": 101815
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "9": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 148832,
+              "positive": 255,
+              "negative": 148577
+            },
+            "ap": 0.1825051851945532,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9578479115372567,
+                "pooled": {
+                  "rows": 148832,
+                  "positive": 255,
+                  "negative": 148577,
+                  "tp": 60,
+                  "fp": 156,
+                  "flags": 216,
+                  "recall": 0.23529411764705882,
+                  "fpr": 0.0010499606264765071,
+                  "precision": 0.2777777777777778,
+                  "gate": false,
+                  "fn": 195,
+                  "tn": 148421
+                },
+                "daily": {
+                  "9": {
+                    "rows": 148832,
+                    "positive": 255,
+                    "negative": 148577,
+                    "tp": 60,
+                    "fp": 156,
+                    "flags": 216,
+                    "recall": 0.23529411764705882,
+                    "fpr": 0.0010499606264765071,
+                    "precision": 0.2777777777777778,
+                    "gate": false,
+                    "fn": 195,
+                    "tn": 148421
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9363882281808124,
+                "pooled": {
+                  "rows": 148832,
+                  "positive": 255,
+                  "negative": 148577,
+                  "tp": 69,
+                  "fp": 330,
+                  "flags": 399,
+                  "recall": 0.27058823529411763,
+                  "fpr": 0.002221070556007996,
+                  "precision": 0.17293233082706766,
+                  "gate": false,
+                  "fn": 186,
+                  "tn": 148247
+                },
+                "daily": {
+                  "9": {
+                    "rows": 148832,
+                    "positive": 255,
+                    "negative": 148577,
+                    "tp": 69,
+                    "fp": 330,
+                    "flags": 399,
+                    "recall": 0.27058823529411763,
+                    "fpr": 0.002221070556007996,
+                    "precision": 0.17293233082706766,
+                    "gate": false,
+                    "fn": 186,
+                    "tn": 148247
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "10": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 48479,
+              "positive": 246,
+              "negative": 48233
+            },
+            "ap": 0.15713591780418718,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9578479115372567,
+                "pooled": {
+                  "rows": 48479,
+                  "positive": 246,
+                  "negative": 48233,
+                  "tp": 46,
+                  "fp": 153,
+                  "flags": 199,
+                  "recall": 0.18699186991869918,
+                  "fpr": 0.0031721020877822238,
+                  "precision": 0.23115577889447236,
+                  "gate": false,
+                  "fn": 200,
+                  "tn": 48080
+                },
+                "daily": {
+                  "10": {
+                    "rows": 48479,
+                    "positive": 246,
+                    "negative": 48233,
+                    "tp": 46,
+                    "fp": 153,
+                    "flags": 199,
+                    "recall": 0.18699186991869918,
+                    "fpr": 0.0031721020877822238,
+                    "precision": 0.23115577889447236,
+                    "gate": false,
+                    "fn": 200,
+                    "tn": 48080
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9363882281808124,
+                "pooled": {
+                  "rows": 48479,
+                  "positive": 246,
+                  "negative": 48233,
+                  "tp": 63,
+                  "fp": 368,
+                  "flags": 431,
+                  "recall": 0.25609756097560976,
+                  "fpr": 0.007629631165384695,
+                  "precision": 0.14617169373549885,
+                  "gate": false,
+                  "fn": 183,
+                  "tn": 47865
+                },
+                "daily": {
+                  "10": {
+                    "rows": 48479,
+                    "positive": 246,
+                    "negative": 48233,
+                    "tp": 63,
+                    "fp": 368,
+                    "flags": 431,
+                    "recall": 0.25609756097560976,
+                    "fpr": 0.007629631165384695,
+                    "precision": 0.14617169373549885,
+                    "gate": false,
+                    "fn": 183,
+                    "tn": 47865
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          }
+        },
+        "format_breakdown": {
+          "ACH": {
+            "status": "SUPPORTED",
+            "support": {
+              "rows": 235116,
+              "positive": 793,
+              "negative": 234323
+            },
+            "ap": 0.17116510353535258,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9578479115372567,
+                "pooled": {
+                  "rows": 235116,
+                  "positive": 793,
+                  "negative": 234323,
+                  "tp": 164,
+                  "fp": 455,
+                  "flags": 619,
+                  "recall": 0.2068095838587642,
+                  "fpr": 0.0019417641460718752,
+                  "precision": 0.2649434571890145,
+                  "gate": false,
+                  "fn": 629,
+                  "tn": 233868
+                },
+                "daily": {
+                  "8": {
+                    "rows": 77980,
+                    "positive": 292,
+                    "negative": 77688,
+                    "tp": 58,
+                    "fp": 146,
+                    "flags": 204,
+                    "recall": 0.19863013698630136,
+                    "fpr": 0.0018793121202759758,
+                    "precision": 0.28431372549019607,
+                    "gate": false,
+                    "fn": 234,
+                    "tn": 77542
+                  },
+                  "9": {
+                    "rows": 118276,
+                    "positive": 255,
+                    "negative": 118021,
+                    "tp": 60,
+                    "fp": 156,
+                    "flags": 216,
+                    "recall": 0.23529411764705882,
+                    "fpr": 0.001321798662949814,
+                    "precision": 0.2777777777777778,
+                    "gate": false,
+                    "fn": 195,
+                    "tn": 117865
+                  },
+                  "10": {
+                    "rows": 38860,
+                    "positive": 246,
+                    "negative": 38614,
+                    "tp": 46,
+                    "fp": 153,
+                    "flags": 199,
+                    "recall": 0.18699186991869918,
+                    "fpr": 0.003962293468690112,
+                    "precision": 0.23115577889447236,
+                    "gate": false,
+                    "fn": 200,
+                    "tn": 38461
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9363882281808124,
+                "pooled": {
+                  "rows": 235116,
+                  "positive": 793,
+                  "negative": 234323,
+                  "tp": 200,
+                  "fp": 970,
+                  "flags": 1170,
+                  "recall": 0.25220680958385877,
+                  "fpr": 0.004139585102614767,
+                  "precision": 0.17094017094017094,
+                  "gate": false,
+                  "fn": 593,
+                  "tn": 233353
+                },
+                "daily": {
+                  "8": {
+                    "rows": 77980,
+                    "positive": 292,
+                    "negative": 77688,
+                    "tp": 68,
+                    "fp": 272,
+                    "flags": 340,
+                    "recall": 0.2328767123287671,
+                    "fpr": 0.0035011842240757905,
+                    "precision": 0.2,
+                    "gate": false,
+                    "fn": 224,
+                    "tn": 77416
+                  },
+                  "9": {
+                    "rows": 118276,
+                    "positive": 255,
+                    "negative": 118021,
+                    "tp": 69,
+                    "fp": 330,
+                    "flags": 399,
+                    "recall": 0.27058823529411763,
+                    "fpr": 0.002796112556239991,
+                    "precision": 0.17293233082706766,
+                    "gate": false,
+                    "fn": 186,
+                    "tn": 117691
+                  },
+                  "10": {
+                    "rows": 38860,
+                    "positive": 246,
+                    "negative": 38614,
+                    "tp": 63,
+                    "fp": 368,
+                    "flags": 431,
+                    "recall": 0.25609756097560976,
+                    "fpr": 0.009530222199202363,
+                    "precision": 0.14617169373549885,
+                    "gate": false,
+                    "fn": 183,
+                    "tn": 38246
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          },
+          "Wire": {
+            "status": "UNSUPPORTED_NO_POSITIVES",
+            "support": {
+              "rows": 64574,
+              "positive": 0,
+              "negative": 64574
+            },
+            "ap": null,
+            "operating_points": {
+              "fpr_001": {
+                "status": "EVALUATED",
+                "threshold": 0.9578479115372567,
+                "pooled": {
+                  "rows": 64574,
+                  "positive": 0,
+                  "negative": 64574,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false,
+                  "fn": 0,
+                  "tn": 64574
+                },
+                "daily": {
+                  "8": {
+                    "rows": 24399,
+                    "positive": 0,
+                    "negative": 24399,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 24399
+                  },
+                  "9": {
+                    "rows": 30556,
+                    "positive": 0,
+                    "negative": 30556,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 30556
+                  },
+                  "10": {
+                    "rows": 9619,
+                    "positive": 0,
+                    "negative": 9619,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 9619
+                  }
+                },
+                "strict_gate": false
+              },
+              "strict": {
+                "status": "EVALUATED",
+                "threshold": 0.9363882281808124,
+                "pooled": {
+                  "rows": 64574,
+                  "positive": 0,
+                  "negative": 64574,
+                  "tp": 0,
+                  "fp": 0,
+                  "flags": 0,
+                  "recall": null,
+                  "fpr": 0.0,
+                  "precision": null,
+                  "gate": false,
+                  "fn": 0,
+                  "tn": 64574
+                },
+                "daily": {
+                  "8": {
+                    "rows": 24399,
+                    "positive": 0,
+                    "negative": 24399,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 24399
+                  },
+                  "9": {
+                    "rows": 30556,
+                    "positive": 0,
+                    "negative": 30556,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 30556
+                  },
+                  "10": {
+                    "rows": 9619,
+                    "positive": 0,
+                    "negative": 9619,
+                    "tp": 0,
+                    "fp": 0,
+                    "flags": 0,
+                    "recall": null,
+                    "fpr": 0.0,
+                    "precision": null,
+                    "gate": false,
+                    "fn": 0,
+                    "tn": 9619
+                  }
+                },
+                "strict_gate": false
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "producer_commit": "395fbac65146452c4ab484baeeb9189953189b00",
+  "input_pins": {
+    "HI_INPUTS/REGISTRATION.json": {
+      "bytes": 5019,
+      "sha256": "af27676c89731379992f76b29b7b971fa81e399c5add0b71a96ac19dda6eded2"
+    },
+    "HI_INPUTS/RESULT.json": {
+      "bytes": 118887,
+      "sha256": "ec26c3ba699d13f2dda7048edafbbbe06d8e83fc88d1b05f51111ca04b424695"
+    },
+    "HI_INPUTS/VALIDATION_FREEZE.json": {
+      "bytes": 40736,
+      "sha256": "9a276d069beaf8bf2aaac80874e985c2069a72949d26ef37570b262d9c32c3f9"
+    },
+    "HI_INPUTS/hgb-payment.joblib": {
+      "bytes": 290771,
+      "sha256": "d13e4bbe25f0f548f2caaee4f399851ab6e97947aede080b31e799772e20df64"
+    },
+    "HI_INPUTS/hgb-sender.joblib": {
+      "bytes": 304910,
+      "sha256": "606f5519b8423bc08f2bd0190b2775ef7fbd1298d21c79496a29f8e97fb5f510"
+    },
+    "HI_INPUTS/hgb-bank_local.joblib": {
+      "bytes": 310782,
+      "sha256": "de6e928bd9fbee187784df54fd3b67dd3fd0f0ab56a8fd5a7e24ac894290fc41"
+    },
+    "HI_INPUTS/hgb-global.joblib": {
+      "bytes": 314963,
+      "sha256": "a9b23f2b4bcdf3c06f5b5fd63bc1405a0f528607b876c5d4d45acf63bb58d2cc"
+    },
+    "HI_INPUTS/CURRENCY_ABLATION_REGISTRATION.json": {
+      "bytes": 5813,
+      "sha256": "33a9ca3923621d270c0dde87418c6eac23170178c164ef8b1eb6417e0e3433ad"
+    },
+    "HI_INPUTS/CURRENCY_ABLATION_RESULT.json": {
+      "bytes": 20700,
+      "sha256": "44f635350a690bb16f025277a85951aab1a891d08f2d49d096177f64001286f6"
+    },
+    "HI_INPUTS/CURRENCY_ABLATION_FREEZE.json": {
+      "bytes": 6578,
+      "sha256": "855beccf113c583fc6795a9e139b610ced546433b363eedc8e1c06a96d5b631d"
+    },
+    "HI_INPUTS/hgb-sender-minus4.joblib": {
+      "bytes": 298504,
+      "sha256": "8eb57868ca1f594a335b35e3880b5361c529c7d879b8d4f366781c315fe93e2c"
+    }
+  },
+  "support": {
+    "primary_history_rows": 6923826,
+    "target_splits": {
+      "train": [
+        520885,
+        1137
+      ],
+      "validation": [
+        204350,
+        547
+      ],
+      "check": [
+        299690,
+        793
+      ]
+    },
+    "check_daily": {
+      "8": [
+        102379,
+        292
+      ],
+      "9": [
+        148832,
+        255
+      ],
+      "10": [
+        48479,
+        246
+      ]
+    }
+  },
+  "after_materialization_admission": "PASS",
+  "current_candidate": "hgb-sender-minus4",
+  "contrasts": {
+    "receiver_bank_local_minus_sender": {
+      "status": "MEASURED",
+      "pooled_recall_delta": 0.0037831021437578815,
+      "daily_recall_delta": {
+        "8": -0.003424657534246575,
+        "9": 0.0196078431372549,
+        "10": -0.0040650406504065045
+      },
+      "daily_burden_pass": false,
+      "utility_signal": false
+    },
+    "sender_minus_payment": {
+      "status": "MEASURED",
+      "pooled_recall_delta": 0.23329129886506936,
+      "daily_recall_delta": {
+        "8": 0.2328767123287671,
+        "9": 0.25882352941176473,
+        "10": 0.2073170731707317
+      },
+      "daily_burden_pass": false,
+      "utility_signal": false
+    },
+    "global_minus_bank_local": {
+      "status": "MEASURED",
+      "pooled_recall_delta": 0.0403530895334174,
+      "daily_recall_delta": {
+        "8": 0.05821917808219178,
+        "9": 0.011764705882352941,
+        "10": 0.04878048780487805
+      },
+      "daily_burden_pass": false,
+      "utility_signal": false
+    },
+    "sender_currency_minus4_recall_loss": {
+      "status": "MEASURED",
+      "pooled_recall_delta": 0.03530895334174023,
+      "daily_recall_delta": {
+        "8": 0.0410958904109589,
+        "9": 0.027450980392156862,
+        "10": 0.036585365853658534
+      },
+      "daily_burden_pass": false,
+      "dependence_signal": false
+    }
+  },
+  "final_source_producer_runtime_registration_check": "PASS",
+  "primary_strict_gate": false,
+  "scope": "Synthetic same-generator HI-to-LI domain transfer; no independent real-bank or unauthorized-payment quality claim.",
+  "output_pins": {
+    "features-check.npz": {
+      "bytes": 43924365,
+      "sha256": "5c1dafc6278e338bda46a6829157cfd8fdb980002eb1d66590a01fcee7acee46"
+    },
+    "hgb-bank_local-scores.npz": {
+      "bytes": 2185504,
+      "sha256": "4493de9617756efed11ddce1d08488294167cf385501a8cbd049f30cde659f12"
+    },
+    "hgb-global-scores.npz": {
+      "bytes": 2263254,
+      "sha256": "1802c5d89601a5e0bd203438f63a7fe13e0defe793bad29e8ac1b2b60d5f3a91"
+    },
+    "hgb-payment-scores.npz": {
+      "bytes": 1545704,
+      "sha256": "bf18c53893bb6dcb1ad4981bcf639786182cd00d4c10d15407f94912bc154d72"
+    },
+    "hgb-sender-minus4-scores.npz": {
+      "bytes": 2038747,
+      "sha256": "a8831e87157ba77d4e24d6837f95d70532f95de5f7ebc80ecff90cfee67ca429"
+    },
+    "hgb-sender-scores.npz": {
+      "bytes": 2150976,
+      "sha256": "ab747999e1998d3774d63840b651ba468de2cf0fdcd993f7b51689270b20c715"
+    },
+    "row-mapping.npz": {
+      "bytes": 894509,
+      "sha256": "5618f9a80e4ae184895eec32387faf11ea0bd0563b4a0ee195d00e898724b7c0"
+    }
+  },
+  "elapsed_wall_s": 343.50858949999747
+}

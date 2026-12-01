@@ -1,0 +1,131 @@
+{
+  "id": "RR01-C4-CHECK-R2-JOINT-READY",
+  "date": "13-10-2026",
+  "status": "JOINT_READY_CHECK_AUTHORIZED",
+  "qualification_sha256": "a38378579611431fb17a7027f83fcfb02e9d7204abf26ad18c3a7ca6e87552a2",
+  "effective_registration": {
+    "check_revision_id": "RR01-CHECK-R2",
+    "check_revision_json_sha256": "03a44364d0cc748359daa261f392d24a9f6e6917b2efc77c74f0def6f622e093",
+    "check_revision_md_sha256": "cf20f59bfbffad58981872e18af423776a477e29a139217b614b33c992993cb6",
+    "check_revision_root_commit": "ab5275afe536afea4bb8255a6607457799e3c4a7",
+    "id": "RR01-R1+RR01-L1+RR01-CHECK-R2"
+  },
+  "source_hashes": {
+    ".gitattributes": "d0caa6d40e2f4fe3eae7fc0e05ab2c2f33f4d03783c7f8b3593c481d959d7f33",
+    "bank/authentication.py": "098772df80a3ff815cd49f402cb78ad6aacea52f978ca5b7888816c460a98e76",
+    "bank/authorization.py": "50de853cb291654cce1c37247edf26799db801008a5a10030e18bad93b1b1e65",
+    "bank/authorization_demo_urls.py": "be1cb221246c46d0998d299317c24fb4de3501100e9e1fcc03e4a7aa6029d353",
+    "bank/authorization_models.py": "ef787b33890347c62dfa638ffbe7770bd53b85a290d07ae919931fbeeb1feaa8",
+    "bank/financial_events.py": "3f9d6521a55449e3ffab54790e0734a6380570038d610aac70182258cc9d8475",
+    "bank/financial_models.py": "cc8bedf1354c7276207275bc0165265d37a72ac6925f14150e5985be8566b5cd",
+    "bank/login_context.py": "d2d276e58ef388c1abb594301f4605db6ffb837d04da142badc0c3ce78237944",
+    "bank/login_context_models.py": "2e70d87631e49bd61c51580b9fd9d9efca97233c7e12ecac151d3bc86b26409c",
+    "bank/models.py": "7b8622074c656c1b2c7f0436259c3c046c480df78d7d6f14a6684c069f45439a",
+    "bank/rr_policy.py": "74ef21c195a2da2a7672944ebad7738f76246c241706ec2f30dcac5fad041ec5",
+    "bank/rr_settings.py": "35d68a3be415ce54a84f7ec09bb64e95b40b6a0610a26e1507947ba796f45284",
+    "bank/services.py": "93ae19d968f9e357d14282c759e27173c4f686ae2aa93a8594f1cd6f9f66cb65",
+    "bank/settings.py": "c8f08e23b638cc295525df32d8842acbadf8e6edec7bed7d8d34001e983b3ac2",
+    "bank/urls.py": "ad9c50782c3a446d4fdb2ba91e04df24c89558def3f69438aa75610e9f0ec9ba",
+    "docs/phase4/risk-receiver/CHECK_REVISION_R2.json": "03a44364d0cc748359daa261f392d24a9f6e6917b2efc77c74f0def6f622e093",
+    "docs/phase4/risk-receiver/CHECK_REVISION_R2.md": "cf20f59bfbffad58981872e18af423776a477e29a139217b614b33c992993cb6",
+    "docs/phase4/risk-receiver/CORE_CONTRACT.md": "1eaa495490e27b8bd8f838c4775e97d204e43d1b11b2ef33876dd425ba91ce8b",
+    "docs/phase4/risk-receiver/LEGAL_PROFILE.json": "eb2f6c3b22114893f9306e04fc2bff65ba04d1e2f192dcf6f5a7febac3887693",
+    "docs/phase4/risk-receiver/LEGAL_PROFILE.md": "2a736e4ce53553bb0cdd295adef07b7898d6fdb76d9afb30fc6db1050f58b6a2",
+    "docs/phase4/risk-receiver/PROTOCOL.md": "9d30d82bc85d1ad99a107daaed568fe5abf74c3f148b30cfbac57453eb0827df",
+    "docs/phase4/risk-receiver/REGISTRATION.json": "13c99e24eb36ba5af7155cc40a093c92ecc26343cff4b0ef95ac390fa83aff27",
+    "safeflow/contracts.py": "2fe6b1f543ff33354b42b979f9e4eecddc2143d8911f434d5171e8e925d463ed",
+    "safeflow/features.py": "9b79bba2a654790bfa343f82fa8819dc58f68f8c4118a35c7364a7e0af2cd39d",
+    "safeflow/rules.py": "1666744d45e1497c7a23cc74f2b12e1450e71d09933a33b9f5702ce778996f30",
+    "scripts/phase4/receiver_information.py": "e84997839e5dae67d5fb0ebaf3fb6dc76de91af7db66551be6726950a11317e7",
+    "scripts/phase4/receiver_information_bank.py": "044ba9820173cd424cbe00a0096b1c7c2dd617f2b90e2431f4d1937d7de54876",
+    "scripts/phase4/receiver_information_settings.py": "d369e2d7ac9e246b2de3de4bf56e75aceac051a2fc3b00cc7bb3fbcf40d81a63",
+    "scripts/phase4/receiver_observation_v1.py": "7dbefad86ea23789ddc5755735a7bc433369597fd46a6562964e3b99c56fa8ee",
+    "scripts/phase4/rr_admission.py": "a6cc85e0fcd5ad586a5c74d10a4776c91ea0fc04181fb650cecc731dd45f312a",
+    "scripts/phase4/rr_bank_witness.py": "0eb74c8091879a244378a005bea3f546d33c6bcb2b471cca335be8391706e872",
+    "scripts/phase4/rr_core.py": "0eb055a91e6672e86994063a6e086eee2048210b9965d35d20368fb2db78958e",
+    "scripts/phase4/rr_metrics.py": "dc05f378bfb1c855f1ba0fc391e621abd2543992d0ded5c2f5bbd97b5588e904",
+    "scripts/phase4/rr_money.py": "255f7cdb81fedecbcb5f214ff1629582a194b8f33f2be8f793065f5e385406da",
+    "scripts/phase4/rr_receiver.py": "fd46c9638816fddde68f648358b6a3057f3c6f2d06aec3cbff1eb20c013cf88e",
+    "scripts/phase4/rr_run.py": "0ce1647093e29becb76f1e2dc9323cb1afe097628a663e146cc917e5c226f8bd",
+    "scripts/phase4/rr_study.py": "67297ddcc2d6faabf321a6ee31debb21528f42e101a9fa67177cfa9d91f3fac5",
+    "scripts/phase4/rr_world.py": "f5f1334969398d85e3bd53cecc17f6159d65d9f89756f13cb6c3f1dd80f9fbc3"
+  },
+  "sender_freeze_sha256_by_profile": {
+    "diagnostic_permanent_decline": "49cc081348c7e4dc60a386ca42b0a738e3783052073399789e634469d2a64792",
+    "ordinary_account_confirm": "8f9a1da0e1997e5a609052bdb013b83021b312d35941b62da6f8fe9eb2419eaf"
+  },
+  "receiver_freeze_sha256_by_profile": {
+    "diagnostic_permanent_decline": "e2d06c87638da84ce95ece59c931aea97dc1ff97b1b913f4144ddb98370cdf78",
+    "ordinary_account_confirm": "fe3ba4f60c46f0e18b2105580648244ee7c32d5c7ce1f02af046fd155b1d095f"
+  },
+  "receiver_points_by_profile": {
+    "diagnostic_permanent_decline": {
+      "sender_receiver": {
+        "thresholds": [
+          0,
+          null
+        ],
+        "selected_full_stress_eligible": true
+      },
+      "sender_receiver_incident": {
+        "thresholds": [
+          0,
+          6
+        ],
+        "selected_full_stress_eligible": false
+      }
+    },
+    "ordinary_account_confirm": {
+      "sender_receiver": {
+        "thresholds": [
+          0,
+          null
+        ],
+        "selected_full_stress_eligible": true
+      },
+      "sender_receiver_incident": {
+        "thresholds": [
+          0,
+          null
+        ],
+        "selected_full_stress_eligible": true
+      }
+    }
+  },
+  "check_authorized": true,
+  "main_activation_deployment": false,
+  "B_source_hashes": {
+    "scripts/phase4/receiver_information.py": "e84997839e5dae67d5fb0ebaf3fb6dc76de91af7db66551be6726950a11317e7",
+    "scripts/phase4/rr_receiver.py": "fd46c9638816fddde68f648358b6a3057f3c6f2d06aec3cbff1eb20c013cf88e",
+    "scripts/phase4/rr_receiver_metrics.py": "de05ba3e56145a478d3a03fad024652af05b99cc2a3c62ffe805551caf2fbd3a",
+    "scripts/phase4/rr_receiver_study.py": "9ee50ce52b2d16fba3569e232071350a355bd8a7e415eddd36440c7446f465d9"
+  },
+  "selection_data_sha256": "aef12a97e312304fdac33656a614a902f1feed4109e14a6a6847158dbf979a73",
+  "check_seeds": [
+    134001,
+    134002,
+    134003,
+    134004,
+    134005,
+    134006,
+    134007,
+    134008,
+    134009,
+    134010,
+    134011,
+    134012
+  ],
+  "check_generation_owner": "RR_A_common_producer",
+  "paired_shared_inputs_required": true,
+  "selection_freezes_and_thresholds_immutable": true,
+  "post_check_threshold_rescue": false,
+  "A_numerical_review_sha256": "73e7268d737887de19a3a762732d66590927bc58afb54d6a0a9073c849c43078",
+  "B_numerical_review_sha256": "e909fce89e8a3240518448901582f4242129ef4a6e56de0c45b743ca2e5b49e9",
+  "B_joint_ready_sha256": "777ec2f71aeeda17b88bcacf21161467bec3a6385f4db7c68050f131b891a26a",
+  "independent_root_admission_review": "READY_no_blockers_exact_pins_and_allocation_verified_no_protected_data_opened",
+  "fit": 0,
+  "primary_profile": "ordinary_account_confirm",
+  "diagnostic_profile": "diagnostic_permanent_decline",
+  "diagnostic_fullstress_failure_not_relabelled_as_robust_success": true,
+  "reproduction": "fresh_process_same_saved_check_inputs_original_thresholds_and_sources"
+}

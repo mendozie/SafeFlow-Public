@@ -1,0 +1,72 @@
+{
+  "version": "credit-event-policy.v1",
+  "quality_status": "quality_target_not_met",
+  "research_only": true,
+  "selected": "M3-0",
+  "policy": {
+    "mode": "hybrid",
+    "strength": 4,
+    "reaction": "verify",
+    "threshold": 0.7729843924939646
+  },
+  "rules_comparator": {
+    "mode": "rules",
+    "strength": 2,
+    "reaction": "verify"
+  },
+  "feature_names": [
+    "amount_minor",
+    "recipient_new",
+    "recipient_new_missing",
+    "device_changed",
+    "device_changed_missing",
+    "available_minor",
+    "available_missing",
+    "amount_to_available",
+    "attempt_count_24h",
+    "attempt_amount_24h",
+    "settled_count_24h",
+    "settled_amount_24h",
+    "decline_count_24h",
+    "outstanding_reserved_minor",
+    "cash_outflow_24h",
+    "settled_median_30d",
+    "amount_to_settled_median",
+    "cash_inflow_24h",
+    "history_count_30d",
+    "bank_credit_inflow_24h",
+    "own_topup_inflow_24h",
+    "salary_inflow_24h",
+    "unknown_inflow_24h",
+    "credit_released_24h",
+    "minutes_since_cash_inflow",
+    "minutes_since_credit_release",
+    "spend_to_inflow_24h"
+  ],
+  "projector_sha256": "c99364e7c7605fe22d8ff4eb792b24dd6953635ff5d3c768c3474fafe1e64894",
+  "protocol_sha256": "266251128b3c87408c359df514e19d152a76efc51be97afb12de9e1b58b3e030",
+  "selection_sha256": "e4ddfe86127b4df564cf77f4f5d09f123a5cec7290c86f13c072c30796be1e76",
+  "model_sha256": "49985548e9ac6a2cf98efe26316cd586cc7569c38dfe80bdd5625de5598255ae",
+  "model_format": "xgboost_ubj",
+  "xgboost_version": "3.4.1",
+  "input_dtype": "float64",
+  "missing": "NaN",
+  "probability": "binary logistic probability; Booster.predict(DMatrix(X))",
+  "reload_parity": {
+    "rows": 60000,
+    "source_sha256": "cd75083a656392672c904c645384333919e98aa951e74e1cd69ba98b8c320a9d",
+    "bit_exact": true,
+    "max_abs_error": 0.0
+  },
+  "elapsed_seconds": 0.9966376000083983,
+  "final_opened": false,
+  "model_file": "model.ubj",
+  "results_sha256": "07eeb96f50586976920fb4502743d52ec5f7a5946bb22412fdea95099edbd543",
+  "operational_summary_sha256": "85088145e0467668db1e5a95befb236750acf1f52298f08b3c52b93b7488f2a6",
+  "control_status": "invalid_no_signal_control_position_label_association",
+  "limitations": [
+    "Registered null control failed: fraud labels concentrate at instruction positions10..12, public history exposes cycle phase.",
+    "Measured package contrasts do not establish independent public fraud intent signal or real-bank efficacy.",
+    "Development quality and S2 inconvenience gates failed; final remains closed."
+  ]
+}

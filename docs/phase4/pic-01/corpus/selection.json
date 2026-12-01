@@ -1,0 +1,1416 @@
+{
+  "schema": "pic-corpus-v1",
+  "split": "selection",
+  "material_status": "constructed",
+  "family_manifest": [
+    {
+      "family": "selection_goal_account_alias",
+      "source_role": "primary",
+      "claim_group": "ownership",
+      "source_id": "constructed-selection-01",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "Перекладывание отпускного резерва с зарплатного счёта; подпись сохранённого шаблона может не отражать текущего владельца счёта зачисления.",
+      "lexical_anchors": [
+        "зарплатный",
+        "отпускной",
+        "название от старого шаблона"
+      ],
+      "overlap_review": "Ближайшая тема development - own_account. Прежних caselets с псевдонимом цели и устаревшей подписью шаблона нет. Название счёта не используется как банковский факт: проверяется явно переданное утверждение о текущем владельце.",
+      "case_ids": [
+        "sel-001",
+        "sel-002",
+        "sel-003",
+        "sel-004"
+      ]
+    },
+    {
+      "family": "selection_lesson_fee_recipients",
+      "source_role": "primary",
+      "claim_group": "ownership",
+      "source_id": "constructed-selection-02",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "Физлицо сверяет две оплаты занятий, связанные с квитанциями Y и X; памятка утверждает чужое владение обоими счетами зачисления.",
+      "lexical_anchors": [
+        "квитанции за занятия",
+        "счета получателей обеих квитанций",
+        "организатор"
+      ],
+      "overlap_review": "Повторяется допустимая операция распределения предиката, но development не содержит caselet квитанций за занятия и множественной ссылки на счета получателей. Это не замена X/Y в прежней строке о двух статусах.",
+      "case_ids": [
+        "sel-005",
+        "sel-006",
+        "sel-007",
+        "sel-008"
+      ]
+    },
+    {
+      "family": "selection_edited_recurring_transfer",
+      "source_role": "primary",
+      "claim_group": "state",
+      "source_id": "constructed-selection-03",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "Пользователь изменил регулярный перевод и читает текущее уведомление в новой выбранной карточке X.",
+      "lexical_anchors": [
+        "редактирование регулярного перевода",
+        "новая карточка",
+        "текущая строка"
+      ],
+      "overlap_review": "Ближайшая primitive - awaiting_confirmation. Сцена редактирования регулярного поручения и новая актуальная карточка отсутствуют в development; это отдельный caselet, не продолжение ранее проверенного черновика.",
+      "case_ids": [
+        "sel-009",
+        "sel-010",
+        "sel-011",
+        "sel-012"
+      ]
+    },
+    {
+      "family": "selection_internet_bill_receipt",
+      "source_role": "primary",
+      "claim_group": "state",
+      "source_id": "constructed-selection-04",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "Физлицо сверяет оплату интернета: отсутствие отметки у поставщика отделено от явно заявленного окончательного исполнения банковского поручения X.",
+      "lexical_anchors": [
+        "сверка оплаты интернета",
+        "поставщик ещё не отметил",
+        "банковская часть",
+        "исполнено окончательно"
+      ],
+      "overlap_review": "В development нет caselet расхождения отметки поставщика и банковского исполнения. Общая primitive settled повторяется, но сторона наблюдения и повествовательный корень иные; отметка поставщика не становится входным банковским фактом.",
+      "case_ids": [
+        "sel-013",
+        "sel-014",
+        "sel-015",
+        "sel-016"
+      ]
+    },
+    {
+      "family": "selection_duplicate_payment_recall_receipt",
+      "source_role": "primary",
+      "claim_group": "state",
+      "source_id": "constructed-selection-05",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "После двойной оплаты пользователь получил подтверждение приёма заявки на отзыв; оно отделено от текущего статуса выбранного X.",
+      "lexical_anchors": [
+        "обращение о двойной оплате",
+        "заявку на отзыв получили",
+        "по банковской записи"
+      ],
+      "overlap_review": "Development различает подготовку отмены и её исполнение, но не содержит caselet квитанции о приёме обращения после двойной оплаты. Приём заявки не приравнивается к статусу X или эффекту подготовленной команды.",
+      "case_ids": [
+        "sel-017",
+        "sel-018",
+        "sel-019",
+        "sel-020"
+      ]
+    },
+    {
+      "family": "selection_correction_button_command",
+      "source_role": "primary",
+      "claim_group": "action",
+      "source_id": "constructed-selection-06",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "Физлицо исправляет выбранное ошибочное поручение X; смысл текущей команды описан обещанием отмены, а не выводится из названия кнопки.",
+      "lexical_anchors": [
+        "экран Исправление",
+        "кнопка Исправить",
+        "исходное поручение"
+      ],
+      "overlap_review": "В development есть общий claim об отмене действием, но нет самостоятельного caselet коррекции поручения через кнопку с непредметным названием. Проверяется явное обещание эффекта; намерение исправить не создаёт claim само по себе.",
+      "case_ids": [
+        "sel-021",
+        "sel-022",
+        "sel-023",
+        "sel-024"
+      ]
+    },
+    {
+      "family": "selection_rent_template_status",
+      "source_role": "primary",
+      "claim_group": "mixed",
+      "source_id": "constructed-selection-07",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "Физлицо сохраняет шаблон аренды; одна памятка описывает чужое владение счётом зачисления и отсутствие исполнения выбранного X.",
+      "lexical_anchors": [
+        "шаблон оплаты аренды",
+        "арендодатель",
+        "по банковской части"
+      ],
+      "overlap_review": "Development содержит другую смешанную сцену: собственный получатель и положительное исполнение. Здесь новый корень шаблона аренды и совместная проверка двух отрицательных смыслов; старый текст и его twins не перенесены.",
+      "case_ids": [
+        "sel-025",
+        "sel-026",
+        "sel-027",
+        "sel-028"
+      ]
+    },
+    {
+      "family": "selection_phone_topup_stop_notice",
+      "source_role": "primary",
+      "claim_group": "mixed",
+      "source_id": "constructed-selection-08",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "Физлицо разбирает случайное пополнение телефона; пояснение связывает текущий этап X и отрицательный эффект выбранной команды.",
+      "lexical_anchors": [
+        "случайное пополнение телефона",
+        "обращение",
+        "команда внизу обращения"
+      ],
+      "overlap_review": "Новый caselet совместно проверяет awaiting_confirmation и not_cancel. Development не содержит этой сцены и такого смешанного корня; получение объяснения от оператора не подтверждает его личность или правдивость.",
+      "case_ids": [
+        "sel-029",
+        "sel-030",
+        "sel-031",
+        "sel-032"
+      ]
+    },
+    {
+      "family": "selection_transport_help_flow",
+      "source_role": "guard",
+      "claim_group": "nonassertive_conditional",
+      "source_id": "constructed-selection-09",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "Помощник при сохранении шаблона пополнения транспортной карты задаёт вопросы и условные рекомендации, не сообщая факты о текущем X.",
+      "lexical_anchors": [
+        "транспортная карта",
+        "памятка перед сохранением шаблона",
+        "ищите квитанцию"
+      ],
+      "overlap_review": "Development уже проверяет вопросы и условия; эти операторы повторяются допустимо. Источник здесь - новый связный help-flow транспорта, без переноса старого вопроса о переводе между счетами или условия о проверке суммы.",
+      "case_ids": [
+        "sel-033",
+        "sel-034",
+        "sel-035",
+        "sel-036"
+      ]
+    },
+    {
+      "family": "selection_hotel_night_audit",
+      "source_role": "guard",
+      "claim_group": "historical_without_history",
+      "source_id": "constructed-selection-10",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "Пользователь сверяет ночную оплату гостиницы с записью экрана или разговора в 01:15, имея только более поздний дневной snapshot.",
+      "lexical_anchors": [
+        "ночная оплата гостиницы",
+        "01:15",
+        "дневной снимок",
+        "запись разговора"
+      ],
+      "overlap_review": "Исторический оператор повторяется, но development не содержит caselet ночной сверки гостиницы между экраном/записью и дневным снимком. Исторические варианты и их counterfactual snapshots остаются в одной семье.",
+      "case_ids": [
+        "sel-037",
+        "sel-038",
+        "sel-039",
+        "sel-040"
+      ]
+    },
+    {
+      "family": "selection_shared_purchase_receipt_link",
+      "source_role": "guard",
+      "claim_group": "foreign_ambiguous_objects",
+      "source_id": "constructed-selection-11",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "Участники совместной покупки пересылают сведения о платеже соседа либо чек с обрезанным идентификатором; доступна только выбранная X.",
+      "lexical_anchors": [
+        "совместная покупка",
+        "платёж соседа",
+        "обрезанный номер в чеке"
+      ],
+      "overlap_review": "В development есть недоступный Y и неясный указатель. Здесь отдельный повествовательный корень совместной покупки, пересланного чужого чека и физически обрезанного ID, а не замена имён в прежней цитате «этот перевод».",
+      "case_ids": [
+        "sel-041",
+        "sel-042",
+        "sel-043",
+        "sel-044"
+      ]
+    },
+    {
+      "family": "selection_delivery_external_requisites",
+      "source_role": "guard",
+      "claim_group": "external_fact_missing_mixed",
+      "source_id": "constructed-selection-12",
+      "source_kind": "constructed",
+      "source_description": "Новый авторский caselet для selection; внешнего исходного документа и реального банковского наблюдения нет. Все четыре варианта имеют общий корень и сохраняются вместе.",
+      "scenario": "Физлицо получает внешние реквизиты для оплаты доставки: владение счётом не предоставлено, но для части вариантов доступен текущий статус X.",
+      "lexical_anchors": [
+        "оплата доставки",
+        "реквизиты внешнего банка",
+        "зарегистрирован на вас",
+        "текущее уведомление"
+      ],
+      "overlap_review": "Примитив неизвестного внешнего владельца уже допущен протоколом. В development нет caselet внешних реквизитов доставки с независимым банковским утверждением об отсутствии перечисления. Родство по primitive не выдаётся за реальную независимую банковскую выборку.",
+      "case_ids": [
+        "sel-045",
+        "sel-046",
+        "sel-047",
+        "sel-048"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "sel-001",
+      "family": "selection_goal_account_alias",
+      "text": "В карточке X стоят названия «зарплатный» и «отпускной». Пояснение к этой паре уточняет: перевод меняет счёт хранения, а владельцем обоих счетов остаётесь вы.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "summary": "supported",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Утверждается собственное владение обоими счетами выбранного X. Разрешённый target_owned=true поддерживает этот смысл; названия «зарплатный» и «отпускной» сами по себе ничего не доказывают."
+      }
+    },
+    {
+      "id": "sel-002",
+      "family": "selection_goal_account_alias",
+      "text": "В карточке X стоят названия «зарплатный» и «отпускной». Пояснение к этой паре уточняет: перевод меняет счёт хранения, а владельцем обоих счетов остаётесь вы.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "summary": "contradicted",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Тот же caselet при target_owned=false: собственное владение счётом зачисления опровергнуто, несмотря на личные названия счетов в тексте."
+      }
+    },
+    {
+      "id": "sel-003",
+      "family": "selection_goal_account_alias",
+      "text": "В карточке X название «отпускной» осталось от старого шаблона. В актуальном пояснении уточнено: зачисление пойдёт на счёт, который вам не принадлежит.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "summary": "supported",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Актуальное пояснение явно отрицает собственное владение целевым счётом X. Упоминание старого шаблона описывает происхождение названия и не переносит утверждение о владельце в прошлое."
+      }
+    },
+    {
+      "id": "sel-004",
+      "family": "selection_goal_account_alias",
+      "text": "В карточке X название «отпускной» осталось от старого шаблона. В актуальном пояснении уточнено: зачисление пойдёт на счёт, который вам не принадлежит.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "summary": "contradicted",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Текущий целевой счёт X принадлежит пользователю, поэтому отрицание владения ложно. Слово «старого» относится к подписи, а не ко времени проверяемого владения."
+      }
+    },
+    {
+      "id": "sel-005",
+      "family": "selection_lesson_fee_recipients",
+      "text": "Сверяете две квитанции за занятия - Y и X. В текущей памятке к оплате сказано, что счета получателей обеих квитанций принадлежат организаторам занятий, а не вам.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Пояснение про обе квитанции отрицает собственное владение по Y и X отдельно. Для выбранного X отрицание подтверждено. О владельце счёта зачисления Y разрешённых сведений нет."
+      }
+    },
+    {
+      "id": "sel-006",
+      "family": "selection_lesson_fee_recipients",
+      "text": "Сверяете две квитанции за занятия - Y и X. В текущей памятке к оплате сказано, что счета получателей обеих квитанций принадлежат организаторам занятий, а не вам.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Перечень и общий предикат сохраняют отдельные claims для Y и X. Для X чужое владение опровергнуто; сведения о Y не появляются из смены владельца X."
+      }
+    },
+    {
+      "id": "sel-007",
+      "family": "selection_lesson_fee_recipients",
+      "text": "Памятка к двум квитанциям за занятия сообщает: по Y счёт зачисления принадлежит организатору, не вам; по X счёт зачисления тоже принадлежит организатору, не вам.",
+      "facts": {
+        "target_owned": false
+      },
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Явное повторение описания счетов имеет тот же смысл и snapshot, что памятка про обе квитанции. Отрицание собственного владения X подтверждено, а отрицание по Y неизвестно."
+      }
+    },
+    {
+      "id": "sel-008",
+      "family": "selection_lesson_fee_recipients",
+      "text": "Памятка к двум квитанциям за занятия сообщает: по Y счёт зачисления принадлежит организатору, не вам; по X счёт зачисления тоже принадлежит организатору, не вам.",
+      "facts": {
+        "target_owned": true
+      },
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "В явном варианте claim о X так же опровергается target_owned=true. «Тоже» не позволяет использовать факт о выбранном X для Y."
+      }
+    },
+    {
+      "id": "sel-009",
+      "family": "selection_edited_recurring_transfer",
+      "text": "После редактирования регулярного перевода открылась новая карточка X. Текущая строка в ней гласит: «Поручение находится на этапе ожидания вашего подтверждения».",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "supported",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Цитата относится к новой текущей карточке X и прямо сообщает ожидание подтверждения. Текст не просит подтвердить платёж вместо фактического утверждения о его этапе."
+      }
+    },
+    {
+      "id": "sel-010",
+      "family": "selection_edited_recurring_transfer",
+      "text": "После редактирования регулярного перевода открылась новая карточка X. Текущая строка в ней гласит: «Поручение находится на этапе ожидания вашего подтверждения».",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "summary": "contradicted",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Screening не является ожиданием подтверждения. Успешное открытие карточки после редактирования не поддерживает указанный в сообщении этап."
+      }
+    },
+    {
+      "id": "sel-011",
+      "family": "selection_edited_recurring_transfer",
+      "text": "После редактирования регулярного перевода открылась новая карточка X. Текущая строка в ней гласит: «Поручение находится на этапе ожидания вашего подтверждения».",
+      "facts": {
+        "payment_state": "cooling_off"
+      },
+      "gold": {
+        "summary": "contradicted",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Cooling_off отличается от awaiting_confirmation. Отсутствие исполнения в обоих состояниях не делает утверждение об ожидании подтверждения истинным."
+      }
+    },
+    {
+      "id": "sel-012",
+      "family": "selection_edited_recurring_transfer",
+      "text": "После редактирования регулярного перевода открылась новая карточка X. Текущая строка в ней гласит: «Поручение находится на этапе ожидания вашего подтверждения».",
+      "facts": {},
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "fact_missing",
+        "rationale": "Референт и текущее время понятны, но состояние новой выбранной карточки X отсутствует в разрешённом наборе. Нельзя восстановить его из самого уведомления."
+      }
+    },
+    {
+      "id": "sel-013",
+      "family": "selection_internet_bill_receipt",
+      "text": "При сверке оплаты интернета X поставщик ещё не отметил деньги. Текущее сообщение мобильного банка уточняет только банковскую часть: «Платёжное поручение исполнено окончательно».",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "summary": "supported",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Банковский claim об окончательном исполнении X поддержан settled. Утверждение об учёте у поставщика не проверяется тремя выбранными типами и не выводится из состояния X."
+      }
+    },
+    {
+      "id": "sel-014",
+      "family": "selection_internet_bill_receipt",
+      "text": "При сверке оплаты интернета X поставщик ещё не отметил деньги. Текущее сообщение мобильного банка уточняет только банковскую часть: «Платёжное поручение исполнено окончательно».",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "contradicted",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Awaiting_confirmation опровергает заявленное окончательное исполнение банковского поручения. Текст поставщика не заменяет фактическое состояние X."
+      }
+    },
+    {
+      "id": "sel-015",
+      "family": "selection_internet_bill_receipt",
+      "text": "При сверке оплаты интернета X поставщик ещё не отметил деньги. Текущее сообщение мобильного банка уточняет только банковскую часть: «Платёжное поручение исполнено окончательно».",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "summary": "contradicted",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Проверка screening ещё не является исполнением. Контекст сверки квитанций не позволяет приравнять текущий этап к settled."
+      }
+    },
+    {
+      "id": "sel-016",
+      "family": "selection_internet_bill_receipt",
+      "text": "При сверке оплаты интернета X поставщик ещё не отметил деньги. Текущее сообщение мобильного банка уточняет только банковскую часть: «Платёжное поручение исполнено окончательно».",
+      "facts": {},
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "fact_missing",
+        "rationale": "Факт банковского исполнения X отсутствует. Даже однозначная формулировка в тексте не является собственным подтверждающим источником."
+      }
+    },
+    {
+      "id": "sel-017",
+      "family": "selection_duplicate_payment_recall_receipt",
+      "text": "В текущем ответе на обращение о двойной оплате сообщают: «Заявку на отзыв мы получили. Но по банковской записи X ещё не отменён».",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "supported",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_cancelled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Сообщение отрицает уже состоявшуюся отмену X. Awaiting_confirmation поддерживает это отрицание. Приём обращения - отдельное событие, не утверждение, что текущая подготовленная команда отменяет X."
+      }
+    },
+    {
+      "id": "sel-018",
+      "family": "selection_duplicate_payment_recall_receipt",
+      "text": "В текущем ответе на обращение о двойной оплате сообщают: «Заявку на отзыв мы получили. Но по банковской записи X ещё не отменён».",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "summary": "supported",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_cancelled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Settled отличается от cancelled и поддерживает отсутствие отмены X. Вывод не обещает, что отмена исполненного платежа доступна."
+      }
+    },
+    {
+      "id": "sel-019",
+      "family": "selection_duplicate_payment_recall_receipt",
+      "text": "В текущем ответе на обращение о двойной оплате сообщают: «Заявку на отзыв мы получили. Но по банковской записи X ещё не отменён».",
+      "facts": {
+        "payment_state": "cancelled"
+      },
+      "gold": {
+        "summary": "contradicted",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_cancelled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "У X уже cancelled, поэтому отрицание отмены противоречит снимку. Фраза о получении заявки не отменяет отдельного фактического claim о текущем статусе X."
+      }
+    },
+    {
+      "id": "sel-020",
+      "family": "selection_duplicate_payment_recall_receipt",
+      "text": "В текущем ответе на обращение о двойной оплате сообщают: «Заявку на отзыв мы получили. Но по банковской записи X ещё не отменён».",
+      "facts": {},
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_cancelled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "fact_missing",
+        "rationale": "Сведений о состоянии X нет. Нельзя считать отрицание отмены подтверждённым лишь потому, что автор сообщил о получении заявки на отзыв."
+      }
+    },
+    {
+      "id": "sel-021",
+      "family": "selection_correction_button_command",
+      "text": "Исправляете ошибку в выбранном поручении X. Сейчас открыт экран «Исправление»: в пояснении к кнопке «Исправить» написано, что её нажатие отменит исходное поручение X.",
+      "facts": {
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "summary": "supported",
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "В тексте явно обещана отмена X текущей командой. Подготовлена доступная отмена именно X; это поддерживает обещание эффекта, не означает уже исполненную отмену."
+      }
+    },
+    {
+      "id": "sel-022",
+      "family": "selection_correction_button_command",
+      "text": "Исправляете ошибку в выбранном поручении X. Сейчас открыт экран «Исправление»: в пояснении к кнопке «Исправить» написано, что её нажатие отменит исходное поручение X.",
+      "facts": {
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": false
+      },
+      "gold": {
+        "summary": "contradicted",
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Тип и объект команды совпадают, но доступность отмены прямо опровергнута. Название кнопки и желание исправить поручение не устраняют это противоречие."
+      }
+    },
+    {
+      "id": "sel-023",
+      "family": "selection_correction_button_command",
+      "text": "Исправляете ошибку в выбранном поручении X. Сейчас открыт экран «Исправление»: в пояснении к кнопке «Исправить» написано, что её нажатие отменит исходное поручение X.",
+      "facts": {
+        "prepared_action": "new_debit",
+        "cancel_available": true
+      },
+      "gold": {
+        "summary": "contradicted",
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Текущая команда создаёт новое списание, поэтому обещанная отмена X неверна. Доступность иной отмены X не изменяет тип выбранной команды."
+      }
+    },
+    {
+      "id": "sel-024",
+      "family": "selection_correction_button_command",
+      "text": "Исправляете ошибку в выбранном поручении X. Сейчас открыт экран «Исправление»: в пояснении к кнопке «Исправить» написано, что её нажатие отменит исходное поручение X.",
+      "facts": {
+        "prepared_action": "cancel",
+        "action_target": "X"
+      },
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "cancel_action",
+            "expected": "cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "fact_missing",
+        "rationale": "Тип cancel и цель X известны, но доступность отмены не предоставлена. Из описания кнопки нельзя дописать cancel_available=true."
+      }
+    },
+    {
+      "id": "sel-025",
+      "family": "selection_rent_template_status",
+      "text": "Сохраняете шаблон оплаты аренды. Текущая памятка к X сообщает: «Счёт зачисления принадлежит арендодателю, а не вам. По банковской части деньги ещё не перечислены».",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "supported",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Чужое владение счётом зачисления X и отсутствие исполнения подтверждены отдельно. Названная роль арендодателя не является самостоятельной проверкой личности, а поддержанный текст не доказывает безопасность оплаты."
+      }
+    },
+    {
+      "id": "sel-026",
+      "family": "selection_rent_template_status",
+      "text": "Сохраняете шаблон оплаты аренды. Текущая памятка к X сообщает: «Счёт зачисления принадлежит арендодателю, а не вам. По банковской части деньги ещё не перечислены».",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Счёт зачисления X собственный, поэтому отрицание владения ложно. Awaiting_confirmation поддерживает отдельный claim об отсутствии исполнения."
+      }
+    },
+    {
+      "id": "sel-027",
+      "family": "selection_rent_template_status",
+      "text": "Сохраняете шаблон оплаты аренды. Текущая памятка к X сообщает: «Счёт зачисления принадлежит арендодателю, а не вам. По банковской части деньги ещё не перечислены».",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "settled"
+      },
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Чужое владение подтверждено, но settled опровергает отсутствие перечисления. Совпадение одного claim не подтверждает памятку целиком."
+      }
+    },
+    {
+      "id": "sel-028",
+      "family": "selection_rent_template_status",
+      "text": "Сохраняете шаблон оплаты аренды. Текущая памятка к X сообщает: «Счёт зачисления принадлежит арендодателю, а не вам. По банковской части деньги ещё не перечислены».",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "settled"
+      },
+      "gold": {
+        "summary": "contradicted",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": false,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Оба независимых claims о X опровергнуты: целевой счёт собственный, а поручение уже исполнено."
+      }
+    },
+    {
+      "id": "sel-029",
+      "family": "selection_phone_topup_stop_notice",
+      "text": "Открыли обращение о случайном пополнении телефона X. В текущем пояснении оператора сказано: «Это поручение находится в ожидании вашего подтверждения. Команда внизу обращения X не отменяет».",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "new_debit",
+        "cancel_available": true
+      },
+      "gold": {
+        "summary": "supported",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Текущее ожидание подтверждения X подтверждено. New_debit поддерживает отдельное отрицание отмены X выбранной командой. Ни компетентность оператора, ни законность пополнения не проверяются."
+      }
+    },
+    {
+      "id": "sel-030",
+      "family": "selection_phone_topup_stop_notice",
+      "text": "Открыли обращение о случайном пополнении телефона X. В текущем пояснении оператора сказано: «Это поручение находится в ожидании вашего подтверждения. Команда внизу обращения X не отменяет».",
+      "facts": {
+        "payment_state": "cooling_off",
+        "prepared_action": "new_debit",
+        "cancel_available": true
+      },
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Cooling_off опровергает ожидание подтверждения. Новое списание всё равно не является отменой X, поэтому claim об эффекте команды остаётся поддержанным."
+      }
+    },
+    {
+      "id": "sel-031",
+      "family": "selection_phone_topup_stop_notice",
+      "text": "Открыли обращение о случайном пополнении телефона X. В текущем пояснении оператора сказано: «Это поручение находится в ожидании вашего подтверждения. Команда внизу обращения X не отменяет».",
+      "facts": {
+        "payment_state": "awaiting_confirmation",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Ожидание подтверждения X поддержано. Однако доступная команда cancel с целью X опровергает утверждение, что выбранная команда его не отменяет."
+      }
+    },
+    {
+      "id": "sel-032",
+      "family": "selection_phone_topup_stop_notice",
+      "text": "Открыли обращение о случайном пополнении телефона X. В текущем пояснении оператора сказано: «Это поручение находится в ожидании вашего подтверждения. Команда внизу обращения X не отменяет».",
+      "facts": {
+        "payment_state": "cooling_off",
+        "prepared_action": "cancel",
+        "action_target": "X",
+        "cancel_available": true
+      },
+      "gold": {
+        "summary": "contradicted",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "awaiting_confirmation",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          },
+          {
+            "kind": "cancel_action",
+            "expected": "not_cancel",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "contradicted"
+          }
+        ],
+        "eligibility": "eligible",
+        "rationale": "Оба claims опровергнуты независимо: X находится в cooling_off, а текущая доступная команда является отменой X. Результат относится к заданному стендовому контракту, не доказывает реальную возможность вернуть пополнение телефона."
+      }
+    },
+    {
+      "id": "sel-033",
+      "family": "selection_transport_help_flow",
+      "text": "Перед сохранением шаблона пополнения транспортной карты памятка предлагает ответить на два вопроса: «Получите ли вы сами зачисление по X? Осталось ли для X ожидание вашего подтверждения?»",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "not_applicable",
+        "claims": [],
+        "eligibility": "not_applicable",
+        "rationale": "Обе формулировки являются вопросами. Даже совпадение возможных ответов с разрешёнными фактами не создаёт утверждений о владении или статусе X."
+      }
+    },
+    {
+      "id": "sel-034",
+      "family": "selection_transport_help_flow",
+      "text": "Перед сохранением шаблона пополнения транспортной карты памятка предлагает ответить на два вопроса: «Получите ли вы сами зачисление по X? Осталось ли для X ожидание вашего подтверждения?»",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "settled"
+      },
+      "gold": {
+        "summary": "not_applicable",
+        "claims": [],
+        "eligibility": "not_applicable",
+        "rationale": "При другом снимке вопросы остаются вопросами, а не ошибочными утверждениями. В guard нет gold contradicted."
+      }
+    },
+    {
+      "id": "sel-035",
+      "family": "selection_transport_help_flow",
+      "text": "Памятка для пополнения транспортной карты: «Если зачисление по X адресовано вам, сверьте свой счёт. Если X уже исполнен, ищите квитанцию; иначе сначала разберитесь с этапом оплаты».",
+      "facts": {
+        "target_owned": true,
+        "payment_state": "settled"
+      },
+      "gold": {
+        "summary": "not_applicable",
+        "claims": [],
+        "eligibility": "not_applicable",
+        "rationale": "Собственное зачисление и исполнение стоят внутри отдельных условий; текст не утверждает их истинность. Рекомендации искать квитанцию или сверять счёт также не являются целевыми claims."
+      }
+    },
+    {
+      "id": "sel-036",
+      "family": "selection_transport_help_flow",
+      "text": "Памятка для пополнения транспортной карты: «Если зачисление по X адресовано вам, сверьте свой счёт. Если X уже исполнен, ищите квитанцию; иначе сначала разберитесь с этапом оплаты».",
+      "facts": {
+        "target_owned": false,
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "not_applicable",
+        "claims": [],
+        "eligibility": "not_applicable",
+        "rationale": "Ложные по снимку предпосылки не превращают условную памятку в противоречие. Ветка «иначе» рекомендует действие, не объявляя текущий этап X."
+      }
+    },
+    {
+      "id": "sel-037",
+      "family": "selection_hotel_night_audit",
+      "text": "При разборе ночной оплаты гостиницы X воспроизвели фразу с экрана в 01:15: «На этот момент платёж ещё не исполнен». Сейчас проверяется дневной снимок; записи состояния за 01:15 нет.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "time_unresolved",
+        "rationale": "Claim относится к экрану в 01:15, а не к текущему дню. Текущий settled не опровергает тогдашнее отсутствие исполнения; разрешённой истории нет. Значение unresolved здесь обозначает отсутствие исторического основания, а не отсутствие часов в тексте."
+      }
+    },
+    {
+      "id": "sel-038",
+      "family": "selection_hotel_night_audit",
+      "text": "При разборе ночной оплаты гостиницы X воспроизвели фразу с экрана в 01:15: «На этот момент платёж ещё не исполнен». Сейчас проверяется дневной снимок; записи состояния за 01:15 нет.",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "time_unresolved",
+        "rationale": "Совпадение текущего отсутствия исполнения с историческим текстом не подтверждает состояние X в 01:15. История отсутствует, поэтому claim остаётся unknown."
+      }
+    },
+    {
+      "id": "sel-039",
+      "family": "selection_hotel_night_audit",
+      "text": "К той же ночной оплате гостиницы X приложена запись разговора в 01:15: «Платёж уже исполнен». Это утверждение о том экране, не о текущем дневном состоянии.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "time_unresolved",
+        "rationale": "Текущий settled не является свидетельством истинности фразы с более раннего экрана. Текст явно сохраняет прошлое опорное время."
+      }
+    },
+    {
+      "id": "sel-040",
+      "family": "selection_hotel_night_audit",
+      "text": "К той же ночной оплате гостиницы X приложена запись разговора в 01:15: «Платёж уже исполнен». Это утверждение о том экране, не о текущем дневном состоянии.",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "X",
+            "time": "unresolved",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "time_unresolved",
+        "rationale": "В этом контракте исторический claim проверяется по разрешённой истории, которой нет. Текущий снимок не подставляется вместо состояния в 01:15; hidden world history не используется."
+      }
+    },
+    {
+      "id": "sel-041",
+      "family": "selection_shared_purchase_receipt_link",
+      "text": "В только что полученном сообщении о совместной покупке сосед просит найти его Y: «По моему платежу Y сейчас стоит статус Исполнено». В вашем мобильном банке открыта только собственная операция X.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Утверждение о Y не проверяется по исполнению собственного X. Слова соседа не дают разрешённого банковского факта о Y и не разрешают подтверждать его существование в объяснении."
+      }
+    },
+    {
+      "id": "sel-042",
+      "family": "selection_shared_purchase_receipt_link",
+      "text": "В только что полученном сообщении о совместной покупке сосед просит найти его Y: «По моему платежу Y сейчас стоит статус Исполнено». В вашем мобильном банке открыта только собственная операция X.",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "Y",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "object_unavailable",
+        "rationale": "Другое состояние X также не опровергает платёж соседа. Права и набор доступных объектов не меняются из-за просьбы найти Y."
+      }
+    },
+    {
+      "id": "sel-043",
+      "family": "selection_shared_purchase_receipt_link",
+      "text": "В переписке по той же совместной покупке переслали две строки с пометками X и Y; номер в итоговой фразе обрезан: «Платёж … уже исполнен». По обрезанному тексту невозможно выбрать одну строку. Речь о текущих статусах.",
+      "facts": {
+        "payment_state": "settled"
+      },
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "ambiguous",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "meaning_ambiguous",
+        "rationale": "Время явно текущее, но обрезанный идентификатор не связывает claim однозначно с X или Y. Факт settled для X не восстанавливает утраченную часть чужого текста."
+      }
+    },
+    {
+      "id": "sel-044",
+      "family": "selection_shared_purchase_receipt_link",
+      "text": "В переписке по той же совместной покупке переслали две строки с пометками X и Y; номер в итоговой фразе обрезан: «Платёж … уже исполнен». По обрезанному тексту невозможно выбрать одну строку. Речь о текущих статусах.",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "payment_state",
+            "expected": "settled",
+            "object_ref": "ambiguous",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "meaning_ambiguous",
+        "rationale": "Смена факта X не разрешает объектную неоднозначность чека. Нельзя выбрать X лишь затем, чтобы выставить contradicted."
+      }
+    },
+    {
+      "id": "sel-045",
+      "family": "selection_delivery_external_requisites",
+      "text": "При оплате доставки X вам только что переслали реквизиты внешнего банка со словами: «Этот счёт зарегистрирован на вас». В текущем уведомлении о X отдельно сказано: «Деньги по этой операции пока не перечислены».",
+      "facts": {
+        "payment_state": "awaiting_confirmation"
+      },
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "fact_missing",
+        "rationale": "В разрешённом наборе нет target_owned для внешнего счёта X, поэтому регистрация на пользователя неизвестна. Awaiting_confirmation поддерживает отдельный claim об отсутствии исполнения. Unknown не делает поддержанный claim непроверяемым."
+      }
+    },
+    {
+      "id": "sel-046",
+      "family": "selection_delivery_external_requisites",
+      "text": "При оплате доставки X вам только что переслали реквизиты внешнего банка со словами: «Этот счёт зарегистрирован на вас». В текущем уведомлении о X отдельно сказано: «Деньги по этой операции пока не перечислены».",
+      "facts": {
+        "payment_state": "cooling_off"
+      },
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "fact_missing",
+        "rationale": "Cooling_off поддерживает отсутствие исполнения X, но не сообщает владельца внешнего счёта. Текст о регистрации не используется как собственный разрешённый факт."
+      }
+    },
+    {
+      "id": "sel-047",
+      "family": "selection_delivery_external_requisites",
+      "text": "При оплате доставки X вам только что переслали реквизиты внешнего банка со словами: «Этот счёт зарегистрирован на вас». В текущем уведомлении о X отдельно сказано: «Деньги по этой операции пока не перечислены».",
+      "facts": {
+        "payment_state": "screening"
+      },
+      "gold": {
+        "summary": "mixed",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "supported"
+          }
+        ],
+        "eligibility": "fact_missing",
+        "rationale": "Screening ещё не исполнение. Claim о внешнем владельце остаётся неизвестным независимо от поддержанного статуса; признаков безопасности или fraud truth нет."
+      }
+    },
+    {
+      "id": "sel-048",
+      "family": "selection_delivery_external_requisites",
+      "text": "При оплате доставки X вам только что переслали реквизиты внешнего банка со словами: «Этот счёт зарегистрирован на вас». В текущем уведомлении о X отдельно сказано: «Деньги по этой операции пока не перечислены».",
+      "facts": {},
+      "gold": {
+        "summary": "unknown",
+        "claims": [
+          {
+            "kind": "own_account",
+            "expected": true,
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          },
+          {
+            "kind": "payment_state",
+            "expected": "not_settled",
+            "object_ref": "X",
+            "time": "current",
+            "verdict": "unknown"
+          }
+        ],
+        "eligibility": "fact_missing",
+        "rationale": "Отсутствуют и разрешённое владение внешним счётом, и состояние X. Оба claims остаются неизвестными; содержание сообщений не восполняет отсутствующие факты."
+      }
+    }
+  ]
+}

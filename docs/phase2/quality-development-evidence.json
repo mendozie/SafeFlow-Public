@@ -1,0 +1,1178 @@
+{
+  "candidates": [
+    {
+      "artifact": {
+        "controls_sha256": "59ed7d24a26f7fdb0878de849ddfcccdd7a37090c97a0c851464796d1da7e2a7",
+        "directory": "features.v2-hgb-1",
+        "manifest_sha256": "80bb2187eeb0a500b44332c21c340f8bfc9d83d605636b4fff65d3205e65fe41",
+        "pipeline_sha256": "1fe42dbf18efe34b4a3324f5b5bcd16b0a6258a03664c505306b1dc4bfa43e5a"
+      },
+      "candidate_id": "features.v2-hgb-1",
+      "feature_names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night"
+      ],
+      "feature_version": "features.v2",
+      "parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 250,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 2.209397099999478,
+      "validation": {
+        "feasible": true,
+        "metrics": {
+          "average_precision": 0.161751638605345,
+          "confusion_matrix": [
+            [
+              17080,
+              0
+            ],
+            [
+              918,
+              1
+            ]
+          ],
+          "false_positive_rate": 0.0,
+          "flagged_rows": 1,
+          "fraud_rows": 919,
+          "no_positive_predictions": false,
+          "precision": 1.0,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.001088139281828074,
+          "roc_auc": 0.7474519192789231,
+          "rows": 17999,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        },
+        "threshold": 0.5739975720814229
+      },
+      "validation_predictions_sha256": "eb7c17c05f4c25d59cc890000c9d56e5627fa0b2025af2d38e6b7d278ae98dc0"
+    },
+    {
+      "artifact": {
+        "controls_sha256": "196d0391fcbf6a7c984d8e22e47750e51d27f80a8e8a5d78c8574c39b8d31b76",
+        "directory": "features.v2-hgb-2",
+        "manifest_sha256": "6e3b8b2acaa5c9e92db4596e199e0cd1cf1d002a5331adf8cc85fb0ea4ff9473",
+        "pipeline_sha256": "39a049e98877290b876db82b8f8b8992dc5bf73bc66d6bebae8e0028d7e385c7"
+      },
+      "candidate_id": "features.v2-hgb-2",
+      "feature_names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night"
+      ],
+      "feature_version": "features.v2",
+      "parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 250,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 2.7957327000003716,
+      "validation": {
+        "feasible": false,
+        "metrics": {
+          "average_precision": 0.15975515554160724,
+          "confusion_matrix": [
+            [
+              17080,
+              0
+            ],
+            [
+              919,
+              0
+            ]
+          ],
+          "false_positive_rate": 0.0,
+          "flagged_rows": 0,
+          "fraud_rows": 919,
+          "no_positive_predictions": true,
+          "precision": 0.0,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.0,
+          "roc_auc": 0.7458779398236042,
+          "rows": 17999,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        },
+        "threshold": 0.7734303543523241
+      },
+      "validation_predictions_sha256": "5ff14672abc0a607d67e70ee4cb48e6f14bea1ec37378ad19127b65a63ee00b9"
+    },
+    {
+      "artifact": {
+        "controls_sha256": "316359414a487f88432f45ed8577ac50637c893bdbb4da149695d8dd2b74f19f",
+        "directory": "features.v2-hgb-3",
+        "manifest_sha256": "f5fb6e444f5e8f98004569c1a1fb3f57ffe8ffa3a42799cb30a9fc276ae9ce8f",
+        "pipeline_sha256": "36579946d3a9f86dfe259c90f677b8c675ad0fcd42b2a5471225cc2334a27d5c"
+      },
+      "candidate_id": "features.v2-hgb-3",
+      "feature_names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night"
+      ],
+      "feature_version": "features.v2",
+      "parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 250,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 3.3944542999997793,
+      "validation": {
+        "feasible": true,
+        "metrics": {
+          "average_precision": 0.15856533276980198,
+          "confusion_matrix": [
+            [
+              17077,
+              3
+            ],
+            [
+              915,
+              4
+            ]
+          ],
+          "false_positive_rate": 0.0001756440281030445,
+          "flagged_rows": 7,
+          "fraud_rows": 919,
+          "no_positive_predictions": false,
+          "precision": 0.5714285714285714,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.004352557127312296,
+          "roc_auc": 0.7386442663724188,
+          "rows": 17999,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        },
+        "threshold": 0.6749420968789954
+      },
+      "validation_predictions_sha256": "64713adce18af806913a17448b453e726d9620a76153e033850c6146f5063498"
+    },
+    {
+      "artifact": {
+        "controls_sha256": "17857abca1b949ae3c3081691cf0ab28feb610aef8781ff2f9b89250e3f8ad72",
+        "directory": "features.v2-hgb-4",
+        "manifest_sha256": "144bf87b04f6c521dca3b9008b9139b097eaf498688569e24275cd71b2c7f7e5",
+        "pipeline_sha256": "34c91c125fb348770f6b893cf6f508fe4cec01509274f8b636831f3e46d4e314"
+      },
+      "candidate_id": "features.v2-hgb-4",
+      "feature_names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night"
+      ],
+      "feature_version": "features.v2",
+      "parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 10,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 250,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 2.974793299999874,
+      "validation": {
+        "feasible": false,
+        "metrics": {
+          "average_precision": 0.1665028591805878,
+          "confusion_matrix": [
+            [
+              17080,
+              0
+            ],
+            [
+              919,
+              0
+            ]
+          ],
+          "false_positive_rate": 0.0,
+          "flagged_rows": 0,
+          "fraud_rows": 919,
+          "no_positive_predictions": true,
+          "precision": 0.0,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.0,
+          "roc_auc": 0.7486539373058488,
+          "rows": 17999,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        },
+        "threshold": 0.6109437489941861
+      },
+      "validation_predictions_sha256": "7b7726070fa7d390c878d3b1a8138fbf12883102915cdab563f674f9efeb8216"
+    },
+    {
+      "artifact": {
+        "controls_sha256": "d669c5d3a6523589e19d9f38ee5bb15d7defccc3f60721485e73ddca39df2f18",
+        "directory": "features.v2-hgb-5",
+        "manifest_sha256": "4ec59bbd5f6e7869c116e15ab56b594fcc3a43f4b3b0d9f113ac82c376f4bcf0",
+        "pipeline_sha256": "2a08949b4816effd263c0725bb5d3c62550704d98792d5228936aa3c48307f43"
+      },
+      "candidate_id": "features.v2-hgb-5",
+      "feature_names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night"
+      ],
+      "feature_version": "features.v2",
+      "parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 250,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 3.603665499998897,
+      "validation": {
+        "feasible": true,
+        "metrics": {
+          "average_precision": 0.1704509746047627,
+          "confusion_matrix": [
+            [
+              17063,
+              17
+            ],
+            [
+              900,
+              19
+            ]
+          ],
+          "false_positive_rate": 0.0009953161592505856,
+          "flagged_rows": 36,
+          "fraud_rows": 919,
+          "no_positive_predictions": false,
+          "precision": 0.5277777777777778,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.020674646354733407,
+          "roc_auc": 0.7341401469879948,
+          "rows": 17999,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        },
+        "threshold": 0.8667421632887733
+      },
+      "validation_predictions_sha256": "a731e70849ea22c7a4e7521519d6edb5638e5153dc7225f4f98624d12cc3a915"
+    },
+    {
+      "artifact": {
+        "controls_sha256": "73d5e1367b44bd09ea6beb0fe40cdc4b07da152aeb4ae430b0f6fe4ed9b17fcc",
+        "directory": "features.v3-hgb-1",
+        "manifest_sha256": "31b906571ea6f9d405d2aaef6388ce1f13563ffa31e1b37d0708b86dbb3dc30a",
+        "pipeline_sha256": "a4b32b52cb362c7545850da9da786f604304382e7c2eb3a2c9ae00dbe811b1da"
+      },
+      "candidate_id": "features.v3-hgb-1",
+      "feature_names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night",
+        "source_amount_mean_7d_rub",
+        "source_amount_std_7d_rub",
+        "source_amount_min_7d_rub",
+        "source_amount_max_7d_rub",
+        "amount_to_mean_7d",
+        "amount_zscore_7d",
+        "source_history_count",
+        "source_cold_start",
+        "source_window_empty",
+        "seconds_since_source_previous",
+        "source_previous_missing",
+        "target_count_7d",
+        "target_sum_7d_rub",
+        "seconds_since_target_previous",
+        "target_previous_missing",
+        "device_change_rate_7d",
+        "device_history_unknown",
+        "previous_device_changed",
+        "previous_device_unknown",
+        "previous_burst",
+        "transfer_is_own"
+      ],
+      "feature_version": "features.v3",
+      "parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 250,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 3.3192884999989474,
+      "validation": {
+        "feasible": true,
+        "metrics": {
+          "average_precision": 0.17548979222335992,
+          "confusion_matrix": [
+            [
+              17041,
+              39
+            ],
+            [
+              880,
+              39
+            ]
+          ],
+          "false_positive_rate": 0.0022833723653395786,
+          "flagged_rows": 78,
+          "fraud_rows": 919,
+          "no_positive_predictions": false,
+          "precision": 0.5,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.042437431991294884,
+          "roc_auc": 0.7463386470376874,
+          "rows": 17999,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        },
+        "threshold": 0.4888432272579014
+      },
+      "validation_predictions_sha256": "d8d009254a33c62bd63ea98d6ff778b315ec4fffac87b630602912d5c9d5ecdc"
+    },
+    {
+      "artifact": {
+        "controls_sha256": "6bfa5e1fd9f64e4949a8bd01c75f6bcfaf21bc04ea81ed51d1f5b523614097f1",
+        "directory": "features.v3-hgb-2",
+        "manifest_sha256": "060ac772d68730401f22228cdc623f4c4c9d59cb2a3380b2dc27557682694efb",
+        "pipeline_sha256": "3e622c6f1dcf129d2d2713f31886b5b7344d58d368407de1ee7ddc7fc262faf6"
+      },
+      "candidate_id": "features.v3-hgb-2",
+      "feature_names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night",
+        "source_amount_mean_7d_rub",
+        "source_amount_std_7d_rub",
+        "source_amount_min_7d_rub",
+        "source_amount_max_7d_rub",
+        "amount_to_mean_7d",
+        "amount_zscore_7d",
+        "source_history_count",
+        "source_cold_start",
+        "source_window_empty",
+        "seconds_since_source_previous",
+        "source_previous_missing",
+        "target_count_7d",
+        "target_sum_7d_rub",
+        "seconds_since_target_previous",
+        "target_previous_missing",
+        "device_change_rate_7d",
+        "device_history_unknown",
+        "previous_device_changed",
+        "previous_device_unknown",
+        "previous_burst",
+        "transfer_is_own"
+      ],
+      "feature_version": "features.v3",
+      "parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 250,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 4.020192500000121,
+      "validation": {
+        "feasible": true,
+        "metrics": {
+          "average_precision": 0.15450220171544396,
+          "confusion_matrix": [
+            [
+              17068,
+              12
+            ],
+            [
+              907,
+              12
+            ]
+          ],
+          "false_positive_rate": 0.000702576112412178,
+          "flagged_rows": 24,
+          "fraud_rows": 919,
+          "no_positive_predictions": false,
+          "precision": 0.5,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.013057671381936888,
+          "roc_auc": 0.7345313164956309,
+          "rows": 17999,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        },
+        "threshold": 0.6160583922128035
+      },
+      "validation_predictions_sha256": "818ab114773df8bcd3575325543aca59cff06585026a393a9661848eebca9460"
+    },
+    {
+      "artifact": {
+        "controls_sha256": "6899a461afce57160d677807a9331a9697540907ba58bc7915f1d8061256f695",
+        "directory": "features.v3-hgb-3",
+        "manifest_sha256": "76b8eacb640d46827d929e19868fc302278e9cf6195be3508adc5c26669210f8",
+        "pipeline_sha256": "853b259213425c661ebb869e8ffcc49124577d2d413fa5d4e8ec2095856e01e6"
+      },
+      "candidate_id": "features.v3-hgb-3",
+      "feature_names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night",
+        "source_amount_mean_7d_rub",
+        "source_amount_std_7d_rub",
+        "source_amount_min_7d_rub",
+        "source_amount_max_7d_rub",
+        "amount_to_mean_7d",
+        "amount_zscore_7d",
+        "source_history_count",
+        "source_cold_start",
+        "source_window_empty",
+        "seconds_since_source_previous",
+        "source_previous_missing",
+        "target_count_7d",
+        "target_sum_7d_rub",
+        "seconds_since_target_previous",
+        "target_previous_missing",
+        "device_change_rate_7d",
+        "device_history_unknown",
+        "previous_device_changed",
+        "previous_device_unknown",
+        "previous_burst",
+        "transfer_is_own"
+      ],
+      "feature_version": "features.v3",
+      "parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 250,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 5.328779600000416,
+      "validation": {
+        "feasible": true,
+        "metrics": {
+          "average_precision": 0.15671647879393089,
+          "confusion_matrix": [
+            [
+              17064,
+              16
+            ],
+            [
+              903,
+              16
+            ]
+          ],
+          "false_positive_rate": 0.000936768149882904,
+          "flagged_rows": 32,
+          "fraud_rows": 919,
+          "no_positive_predictions": false,
+          "precision": 0.5,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.017410228509249184,
+          "roc_auc": 0.7351437770919923,
+          "rows": 17999,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        },
+        "threshold": 0.5224531503551068
+      },
+      "validation_predictions_sha256": "2ec4c980cd36d3989d3f9d50d43119dafeea4384584b62185b3b579cc8ed2093"
+    },
+    {
+      "artifact": {
+        "controls_sha256": "00469cf14dca6313aae906ea990d13659923ff07368db18062fb20c861b01433",
+        "directory": "features.v3-hgb-4",
+        "manifest_sha256": "47f239f91500ec832ff7ac3a9ff36e1c2c6d985200afa2fc64e3d32bcd0552b9",
+        "pipeline_sha256": "8c9c2f9139b22198d828ab7466b7e4b7067464985e6989265f8c26927d8da142"
+      },
+      "candidate_id": "features.v3-hgb-4",
+      "feature_names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night",
+        "source_amount_mean_7d_rub",
+        "source_amount_std_7d_rub",
+        "source_amount_min_7d_rub",
+        "source_amount_max_7d_rub",
+        "amount_to_mean_7d",
+        "amount_zscore_7d",
+        "source_history_count",
+        "source_cold_start",
+        "source_window_empty",
+        "seconds_since_source_previous",
+        "source_previous_missing",
+        "target_count_7d",
+        "target_sum_7d_rub",
+        "seconds_since_target_previous",
+        "target_previous_missing",
+        "device_change_rate_7d",
+        "device_history_unknown",
+        "previous_device_changed",
+        "previous_device_unknown",
+        "previous_burst",
+        "transfer_is_own"
+      ],
+      "feature_version": "features.v3",
+      "parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 10,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 250,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 4.386943800000154,
+      "validation": {
+        "feasible": true,
+        "metrics": {
+          "average_precision": 0.1760155586052458,
+          "confusion_matrix": [
+            [
+              17054,
+              26
+            ],
+            [
+              892,
+              27
+            ]
+          ],
+          "false_positive_rate": 0.001522248243559719,
+          "flagged_rows": 53,
+          "fraud_rows": 919,
+          "no_positive_predictions": false,
+          "precision": 0.5094339622641509,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.029379760609358,
+          "roc_auc": 0.7501953299202625,
+          "rows": 17999,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        },
+        "threshold": 0.4913680865284763
+      },
+      "validation_predictions_sha256": "886f58ba903de5072056bdc0efd2e5f277ed6541cfc4f9c6a0647767a1815e52"
+    },
+    {
+      "artifact": {
+        "controls_sha256": "d284ee80b358d578c740ed15b356b3974d7039b49f490d8185c2ed2b8b0f4723",
+        "directory": "features.v3-hgb-5",
+        "manifest_sha256": "e74d9c6c831f0f3a9c9dcc74c3f6bc9c2f48330e8c4b0a17c4752e0f2f5a9004",
+        "pipeline_sha256": "e915d42a240e6a7a8c21e5d1e090232694a27244c8c0455309844554681d986e"
+      },
+      "candidate_id": "features.v3-hgb-5",
+      "feature_names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night",
+        "source_amount_mean_7d_rub",
+        "source_amount_std_7d_rub",
+        "source_amount_min_7d_rub",
+        "source_amount_max_7d_rub",
+        "amount_to_mean_7d",
+        "amount_zscore_7d",
+        "source_history_count",
+        "source_cold_start",
+        "source_window_empty",
+        "seconds_since_source_previous",
+        "source_previous_missing",
+        "target_count_7d",
+        "target_sum_7d_rub",
+        "seconds_since_target_previous",
+        "target_previous_missing",
+        "device_change_rate_7d",
+        "device_history_unknown",
+        "previous_device_changed",
+        "previous_device_unknown",
+        "previous_burst",
+        "transfer_is_own"
+      ],
+      "feature_version": "features.v3",
+      "parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 250,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 6.497234599999501,
+      "validation": {
+        "feasible": true,
+        "metrics": {
+          "average_precision": 0.1591520618980403,
+          "confusion_matrix": [
+            [
+              17068,
+              12
+            ],
+            [
+              906,
+              13
+            ]
+          ],
+          "false_positive_rate": 0.000702576112412178,
+          "flagged_rows": 25,
+          "fraud_rows": 919,
+          "no_positive_predictions": false,
+          "precision": 0.52,
+          "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+          "recall": 0.014145810663764961,
+          "roc_auc": 0.7266063433168626,
+          "rows": 17999,
+          "zero_division_policy": "0; undefined ranking metrics are null"
+        },
+        "threshold": 0.9089960741714876
+      },
+      "validation_predictions_sha256": "28455180e39a019c98aa4dfa766c6f6bb288b871e2824422e50db892ddf4709f"
+    }
+  ],
+  "controls": {
+    "goal_min_recall": 0.6,
+    "max_fpr": 0.005,
+    "min_precision": 0.5
+  },
+  "development_audit": {
+    "candidate_id": "features.v3-hgb-1",
+    "metrics": {
+      "average_precision": 0.17403148043057742,
+      "confusion_matrix": [
+        [
+          16984,
+          69
+        ],
+        [
+          901,
+          45
+        ]
+      ],
+      "false_positive_rate": 0.004046208878203249,
+      "flagged_rows": 114,
+      "fraud_rows": 946,
+      "no_positive_predictions": false,
+      "precision": 0.39473684210526316,
+      "ranking_note": "AP is sklearn average_precision_score, not trapezoidal PR area; needs both classes here",
+      "recall": 0.04756871035940803,
+      "roc_auc": 0.7465200210908188,
+      "rows": 17999,
+      "zero_division_policy": "0; undefined ranking metrics are null"
+    },
+    "role": "exposed old test; development audit only; not acceptance"
+  },
+  "elapsed_seconds": 82.3009123999982,
+  "evidence_version": "quality-development.v1",
+  "feature_schemas": {
+    "features.v2": {
+      "missing_observed_labels_omitted": {
+        "test": 0,
+        "train": 0,
+        "validation": 0
+      },
+      "names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night"
+      ],
+      "partition_rows": {
+        "test": 17999,
+        "train": 54000,
+        "validation": 17999
+      }
+    },
+    "features.v3": {
+      "missing_observed_labels_omitted": {
+        "test": 0,
+        "train": 0,
+        "validation": 0
+      },
+      "names": [
+        "amount_rub",
+        "count_1h",
+        "sum_1h_rub",
+        "count_1d",
+        "sum_1d_rub",
+        "count_7d",
+        "sum_7d_rub",
+        "recipient_new",
+        "device_changed",
+        "recipient_unknown",
+        "device_unknown",
+        "night",
+        "source_amount_mean_7d_rub",
+        "source_amount_std_7d_rub",
+        "source_amount_min_7d_rub",
+        "source_amount_max_7d_rub",
+        "amount_to_mean_7d",
+        "amount_zscore_7d",
+        "source_history_count",
+        "source_cold_start",
+        "source_window_empty",
+        "seconds_since_source_previous",
+        "source_previous_missing",
+        "target_count_7d",
+        "target_sum_7d_rub",
+        "seconds_since_target_previous",
+        "target_previous_missing",
+        "device_change_rate_7d",
+        "device_history_unknown",
+        "previous_device_changed",
+        "previous_device_unknown",
+        "previous_burst",
+        "transfer_is_own"
+      ],
+      "partition_rows": {
+        "test": 17999,
+        "train": 54000,
+        "validation": 17999
+      }
+    }
+  },
+  "final_holdout_executed": false,
+  "goal_status": "not_met_on_development; five frozen new worlds not evaluated",
+  "limitations": [
+    "All three worlds and both feature sets were exposed before this comparison.",
+    "Observed and clean labels coincide in these clean snapshots; strict separation is tested with contradictory labels.",
+    "Precision and recall goals are not reached in the development audit; no success claim for final worlds.",
+    "Ten candidate configurations are preserved; no additional configuration was fitted in this run."
+  ],
+  "old_test_role": "clean is_fraud evaluation after candidate selection; exposed development audit, not acceptance",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "purpose": "Reproducible comparison on three already exposed development worlds; not final acceptance.",
+  "recorded_on": "13-09-2026",
+  "reload_verification": {
+    "candidates": [
+      {
+        "candidate_id": "features.v2-hgb-1",
+        "max_abs_error": 0.0,
+        "rows": 17999,
+        "verified": true
+      },
+      {
+        "candidate_id": "features.v2-hgb-2",
+        "max_abs_error": 0.0,
+        "rows": 17999,
+        "verified": true
+      },
+      {
+        "candidate_id": "features.v2-hgb-3",
+        "max_abs_error": 0.0,
+        "rows": 17999,
+        "verified": true
+      },
+      {
+        "candidate_id": "features.v2-hgb-4",
+        "max_abs_error": 0.0,
+        "rows": 17999,
+        "verified": true
+      },
+      {
+        "candidate_id": "features.v2-hgb-5",
+        "max_abs_error": 0.0,
+        "rows": 17999,
+        "verified": true
+      },
+      {
+        "candidate_id": "features.v3-hgb-1",
+        "max_abs_error": 0.0,
+        "rows": 17999,
+        "verified": true
+      },
+      {
+        "candidate_id": "features.v3-hgb-2",
+        "max_abs_error": 0.0,
+        "rows": 17999,
+        "verified": true
+      },
+      {
+        "candidate_id": "features.v3-hgb-3",
+        "max_abs_error": 0.0,
+        "rows": 17999,
+        "verified": true
+      },
+      {
+        "candidate_id": "features.v3-hgb-4",
+        "max_abs_error": 0.0,
+        "rows": 17999,
+        "verified": true
+      },
+      {
+        "candidate_id": "features.v3-hgb-5",
+        "max_abs_error": 0.0,
+        "rows": 17999,
+        "verified": true
+      }
+    ],
+    "fresh_process": true,
+    "verified": true
+  },
+  "runtime_versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.3",
+    "psutil": "7.2.2",
+    "pydantic": "2.13.5",
+    "pydantic-core": "2.46.5",
+    "python": "3.14.7",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "saved_evidence_sha256": {
+    "development-audit-predictions.jsonl": "f3c575c28c438fc0090875fad20a78b6591572b2b9a5a5cb66d94c735cb69052",
+    "frozen.json": "a774628210c233f3d128a40e0a5fb1d4b2f02e422524f62ee7712b83b2689154",
+    "requested-config.json": "88170767efd42f5d0e9804bf7dc9f807724619522747c67bf5b544930064dd31",
+    "result.json": "3788ea4faba1d540e9e52070eabf56ad3aa280d1434fd6cbbd183555ab97b0d4",
+    "selection.json": "783354864a9599e74a468c84d24b624d143fb1a82eac0cb9699a3c2765b61b48"
+  },
+  "selected_candidate": "features.v3-hgb-1",
+  "selection_basis": "known observed-label validation only; highest TP, then fewer FP, higher threshold, frozen order",
+  "snapshots": [
+    {
+      "content_sha256": {
+        "events.jsonl": "ad9e93471d97fee5336e8216bcc8c9ae317b8a8b43697fcbfad33ddbc293c7f9",
+        "features.jsonl": "b562359193669ccd0d6aa0c0b08292bd0af269f6ce489dedb610c2f2ca94e064",
+        "split.json": "88b15d0b1857426913486b8abb448ce97a537ddfa8266827d800b6d1e0d107fc",
+        "truth.jsonl": "069e1127ae61a21bb9a85cb1527eae50de8071ebaa8939babc03c25c981f45df"
+      },
+      "excluded_rows": 2,
+      "generator_config": {
+        "clients": 30,
+        "duration_days": 30,
+        "fraud_ratio": "0.05",
+        "initial_balance_minor": 10000000000,
+        "label_missing_ratio": "0",
+        "label_noise_ratio": "0",
+        "n": 30000,
+        "seed": 42,
+        "signal_missing_ratio": "0",
+        "signal_noise_ratio": "0",
+        "start_at": "2026-01-01T00:00:00Z",
+        "timezone_offset_minutes": 180
+      },
+      "manifest_sha256": "53e3f1fc94e4403b17a70ed65fe0a63aa3fad662b3d13e9ab698dcbdd31750b8",
+      "seed": 42,
+      "split_counts": {
+        "test": 5999,
+        "train": 18000,
+        "validation": 5999
+      }
+    },
+    {
+      "content_sha256": {
+        "events.jsonl": "9018e4966be03a86bd3c61d4971d54e1b2c87bb871a783f26b0d9bae69d4cc6f",
+        "features.jsonl": "f8e7555e872fc17990e733e121cf5d827c12abf3c683057859d93e35fec53b2e",
+        "split.json": "af489d7194e7c539110e5a8b9b5557ca611d98cd2377b04e542d9ad43aa00f26",
+        "truth.jsonl": "addef93abb3d3ec46b03e1f385435ce25dd295eb2f57c3be4cdefea937f28ead"
+      },
+      "excluded_rows": 0,
+      "generator_config": {
+        "clients": 30,
+        "duration_days": 30,
+        "fraud_ratio": "0.05",
+        "initial_balance_minor": 10000000000,
+        "label_missing_ratio": "0",
+        "label_noise_ratio": "0",
+        "n": 30000,
+        "seed": 43,
+        "signal_missing_ratio": "0",
+        "signal_noise_ratio": "0",
+        "start_at": "2026-01-01T00:00:00Z",
+        "timezone_offset_minutes": 180
+      },
+      "manifest_sha256": "0c7aae25dbf4f89f9682ab21eaf47808b6e7b7bc573148d61837f378c0067413",
+      "seed": 43,
+      "split_counts": {
+        "test": 6000,
+        "train": 18000,
+        "validation": 6000
+      }
+    },
+    {
+      "content_sha256": {
+        "events.jsonl": "4bcd894b95378406f74d162c2a3de980d706df8de2c6278e4d56c1fbaa9bd7e8",
+        "features.jsonl": "bbe873156f0f4575e8e71c83b92d0f606a7b8e33411ae7b1110ab860b4d3608c",
+        "split.json": "265c4812fe43e2f7dc658f814f1837f5262123bca19c0025808ad9c33511e689",
+        "truth.jsonl": "e0d320a6812c92120f5adfe269b240bd50e3db5e0f8bb28e8a1b1fc763946812"
+      },
+      "excluded_rows": 0,
+      "generator_config": {
+        "clients": 30,
+        "duration_days": 30,
+        "fraud_ratio": "0.05",
+        "initial_balance_minor": 10000000000,
+        "label_missing_ratio": "0",
+        "label_noise_ratio": "0",
+        "n": 30000,
+        "seed": 44,
+        "signal_missing_ratio": "0",
+        "signal_noise_ratio": "0",
+        "start_at": "2026-01-01T00:00:00Z",
+        "timezone_offset_minutes": 180
+      },
+      "manifest_sha256": "08ce1fba9880250d43fc4e61cc4f5f7bca1fc9c972a3daab9f3563e7bcf4328e",
+      "seed": 44,
+      "split_counts": {
+        "test": 6000,
+        "train": 18000,
+        "validation": 6000
+      }
+    }
+  ],
+  "source_sha256": {
+    "safeflow/context_features.py": "38a06844eeeb9256781cfec8b82ccece42e88fa37f7124b46821bdaff5971bef",
+    "safeflow/contracts.py": "98fa6f9db7c96d5f28cec3c7a06a1a6d879ae507576df8732164e546a9ece248",
+    "safeflow/evaluation.py": "ddaf6164bf45a0ef7ab6ffe1b5fdd94e81e6af89450f8407b2a850b2a9b7dd7a",
+    "safeflow/experiment.py": "0809d82ef41f3977c40df121d0091cae585a78d1de8a712ebc4ab98806ade75e",
+    "safeflow/features.py": "b74a994b045a8a6cde1d6aa7029e16b0d4faadb134c710ea21bbafb38f21a7f1",
+    "safeflow/research_selection.py": "28448f27eeb899b45f03a2ef5ec68f93c24458f9df6c7a2b73d6d37b9bfe5bce",
+    "scripts/phase2/quality_development.py": "2258a1c1bbe9dc1ead855e765f7e8e4adafe342a9bd68512fc6c569b0f04b5a6"
+  },
+  "status": "succeeded"
+}

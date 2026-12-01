@@ -1,0 +1,147 @@
+.live-lab-guide ol {
+  display: grid;
+  gap: 0.7rem;
+  padding-left: 1.5rem;
+  list-style: decimal;
+}
+.live-lab-start {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+  padding: 1.15rem 1.25rem;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-xl);
+  background: linear-gradient(125deg, var(--secondary), var(--background));
+}
+.live-lab-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.live-lab-steps li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.live-lab-steps li > span {
+  display: grid;
+  place-items: center;
+  flex: 0 0 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-variant-numeric: tabular-nums;
+}
+.live-lab-steps strong { font-weight: 550; }
+.live-lab-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.live-lab-nav button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  text-decoration: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.live-lab-nav button[data-primary="true"] {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 600;
+}
+.live-lab-nav button:hover { background: var(--accent); }
+.live-lab-nav button[data-primary="true"]:hover {
+  background: color-mix(in srgb, var(--primary) 90%, black);
+}
+.live-lab-nav button:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+}
+.live-lab-context {
+  min-width: 0;
+  padding: 0.8rem 1rem;
+  border-inline-start: 3px solid #a48137;
+  border-radius: var(--radius-md);
+  background: var(--muted);
+  font-size: 0.875rem;
+}
+.live-lab-quality { display: flex; align-items: start; gap: 0.6rem; }
+.live-lab-quality > svg { flex: 0 0 1.15rem; width: 1.15rem; height: 1.15rem; margin-top: 0.1rem; color: var(--primary); }
+.live-lab-guide { margin-top: 0.6rem; }
+.live-lab-guide summary { cursor: pointer; font-weight: 500; }
+.live-lab-guide-body { display: grid; gap: 0.75rem; padding-top: 0.75rem; }
+.live-lab-guide summary:focus-visible,
+.live-lab-research summary:focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; border-radius: var(--radius-md); }
+.live-lab-guide details[open] ol { margin-top: 1rem; }
+#generation-controls, #lab-analysis-comparison, #lab-analysis-sandbox, #lab-runs,
+#lab-selected-run, #lab-analysis-events { scroll-margin-top: 1rem; }
+#lab-selected-run:focus-visible,
+#lab-analysis-comparison:focus-visible,
+#lab-analysis-events:focus-visible { outline: 3px solid var(--ring); outline-offset: -3px; }
+.live-lab-research { padding: 1rem 1.25rem; border: 1px solid var(--border); border-radius: var(--radius-xl); }
+.live-lab-research summary { cursor: pointer; font-weight: 550; }
+.live-lab-research-body { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; padding-top: 1rem; }
+.live-lab-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+}
+.lab-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-block: 1rem;
+}
+.live-lab-guide a,
+.live-lab-run-timing a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.live-lab-guide .lab-caption {
+  margin-top: 1rem;
+}
+.live-lab-run-timing {
+  margin-block: 1rem;
+}
+.live-lab-run-timing dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+.live-lab-run-timing dt {
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+}
+.live-lab-run-timing dd {
+  margin: 0.25rem 0 0;
+  font-variant-numeric: tabular-nums;
+}
+.live-lab-run-timing .lab-caption {
+  margin-top: 0.75rem;
+}
+.live-lab-progress {
+  width: 100%;
+  height: 0.75rem;
+  margin-top: 1rem;
+  accent-color: var(--primary);
+}
+@media (max-width: 740px) {
+  .live-lab-steps { grid-template-columns: minmax(0, 1fr); gap: 0.55rem; }
+  .live-lab-start { padding: 1rem; }
+  .live-lab-nav button[data-primary="true"] { width: 100%; justify-content: center; white-space: normal; text-align: center; }
+}

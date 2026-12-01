@@ -1,0 +1,28 @@
+{
+  "schema": "card-c1-amendment.v1",
+  "id": "A3",
+  "time_utc": "2026-10-15T17:10:58.351508+00:00",
+  "before_study_generation": true,
+  "reason": "TDD_RED_06: latent favourite did not guarantee observable familiarity; qualification semantics repaired before any study data",
+  "effective_world_clarifications": {
+    "population": "active cards with24warmup requests, one on virtualday27",
+    "familiar_merchant": "choose from own-card merchants actually observed within30days; prefer latent favourites, fallback other previously observed merchants",
+    "large_familiar": "same observed merchant requirement; owner amount multiplier unchanged",
+    "lawful_first_merchant": "never previously observed among this card historical requests",
+    "current_and_future": "no target label or future history needed to select a lawful familiar merchant"
+  },
+  "unchanged": [
+    "component/card/evaluation counts",
+    "seeds",
+    "amount distributions",
+    "owner mode probabilities",
+    "attacker type proportions",
+    "splits",
+    "models/fitbudget",
+    "allcriteria"
+  ],
+  "regression_evidence": {
+    "red": "TDD_RED_06.txt",
+    "green": "TDD_GREEN_06.txt"
+  }
+}

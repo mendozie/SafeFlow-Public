@@ -1,0 +1,41 @@
+{
+  "date": "03-10-2026",
+  "input_sha256": "9e6686b772a592c119ff93dcf82f50c368711059f9b896cddc7df1bcb05f9daa",
+  "python": "3.13.7",
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.3",
+  "fit_count": 0,
+  "new_study_data": 0,
+  "elapsed_seconds": 0.6608249000273645,
+  "outputs": [
+    {
+      "file": "figures/NR03_EVENT_WORLD_V2_RECALL.png",
+      "bytes": 106061,
+      "sha256": "802f8e78e0bb3d71c7f4b82e8bcf494e63c6d60fb2742f212e7789944e11b7a2",
+      "dimensions": [
+        1824,
+        1408
+      ]
+    },
+    {
+      "file": "figures/NR03_EVENT_WORLD_V2_RECALL.svg",
+      "bytes": 52469,
+      "sha256": "738e74760e0b55f5c85cc92f407ddc38e06752646066686d07af0bbe53eca496"
+    },
+    {
+      "file": "figures/NR03_EVENT_WORLD_V2_PAIRED_DELTA.png",
+      "bytes": 85113,
+      "sha256": "1aa546a157708d12da7e6fbdee568dfee4f804e38ee24a3ba7527c97afbe678e",
+      "dimensions": [
+        1680,
+        1152
+      ]
+    },
+    {
+      "file": "figures/NR03_EVENT_WORLD_V2_PAIRED_DELTA.svg",
+      "bytes": 20721,
+      "sha256": "bbbab161eafd5f652a0942a330f775bb18ddd030bc89975e9479bdf308bfdefb"
+    }
+  ],
+  "script_sha256": "5c688ec11a6a5d352528b2e1dad759c7e4d1e9833773fd576d653835dbb13ff9"
+}
