@@ -1,0 +1,11 @@
+# Components in the Windows distribution
+
+SafeFlow is licensed under Apache-2.0. Its source is available from the release tag at https://github.com/mendozie/SafeFlow-Public. The installer uses Inno Setup. The Python and npm libraries, PostgreSQL and Visual C++ libraries retain their own licenses.
+
+The build records the exact SHA-256 and upstream download URL for every Python wheel in wheels.lock and every platform download in sources.lock. Python's license is installed in python/LICENSE.txt. Wheel licenses and component notices are in python/Lib/site-packages/*.dist-info. The web bundle's license report is frontend.md. Inter, Lucide/Feather and shadcn/ui notices are supplied separately. EDB's original PostgreSQL and bundled library notices are postgresql.txt and postgresql-libraries.txt.
+
+The unmodified x64 vcruntime140.dll and vcruntime140_1.dll come from the CPython embedded distribution. The unmodified msvcp140.dll and vcomp140.dll come from the scikit-learn wheel's sklearn/.libs directory. SafeFlow installs application-local copies for PostgreSQL, ICU and the scientific Python extensions. The installer presents the CPython Windows binary conditions and Microsoft's runtime terms. Copies are in Windows-distribution.txt, Visual-Cpp.txt and python/LICENSE.txt. Microsoft's redistribution terms are at https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution and https://aka.ms/VCRedistLicense.
+
+The installed Psycopg 3.3.5 Python backend loads libpq 18.7 from the adjacent postgres/bin directory. Psycopg and psycopg-pool are also installed in source form under python/Lib/site-packages. EDB's build recipes are at https://github.com/EnterpriseDB/edb-installers/tree/REL_18_7-2. This release's server/packages-win64.txt identifies GNU gettext 0.19.8 and GNU libiconv 1.19.
+
+The companion release asset SafeFlow-third-party-sources.zip includes the original GNU gettext and GNU libiconv sources, the release-pinned EDB installer recipes, and the Psycopg core and pool source distributions. Keep that asset available next to the executable when redistributing the release. Its contents and SHA-256 values are listed in corresponding-sources.lock. The EDB maintainers identify the upstream GNU sources and the change to native Windows threads in https://github.com/EnterpriseDB/edb-installers/issues/743.

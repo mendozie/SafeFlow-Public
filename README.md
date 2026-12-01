@@ -9,6 +9,7 @@
 <p align="center"><strong>Антифрод-лаборатория с симулятором мобильного банка</strong></p>
 <p align="center"><b>Русский</b> · <a href="docs/i18n/README.en.md">English</a> · <a href="docs/i18n/README.zh.md">简体中文</a> · <a href="docs/i18n/README.es.md">Español</a> · <a href="docs/i18n/README.de.md">Deutsch</a> · <a href="docs/i18n/README.fr.md">Français</a></p>
 <p align="center">
+  <a href="https://github.com/mendozie/SafeFlow-Public/releases"><kbd>Скачать для Windows</kbd></a> &nbsp;
   <a href="#start"><kbd>Запустить локально</kbd></a> &nbsp;
   <a href="https://mendozie.github.io/SafeFlow-Public/"><kbd>Открыть демо в браузере</kbd></a> &nbsp;
   <a href="#results"><kbd>Результаты</kbd></a>
@@ -35,6 +36,14 @@
 <a id="start"></a>
 
 ## Локальный запуск
+
+### Windows 11 x64
+
+Скачайте `SafeFlow-Setup-x64.exe` со страницы релизов. Мастер установит программу для вашей учётной записи и предложит открыть **SafeFlow**. При первом запуске задайте пароль для пользователя `demo`. Когда база и банк будут готовы, откроется браузер. В следующий раз запустите **SafeFlow** из меню «Пуск». После скачивания установщик и стенд работают без интернета. Бета `v0.1.0-beta.1` выпускается без цифровой подписи. [Скачать установщик и сверить SHA-256](https://github.com/mendozie/SafeFlow-Public/releases)
+
+Кнопка «Остановить стенд» завершает работу банка и его экземпляра PostgreSQL. Следующий запуск открывает прежнюю историю. Данные хранятся в `%LOCALAPPDATA%\SafeFlow`. Перед обновлением закройте окно **SafeFlow**. Чтобы попробовать B179, включите его в окне запуска, перезапустите стенд и создайте новую финансовую песочницу.
+
+### Запуск из исходников
 
 ```sh
 git clone https://github.com/mendozie/SafeFlow-Public.git

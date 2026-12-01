@@ -9,6 +9,7 @@
 <p align="center"><strong>模拟手机银行与反欺诈实验室</strong></p>
 <p align="center"><a href="../../README.md">Русский</a> · <a href="README.en.md">English</a> · <b>简体中文</b> · <a href="README.es.md">Español</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a></p>
 <p align="center">
+  <a href="https://github.com/mendozie/SafeFlow-Public/releases"><kbd>下载 Windows 版</kbd></a> &nbsp;
   <a href="#start"><kbd>本地运行</kbd></a> &nbsp;
   <a href="#demo"><kbd>体验演示</kbd></a> &nbsp;
   <a href="#results"><kbd>实验结果</kbd></a>
@@ -33,6 +34,10 @@
 <a id="start"></a>
 
 ## 本地运行
+
+**Windows 11 x64。** 从 GitHub Releases 下载 `SafeFlow-Setup-x64.exe`，为当前 Windows 用户安装，然后从开始菜单打开 SafeFlow。首次启动时，为 `demo` 账户设置密码。SafeFlow 会创建专用的 PostgreSQL 数据库，并在浏览器中打开模拟银行。安装和运行均可离线完成。首个测试版未加数字签名。[Windows 安装包和 SHA-256 校验值](https://github.com/mendozie/SafeFlow-Public/releases)
+
+**从源代码运行**
 
 需要 Python 3.14、Node.js 26.8.2、npm 和 PostgreSQL 18。启动本机 PostgreSQL，以数据库管理员身份创建专用角色和空数据库。`createuser` 会提示设置角色密码。
 

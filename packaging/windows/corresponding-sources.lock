@@ -1,0 +1,6 @@
+# SHA-256, upstream URL, preserved source archive filename.
+9c1781328238caa1685d7bc7a2e1dcf1c6c134e86b42ed554066734b621bd12f  https://ftp.gnu.org/gnu/gettext/gettext-0.19.8.tar.xz  gettext-0.19.8.tar.xz
+88dd96a8c0464eca144fc791ae60cd31cd8ee78321e67397e25fc095c4a19aa6  https://ftp.gnu.org/gnu/libiconv/libiconv-1.19.tar.gz  libiconv-1.19.tar.gz
+f1c30c23e00f22f8128a50a75eb66f9fe7d530d7e87428b19234fea5c05e52aa  https://codeload.github.com/EnterpriseDB/edb-installers/zip/13adb279132074fd3db8e9e9d29bdde9be292f5d  edb-installers-13adb279132074fd3db8e9e9d29bdde9be292f5d.zip
+d0a3d9ccf5788af054cbd745278cb02401b5c312aeaafbf2c6144460aec47da4  https://files.pythonhosted.org/packages/72/73/8fb739d0f6bba247b9b93c9840c402a4f88545be5f1d4b02b23366371c00/psycopg-3.3.5.tar.gz  psycopg-3.3.5.tar.gz
+df87b5d9d0ad7db37f6cdad4fa8ce113d250f5997f6db38e9a99192fb67f9e1d  https://files.pythonhosted.org/packages/74/5e/c0664b968b102ff68b811d999c728546c48d5c1eec03e3bbaf88c0cb4472/psycopg_pool-3.3.3.tar.gz  psycopg_pool-3.3.3.tar.gz

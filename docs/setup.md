@@ -2,6 +2,16 @@
 
 The client, analyst and research workspaces share a Django API and a PostgreSQL database. The sample accounts hold synthetic funds. Use a dedicated database on your own computer.
 
+## Windows 11 x64 installer
+
+Download `SafeFlow-Setup-x64.exe` from GitHub Releases and run it under your Windows account. Open **SafeFlow** from the Start menu and choose a password for the `demo` user. The launcher creates a private PostgreSQL instance, starts the worker and opens the bank in your default browser. The installer and the lab work offline. The `v0.1.0-beta.1` installer is unsigned. [Windows releases and checksums](https://github.com/mendozie/SafeFlow-Public/releases)
+
+Use **Открыть банк** to return to the bank and **Остановить стенд** to shut it down. If startup fails, **Открыть журнал** opens a local diagnostic log. To try B179, select the B179 checkbox, restart the stand and create a new financial sandbox.
+
+Your profile lives in `%LOCALAPPDATA%\SafeFlow`. Windows protects the database credentials for the current Windows user. Close the SafeFlow window before running an update. Installing a newer version keeps the profile, and the launcher saves a database backup in its `backups` directory before an upgrade. Uninstalling the program leaves the profile available for a later installation.
+
+The following steps apply to running SafeFlow from source.
+
 ## 1. Prepare PostgreSQL
 
 Start a local PostgreSQL 18 server listening on loopback. With the PostgreSQL client tools on your PATH, create a role and an empty database. These commands connect as the local PostgreSQL administrator and prompt for the new role's password.

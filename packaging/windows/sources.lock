@@ -1,0 +1,7 @@
+# SHA-256 from the Python release table, EDB checksum, Node SHASUMS256.txt,
+# Inno Setup release digest, and Microsoft's immutable downloads.
+90905e64a840557d8c1bc4f5b74db3d7ee85e3ffb217611cac1c7813acea4159  https://www.python.org/ftp/python/3.14.10/python-3.14.10-embed-amd64.zip
+74f3740a2e7844118857f297c2067d226f8f2b0652de96022ce54bb27cd60a79  https://get.enterprisedb.com/postgresql/postgresql-18.7-2-windows-x64-binaries.zip
+8a5a6711c3766a6e5fb74f280ba0e3551e719ce94538d901fdbd1f8f9920b3f0  https://github.com/jrsoftware/issrc/releases/download/is-7_1_1/innosetup-7.1.1-x64.exe
+cf02f5d0c06c794b84f277177d5cf3743d0924ca49f6641cd435dd7cb6ee9085  https://nodejs.org/dist/v26.8.2/node-v26.8.2-win-x64.zip
+08651651a7602fc7c0e2763de0fde1ff9f868df2780597cd1775ee9d6441c783  https://visualstudio.microsoft.com/wp-content/uploads/2025/10/Visual-C-V14-License-Redistributable_and_Runtime_ENU.docx
