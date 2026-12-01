@@ -22,7 +22,7 @@ import { mayLeaveWorkspace } from "./workspace/draft-guard"
 import PasswordSettings from "./api/PasswordSettings"
 import AuthPanel from "./api/AuthPanel"
 import { loggedOutSession } from "./api/auth-form"
-import { api, errorMessage, setExpectedActor } from "./api/http"
+import { api, ApiError, errorMessage, setExpectedActor } from "./api/http"
 import type { Session } from "./api/contracts"
 import { Button } from "@/components/ui/button"
 import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert"
@@ -43,6 +43,7 @@ const subscribe = (fn: () => void) => {
   return () => window.removeEventListener("hashchange", handle)
 }
 const getRoute = () => window.location.hash.slice(1) || "client"
+const startupRetryDelays = [1000, 2000, 4000]
 const routes = [
   "client",
   "client/credit",
@@ -56,6 +57,8 @@ export default function App() {
   useSmoothScroll()
   const [session, setSession] = useState<Session | null>(null)
   const sessionRef = useRef<Session | null>(null)
+  const [startupMessage, setStartupMessage] = useState("")
+  const [startupAttempt, setStartupAttempt] = useState(0)
   const [error, setError] = useState("")
   const [busy, setBusy] = useState(false)
   const loadSession = useCallback(async () => {
@@ -80,20 +83,52 @@ export default function App() {
     }
   }, [])
   useEffect(() => {
-    const abort = new AbortController()
-    api<Session>("/api/session/", undefined, abort.signal)
-      .then((next) => {
+    let disposed = false
+    let activeRequest: AbortController | undefined
+    let requestTimeout: number | undefined
+    let retryTimer: number | undefined
+    async function readSession(attempt: number) {
+      const request = new AbortController()
+      activeRequest = request
+      requestTimeout = window.setTimeout(() => request.abort(), 8000)
+      try {
+        const next = await api<Session>("/api/session/", undefined, request.signal)
+        if (disposed) return
         sessionRef.current = next
         setExpectedActor(next.user?.id ?? null)
         setSession(next)
-      })
-      .catch((cause) => {
-        if (!abort.signal.aborted) setError(errorMessage(cause))
-      })
-    return () => abort.abort()
-  }, [])
+      } catch (cause) {
+        if (disposed) return
+        const temporary =
+          request.signal.aborted || cause instanceof TypeError ||
+          (cause instanceof ApiError && [408, 500, 502, 503, 504].includes(cause.status))
+        if (!temporary) {
+          setStartupMessage(errorMessage(cause))
+          return
+        }
+        if (attempt === startupRetryDelays.length) {
+          setStartupMessage("Проверьте, запущен ли API SafeFlow, и повторите подключение.")
+          return
+        }
+        setStartupMessage("Сервер пока недоступен. Повторяем подключение автоматически.")
+        retryTimer = window.setTimeout(() => void readSession(attempt + 1), startupRetryDelays[attempt])
+      } finally {
+        window.clearTimeout(requestTimeout)
+        activeRequest = undefined
+      }
+    }
+    void readSession(0)
+    return () => {
+      disposed = true
+      window.clearTimeout(retryTimer)
+      window.clearTimeout(requestTimeout)
+      activeRequest?.abort()
+    }
+  }, [startupAttempt])
   useEffect(() => {
-    const onFocus = () => void loadSession()
+    const onFocus = () => {
+      if (sessionRef.current) void loadSession()
+    }
     window.addEventListener("focus", onFocus)
     return () => window.removeEventListener("focus", onFocus)
   }, [loadSession])
@@ -248,9 +283,18 @@ export default function App() {
           </Alert>
         )}
         {!session ? (
-          <p role="status">
-            {error ? "Сервис недоступен." : "Проверяем сессию…"}
-          </p>
+          startupMessage ? (
+            <Alert role="alert">
+              <AlertTitle>Подключение к банку</AlertTitle>
+              <AlertDescription>{startupMessage}</AlertDescription>
+              <Button variant="outline" onClick={() => {
+                setStartupMessage("")
+                setStartupAttempt(attempt => attempt + 1)
+              }}>
+                Повторить
+              </Button>
+            </Alert>
+          ) : <p role="status">Подключаемся к банку…</p>
         ) : !session.authenticated || !session.user ? (
           <AuthPanel
             onAuthenticated={loadSession}

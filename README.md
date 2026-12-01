@@ -34,19 +34,46 @@
 
 ## Локальный запуск
 
-Понадобятся Python 3.14, Node.js 26.8.2 с npm и PostgreSQL 18. Запустите PostgreSQL на своём компьютере. Из-под администратора PostgreSQL создайте отдельную роль и пустую базу. Команда `createuser` запросит пароль новой роли.
-
 ```sh
 git clone https://github.com/mendozie/SafeFlow-Public.git
 cd SafeFlow-Public
 ```
+
+### Проверьте окружение
+
+До установки зависимостей проверьте Python командой `py -3.14 --version` в Windows или `python3.14 --version` в Linux и macOS. Нужен Python 3.14.x. Если вы установили его отдельно и команда не найдена, вызовите этот интерпретатор по полному пути. Используйте его же для создания `.venv`.
+
+Проверьте остальные инструменты в том же терминале. В PowerShell используйте `npm.cmd` вместо `npm`, если запуск `npm.ps1` заблокирован.
+
+```sh
+node --version
+npm --version
+psql --version
+createuser --version
+createdb --version
+pg_isready -h 127.0.0.1
+```
+
+Ожидаемые версии - Node.js `v26.8.2`, npm `11.19.1` и PostgreSQL `18.x`. Если команда не найдена, установите нужную версию и добавьте каталог с исполняемыми файлами в `PATH` терминала. Для PostgreSQL это каталог `bin`. [Python](https://www.python.org/downloads/) · [Node.js](https://nodejs.org/dist/v26.8.2/) · [PostgreSQL](https://www.postgresql.org/download/)
+
+`pg_isready` должен ответить `accepting connections`. Если сервер не отвечает, запустите PostgreSQL и сверьте порт. По умолчанию стенд использует `5432`. Для другого порта, например `55432`, выполните `$env:PGPORT = '55432'` в PowerShell или `export PGPORT=55432` в Linux и macOS. Повторите проверку и задайте тот же порт в каждом терминале Python.
+
+### Подготовьте базу и запустите стенд
+
+При первом запуске создайте отдельную роль и пустую базу от имени администратора PostgreSQL. Команда `createuser` запросит пароль новой роли. Если роль `safeflow` и база `safeflow_demo` уже созданы для стенда, сразу переходите к проверке подключения.
 
 ```sh
 createuser -h 127.0.0.1 -U postgres --pwprompt safeflow
 createdb -h 127.0.0.1 -U postgres --owner=safeflow safeflow_demo
 ```
 
-Сохраните пароль роли в файле паролей PostgreSQL для `127.0.0.1:5432`, базы `safeflow_demo` и пользователя `safeflow`. В корне проекта создайте виртуальное окружение и активируйте его. [Формат файла паролей](https://www.postgresql.org/docs/18/libpq-pgpass.html)
+Сохраните пароль роли в файле `%APPDATA%\postgresql\pgpass.conf` (Windows) или `~/.pgpass` (Linux и macOS, права `0600`). Укажите хост `127.0.0.1`, порт сервера, базу `safeflow_demo` и роль `safeflow`. Проверьте, что вход проходит без запроса пароля. [Формат файла паролей PostgreSQL](https://www.postgresql.org/docs/18/libpq-pgpass.html)
+
+```sh
+psql -X -w -h 127.0.0.1 -U safeflow -d safeflow_demo -c "SELECT current_database(), current_user, current_setting('server_version') AS server_version"
+```
+
+В ответе должны быть `safeflow_demo`, `safeflow` и версия сервера `18.x`. При ошибке входа сверьте запись в файле паролей с ролью, базой и портом. После успешной проверки создайте виртуальное окружение в корне проекта.
 
 **Windows (PowerShell)**
 
@@ -54,6 +81,8 @@ createdb -h 127.0.0.1 -U postgres --owner=safeflow safeflow_demo
 py -3.14 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
+
+Если PowerShell блокирует `Activate.ps1`, во всех следующих командах из корня проекта замените `python` на `.\.venv\Scripts\python.exe`. Это работает в каждом терминале без активации окружения.
 
 **Linux / macOS**
 

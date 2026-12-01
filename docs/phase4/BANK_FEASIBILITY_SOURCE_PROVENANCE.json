@@ -27,6 +27,8 @@
     }
   ],
   "reconstruction": {
+    "required_history": "The commands below require the original development Git history. Public clones begin with a separate root commit and do not contain the producer commits or trees.",
+    "public_clone_verification": "python scripts/phase4/verify_bpf_evidence.py",
     "resolve_blob_command": "git rev-parse <producer_commit>:<logical_path>",
     "read_blob_command": "git cat-file blob <git_blob_oid>",
     "hash_input": "Git blob content bytes only; exclude the Git object header.",

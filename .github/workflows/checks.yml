@@ -19,6 +19,10 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python -m pip check
       - run: python -m pytest -q tests/phase0 tests/phase2/test_contracts_features_rules.py tests/phase2/test_generator_replay.py tests/phase2/test_invariants.py
+      - name: Verify the published research evidence
+        run: |
+          python -m pytest -q tests/phase4/test_rr02_source_archive.py tests/phase4/test_bpf_public_evidence.py
+          python scripts/phase4/verify_bpf_evidence.py
       - name: Check bank on an isolated PostgreSQL 18 database
         env:
           SAFEFLOW_DATABASE: safeflow_ci
