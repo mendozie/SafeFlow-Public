@@ -10,33 +10,32 @@ import django
 django.setup()
 
 
+async def recover(worker_app, *, seconds_since_heartbeat=10, report=print):
+    jobs = await worker_app.job_manager.get_stalled_jobs(seconds_since_heartbeat=seconds_since_heartbeat)
+    for job in jobs:
+        if not job.task_name.startswith("bank."):
+            continue
+        if job.task_name == "bank.sandbox" and job.attempts >= 3:
+            from django.utils import timezone
+
+            from bank.models import LabSandboxRun
+
+            await LabSandboxRun.objects.filter(pk=job.args["sandbox_id"], state__in=["queued", "running"]).aupdate(
+                state="failed", error="recovery_exhausted", finished_at=timezone.now(), execution_token=None,
+            )
+            report(f"Sandbox recovery exhausted for job {job.id}")
+        elif job.attempts < 3:
+            await worker_app.job_manager.retry_job(job)
+            report(f"Recovered job {job.id}")
+
+
 async def main():
     from procrastinate.contrib.django import app
 
     worker_app = app.with_connector(app.connector.get_worker_connector())
     async with worker_app.open_async():
         if "--recover" in sys.argv:
-            jobs = await worker_app.job_manager.get_stalled_jobs(seconds_since_heartbeat=10)
-            for job in jobs:
-                if not job.task_name.startswith("bank."):
-                    continue
-                if job.task_name == "bank.sandbox" and job.attempts >= 3:
-                    from django.utils import timezone
-
-                    from bank.models import LabSandboxRun
-
-                    await LabSandboxRun.objects.filter(
-                        pk=job.args["sandbox_id"], state__in=["queued", "running"]
-                    ).aupdate(
-                        state="failed",
-                        error="recovery_exhausted",
-                        finished_at=timezone.now(),
-                        execution_token=None,
-                    )
-                    print(f"Sandbox recovery exhausted for job {job.id}")
-                elif job.attempts < 3:
-                    await worker_app.job_manager.retry_job(job)
-                    print(f"Recovered job {job.id}")
+            await recover(worker_app)
         else:
             await worker_app.run_worker_async(
                 queues=["bank"],

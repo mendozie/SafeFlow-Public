@@ -9,6 +9,7 @@
 <p align="center"><strong>Laboratorio antifraude con un simulador de banca móvil</strong></p>
 <p align="center"><a href="../../README.md">Русский</a> · <a href="README.en.md">English</a> · <a href="README.zh.md">简体中文</a> · <b>Español</b> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a></p>
 <p align="center">
+  <a href="https://github.com/mendozie/SafeFlow-Public/releases"><kbd>Descargar para Windows</kbd></a> &nbsp;
   <a href="#start"><kbd>Ejecutar en local</kbd></a> &nbsp;
   <a href="#demo"><kbd>Probar la demo</kbd></a> &nbsp;
   <a href="#results"><kbd>Resultados</kbd></a>
@@ -33,6 +34,10 @@ Inicia sesión con la cuenta `demo`. La interfaz de la aplicación está en ruso
 <a id="start"></a>
 
 ## Ejecución en local
+
+**Windows 11 x64.** Descarga `SafeFlow-Setup-x64.exe` desde GitHub Releases, instálalo para tu cuenta de Windows y abre SafeFlow desde el menú Inicio. La primera vez, elige una contraseña para `demo`. SafeFlow prepara su propia base de datos PostgreSQL y abre el banco en el navegador. La instalación y el laboratorio funcionan sin conexión. La primera beta se distribuye sin firma digital. [Descargas para Windows y sumas SHA-256](https://github.com/mendozie/SafeFlow-Public/releases)
+
+**Ejecución desde el código fuente**
 
 Necesitas Python 3.14, Node.js 26.8.2 con npm y PostgreSQL 18. Inicia PostgreSQL en tu equipo. Con la cuenta de administración de PostgreSQL, crea un rol dedicado y una base de datos vacía. `createuser` te pedirá la contraseña del rol.
 

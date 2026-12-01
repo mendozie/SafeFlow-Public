@@ -9,6 +9,7 @@
 <p align="center"><strong>Fraud detection lab with a simulated mobile bank</strong></p>
 <p align="center"><a href="../../README.md">Русский</a> · <b>English</b> · <a href="README.zh.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a></p>
 <p align="center">
+  <a href="https://github.com/mendozie/SafeFlow-Public/releases"><kbd>Download for Windows</kbd></a> &nbsp;
   <a href="#start"><kbd>Run locally</kbd></a> &nbsp;
   <a href="#demo"><kbd>Try the demo</kbd></a> &nbsp;
   <a href="#results"><kbd>Results</kbd></a>
@@ -33,6 +34,10 @@ Sign in as `demo`. The application interface is in Russian.
 <a id="start"></a>
 
 ## Run locally
+
+**Windows 11 x64.** Download `SafeFlow-Setup-x64.exe` from GitHub Releases. Install it for your Windows account and open SafeFlow from the Start menu. Choose a password for `demo` on first launch. SafeFlow prepares its own PostgreSQL database and opens the bank in your browser. The installer and the lab work offline. The first beta is unsigned. [Windows releases and SHA-256 checksums](https://github.com/mendozie/SafeFlow-Public/releases)
+
+**Run from source**
 
 Install Python 3.14, Node.js 26.8.2 with npm, and PostgreSQL 18. Start PostgreSQL on your computer. As a PostgreSQL administrator, create a dedicated role and an empty database. `createuser` prompts for the role password.
 
