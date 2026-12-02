@@ -1,0 +1,5 @@
+@import "../src/index.css";
+
+/* The Pages build has a separate Vite root and shares the workspace components. */
+@source "../src/components";
+@source "../src/workspace";

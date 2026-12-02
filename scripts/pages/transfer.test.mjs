@@ -2,6 +2,24 @@ import assert from "node:assert/strict"
 import test from "node:test"
 import { createDemoBank } from "../../design/phase1/components/pages/demo-bank.ts"
 
+test("history and the analyst queue can look up the same payment after a second transfer", () => {
+  const bank = createDemoBank()
+  const first = bank.send("ivan", "5000")
+  const key = first.operations[0].receiptId
+  assert.ok(first.records?.some((item) => item.key === key))
+  bank.confirm()
+  bank.begin("ivan")
+  const second = bank.send("ivan", "7000")
+  assert.equal(second.transfer.stage, "settled")
+  assert.equal(second.assessment.priorTransfers, 1)
+  const saved = second.records.find((item) => item.key === key)
+  assert.equal(saved.operation.stage, "settled")
+  assert.equal(saved.operation.amountMinor, 500000)
+  assert.equal(saved.operation.recipient, "Иван Кузнецов")
+  assert.deepEqual(saved.assessment, { priorTransfers: 0, needsConfirmation: true })
+  assert.notEqual(key, second.operations[0].receiptId)
+})
+
 test("a first transfer of exactly 5,000 rubles reserves funds until the client confirms", () => {
   const bank = createDemoBank()
   const held = bank.send("ivan", "5000")
@@ -52,4 +70,10 @@ test("cancel releases only this transfer's reserve and preserves its screening d
   assert.equal(cancelled.transfer.available, 17230000)
   assert.deepEqual(bank.confirm(), cancelled)
   assert.equal(cancelled.assessment.needsConfirmation, true)
+  bank.begin("ivan")
+  const retry = bank.send("ivan", "5000")
+  assert.equal(retry.transfer.stage, "confirmation")
+  assert.notEqual(retry.active.key, cancelled.active.key)
+  assert.deepEqual(retry.assessment, { priorTransfers: 0, needsConfirmation: true })
+  assert.equal(retry.records.find(record => record.key === cancelled.active.key).operation.stage, "cancelled")
 })
