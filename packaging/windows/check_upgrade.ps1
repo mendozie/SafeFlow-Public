@@ -21,19 +21,29 @@ try {
     # A batch logon gives Inno Setup a window station and the account's own profile and TEMP.
     $argsLine = '/d /c ""{0}" -X utf8 -B check_upgrade.py previous.exe current.exe "%LOCALAPPDATA%\SafeFlowUpgradeTest" > smoke.log 2>&1"' -f (Get-Command python.exe).Source
     $action = New-ScheduledTaskAction -Execute $env:ComSpec -Argument $argsLine -WorkingDirectory $stage
+    wevtutil sl Microsoft-Windows-TaskScheduler/Operational /e:true
+    $start = Get-Date
     $task = Register-ScheduledTask -TaskName $name -Action $action -User "$env:COMPUTERNAME\$name" -Password $secret -RunLevel Limited
     Start-ScheduledTask -TaskName $name
+    $log = Join-Path $stage 'smoke.log'
+    $launchDeadline = [DateTime]::UtcNow.AddMinutes(1)
     $deadline = [DateTime]::UtcNow.AddMinutes(15)
     do {
         Start-Sleep -Seconds 2
         $info = Get-ScheduledTaskInfo -TaskName $name
         $state = (Get-ScheduledTask -TaskName $name).State
-        if ([DateTime]::UtcNow -gt $deadline) {
+        $now = [DateTime]::UtcNow
+        $started = (Get-Item -LiteralPath $log -ErrorAction SilentlyContinue).Length -gt 0
+        if ($now -gt $deadline -or ($now -gt $launchDeadline -and !$started)) {
+            if (Test-Path -LiteralPath $log) { Get-Content -LiteralPath $log }
+            $filter = @{LogName='Microsoft-Windows-TaskScheduler/Operational'; StartTime=$start}
+            Get-WinEvent -FilterHashtable $filter -ErrorAction SilentlyContinue |
+                Where-Object { $_.Properties.Value -contains "\$name" } |
+                Select-Object -First 12 TimeCreated, Id, Message | Format-List
             Stop-ScheduledTask -TaskName $name
-            throw 'Installed upgrade check timed out'
+            throw ('Installed upgrade check timed out. State={0}, last run={1}, result=0x{2:X8}' -f $state, $info.LastRunTime, $info.LastTaskResult)
         }
     } while ($info.LastRunTime.Year -lt 2000 -or $state -in 'Running', 'Queued')
-    $log = Join-Path $stage 'smoke.log'
     if (Test-Path -LiteralPath $log) { Get-Content -LiteralPath $log }
     if ($info.LastTaskResult -ne 0) { throw "Installed upgrade check exited with status $($info.LastTaskResult)" }
     if (!(Select-String -LiteralPath $log -Pattern '^Verified installed upgrade,' -Quiet)) { throw 'Missing upgrade verification result' }

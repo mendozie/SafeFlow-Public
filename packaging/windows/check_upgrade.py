@@ -208,11 +208,16 @@ def main():
     work.mkdir(parents=True, exist_ok=False)
     target, profile = work / "install", work / "profile"
     password = secrets.token_urlsafe(32)
+    print("Installing previous release under a standard user", flush=True)
     install(args.previous.resolve(strict=True), target)
+    print("Creating transfer, case and worker results", flush=True)
     before = run_bank(target, profile, password, fresh=True, check_binding=False, create=True)
+    print("Installing current release over the previous release", flush=True)
     install(args.current.resolve(strict=True), target)
+    print("Checking fresh profile and origin binding", flush=True)
     run_bank(target, work / "new-profile", secrets.token_urlsafe(32), fresh=True, check_binding=True)
-    for _ in range(2):
+    for attempt in range(1, 3):
+        print(f"Checking upgraded profile on start {attempt}", flush=True)
         after = run_bank(target, profile, password, fresh=False, check_binding=True, previous=before)
         changed = [key for key in before if before[key] != after[key]]
         if changed:
