@@ -69,12 +69,24 @@ jobs:
             Copy-Item "$build/$name", "$build/$name.sha256" -Destination dist
           }
       - name: Check installation, upgrade and restart with an isolated Windows profile
+        id: smoke
         if: env.SOURCE_TAG == 'v0.1.0-beta.2' || (env.SOURCE_TAG == '' && !inputs.source_tag)
         run: |
           $previous = Join-Path $env:RUNNER_TEMP 'SafeFlow-beta1.exe'
           Invoke-WebRequest 'https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe' -OutFile $previous
           if ((Get-FileHash $previous).Hash -ne 'd383fc2b6222b5fcb425468b3cdfacd8931650618aaea53bb09aa2a1b1185cf8') { throw 'Previous installer checksum differs' }
           python -B "$env:TOOLING/packaging/windows/check_upgrade.py" "$previous" dist/SafeFlow-Setup-x64.exe "$env:RUNNER_TEMP/safeflow-upgrade"
+      - name: Diagnose installed PostgreSQL initialization on a failed smoke test
+        if: failure() && steps.smoke.outcome == 'failure'
+        run: |
+          $work = Join-Path $env:RUNNER_TEMP 'safeflow-upgrade'
+          $initdb = Join-Path $work 'install/postgres/bin/initdb.exe'
+          if (Test-Path -LiteralPath $initdb) {
+            $env:LC_ALL = 'C'
+            $env:LANG = 'C'
+            [Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(32)) |
+              & $initdb -D "$work/profile/SafeFlow/diagnostic-pgdata" -U safeflow_owner -A scram-sha-256 -E UTF8 --locale=C --pwfile=- --no-sync
+          }
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: SafeFlow-Windows-x64
