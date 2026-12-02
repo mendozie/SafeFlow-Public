@@ -84,7 +84,8 @@ def test_uncertainty_resamples_cases_and_keeps_undefined_precision_visible():
 
 
 def test_supervisor_owns_descendants_after_worker_exit(tmp_path):
-    import json
+    import _winapi
+    import os
     import sys
 
     import psutil
@@ -94,37 +95,53 @@ def test_supervisor_owns_descendants_after_worker_exit(tmp_path):
     for exit_code in (0, 3):
         output = tmp_path / str(exit_code)
         output.mkdir()
-        pid_file = output / "descendant.json"
-        descendant = (
-            "import json,os,time,psutil; from pathlib import Path; "
-            f"Path({str(pid_file)!r}).write_text(json.dumps([os.getpid(),psutil.Process().create_time()])); "
-            "time.sleep(20)"
-        )
+        handle_file = output / "descendant.handle"
+        # A handle acquired while the sleeper is alive identifies that exact process even after PID reuse.
+        descendant = f"""
+import _winapi as win
+import time
+from pathlib import Path
+
+observer = win.OpenProcess(win.PROCESS_DUP_HANDLE, False, {os.getpid()})
+process = win.GetCurrentProcess()
+try:
+    handle = win.DuplicateHandle(process, process, observer, win.SYNCHRONIZE | 0x0001, False)  # PROCESS_TERMINATE
+finally:
+    win.CloseHandle(observer)
+pending = Path({str(handle_file.with_suffix(".tmp"))!r})
+pending.write_text(str(handle))
+pending.replace({str(handle_file)!r})
+time.sleep(20)
+"""
         command = (
             "import subprocess,sys,time; from pathlib import Path; "
             f"subprocess.Popen([sys.executable,'-c',{descendant!r}]); "
-            f"p=Path({str(pid_file)!r}); "
+            f"p=Path({str(handle_file)!r}); "
             "\nwhile not p.exists(): time.sleep(0.01)\n"
             f"time.sleep({0 if exit_code == 0 else 0.5}); raise SystemExit({exit_code})"
         )
         before = psutil.Process().cpu_affinity()
-        owned = None
         try:
             result = supervise(output, [sys.executable, "-c", command])
-            pid, created = json.loads(pid_file.read_text())
-            try:
-                candidate = psutil.Process(pid)
-                if candidate.create_time() == created:
-                    owned = candidate
-            except psutil.NoSuchProcess:
-                pass
-            assert owned is None or not owned.is_running(), "supervisor leaked its descendant"
+            handle = int(handle_file.read_text())
+            assert _winapi.WaitForSingleObject(handle, 0) == _winapi.WAIT_OBJECT_0, "descendant still executing"
             assert result["status"] == "incomplete"
+            assert result["descendants_after_worker_exit"]
+            assert result["monitor_error"] is None
             assert psutil.Process().cpu_affinity() == before
         finally:
-            if owned is not None and owned.is_running():
-                owned.kill()
-                owned.wait(timeout=5)
+            if handle_file.exists():
+                handle = int(handle_file.read_text())
+                try:
+                    if _winapi.WaitForSingleObject(handle, 0) == _winapi.WAIT_TIMEOUT:
+                        try:
+                            _winapi.TerminateProcess(handle, 1)
+                        except PermissionError:
+                            # TerminateProcess can deny a second termination while the first is still pending.
+                            pass
+                        assert _winapi.WaitForSingleObject(handle, 5000) == _winapi.WAIT_OBJECT_0
+                finally:
+                    _winapi.CloseHandle(handle)
 
 
 def test_monitor_failure_terminates_job_and_restores_supervisor_affinity(tmp_path, monkeypatch):
