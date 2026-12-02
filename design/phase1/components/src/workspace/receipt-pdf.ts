@@ -15,7 +15,10 @@ async function loadAssets(): Promise<ReceiptAssets> {
       new URL("../../../workspace/assets/Inter-variable.ttf", import.meta.url)
     ),
     fetchBytes(
-      new URL("/assets/receipt-handwritten.png", window.location.href)
+      new URL(
+        import.meta.env.BASE_URL + "assets/receipt-handwritten.png",
+        window.location.href
+      )
     ),
   ])
   return { font, handwriting }

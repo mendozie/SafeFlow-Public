@@ -1,11 +1,18 @@
 import { readFileSync } from "node:fs"
+import { fileURLToPath } from "node:url"
+import tailwindcss from "@tailwindcss/vite"
 import react from "@vitejs/plugin-react"
 import { defineConfig } from "vite"
 
 export default defineConfig({
   base: "./",
+  publicDir: "../public",
+  resolve: {
+    alias: { "@": fileURLToPath(new URL("../src", import.meta.url)) },
+  },
   plugins: [
     react(),
+    tailwindcss(),
     {
       name: "safeflow-notices",
       generateBundle() {
@@ -13,6 +20,7 @@ export default defineConfig({
           "../../../../NOTICE",
           "../../../../LICENSE",
           "../../../../licenses/Lucide.txt",
+          "../SHADCN-LICENSE.md",
           "../../workspace/assets/OFL-Inter.txt",
         ].map((file) => readFileSync(new URL(file, import.meta.url), "utf8"))
         this.emitFile({
