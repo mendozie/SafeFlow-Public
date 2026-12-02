@@ -16,8 +16,8 @@ from pathlib import Path
 
 from verify import app_files, digest, verify
 
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = Path(os.environ.get("SAFEFLOW_BUILD_SOURCE", Path(__file__).resolve().parents[2])).resolve(strict=True)
+HERE = ROOT / "packaging/windows"
 BUILD = ROOT / ".local/desktop-beta1/build"
 CACHE = BUILD / "downloads"
 
@@ -169,7 +169,7 @@ await build({...config,configFile:false,build:{...config.build,license:true,sour
 
 def application(stage):
     app = stage / "app"
-    for name in app_files():
+    for name in app_files(HERE / "app-files.txt"):
         source = (ROOT / name).resolve(strict=True)
         if not source.is_relative_to(ROOT):
             raise ValueError(f"Application input outside the repository: {name}")
@@ -230,7 +230,7 @@ def main():
     run(archives[2], "/VERYSILENT", "/CURRENTUSER", "/NOICONS", "/SP-",
         "/SUPPRESSMSGBOXES", "/NORESTART", "/PORTABLE=1", f"/DIR={inno}")
     shutil.copyfile(inno / "license.txt", stage / "licenses/InnoSetup.txt")
-    verify(stage)
+    verify(stage, ROOT)
     env = dict(os.environ, PATH=str(Path(os.environ["SystemRoot"]) / "System32"),
                DJANGO_SETTINGS_MODULE="desktop.settings", SAFEFLOW_DESKTOP_DATA=str(work / "smoke-data"),
                SAFEFLOW_SECRET_KEY=secrets.token_urlsafe(64))
