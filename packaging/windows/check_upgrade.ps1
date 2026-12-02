@@ -1,6 +1,9 @@
 param([Parameter(Mandatory)][string]$Previous, [Parameter(Mandatory)][string]$Current)
 
 $ErrorActionPreference = 'Stop'
+if ($env:RUNNER_ENVIRONMENT -ne 'github-hosted' -or $env:GITHUB_RUN_ID -notmatch '^\d+$') {
+    throw 'This account and policy setup requires a disposable GitHub-hosted runner'
+}
 # The hosted runner is elevated. Exercise the per-user installer, DPAPI and PostgreSQL under a standard account.
 $name = "sfqa$env:GITHUB_RUN_ID"
 $stage = Join-Path $env:PUBLIC "safeflow-upgrade-$env:GITHUB_RUN_ID"
@@ -18,6 +21,24 @@ try {
     }
     icacls $stage /grant "*$($account.SID):(OI)(CI)M" | Out-Null
     if ($LASTEXITCODE) { throw 'Could not grant the test account access to its scratch directory' }
+    # Register-ScheduledTask does not grant batch logon on the hosted image. Preserve its other principals and deny rules.
+    $currentPolicy = Join-Path $env:RUNNER_TEMP 'safeflow-user-rights.inf'
+    secedit /export /cfg $currentPolicy /areas USER_RIGHTS /quiet
+    if ($LASTEXITCODE) { throw 'Could not read the runner logon policy' }
+    $rights = Get-Content -LiteralPath $currentPolicy
+    $denied = (($rights -match '^SeDenyBatchLogonRight\s*=') -replace '^.*?=\s*','') -split '\s*,\s*' | Where-Object { $_ }
+    # This local account authenticates as a member of Users, Everyone and Authenticated Users in a batch logon.
+    $principalSids = @($account.SID.Value, $users.SID.Value, 'S-1-1-0', 'S-1-5-3', 'S-1-5-11', 'S-1-5-113')
+    if ($denied | Where-Object { $_.TrimStart('*') -in $principalSids }) { throw 'Batch logon is denied for the test account' }
+    $allow = (($rights -match '^SeBatchLogonRight\s*=') -replace '^.*?=\s*','') -split '\s*,\s*' | Where-Object { $_ }
+    if (!($allow | Where-Object { $_.TrimStart('*') -in $principalSids })) {
+        $grant = Join-Path $env:RUNNER_TEMP 'safeflow-batch-grant.inf'
+        $db = Join-Path $env:RUNNER_TEMP 'safeflow-batch.sdb'
+        @('[Unicode]', 'Unicode=yes', '[Version]', 'signature="$CHICAGO$"', 'Revision=1', '[Privilege Rights]',
+          ('SeBatchLogonRight = ' + ((@($allow) + "*$($account.SID)") -join ','))) | Set-Content -LiteralPath $grant -Encoding Unicode
+        secedit /configure /db $db /cfg $grant /areas USER_RIGHTS /quiet
+        if ($LASTEXITCODE) { throw 'Could not grant batch logon to the test account' }
+    }
     # A batch logon gives Inno Setup a window station and the account's own profile and TEMP.
     $argsLine = '/d /c ""{0}" -X utf8 -B check_upgrade.py previous.exe current.exe "%LOCALAPPDATA%\SafeFlowUpgradeTest" > smoke.log 2>&1"' -f (Get-Command python.exe).Source
     $action = New-ScheduledTaskAction -Execute $env:ComSpec -Argument $argsLine -WorkingDirectory $stage
