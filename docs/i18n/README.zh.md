@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/mendozie/SafeFlow-Public/releases"><kbd>下载 Windows 版</kbd></a> &nbsp;
   <a href="#start"><kbd>本地运行</kbd></a> &nbsp;
-  <a href="#demo"><kbd>体验演示</kbd></a> &nbsp;
+  <a href="https://mendozie.github.io/SafeFlow-Public/"><kbd>体验演示</kbd></a> &nbsp;
   <a href="#results"><kbd>实验结果</kbd></a>
 </p>
 
@@ -23,7 +23,9 @@
 
 ## 跟踪一笔转账
 
-使用演示账号 `demo` 登录。应用界面使用俄语。
+打开[浏览器演示](https://mendozie.github.io/SafeFlow-Public/)，在 «Переводы»（转账）中选择收款人并发起一笔测试转账。通过回执可以进入分析员工作区，查看同一笔交易以及系统作出判断的原因。你还可以查看信用卡账单，或在实验室中比较不同的检测器。演示无需注册，刷新页面后会恢复初始状态。
+
+要在本地安装的 SafeFlow 中完成以下步骤，请使用 `demo` 账户登录。界面语言为俄语。
 
 1. 打开 «Мой банк»（客户），选择收款人并发起一笔小额转账。付款完成后可以查看回执。如果需要确认，相应金额会暂时冻结。
 2. 打开 «Аналитик»（分析），按姓名搜索收款人，再根据金额打开刚才的转账。在交易详情中查看付款状态、评估时已知的信息和操作记录。
@@ -35,23 +37,46 @@
 
 ## 本地运行
 
-**Windows 11 x64。** 从 GitHub Releases 下载 `SafeFlow-Setup-x64.exe`，为当前 Windows 用户安装，然后从开始菜单打开 SafeFlow。首次启动时，为 `demo` 账户设置密码。SafeFlow 会创建专用的 PostgreSQL 数据库，并在浏览器中打开模拟银行。安装和运行均可离线完成。首个测试版未加数字签名。[Windows 安装包和 SHA-256 校验值](https://github.com/mendozie/SafeFlow-Public/releases)
+**Windows 11 x64。** 下载 [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe)，用当前 Windows 账户运行。安装包自带 Python、PostgreSQL 和银行界面。从开始菜单打开 SafeFlow，首次启动时为 `demo` 账户设置密码。SafeFlow 会自动配置数据库，并在浏览器中打开模拟银行。测试版 `v0.1.0-beta.1` 未加数字签名。[版本说明](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.1) · [SHA-256 校验值](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe.sha256)
+
+点击 «Остановить стенд» 可停止运行，历史记录保存在 `%LOCALAPPDATA%\SafeFlow` 中。更新前请先关闭 SafeFlow 窗口。如需试用 B179，请在启动窗口中勾选对应选项，重启后创建一个新的金融沙盒。
 
 **从源代码运行**
 
-需要 Python 3.14、Node.js 26.8.2、npm 和 PostgreSQL 18。启动本机 PostgreSQL，以数据库管理员身份创建专用角色和空数据库。`createuser` 会提示设置角色密码。
+需要 Python 3.14.x、Node.js 26.8.2、npm 和 PostgreSQL 18。在 Windows 上运行 `py -3.14 --version` 检查 Python 版本，在 Linux 或 macOS 上运行 `python3.14 --version`。
 
 ```sh
 git clone https://github.com/mendozie/SafeFlow-Public.git
 cd SafeFlow-Public
 ```
 
+启动 PostgreSQL，并在同一个终端中检查以下工具。如果 PowerShell 阻止运行 `npm.ps1`，请使用 `npm.cmd`。
+
+```sh
+node --version
+npm --version
+psql --version
+createuser --version
+createdb --version
+pg_isready -h 127.0.0.1
+```
+
+当 `pg_isready` 显示 `accepting connections` 后，以 PostgreSQL 管理员身份创建专用角色和空数据库。如果端口不是默认的 `5432`，请在当前终端和两个后端终端中设置 `PGPORT`。`createuser` 会提示你为新角色设置密码。
+
+如果已为本项目创建角色和数据库，可跳过下面两条创建命令，直接检查连接。
+
 ```sh
 createuser -h 127.0.0.1 -U postgres --pwprompt safeflow
 createdb -h 127.0.0.1 -U postgres --owner=safeflow safeflow_demo
 ```
 
-在 PostgreSQL 密码文件中添加 `127.0.0.1:5432`、数据库 `safeflow_demo`、用户 `safeflow` 对应的密码。从仓库根目录创建并激活虚拟环境。 [密码文件格式](https://www.postgresql.org/docs/18/libpq-pgpass.html)
+将主机 `127.0.0.1`、实际端口、数据库 `safeflow_demo`、角色 `safeflow` 及其密码写入 [PostgreSQL 密码文件](https://www.postgresql.org/docs/18/libpq-pgpass.html)。运行以下命令，检查能否在无需手动输入密码的情况下连接数据库。
+
+```sh
+psql -X -w -h 127.0.0.1 -U safeflow -d safeflow_demo -c "SELECT current_database(), current_user, current_setting('server_version') AS server_version"
+```
+
+结果应显示 `safeflow_demo`、`safeflow` 以及服务器版本 `18.x`。然后在仓库根目录创建并激活虚拟环境。
 
 **Windows (PowerShell)**
 
@@ -59,6 +84,8 @@ createdb -h 127.0.0.1 -U postgres --owner=safeflow safeflow_demo
 py -3.14 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
+
+如果 PowerShell 阻止激活虚拟环境，请在两个后端终端中使用 `.\.venv\Scripts\python.exe` 代替 `python`。
 
 **Linux / macOS**
 
@@ -82,7 +109,7 @@ python -m bank.demo init
 | 2 · Worker | `python -m bank.demo worker` |
 | 3 · 网页界面 | `cd design/phase1/components` → `npm ci` → `npm run dev` |
 
-服务启动后打开 [SafeFlow](http://127.0.0.1:8790/). [数据库配置、端口、B179 和安装验证](../../docs/setup.md)
+服务启动后即可打开 [SafeFlow](http://127.0.0.1:8790/)。[数据库配置、端口、B179 与安装验证（英文）](../../docs/setup.md)
 
 <a id="results"></a>
 
