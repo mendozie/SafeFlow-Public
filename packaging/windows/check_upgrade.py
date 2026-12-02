@@ -1,6 +1,7 @@
 """Install two releases on an ephemeral Windows runner and verify the saved bank."""
 
 import argparse
+import ctypes
 import http.cookiejar
 import json
 import os
@@ -197,8 +198,11 @@ def main():
     parser.add_argument("current", type=Path)
     parser.add_argument("work", type=Path)
     args = parser.parse_args()
+    if ctypes.windll.shell32.IsUserAnAdmin():
+        raise RuntimeError("The Windows installation smoke test requires a standard user")
     work = args.work.resolve()
     work.mkdir(parents=True, exist_ok=False)
+    os.environ.update(TEMP=str(work), TMP=str(work))
     target, profile = work / "install", work / "profile"
     password = secrets.token_urlsafe(32)
     install(args.previous.resolve(strict=True), target)
