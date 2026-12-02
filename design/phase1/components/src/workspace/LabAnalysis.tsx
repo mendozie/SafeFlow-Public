@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import ObservedGraphView from "./ObservedGraphView"
 import { labFailureMessage } from "../api/lab-messages"
 import { ApiError, api, errorMessage } from "../api/http"
+import { bankFetch } from "../api/origin-key"
 import { analysisQuery } from "../api/lab-analysis-query"
 import { latestRequest } from "../api/latest-request"
 import { buildLabReport } from "../api/lab-report"
@@ -629,6 +630,21 @@ export default function LabAnalysis({
     ? `/api/lab/runs/${left}/events/?export=csv${query ? `&${query}` : ""}`
     : ""
   const sandboxStorageKey = `safeflow.lab.sandbox:${userId}:${left}`
+  async function downloadEvents() {
+    if (!exportUrl) return
+    try {
+      const response = await bankFetch(exportUrl)
+      if (!response.ok) throw new Error("Не удалось скачать CSV. Проверьте сессию и повторите запрос.")
+      const url = URL.createObjectURL(await response.blob())
+      const link = document.createElement("a")
+      link.href = url
+      link.download = `lab-${left}-events.csv`
+      link.click()
+      window.setTimeout(() => URL.revokeObjectURL(url), 1000)
+    } catch (cause) {
+      setError(errorMessage(cause))
+    }
+  }
   const restoreSandboxInputs = useCallback((job: SandboxJob) => {
     sandboxDraftRevision.current += 1
     const config = job.config
@@ -1640,9 +1656,9 @@ export default function LabAnalysis({
               с сохранённым решением правил.
             </p>
             <div className="lab-analysis-actions">
-              <a className="lab-analysis-export" href={exportUrl} download>
+              <button type="button" className="lab-analysis-export" disabled={!exportUrl} onClick={downloadEvents}>
                 Скачать CSV текущего среза
-              </a>
+              </button>
               <Button
                 variant="outline"
                 disabled={offset === 0}

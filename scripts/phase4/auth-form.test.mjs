@@ -19,6 +19,17 @@ test('a failed session read asks for another read and a failed payment preserves
   assert.deepEqual(methods, ['GET', 'POST'])
 })
 
+test('auth form displays how long to wait and why registration is closed', async t => {
+  for (const [status, error, detail] of [
+    [429, 'too_many_attempts', 'Слишком много попыток. Попробуйте снова через 18 с.'],
+    [403, 'registration_unavailable', 'Самостоятельная регистрация на этом стенде закрыта.'],
+  ]) {
+    const fetch = t.mock.method(globalThis, 'fetch', async () => Response.json({error, detail}, {status}))
+    await assert.rejects(api('/api/register/', {}), cause => cause.code === error && cause.message === detail)
+    fetch.mock.restore()
+  }
+})
+
 test('registration requires matching passwords, while login preserves a password verbatim', () => {
   assert.deepEqual(form.authFieldErrors('login', { username: ' demo ', password: ' pass ', confirmation: '' }), {})
   assert.deepEqual(form.authFieldErrors('register', { username: 'new-client', password: 'ComplexPass42!', confirmation: 'different' }), { confirmation: 'Пароли не совпадают.' })

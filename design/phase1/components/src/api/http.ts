@@ -1,4 +1,5 @@
 import { labMessages } from "./lab-messages.ts"
+import { bankFetch } from "./origin-key.ts"
 
 export class ApiError extends Error {
   status: number
@@ -46,9 +47,8 @@ export async function apiResponse<T>(
           ?.split("=")
           .slice(1)
           .join("=") ?? "")
-  const response = await fetch(path, {
+  const response = await bankFetch(path, {
     method: requestMethod,
-    credentials: "same-origin",
     signal,
     headers: {
       Accept: "application/json",
@@ -77,6 +77,9 @@ export async function apiResponse<T>(
           : typeof data?.[0] === "string"
             ? data[0]
             : ""
+    if (typeof data?.detail === "string" && ["too_many_attempts", "registration_unavailable"].includes(data.error)) {
+      throw new ApiError(response.status, data.detail, data.error)
+    }
     throw new ApiError(
       response.status,
       messages[detail] ??

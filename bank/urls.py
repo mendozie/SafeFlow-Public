@@ -18,6 +18,7 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
 from bank.analyst import urlpatterns as analyst_urls
+from bank.auth_limits import limit_auth_attempts
 from bank.b179_explanation import explanation_view
 from bank.credit_analyst import urlpatterns as credit_analyst_urls
 from bank.credit_api import urlpatterns as credit_urls
@@ -187,6 +188,8 @@ def session_data(request):
 @csrf_protect
 @require_http_methods(["POST"])
 def login(request):
+    if response := limit_auth_attempts("login", 10, 60):
+        return response
     try:
         data = json.loads(request.body)
         username, password = data["username"], data["password"]
@@ -205,6 +208,8 @@ def login(request):
 @csrf_protect
 @require_http_methods(["POST"])
 def register(request):
+    if response := limit_auth_attempts("register", 5, 300):
+        return response
     if request.user.is_authenticated:
         return JsonResponse({"error": "already_authenticated", "detail": "Сначала выйдите из текущего аккаунта."}, status=409)
     try:

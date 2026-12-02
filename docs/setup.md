@@ -4,13 +4,15 @@ The client, analyst and research workspaces share a Django API and a PostgreSQL 
 
 ## Windows 11 x64 installer
 
-Download [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe) and run it under your Windows account. The installer includes Python, PostgreSQL, the bank interface, the worker and B179. Open **SafeFlow** from the Start menu and choose a password for the `demo` user. The launcher creates a private PostgreSQL instance, starts the worker and opens the bank in your default browser.
+Download [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.2/SafeFlow-Setup-x64.exe) and run it under your Windows account. The installer includes Python, PostgreSQL, the bank interface, the worker and B179. Open **SafeFlow** from the Start menu and choose a password for the `demo` user. The launcher creates a private PostgreSQL instance, starts the worker and opens the bank in your default browser.
 
-The `v0.1.0-beta.1` installer is unsigned. To verify the download, open PowerShell in the folder containing the EXE and compare the following command’s output with the published SHA-256 checksum. This release was tested under a standard account on Windows 11 x64, build 26300, with the internet connection active. [SHA-256 checksum](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe.sha256) · [Release notes and test results](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.1)
+The `v0.1.0-beta.2` installer is unsigned. To verify the download, open PowerShell in the folder containing the EXE and compare the following command’s output with the published SHA-256 checksum. The release notes list the installation and upgrade checks for this build. [SHA-256 checksum](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.2/SafeFlow-Setup-x64.exe.sha256) · [Release notes and test results](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.2)
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\SafeFlow-Setup-x64.exe
 ```
+
+With GitHub CLI installed, verify the installer’s build provenance with `gh attestation verify SafeFlow-Setup-x64.exe --repo mendozie/SafeFlow-Public`. To close self-registration on a Windows stand, set `SAFEFLOW_REGISTRATION_ENABLED=0` in the environment before starting the launcher.
 
 Use **Открыть банк** to return to the bank and **Остановить стенд** to shut it down. If startup fails, **Открыть журнал** opens a local diagnostic log. To try B179, select the B179 checkbox, restart the stand and create a new financial sandbox.
 
@@ -18,7 +20,7 @@ Your profile lives in `%LOCALAPPDATA%\SafeFlow`. Windows protects the database c
 
 ## Before running from source
 
-Use Python 3.14.x, Node.js 26.8.2 with npm, and PostgreSQL 18. Check Python with `py -3.14 --version` on Windows or `python3.14 --version` on Linux and macOS. Start PostgreSQL and check the remaining tools in the same terminal. If PowerShell blocks `npm.ps1`, use `npm.cmd` for the npm commands in this guide.
+Use Python 3.14.10, Node.js 26.8.2 with npm, and PostgreSQL 18. Check Python with `py -3.14 --version` on Windows or `python3.14 --version` on Linux and macOS. Start PostgreSQL and check the remaining tools in the same terminal. If PowerShell blocks `npm.ps1`, use `npm.cmd` for the npm commands in this guide.
 
 ```sh
 node --version
@@ -50,7 +52,7 @@ The result should show `safeflow_demo`, `safeflow` and server version `18.x`. To
 
 ## 2. Install the backend
 
-Use Python 3.14. The checked runtime is Python 3.14.7. From the repository root, create a virtual environment and activate it in each backend terminal.
+Use Python 3.14.10 for the source setup. From the repository root, create a virtual environment and activate it in each backend terminal.
 
 ```powershell
 # Windows PowerShell
@@ -71,7 +73,15 @@ python -m pip install -r requirements.txt
 python -m bank.demo init
 ```
 
-Initialization applies migrations and asks for a password for the synthetic users. Use a unique password of at least 10 characters. Sign in as `demo` to explore all three workspaces. Running `init` again preserves existing accounts, passwords and balances. The launcher creates a random Django signing key in the ignored `.local/demo-secret` on first initialization. Keep this file private. You can provide a persistent random `SAFEFLOW_SECRET_KEY` of at least 50 characters in the backend process environment instead.
+Initialization applies migrations and asks for the password of the `demo` user. Choose a unique password of at least 10 characters. This account can open all three workspaces. Each of the four other seeded users receives a separate random password. To choose a password for one on first initialization, set the corresponding `SAFEFLOW_SEED_PASSWORD_ALICE`, `_BOB`, `_ANALYST` or `_RESEARCHER` variable (each name starts with `SAFEFLOW_SEED_PASSWORD`). The source launcher creates a signing key for this checkout in your user profile. The server and worker reuse the key on restart. On Windows, the key lives under `%LOCALAPPDATA%\SafeFlow-Source\installations`. On Linux and macOS, the launcher uses `$XDG_DATA_HOME/SafeFlow/installations` or `~/.local/share/SafeFlow/installations`.
+
+After upgrading from a version that used `.local/demo-secret`, restart all backend processes and sign in again. The launcher leaves the old file in place and generates a new private key. Existing accounts, balances and passwords are preserved. For an explicitly configured key, set `SAFEFLOW_SECRET_KEY` to the same random value of at least 50 characters in every backend process.
+
+When upgrading an older source installation, run `python -m bank.demo init` and enter its original shared password, including when you have since changed the password for `demo`. For unattended upgrades, pass the old value in `SAFEFLOW_LEGACY_SEED_PASSWORD`. The command rotates only matching passwords on the four other verified seeded accounts and reports the count. It preserves the current `demo` password, individual passwords, balances and history on every run. If the original shared password is unknown, the command cannot identify those hashes. An administrator can set each affected role's password interactively with Django's `changepassword` command using the same bank and settings.
+
+The local bank accepts ten login submissions per 60 seconds and five registration submissions per 300 seconds, across all usernames and sessions. A full window returns HTTP 429 with the remaining wait in `Retry-After`. To close self-registration, set `SAFEFLOW_REGISTRATION_ENABLED=0` in the backend environment before starting the API. Read-only mode always closes registration.
+
+The optional historical `BankLoginContextTests` and `BankAtoManualContractTests` run on an isolated, fresh database. To exercise their fixtures with the current browser session contract, keep the probe's original isolation parameters and use `--testrunner=scripts.phase4.origin_probe_runner.OriginProbeRunner`. The archived measurements describe the original sources.
 
 ## 3. Start the API, worker and interface
 

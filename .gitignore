@@ -1,5 +1,6 @@
 # Private runtime, credentials and database exports
 .local/
+/.codex-remote-attachments/
 .env
 .env.*
 !.env.example

@@ -39,7 +39,7 @@
 
 ### Windows 11 x64
 
-Скачайте [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe) и запустите его под своей учётной записью Windows. В установщик уже входят Python, PostgreSQL и банковский интерфейс. Откройте **SafeFlow** из меню «Пуск» и при первом запуске задайте пароль для пользователя `demo`. Стенд сам подготовит базу и откроет банк в браузере. Бета `v0.1.0-beta.1` выпущена без цифровой подписи. [Описание и проверка выпуска](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.1) · [Контрольная сумма SHA-256](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe.sha256)
+Скачайте [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.2/SafeFlow-Setup-x64.exe) и запустите его под своей учётной записью Windows. В установщик уже входят Python, PostgreSQL и банковский интерфейс. Откройте **SafeFlow** из меню «Пуск» и при первом запуске задайте пароль для пользователя `demo`. Стенд сам подготовит базу и откроет банк в браузере. Бета `v0.1.0-beta.2` выпущена без цифровой подписи. [Описание и проверка выпуска](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.2) · [Контрольная сумма SHA-256](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.2/SafeFlow-Setup-x64.exe.sha256)
 
 Кнопка «Остановить стенд» завершает работу банка и его экземпляра PostgreSQL. Следующий запуск открывает прежнюю историю. Данные хранятся в `%LOCALAPPDATA%\SafeFlow`. Перед обновлением закройте окно **SafeFlow**. Чтобы попробовать B179, включите его в окне запуска, перезапустите стенд и создайте новую финансовую песочницу.
 
@@ -52,7 +52,7 @@ cd SafeFlow-Public
 
 #### Проверьте окружение
 
-До установки зависимостей проверьте Python командой `py -3.14 --version` в Windows или `python3.14 --version` в Linux и macOS. Нужен Python 3.14.x. Если вы установили его отдельно и команда не найдена, вызовите этот интерпретатор по полному пути. Используйте его же для создания `.venv`.
+До установки зависимостей проверьте Python командой `py -3.14 --version` в Windows или `python3.14 --version` в Linux и macOS. Нужен Python 3.14.10. Если вы установили его отдельно и команда не найдена, вызовите этот интерпретатор по полному пути. Используйте его же для создания `.venv`.
 
 Проверьте остальные инструменты в том же терминале. В PowerShell используйте `npm.cmd` вместо `npm`, если запуск `npm.ps1` заблокирован.
 
@@ -102,7 +102,7 @@ python3.14 -m venv .venv
 . .venv/bin/activate
 ```
 
-Установите пакеты и задайте при инициализации отдельный пароль для учебных пользователей (от 10 символов).
+Установите пакеты и задайте при инициализации пароль для пользователя `demo` (от 10 символов). Для остальных учебных пользователей стенд создаст отдельные случайные пароли.
 
 ```sh
 python -m pip install -r requirements.txt

@@ -8,6 +8,7 @@ import subprocess
 import sys
 import time
 from collections import defaultdict
+from contextlib import ExitStack
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -115,6 +116,7 @@ class WindowsJob:
             ),
             "AssignProcessToJobObject": ([wintypes.HANDLE, wintypes.HANDLE], wintypes.BOOL),
             "TerminateJobObject": ([wintypes.HANDLE, wintypes.UINT], wintypes.BOOL),
+            "IsProcessInJob": ([wintypes.HANDLE, wintypes.HANDLE, ctypes.POINTER(wintypes.BOOL)], wintypes.BOOL),
             "OpenThread": ([wintypes.DWORD, wintypes.BOOL, wintypes.DWORD], wintypes.HANDLE),
             "ResumeThread": ([wintypes.HANDLE], wintypes.DWORD),
             "CloseHandle": ([wintypes.HANDLE], wintypes.BOOL),
@@ -150,6 +152,7 @@ class WindowsJob:
         if not self.handle:
             raise ctypes.WinError(ctypes.get_last_error())
         limits = ExtendedLimits()
+        self.limits = limits
         limits.basic.flags = 0x2000 | 0x10  # KILL_ON_JOB_CLOSE | AFFINITY; no breakaway flags.
         limits.basic.affinity = sum(1 << cpu for cpu in allowed)
         try:
@@ -190,7 +193,50 @@ class WindowsJob:
             capacity *= 2
 
     def terminate(self):
-        self.check(self.api.TerminateJobObject(self.handle, 1))
+        import _winapi
+        from ctypes import wintypes
+
+        with ExitStack() as handles:
+            owned = []
+            try:
+                # Prevent a live worker from creating another descendant between enumeration and termination.
+                self.check(
+                    self.api.QueryInformationJobObject(
+                        self.handle, 9, self.ctypes.byref(self.limits), self.ctypes.sizeof(self.limits), None
+                    )
+                )
+                self.limits.basic.flags |= 0x8  # JOB_OBJECT_LIMIT_ACTIVE_PROCESS
+                self.limits.basic.active_process_limit = 1
+                self.check(
+                    self.api.SetInformationJobObject(
+                        self.handle, 9, self.ctypes.byref(self.limits), self.ctypes.sizeof(self.limits)
+                    )
+                )
+                for pid in self.pids():
+                    try:
+                        handle = _winapi.OpenProcess(
+                            _winapi.SYNCHRONIZE | 0x1000, False, pid
+                        )  # QUERY_LIMITED_INFORMATION
+                    except OSError as exc:
+                        if exc.winerror == 87:  # Process already disappeared.
+                            continue
+                        raise
+                    handles.callback(_winapi.CloseHandle, handle)
+                    member = wintypes.BOOL()
+                    self.check(self.api.IsProcessInJob(handle, self.handle, self.ctypes.byref(member)))
+                    if member.value:
+                        owned.append(handle)
+            finally:
+                self.check(self.api.TerminateJobObject(self.handle, 1))
+            deadline = time.monotonic() + 10
+            for handle in owned:
+                remaining_ms = max(0, int((deadline - time.monotonic()) * 1000))
+                if _winapi.WaitForSingleObject(handle, remaining_ms) != _winapi.WAIT_OBJECT_0:
+                    raise RuntimeError("owned process did not finish termination")
+            while self.pids() and time.monotonic() < deadline:
+                time.sleep(0.01)
+            if self.pids():
+                raise RuntimeError("owned job did not finish termination")
 
     def close(self):
         if self.handle:
@@ -256,11 +302,6 @@ def supervise(output, command):
         if job is not None:
             try:
                 job.terminate()
-                deadline = time.monotonic() + 10
-                while job.pids() and time.monotonic() < deadline:
-                    time.sleep(0.01)
-                if job.pids():
-                    raise RuntimeError("owned job did not finish termination")
             except BaseException as exc:
                 error = error or f"cleanup {type(exc).__name__}: {exc}"
             finally:

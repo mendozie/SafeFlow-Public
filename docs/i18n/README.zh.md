@@ -37,13 +37,13 @@
 
 ## 本地运行
 
-**Windows 11 x64。** 下载 [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe)，用当前 Windows 账户运行。安装包自带 Python、PostgreSQL 和银行界面。从开始菜单打开 SafeFlow，首次启动时为 `demo` 账户设置密码。SafeFlow 会自动配置数据库，并在浏览器中打开模拟银行。测试版 `v0.1.0-beta.1` 未加数字签名。[版本说明](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.1) · [SHA-256 校验值](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe.sha256)
+**Windows 11 x64。** 下载 [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.2/SafeFlow-Setup-x64.exe)，用当前 Windows 账户运行。安装包自带 Python、PostgreSQL 和银行界面。从开始菜单打开 SafeFlow，首次启动时为 `demo` 账户设置密码。SafeFlow 会自动配置数据库，并在浏览器中打开模拟银行。测试版 `v0.1.0-beta.2` 未加数字签名。[版本说明](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.2) · [SHA-256 校验值](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.2/SafeFlow-Setup-x64.exe.sha256)
 
 点击 «Остановить стенд» 可停止运行，历史记录保存在 `%LOCALAPPDATA%\SafeFlow` 中。更新前请先关闭 SafeFlow 窗口。如需试用 B179，请在启动窗口中勾选对应选项，重启后创建一个新的金融沙盒。
 
 **从源代码运行**
 
-需要 Python 3.14.x、Node.js 26.8.2、npm 和 PostgreSQL 18。在 Windows 上运行 `py -3.14 --version` 检查 Python 版本，在 Linux 或 macOS 上运行 `python3.14 --version`。
+需要 Python 3.14.10、Node.js 26.8.2、npm 和 PostgreSQL 18。在 Windows 上运行 `py -3.14 --version` 检查 Python 版本，在 Linux 或 macOS 上运行 `python3.14 --version`。
 
 ```sh
 git clone https://github.com/mendozie/SafeFlow-Public.git
@@ -94,7 +94,7 @@ python3.14 -m venv .venv
 . .venv/bin/activate
 ```
 
-安装依赖。初始化时，为演示账户设置至少 10 个字符的独立密码。
+安装依赖。初始化时，为 `demo` 设置至少 10 个字符的密码。系统会为其他账户分别生成随机密码。
 
 ```sh
 python -m pip install -r requirements.txt

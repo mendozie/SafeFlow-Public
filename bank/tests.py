@@ -2,9 +2,9 @@
 
 from django.contrib.auth import get_user_model
 from django.test import TestCase, TransactionTestCase
-from rest_framework.test import APIClient
 
 from bank.models import Account, World
+from bank.origin_test_client import OriginAPIClient as APIClient
 
 
 class TransferTests(TestCase):
