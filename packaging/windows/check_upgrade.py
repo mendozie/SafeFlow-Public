@@ -17,11 +17,15 @@ from uuid import uuid4
 
 
 def install(installer, target):
-    subprocess.run(
-        [installer, "/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/NOICONS", "/SP-", f"/DIR={target}"],
-        check=True,
+    log = target.parent / f"{installer.stem}-install.log"
+    result = subprocess.run(
+        [installer, "/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/NOICONS", "/SP-", f"/DIR={target}", f"/LOG={log}"],
         timeout=360,
     )
+    if result.returncode:
+        lines = log.read_text(encoding="utf-8-sig", errors="replace").splitlines() if log.exists() else []
+        errors = [line for line in lines if re.search(r"error|exception|denied|failed", line, re.I)]
+        raise RuntimeError(f"{installer.name} exited with status {result.returncode}: " + "\n".join(errors[-10:] or lines[-5:]))
     if not (target / "SafeFlow.exe").is_file():
         raise RuntimeError("The installer did not create the desktop launcher")
 
@@ -202,7 +206,6 @@ def main():
         raise RuntimeError("The Windows installation smoke test requires a standard user")
     work = args.work.resolve()
     work.mkdir(parents=True, exist_ok=False)
-    os.environ.update(TEMP=str(work), TMP=str(work))
     target, profile = work / "install", work / "profile"
     password = secrets.token_urlsafe(32)
     install(args.previous.resolve(strict=True), target)
