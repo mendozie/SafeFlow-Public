@@ -84,8 +84,13 @@ jobs:
           if (Test-Path -LiteralPath $initdb) {
             $env:LC_ALL = 'C'
             $env:LANG = 'C'
-            [Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(32)) |
-              & $initdb -D "$work/profile/SafeFlow/diagnostic-pgdata" -U safeflow_owner -A scram-sha-256 -E UTF8 --locale=C --pwfile=- --no-sync
+            $pwfile = Join-Path $work 'profile/SafeFlow/diagnostic.pw'
+            try {
+              [IO.File]::WriteAllText($pwfile, [Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(32)))
+              & $initdb -D "$work/profile/SafeFlow/diagnostic-pgdata" -U safeflow_owner -A scram-sha-256 -E UTF8 --locale=C --pwfile=$pwfile --no-sync
+            } finally {
+              Remove-Item -LiteralPath $pwfile -ErrorAction SilentlyContinue
+            }
           }
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
