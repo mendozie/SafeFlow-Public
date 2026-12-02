@@ -3,10 +3,11 @@
 import argparse
 import getpass
 import os
-import secrets
 import subprocess
 import sys
 from pathlib import Path
+
+from bank.local_secrets import installation_key
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -20,28 +21,20 @@ def main():
     if not env["SAFEFLOW_DATABASE"].startswith("safeflow_"):
         parser.error("Use a dedicated database with a safeflow_ prefix.")
 
-    if "SAFEFLOW_SECRET_KEY" not in env:
-        key_file = ROOT / ".local" / "demo-secret"
-        if action == "init":
-            key_file.parent.mkdir(mode=0o700, exist_ok=True)
-            try:
-                fd = os.open(key_file, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
-            except FileExistsError:
-                pass
-            else:
-                with os.fdopen(fd, "w", encoding="ascii") as output:
-                    output.write(secrets.token_urlsafe(64))
-        if not key_file.is_file():
-            parser.error("Initialize this checkout first with python -m bank.demo init.")
-        env["SAFEFLOW_SECRET_KEY"] = key_file.read_text(encoding="ascii").strip()
+    env["SAFEFLOW_SECRET_KEY"] = installation_key()
 
     def run(*args):
         subprocess.run([sys.executable, "-m", *args], cwd=ROOT, env=env, check=True)
 
     if action == "init":
         run("django", "migrate", "--noinput")
-        if not env.get("SAFEFLOW_SEED_PASSWORD") and not any(k.startswith("SAFEFLOW_SEED_PASSWORD_") for k in env):
-            env["SAFEFLOW_SEED_PASSWORD"] = getpass.getpass("Password for the synthetic demo users: ")
+        if not any(
+            env.get(key)
+            for key in ("SAFEFLOW_SEED_PASSWORD", "SAFEFLOW_SEED_PASSWORD_DEMO", "SAFEFLOW_LEGACY_SEED_PASSWORD")
+        ):
+            env["SAFEFLOW_SEED_PASSWORD"] = getpass.getpass(
+                "New demo password, or old shared password for an existing bank: "
+            )
         run("django", "seed_demo")
     elif action == "serve":
         run("django", "runserver", "127.0.0.1:8000", "--noreload")

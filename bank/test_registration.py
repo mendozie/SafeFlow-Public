@@ -2,9 +2,10 @@ from datetime import datetime, timezone
 
 from django.contrib.auth import get_user_model
 from django.test import TestCase, override_settings
-from rest_framework.test import APIClient
 
+from bank.auth_limits import AuthAttemptWindow
 from bank.models import Account, Ledger, Payment, World
+from bank.origin_test_client import OriginAPIClient as APIClient
 
 
 class RegistrationTests(TestCase):
@@ -86,6 +87,7 @@ class RegistrationTests(TestCase):
             invalid.append({**valid, "password": password, "password_confirm": password})
         for body in invalid:
             with self.subTest(payload=body):
+                AuthAttemptWindow.objects.filter(endpoint="register").delete()
                 response = client.post(
                     "/api/register/", body, format="json", HTTP_X_CSRFTOKEN=client.cookies["csrftoken"].value
                 )

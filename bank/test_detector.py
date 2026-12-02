@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import math
 import re
 import subprocess
 import sys
@@ -66,6 +67,60 @@ def artifact(tmp_path):
     hashes = {n: hashlib.sha256((tmp_path / n).read_bytes()).hexdigest() for n in names}
     entry = TrustedArtifact(hashes[names[0]], tmp_path, "logistic", hashes)
     return entry, events, model
+
+
+def test_registry_uses_one_snapshot_of_each_pinned_model_file(artifact, monkeypatch):
+    from pathlib import Path
+
+    entry, events, _ = artifact
+    pinned = {
+        entry.run_directory / "artifacts/logistic/manifest.json",
+        entry.run_directory / "artifacts/logistic/pipeline.joblib",
+    }
+    opened = []
+    original_open = Path.open
+
+    def track_open(path, *args, **kwargs):
+        if path in pinned:
+            opened.append(path)
+        return original_open(path, *args, **kwargs)
+
+    monkeypatch.setattr(Path, "open", track_open)
+    assert DetectorRegistry([entry]).evaluate(events, entry.artifact_id)["model_status"] == "ready"
+    assert sorted(opened) == sorted(pinned)
+
+
+def test_python_patch_upgrade_requires_the_registered_manifest_controls_and_package_versions(artifact, monkeypatch):
+    from bank import detector
+    from safeflow import modeling
+
+    entry, _, _ = artifact
+    name = "artifacts/logistic/manifest.json"
+    path = entry.run_directory / name
+    manifest = json.loads(path.read_bytes())
+    manifest["package_versions"]["python"] = "3.14.7"
+    path.write_text(json.dumps(manifest), encoding="utf-8")
+    manifest_id = hashlib.sha256(path.read_bytes()).hexdigest()
+    hashes = {**entry.hashes, name: manifest_id}
+    fixture = TrustedArtifact(manifest_id, entry.run_directory, entry.candidate, hashes)
+    runtime = {**manifest["package_versions"], "python": "3.14.10"}
+    monkeypatch.setattr(modeling, "_versions", lambda: runtime)
+
+    def available():
+        return DetectorRegistry([fixture]).available_models()[0]["reload_verified"]
+
+    with pytest.raises(ValueError, match="package versions mismatch"):
+        modeling.load_artifact(path.parent)
+    assert not available()
+    monkeypatch.setattr(detector, "DEFAULT_ARTIFACT_ID", manifest_id)
+    assert not available()  # Same manifest ID alone does not qualify a different set of controls.
+    monkeypatch.setattr(detector, "_DEFAULT_HASHES", hashes)
+    assert available()
+    runtime["python"] = "3.14.11"
+    assert not available()
+    runtime["python"] = "3.14.10"
+    runtime["joblib"] = "different"
+    assert not available()
 
 
 def test_nonfeasible_never_alerts_even_above_saved_threshold(artifact):
@@ -164,6 +219,25 @@ def test_even_trusted_controls_must_match_restored_pipeline(artifact):
     result = DetectorRegistry([repinned]).evaluate(events, entry.artifact_id)
     assert result["model_status"] == "unavailable"
     assert result["activation_allowed"] is False
+
+
+def test_score_inside_numeric_tolerance_must_stay_on_same_side_of_threshold(artifact):
+    entry, _, _ = artifact
+    directory = entry.run_directory
+    name = "artifacts/logistic/manifest.json"
+    manifest = json.loads((directory / name).read_bytes())
+    report = json.loads((directory / "result.json").read_bytes())
+    controls = [json.loads(line) for line in (directory / "logistic-predictions.jsonl").read_bytes().splitlines()]
+    threshold = controls[0]["score"]
+    controls[0]["score"] = math.nextafter(threshold, 0)
+    assert 0 < threshold - controls[0]["score"] < 1e-12
+    manifest["metadata"]["threshold"] = report["models"]["logistic"]["threshold"] = threshold
+    (directory / name).write_text(json.dumps(manifest), encoding="utf-8")
+    (directory / "result.json").write_text(json.dumps(report), encoding="utf-8")
+    write_lines(directory / "logistic-predictions.jsonl", controls)
+    hashes = {path: hashlib.sha256((directory / path).read_bytes()).hexdigest() for path in entry.hashes}
+    repinned = TrustedArtifact(hashes[name], directory, "logistic", hashes)
+    assert not DetectorRegistry([repinned]).available_models()[0]["reload_verified"]
 
 
 def test_fixed_registry_public_metadata_and_real_reload():

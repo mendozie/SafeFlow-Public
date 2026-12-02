@@ -41,9 +41,23 @@ button:disabled{opacity:.5;cursor:default}pre{background:#edf1f6;padding:16px;wh
 </main>
 <script>
 const el=id=>document.getElementById(id);let payment=null,actor=null,accounts=[],key=crypto.randomUUID();
+const proofName = 'safeflow.origin-key.v1';
+function loadProof() {
+ const existing = localStorage.getItem(proofName);
+ if (existing && /^[a-f0-9]{64}$/.test(existing)) return existing;
+ const value = Array.from(crypto.getRandomValues(new Uint8Array(32)), byte => byte.toString(16).padStart(2, '0')).join('');
+ localStorage.setItem(proofName, value);
+ return value;
+}
+const originProof = navigator.locks ? navigator.locks.request(proofName, loadProof) : Promise.resolve(loadProof());
+async function bankRequest(path, init) {
+ const url = new URL(path, location.origin);
+ if (url.origin !== location.origin || !url.pathname.startsWith('/api/')) throw Error('Недопустимый адрес API');
+ return fetch(url, {...init, mode: 'same-origin', redirect: 'error', headers: {...init.headers, 'X-SafeFlow-Origin-Key': await originProof}});
+}
 async function api(url,body){
  const csrf=document.cookie.split('; ').find(c=>c.startsWith('csrftoken='))?.split('=')[1];
- const response=await fetch(url,{method:body===undefined?'GET':'POST',headers:{'Content-Type':'application/json','X-CSRFToken':csrf||''},body:body===undefined?undefined:JSON.stringify(body)});
+ const response=await bankRequest(url,{method:body===undefined?'GET':'POST',headers:{'Content-Type':'application/json','X-CSRFToken':csrf||''},body:body===undefined?undefined:JSON.stringify(body)});
  const value=await response.json();if(!response.ok)throw Error(response.status+' '+JSON.stringify(value));return value;
 }
 async function action(fn){try{el('status').textContent='Выполняется...';await fn()}catch(error){el('status').textContent=error.message}}

@@ -1,7 +1,18 @@
+import os
+from unittest.mock import patch
+
 import pytest
 
-from desktop.runtime import Commands, Stopped, check_version
+from desktop.runtime import Commands, Stopped, check_version, configure
 from desktop.storage import DesktopError, Profile, profile_lock
+
+
+def test_desktop_owner_can_close_registration(tmp_path):
+    profile = Profile(tmp_path, {"user": "test-db", "django": "test-key"})
+    with patch.dict(os.environ, {"SAFEFLOW_REGISTRATION_ENABLED": "0", "PGHOST": "unused"}, clear=True):
+        configure(tmp_path, profile)
+        assert os.environ.get("SAFEFLOW_REGISTRATION_ENABLED") == "0"
+        assert "PGHOST" not in os.environ
 
 
 def test_pipe_password_keeps_spaces_and_command_like_contents():
@@ -38,6 +49,24 @@ def test_unknown_database_and_missing_owned_database_are_preserved(tmp_path):
         Profile.open(tmp_path)
     assert marker.read_text() == "18"
     assert not (tmp_path / "profile.dat").exists()
+
+
+@pytest.mark.skipif(os.name != "nt", reason="Windows desktop profile")
+def test_source_startup_then_first_desktop_open(tmp_path, monkeypatch):
+    from bank.local_secrets import installation_key
+
+    monkeypatch.setenv("LOCALAPPDATA", str(tmp_path))
+    monkeypatch.delenv("SAFEFLOW_SECRET_KEY", raising=False)
+    source_key = installation_key()
+    desktop_root = tmp_path / "SafeFlow"
+    with profile_lock(desktop_root):
+        desktop = Profile.open(desktop_root)
+        independent = desktop.values["django"] != source_key
+        assert independent
+    with profile_lock(desktop_root):
+        reopened = Profile.open(desktop_root)
+        same_profile = reopened.values == desktop.values
+        assert same_profile
 
 
 def test_profile_survives_reopen_and_rejects_a_second_owner(tmp_path):

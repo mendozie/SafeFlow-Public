@@ -3,10 +3,10 @@
 from django.contrib.auth import get_user_model
 from django.contrib.auth.models import Group
 from django.test import TestCase, TransactionTestCase, override_settings
-from rest_framework.test import APIClient
 
 from bank.analyst import urlpatterns as analyst_patterns
 from bank.models import Account, World
+from bank.origin_test_client import OriginAPIClient as APIClient
 from bank.urls import urlpatterns as main_patterns
 
 urlpatterns = [*analyst_patterns, *main_patterns]

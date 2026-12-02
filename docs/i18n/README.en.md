@@ -37,13 +37,13 @@ To follow a transfer on your own installation, sign in as `demo`. The interface 
 
 ## Run locally
 
-**Windows 11 x64.** Download [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe) and run it under your Windows account. The installer includes Python, PostgreSQL and the bank interface. Open SafeFlow from the Start menu and choose a password for `demo`. The launcher prepares the database and opens the bank in your browser. Beta `v0.1.0-beta.1` is unsigned. [Release notes](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.1) · [SHA-256 checksum](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe.sha256)
+**Windows 11 x64.** Download [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.2/SafeFlow-Setup-x64.exe) and run it under your Windows account. The installer includes Python, PostgreSQL and the bank interface. Open SafeFlow from the Start menu and choose a password for `demo`. The launcher prepares the database and opens the bank in your browser. Beta `v0.1.0-beta.2` is unsigned. [Release notes](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.2) · [SHA-256 checksum](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.2/SafeFlow-Setup-x64.exe.sha256)
 
 Use «Остановить стенд» (Stop the lab) to shut down. Your history is kept in `%LOCALAPPDATA%\SafeFlow`. Close the SafeFlow window before updating. To try B179, select it in the launcher, restart the lab and create a new financial sandbox.
 
 **Run from source**
 
-Use Python 3.14.x, Node.js 26.8.2 with npm, and PostgreSQL 18. Check Python with `py -3.14 --version` on Windows or `python3.14 --version` on Linux and macOS.
+Use Python 3.14.10, Node.js 26.8.2 with npm, and PostgreSQL 18. Check Python with `py -3.14 --version` on Windows or `python3.14 --version` on Linux and macOS.
 
 ```sh
 git clone https://github.com/mendozie/SafeFlow-Public.git
@@ -94,7 +94,7 @@ python3.14 -m venv .venv
 . .venv/bin/activate
 ```
 
-Install the packages and choose a separate password of at least 10 characters for the demo accounts when prompted.
+Install the packages and choose a password of at least 10 characters for `demo` when prompted. The other accounts receive separate random passwords.
 
 ```sh
 python -m pip install -r requirements.txt

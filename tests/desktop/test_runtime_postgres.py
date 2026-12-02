@@ -81,6 +81,7 @@ def bank(url, password, *, advance=False):
     with client.open(url + "api/session/", timeout=10) as response:
         assert not json.load(response)["authenticated"]
     token = next(c.value for c in cookies if c.name == "csrftoken")
+    client.addheaders.append(("X-SafeFlow-Origin-Key", secrets.token_hex(32)))
     login = urllib.request.Request(
         url + "api/login/", json.dumps({"username": "demo", "password": password}).encode(),
         {"Content-Type": "application/json", "X-CSRFToken": token, "Origin": url[:-1]},

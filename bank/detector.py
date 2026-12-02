@@ -7,8 +7,10 @@ is a manifest SHA, never a client-supplied path. History is rebuilt per request.
 import hashlib
 import json
 import math
+from collections.abc import Mapping
 from dataclasses import dataclass
 from pathlib import Path
+from types import MappingProxyType
 
 from bank.release_policy import get_release_policy, require_private_compute
 from safeflow.features import FEATURE_VERSION, feature_rows
@@ -17,11 +19,11 @@ ROOT = Path(__file__).resolve().parents[1]
 QUALITY_STATUS = "target_not_met"
 
 
-def load_artifact(directory):
+def load_artifact(manifest, pipeline_bytes, *, python_patch_upgrade=None):
     require_private_compute()
-    from safeflow.modeling import load_artifact as load
+    from safeflow.modeling import load_artifact_snapshot
 
-    return load(directory)
+    return load_artifact_snapshot(manifest, pipeline_bytes, python_patch_upgrade=python_patch_upgrade)
 
 
 def predict_scores(model, rows):
@@ -36,7 +38,7 @@ class TrustedArtifact:
     artifact_id: str
     run_directory: Path
     candidate: str
-    hashes: dict[str, str]
+    hashes: Mapping[str, str]
 
 
 def _metadata_json(base, name, expected):
@@ -206,7 +208,12 @@ def _load_checked(entry):
     rows = [{k: v for k, v in row.items() if k != "event_id"} for row in controls]
     # Existing loader checks version, exact schema, packages, pipeline hash,
     # fitted preprocessing and parameters before the artifact can be used.
-    model = load_artifact(base / "artifacts" / candidate)
+    qualified = entry.artifact_id == DEFAULT_ARTIFACT_ID and entry.hashes == _DEFAULT_HASHES
+    model = load_artifact(
+        manifest,
+        contents[f"artifacts/{candidate}/pipeline.joblib"],
+        python_patch_upgrade=("3.14.7", "3.14.10") if qualified else None,
+    )
     restored = predict_scores(model, rows)
     if any(
         type(row["score"]) not in (int, float)
@@ -215,6 +222,7 @@ def _load_checked(entry):
         or not math.isfinite(actual)
         or not 0 <= actual <= 1
         or abs(actual - row["score"]) > 1e-12
+        or (actual >= threshold) != (row["score"] >= threshold)
         for actual, row in zip(restored, scores, strict=True)
     ):
         raise ValueError("saved control score parity failed")
@@ -301,19 +309,22 @@ class DetectorRegistry:
 # preprocessing, not test quality or the research-selected winner. No H3 model.
 DEFAULT_ARTIFACT_ID = "705b95b9e897a301b84e055345924ab9a3c40afe9c8b14c2fdb81732a1e8066c"
 LEGACY_RUN_DIRECTORY = ROOT / ".local" / "legacy-logistic"
+_DEFAULT_HASHES = MappingProxyType(
+    {
+        "artifacts/logistic/manifest.json": "705b95b9e897a301b84e055345924ab9a3c40afe9c8b14c2fdb81732a1e8066c",
+        "artifacts/logistic/pipeline.joblib": "fd5516057097912637dfa74b984f3bdd9c832d30a7511cd24ed62595c4d3d42a",
+        "dataset/features.jsonl": "5fe0944bc0007cd0dd149e9c3ec0fd00079d0652d76b14988e1777be689b9c2c",
+        "logistic-predictions.jsonl": "362cac023e298ee0d7f27c04fe9fd99d45543ea643abd7f56c76fd4ff6367705",
+        "result.json": "1de4683c074e64308c10552a3a2412630b6c3250ceb81341fbfc125eb0728b57",
+    }
+)
 _REGISTRY = DetectorRegistry(
     [
         TrustedArtifact(
             DEFAULT_ARTIFACT_ID,
             LEGACY_RUN_DIRECTORY,
             "logistic",
-            {
-                "artifacts/logistic/manifest.json": "705b95b9e897a301b84e055345924ab9a3c40afe9c8b14c2fdb81732a1e8066c",
-                "artifacts/logistic/pipeline.joblib": "fd5516057097912637dfa74b984f3bdd9c832d30a7511cd24ed62595c4d3d42a",
-                "dataset/features.jsonl": "5fe0944bc0007cd0dd149e9c3ec0fd00079d0652d76b14988e1777be689b9c2c",
-                "logistic-predictions.jsonl": "362cac023e298ee0d7f27c04fe9fd99d45543ea643abd7f56c76fd4ff6367705",
-                "result.json": "1de4683c074e64308c10552a3a2412630b6c3250ceb81341fbfc125eb0728b57",
-            },
+            _DEFAULT_HASHES,
         )
     ]
 )

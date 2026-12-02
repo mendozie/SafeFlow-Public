@@ -3,6 +3,8 @@ artifacts/financial-policy/b179/deployment.json
 artifacts/financial-policy/b179/model.ubj
 bank/__init__.py
 bank/analyst.py
+bank/apps.py
+bank/auth_limits.py
 bank/authentication.py
 bank/authorization_models.py
 bank/b179_explanation.py
@@ -27,6 +29,7 @@ bank/lab_detector_series.py
 bank/lab_generation.py
 bank/lab_sandbox_models.py
 bank/lab_sandbox_service.py
+bank/local_secrets.py
 bank/login_context.py
 bank/login_context_models.py
 bank/management/__init__.py
@@ -59,6 +62,7 @@ bank/migrations/0023_credit_case_history.py
 bank/migrations/0024_credit_cash_position.py
 bank/migrations/0025_native_login_context.py
 bank/migrations/0026_authorizationcredential_enrollmentgrant_and_more.py
+bank/migrations/0027_auth_attempt_window.py
 bank/migrations/__init__.py
 bank/models.py
 bank/registration.py
@@ -67,10 +71,12 @@ bank/replay_models.py
 bank/replay_service.py
 bank/rr_policy.py
 bank/services.py
+bank/session_origin.py
 bank/settings.py
 bank/tasks.py
 bank/teaching_examples.py
 bank/urls.py
+bank/windows_profile.py
 bank/worker.py
 desktop/__init__.py
 desktop/postgres.py

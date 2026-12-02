@@ -11,7 +11,7 @@ test('case PUT keeps the actor binding and sends the revision as JSON',async()=>
   try {
     await apiResponse('/api/credit/cases/op/',{expected_revision:0},undefined,'PUT')
     assert.equal(request.method,'PUT')
-    assert.equal(request.headers['X-SafeFlow-Actor'],'analyst-7')
+    assert.equal(request.headers.get('X-SafeFlow-Actor'),'analyst-7')
     assert.equal(JSON.parse(request.body).expected_revision,0)
   } finally {globalThis.fetch=original;setExpectedActor(null)}
 })

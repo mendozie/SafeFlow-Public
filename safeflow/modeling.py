@@ -164,7 +164,14 @@ def save_artifact(model: Pipeline, directory: str | Path, metadata: dict | None 
 def load_artifact(directory: str | Path) -> Pipeline:
     """Load only artifacts created by this trusted local experiment; hashes are not authentication."""
     directory = Path(directory)
-    manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
+    manifest = json.loads((directory / "manifest.json").read_bytes())
+    return load_artifact_snapshot(manifest, (directory / "pipeline.joblib").read_bytes())
+
+
+def load_artifact_snapshot(
+    manifest: dict, pipeline_bytes: bytes, *, python_patch_upgrade: tuple[str, str] | None = None
+) -> Pipeline:
+    """Validate and deserialize a single in-memory snapshot from a trusted source."""
     if not isinstance(manifest, dict):
         raise ValueError("artifact manifest must be an object")
     if manifest.get("artifact_version") != ARTIFACT_VERSION or manifest.get("feature_version") != FEATURE_VERSION:
@@ -175,9 +182,15 @@ def load_artifact(directory: str | Path) -> Pipeline:
     names = (*FEATURE_NAMES, "rule_score") if candidate == "hybrid" else FEATURE_NAMES
     if manifest.get("feature_names") != list(names):
         raise ValueError("artifact feature schema mismatch")
-    if manifest.get("package_versions") != _versions():
-        raise ValueError("artifact package versions mismatch")
-    pipeline_bytes = (directory / "pipeline.joblib").read_bytes()
+    runtime = _versions()
+    recorded = manifest.get("package_versions")
+    if recorded != runtime:
+        if (
+            python_patch_upgrade is None
+            or runtime["python"] != python_patch_upgrade[1]
+            or recorded != {**runtime, "python": python_patch_upgrade[0]}
+        ):
+            raise ValueError("artifact package versions mismatch")
     if hashlib.sha256(pipeline_bytes).hexdigest() != manifest.get("pipeline_sha256"):
         raise ValueError("artifact checksum mismatch")
     model = joblib.load(io.BytesIO(pipeline_bytes))

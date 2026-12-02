@@ -101,6 +101,7 @@ def status(message):
 
 def configure(app, profile):
     selected = os.environ.get("SAFEFLOW_FINANCIAL_DEPLOYMENT")
+    registration = os.environ.get("SAFEFLOW_REGISTRATION_ENABLED", "1")
     for key in list(os.environ):
         if key.upper().startswith(("PG", "SAFEFLOW_")):
             del os.environ[key]
@@ -112,6 +113,7 @@ def configure(app, profile):
         "DJANGO_SETTINGS_MODULE": "desktop.settings",
         "SAFEFLOW_SECRET_KEY": profile.values["django"], "SAFEFLOW_DATABASE": DATABASE,
         "PGUSER": APP_ROLE, "PGPASSWORD": profile.values["user"],
+        "SAFEFLOW_REGISTRATION_ENABLED": registration,
         "SAFEFLOW_DESKTOP_DATA": str(profile.root),
     })
 

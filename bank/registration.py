@@ -1,5 +1,7 @@
 """Provision an ordinary client and an empty, isolated rules-only account."""
 
+import os
+
 from django.contrib.auth import get_user_model
 from django.contrib.auth.password_validation import validate_password
 from django.core.exceptions import ValidationError
@@ -18,12 +20,12 @@ class RegistrationError(ValueError):
 
 
 def registration_available():
-    return get_release_policy().mode != "saved_read"
+    return os.environ.get("SAFEFLOW_REGISTRATION_ENABLED", "1") == "1" and get_release_policy().mode != "saved_read"
 
 
 def register_client(data):
     if not registration_available():
-        raise RegistrationError("registration_unavailable", "Регистрация недоступна в режиме чтения.", 403)
+        raise RegistrationError("registration_unavailable", "Самостоятельная регистрация на этом стенде закрыта.", 403)
     if (
         type(data) is not dict
         or set(data) != {"username", "password", "password_confirm"}

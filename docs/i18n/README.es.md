@@ -37,13 +37,13 @@ Para seguir los pasos en tu instalación local, inicia sesión con la cuenta `de
 
 ## Ejecución en local
 
-**Windows 11 x64.** Descarga [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe) y ejecútalo con tu cuenta de Windows. El instalador incluye Python, PostgreSQL y la interfaz del banco. Abre SafeFlow desde el menú Inicio y elige una contraseña para `demo`. SafeFlow prepara la base de datos y abre el banco en el navegador. La beta `v0.1.0-beta.1` se distribuye sin firma digital. [Notas de la versión](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.1) · [Suma de verificación SHA-256](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe.sha256)
+**Windows 11 x64.** Descarga [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.2/SafeFlow-Setup-x64.exe) y ejecútalo con tu cuenta de Windows. El instalador incluye Python, PostgreSQL y la interfaz del banco. Abre SafeFlow desde el menú Inicio y elige una contraseña para `demo`. SafeFlow prepara la base de datos y abre el banco en el navegador. La beta `v0.1.0-beta.2` se distribuye sin firma digital. [Notas de la versión](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.2) · [Suma de verificación SHA-256](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.2/SafeFlow-Setup-x64.exe.sha256)
 
 Pulsa «Остановить стенд» para detener el laboratorio. El historial se guarda en `%LOCALAPPDATA%\SafeFlow`. Cierra la ventana de SafeFlow antes de actualizar. Para probar B179, actívalo en la ventana de inicio, reinicia el laboratorio y crea un nuevo entorno de simulación financiera.
 
 **Ejecución desde el código fuente**
 
-Necesitas Python 3.14.x, Node.js 26.8.2 con npm y PostgreSQL 18. Comprueba la versión de Python con `py -3.14 --version` en Windows o `python3.14 --version` en Linux y macOS.
+Necesitas Python 3.14.10, Node.js 26.8.2 con npm y PostgreSQL 18. Comprueba la versión de Python con `py -3.14 --version` en Windows o `python3.14 --version` en Linux y macOS.
 
 ```sh
 git clone https://github.com/mendozie/SafeFlow-Public.git
@@ -94,7 +94,7 @@ python3.14 -m venv .venv
 . .venv/bin/activate
 ```
 
-Instala los paquetes. Durante la inicialización, elige una contraseña distinta de al menos 10 caracteres para las cuentas de prueba.
+Instala los paquetes. Durante la inicialización, elige una contraseña de al menos 10 caracteres para `demo`. Las demás cuentas reciben contraseñas aleatorias individuales.
 
 ```sh
 python -m pip install -r requirements.txt
