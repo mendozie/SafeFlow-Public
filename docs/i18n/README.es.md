@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/mendozie/SafeFlow-Public/releases"><kbd>Descargar para Windows</kbd></a> &nbsp;
   <a href="#start"><kbd>Ejecutar en local</kbd></a> &nbsp;
-  <a href="#demo"><kbd>Probar la demo</kbd></a> &nbsp;
+  <a href="https://mendozie.github.io/SafeFlow-Public/"><kbd>Probar la demo</kbd></a> &nbsp;
   <a href="#results"><kbd>Resultados</kbd></a>
 </p>
 
@@ -23,7 +23,9 @@ Envía una transferencia de prueba, sigue el dinero y abre la misma operación e
 
 ## Sigue una transferencia
 
-Inicia sesión con la cuenta `demo`. La interfaz de la aplicación está en ruso.
+En la [demo web](https://mendozie.github.io/SafeFlow-Public/), abre «Переводы» (Transferencias), elige un destinatario y envía un pago de prueba. Desde el comprobante puedes abrir ese mismo pago en el panel del analista y consultar el motivo de la decisión. También puedes ver el extracto de la tarjeta de crédito o comparar detectores en el laboratorio. Puedes entrar sin registrarte. Al recargar la página, la demo vuelve a su estado inicial.
+
+Para seguir los pasos en tu instalación local, inicia sesión con la cuenta `demo`. La interfaz está en ruso.
 
 1. Abre «Мой банк» (Cliente), elige un destinatario y envía un importe pequeño. Cuando el pago se liquide, podrás ver el comprobante. Si requiere confirmación, el dinero quedará retenido.
 2. En «Аналитик» (Análisis), busca al destinatario por su nombre y abre la transferencia del importe correspondiente. Abre el detalle para ver su estado, la información disponible al evaluarla y el historial de acciones.
@@ -35,23 +37,46 @@ Inicia sesión con la cuenta `demo`. La interfaz de la aplicación está en ruso
 
 ## Ejecución en local
 
-**Windows 11 x64.** Descarga `SafeFlow-Setup-x64.exe` desde GitHub Releases, instálalo para tu cuenta de Windows y abre SafeFlow desde el menú Inicio. La primera vez, elige una contraseña para `demo`. SafeFlow prepara su propia base de datos PostgreSQL y abre el banco en el navegador. La instalación y el laboratorio funcionan sin conexión. La primera beta se distribuye sin firma digital. [Descargas para Windows y sumas SHA-256](https://github.com/mendozie/SafeFlow-Public/releases)
+**Windows 11 x64.** Descarga [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe) y ejecútalo con tu cuenta de Windows. El instalador incluye Python, PostgreSQL y la interfaz del banco. Abre SafeFlow desde el menú Inicio y elige una contraseña para `demo`. SafeFlow prepara la base de datos y abre el banco en el navegador. La beta `v0.1.0-beta.1` se distribuye sin firma digital. [Notas de la versión](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.1) · [Suma de verificación SHA-256](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe.sha256)
+
+Pulsa «Остановить стенд» para detener el laboratorio. El historial se guarda en `%LOCALAPPDATA%\SafeFlow`. Cierra la ventana de SafeFlow antes de actualizar. Para probar B179, actívalo en la ventana de inicio, reinicia el laboratorio y crea un nuevo entorno de simulación financiera.
 
 **Ejecución desde el código fuente**
 
-Necesitas Python 3.14, Node.js 26.8.2 con npm y PostgreSQL 18. Inicia PostgreSQL en tu equipo. Con la cuenta de administración de PostgreSQL, crea un rol dedicado y una base de datos vacía. `createuser` te pedirá la contraseña del rol.
+Necesitas Python 3.14.x, Node.js 26.8.2 con npm y PostgreSQL 18. Comprueba la versión de Python con `py -3.14 --version` en Windows o `python3.14 --version` en Linux y macOS.
 
 ```sh
 git clone https://github.com/mendozie/SafeFlow-Public.git
 cd SafeFlow-Public
 ```
 
+Inicia PostgreSQL y comprueba las herramientas en la misma terminal. Si PowerShell bloquea `npm.ps1`, usa `npm.cmd`.
+
+```sh
+node --version
+npm --version
+psql --version
+createuser --version
+createdb --version
+pg_isready -h 127.0.0.1
+```
+
+Cuando `pg_isready` muestre `accepting connections`, crea un rol y una base de datos vacía con la cuenta de administración de PostgreSQL. Si usas un puerto distinto de `5432`, define `PGPORT` en esta terminal y en las dos del backend. `createuser` te pedirá la contraseña del nuevo rol.
+
+Si el rol y la base de datos del laboratorio ya existen, pasa a la comprobación de la conexión.
+
 ```sh
 createuser -h 127.0.0.1 -U postgres --pwprompt safeflow
 createdb -h 127.0.0.1 -U postgres --owner=safeflow safeflow_demo
 ```
 
-Guarda la contraseña en el archivo de contraseñas de PostgreSQL para `127.0.0.1:5432`, la base `safeflow_demo` y el usuario `safeflow`. Crea y activa un entorno virtual desde la raíz del repositorio. [Formato del archivo de contraseñas](https://www.postgresql.org/docs/18/libpq-pgpass.html)
+Guarda la contraseña en el [archivo de contraseñas de PostgreSQL](https://www.postgresql.org/docs/18/libpq-pgpass.html) con el host `127.0.0.1`, el puerto que utilices, la base `safeflow_demo` y el rol `safeflow`. Comprueba que puedes conectarte sin que se te pida la contraseña.
+
+```sh
+psql -X -w -h 127.0.0.1 -U safeflow -d safeflow_demo -c "SELECT current_database(), current_user, current_setting('server_version') AS server_version"
+```
+
+El resultado debe mostrar `safeflow_demo`, `safeflow` y la versión `18.x` del servidor. Después, crea y activa un entorno virtual en la raíz del repositorio.
 
 **Windows (PowerShell)**
 
@@ -59,6 +84,8 @@ Guarda la contraseña en el archivo de contraseñas de PostgreSQL para `127.0.0.
 py -3.14 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
+
+Si PowerShell bloquea la activación, usa `.\.venv\Scripts\python.exe` en lugar de `python` en las dos terminales del backend.
 
 **Linux / macOS**
 
@@ -82,7 +109,7 @@ Abre tres terminales en la raíz del proyecto. Activa el mismo entorno virtual e
 | 2 · Worker | `python -m bank.demo worker` |
 | 3 · Interfaz web | `cd design/phase1/components` → `npm ci` → `npm run dev` |
 
-Cuando los servicios estén en marcha, abre [SafeFlow](http://127.0.0.1:8790/). [Configuración de PostgreSQL, puertos, B179 y verificación](../../docs/setup.md)
+Cuando los servicios estén en marcha, abre [SafeFlow](http://127.0.0.1:8790/). [Configuración de PostgreSQL, puertos, B179 y verificación (en inglés)](../../docs/setup.md)
 
 <a id="results"></a>
 

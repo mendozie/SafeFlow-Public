@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/mendozie/SafeFlow-Public/releases"><kbd>Download for Windows</kbd></a> &nbsp;
   <a href="#start"><kbd>Run locally</kbd></a> &nbsp;
-  <a href="#demo"><kbd>Try the demo</kbd></a> &nbsp;
+  <a href="https://mendozie.github.io/SafeFlow-Public/"><kbd>Try the demo</kbd></a> &nbsp;
   <a href="#results"><kbd>Results</kbd></a>
 </p>
 
@@ -23,7 +23,9 @@ Send a test transfer, follow the funds, then inspect the same payment in the ana
 
 ## Follow a transfer
 
-Sign in as `demo`. The application interface is in Russian.
+In the [browser demo](https://mendozie.github.io/SafeFlow-Public/), open «Переводы» (Transfers), choose a recipient and send a test payment. The receipt links to the same payment in the analyst workspace, where you can see why it was approved or held. You can also view the credit card statement or compare detectors in the lab. No account is needed. Reloading the page resets the demo.
+
+To follow a transfer on your own installation, sign in as `demo`. The interface is in Russian.
 
 1. Open «Мой банк» (Client), choose a recipient and send a small amount. A settled payment has a receipt. A payment awaiting confirmation keeps the amount in reserve.
 2. In «Аналитик» (Analyst), search for the recipient by name and open the transfer with the matching amount. Open its record to inspect the payment state, evidence available at assessment time and action history.
@@ -35,23 +37,46 @@ Sign in as `demo`. The application interface is in Russian.
 
 ## Run locally
 
-**Windows 11 x64.** Download `SafeFlow-Setup-x64.exe` from GitHub Releases. Install it for your Windows account and open SafeFlow from the Start menu. Choose a password for `demo` on first launch. SafeFlow prepares its own PostgreSQL database and opens the bank in your browser. The installer and the lab work offline. The first beta is unsigned. [Windows releases and SHA-256 checksums](https://github.com/mendozie/SafeFlow-Public/releases)
+**Windows 11 x64.** Download [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe) and run it under your Windows account. The installer includes Python, PostgreSQL and the bank interface. Open SafeFlow from the Start menu and choose a password for `demo`. The launcher prepares the database and opens the bank in your browser. Beta `v0.1.0-beta.1` is unsigned. [Release notes](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.1) · [SHA-256 checksum](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe.sha256)
+
+Use «Остановить стенд» (Stop the lab) to shut down. Your history is kept in `%LOCALAPPDATA%\SafeFlow`. Close the SafeFlow window before updating. To try B179, select it in the launcher, restart the lab and create a new financial sandbox.
 
 **Run from source**
 
-Install Python 3.14, Node.js 26.8.2 with npm, and PostgreSQL 18. Start PostgreSQL on your computer. As a PostgreSQL administrator, create a dedicated role and an empty database. `createuser` prompts for the role password.
+Use Python 3.14.x, Node.js 26.8.2 with npm, and PostgreSQL 18. Check Python with `py -3.14 --version` on Windows or `python3.14 --version` on Linux and macOS.
 
 ```sh
 git clone https://github.com/mendozie/SafeFlow-Public.git
 cd SafeFlow-Public
 ```
 
+Start PostgreSQL and check the tools in the same terminal. If PowerShell blocks `npm.ps1`, use `npm.cmd`.
+
+```sh
+node --version
+npm --version
+psql --version
+createuser --version
+createdb --version
+pg_isready -h 127.0.0.1
+```
+
+Once `pg_isready` reports `accepting connections`, create a role and an empty database as a PostgreSQL administrator. If you use a port other than `5432`, set `PGPORT` in this terminal and both backend terminals. `createuser` prompts for the new role’s password.
+
+If the role and database already exist for this lab, continue with the connection check below.
+
 ```sh
 createuser -h 127.0.0.1 -U postgres --pwprompt safeflow
 createdb -h 127.0.0.1 -U postgres --owner=safeflow safeflow_demo
 ```
 
-Put the role password in the PostgreSQL password file for `127.0.0.1:5432`, database `safeflow_demo` and user `safeflow`. Create and activate a virtual environment at the repository root. [Password file format](https://www.postgresql.org/docs/18/libpq-pgpass.html)
+Save the password for host `127.0.0.1`, your port, database `safeflow_demo` and role `safeflow` in the [PostgreSQL password file](https://www.postgresql.org/docs/18/libpq-pgpass.html). Check that you can connect without a password prompt.
+
+```sh
+psql -X -w -h 127.0.0.1 -U safeflow -d safeflow_demo -c "SELECT current_database(), current_user, current_setting('server_version') AS server_version"
+```
+
+The output should show `safeflow_demo`, `safeflow` and server version `18.x`. Then create and activate a virtual environment at the repository root.
 
 **Windows (PowerShell)**
 
@@ -59,6 +84,8 @@ Put the role password in the PostgreSQL password file for `127.0.0.1:5432`, data
 py -3.14 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
+
+If PowerShell blocks activation, use `.\.venv\Scripts\python.exe` instead of `python` in each backend terminal.
 
 **Linux / macOS**
 

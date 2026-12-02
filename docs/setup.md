@@ -4,17 +4,36 @@ The client, analyst and research workspaces share a Django API and a PostgreSQL 
 
 ## Windows 11 x64 installer
 
-Download `SafeFlow-Setup-x64.exe` from GitHub Releases and run it under your Windows account. Open **SafeFlow** from the Start menu and choose a password for the `demo` user. The launcher creates a private PostgreSQL instance, starts the worker and opens the bank in your default browser. The installer and the lab work offline. The `v0.1.0-beta.1` installer is unsigned. [Windows releases and checksums](https://github.com/mendozie/SafeFlow-Public/releases)
+Download [SafeFlow-Setup-x64.exe](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe) and run it under your Windows account. The installer includes Python, PostgreSQL, the bank interface, the worker and B179. Open **SafeFlow** from the Start menu and choose a password for the `demo` user. The launcher creates a private PostgreSQL instance, starts the worker and opens the bank in your default browser.
+
+The `v0.1.0-beta.1` installer is unsigned. To verify the download, open PowerShell in the folder containing the EXE and compare the following command’s output with the published SHA-256 checksum. This release was tested under a standard account on Windows 11 x64, build 26300, with the internet connection active. [SHA-256 checksum](https://github.com/mendozie/SafeFlow-Public/releases/download/v0.1.0-beta.1/SafeFlow-Setup-x64.exe.sha256) · [Release notes and test results](https://github.com/mendozie/SafeFlow-Public/releases/tag/v0.1.0-beta.1)
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\SafeFlow-Setup-x64.exe
+```
 
 Use **Открыть банк** to return to the bank and **Остановить стенд** to shut it down. If startup fails, **Открыть журнал** opens a local diagnostic log. To try B179, select the B179 checkbox, restart the stand and create a new financial sandbox.
 
 Your profile lives in `%LOCALAPPDATA%\SafeFlow`. Windows protects the database credentials for the current Windows user. Close the SafeFlow window before running an update. Installing a newer version keeps the profile, and the launcher saves a database backup in its `backups` directory before an upgrade. Uninstalling the program leaves the profile available for a later installation.
 
-The following steps apply to running SafeFlow from source.
+## Before running from source
+
+Use Python 3.14.x, Node.js 26.8.2 with npm, and PostgreSQL 18. Check Python with `py -3.14 --version` on Windows or `python3.14 --version` on Linux and macOS. Start PostgreSQL and check the remaining tools in the same terminal. If PowerShell blocks `npm.ps1`, use `npm.cmd` for the npm commands in this guide.
+
+```sh
+node --version
+npm --version
+psql --version
+createuser --version
+createdb --version
+pg_isready -h 127.0.0.1
+```
+
+The default port is `5432`. For another port, for example `55432`, set `$env:PGPORT = '55432'` in PowerShell or `export PGPORT=55432` on Linux and macOS. Use the same setting in both backend terminals. Continue once `pg_isready` reports `accepting connections`.
 
 ## 1. Prepare PostgreSQL
 
-Start a local PostgreSQL 18 server listening on loopback. With the PostgreSQL client tools on your PATH, create a role and an empty database. These commands connect as the local PostgreSQL administrator and prompt for the new role's password.
+With the server running, create a role and an empty database as a local PostgreSQL administrator. `createuser` prompts for the new role’s password. If this installation already has its own role and database, go straight to the connection check.
 
 ```sh
 createuser -h 127.0.0.1 -U postgres --pwprompt safeflow
@@ -24,10 +43,10 @@ createdb -h 127.0.0.1 -U postgres --owner=safeflow safeflow_demo
 Configure a [PostgreSQL password file](https://www.postgresql.org/docs/18/libpq-pgpass.html) for the application role. On Windows the default location is `%APPDATA%\postgresql\pgpass.conf`. On Linux and macOS it is `~/.pgpass` with file mode `0600`. Keep credentials outside the checkout. Verify the connection before continuing.
 
 ```sh
-psql -h 127.0.0.1 -U safeflow -d safeflow_demo -w -c "select current_database()"
+psql -X -w -h 127.0.0.1 -U safeflow -d safeflow_demo -c "SELECT current_database(), current_user, current_setting('server_version') AS server_version"
 ```
 
-The API connects to `127.0.0.1:5432` as `safeflow`. For a different local port or role, set `PGPORT` or `PGUSER` in each backend terminal and use the same port and role in the password file. Set `SAFEFLOW_DATABASE` to choose another dedicated database with a `safeflow_` prefix.
+The result should show `safeflow_demo`, `safeflow` and server version `18.x`. To use another role, set `PGUSER` in each backend terminal and use it in the password file and commands above. Set `SAFEFLOW_DATABASE` to choose another dedicated database with a `safeflow_` prefix.
 
 ## 2. Install the backend
 
@@ -38,6 +57,8 @@ Use Python 3.14. The checked runtime is Python 3.14.7. From the repository root,
 py -3.14 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
+
+If PowerShell blocks activation, run each Python command from the repository root with `.\.venv\Scripts\python.exe` in place of `python`.
 
 ```sh
 # Linux or macOS
@@ -96,7 +117,7 @@ The separate historical logistic Pipeline in the laboratory model list is option
 
 ## Verify the installation
 
-The Django bank suite creates and drops a **separate disposable database**. For this check, use a dedicated local test role that has the PostgreSQL `CREATEDB` privilege. Supply its credentials through `PGUSER` and the password file. The default test database is `test_` followed by the application database name. Set `SAFEFLOW_TEST_DATABASE` to select an unused name starting with `test_safeflow_`.
+The Django bank suite creates and drops a **separate disposable database**. Use a dedicated test role with the PostgreSQL `CREATEDB` privilege and set `PGUSER` to that role in the test terminal. Its password file entries must cover the maintenance database `postgres`, the application database and the test database on the same host and port. With the default application name, the test database is `test_safeflow_demo`. To use another unused name starting with `test_safeflow_`, set `SAFEFLOW_TEST_DATABASE`.
 
 ```sh
 python -m bank.demo check
