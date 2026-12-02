@@ -2,6 +2,11 @@ name: Windows installer
 
 on:
   workflow_dispatch:
+    inputs:
+      source_tag:
+        description: Existing release tag to rebuild using this workflow revision
+        type: string
+        required: false
   push:
     tags: ['v*']
 
@@ -12,21 +17,47 @@ jobs:
   build:
     runs-on: windows-2025
     timeout-minutes: 60
+    env:
+      SOURCE_TAG: ${{ inputs.source_tag || (github.ref_type == 'tag' && github.ref_name) || '' }}
+      TOOLING: ${{ inputs.source_tag && '.build-tools' || '.' }}
     steps:
+      - name: Validate source tag
+        if: env.SOURCE_TAG != ''
+        run: |
+          if ($env:SOURCE_TAG -cnotmatch '\Av[0-9]+\.[0-9]+\.[0-9]+-beta\.[0-9]+\z') {
+            throw 'Expected a version tag such as v0.1.0-beta.1'
+          }
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
+          ref: ${{ env.SOURCE_TAG && format('refs/tags/{0}', env.SOURCE_TAG) || github.sha }}
+          persist-credentials: false
+      - name: Check out the selected workflow revision for build tooling
+        if: inputs.source_tag != ''
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.sha }}
+          path: .build-tools
           persist-credentials: false
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.13'
       - name: Check release tag
-        if: github.ref_type == 'tag'
+        if: env.SOURCE_TAG != ''
         run: |
           $version = (Get-Content packaging/windows/VERSION -Raw).Trim()
-          if ($env:GITHUB_REF_NAME -cne "v$version") { throw "Tag differs from packaging/windows/VERSION" }
+          if ($env:SOURCE_TAG -cne "v$version") { throw "Tag differs from packaging/windows/VERSION" }
+          $tag = git rev-parse --verify "refs/tags/$($env:SOURCE_TAG)^{commit}"
+          if ($LASTEXITCODE -ne 0 -or $tag -cne (git rev-parse HEAD)) { throw 'Checkout differs from tag' }
+          if ($env:GITHUB_EVENT_NAME -eq 'push' -and $tag -cne (git rev-parse "$($env:GITHUB_SHA)^{commit}")) {
+            throw 'Tag differs from the pushed revision'
+          }
+          Write-Host "Building $env:SOURCE_TAG from $tag using workflow $env:GITHUB_SHA"
+      - name: Test release payload validation
+        run: python -B -m unittest discover -s "$env:TOOLING/tests/desktop" -p test_windows_payload.py -v
       - name: Build and verify Windows x64 distribution
-        run: python -B -u packaging/windows/build.py
+        run: python -B -u "$env:TOOLING/packaging/windows/build.py"
         env:
+          SAFEFLOW_BUILD_SOURCE: ${{ github.workspace }}
           PYTHONUTF8: '1'
       - name: Collect verified release files
         run: |
